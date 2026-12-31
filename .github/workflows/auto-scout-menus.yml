@@ -2,7 +2,7 @@ name: Auto Scout Houston Menus
 
 on:
   schedule:
-    - cron: "*/10 * * * *" # Runs every 10 minutes (change to */15 or */30 to use fewer daily API calls)
+    - cron: "*/15 * * * *" # Runs every 10 minutes (change to */15 or */30 to use fewer daily API calls)
   workflow_dispatch:       # Keeps the manual "Run workflow" button
 
 permissions:
