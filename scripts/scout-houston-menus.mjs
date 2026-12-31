@@ -2,17 +2,37 @@ import fs from "node:fs";
 
 const API_KEY = process.env.GEMINI_API_KEY;
 const MENU_FILE = "src/data/houstonMenus.ts";
+const QUEUE_FILE = "scripts/restaurant-queue.json";
+const BATCH_SIZE = 3;
 
-// Edit this list anytime on GitHub to scout new Houston restaurants
-const TARGET_RESTAURANTS = [
-  "Mala Sichuan Bistro, 9348 Bellaire Blvd, Houston, TX 77036",
-  "Pho Binh By Night, 12148 Bellaire Blvd, Houston, TX 77072",
-  "Hugo's, 1600 Westheimer Rd, Houston, TX 77006"
-];
+async function run() {
+  if (!API_KEY) throw new Error("GEMINI_API_KEY secret is missing.");
 
-const prompt = `
+  const currentTs = fs.readFileSync(MENU_FILE, "utf8");
+  const arrayRegex = /(export const \w*Menu\w*[^=]*=\s*)(\[[\s\S]*?\]);/i;
+  const match = currentTs.match(arrayRegex);
+  if (!match) throw new Error(`Could not find exported menu array in ${MENU_FILE}.`);
+
+  const existing = JSON.parse(match[2]).filter(m => !m.isPlaceholder);
+  const existingNames = existing.map(m => m.name.toLowerCase());
+
+  // Pick the next 3 restaurants from the queue that are NOT already in houstonMenus.ts
+  const queue = JSON.parse(fs.readFileSync(QUEUE_FILE, "utf8"));
+  const nextBatch = queue
+    .filter(entry => {
+      const restaurantName = entry.split(",")[0].trim().toLowerCase();
+      return !existingNames.some(saved => saved.includes(restaurantName) || restaurantName.includes(saved));
+    })
+    .slice(0, BATCH_SIZE);
+
+  if (nextBatch.length === 0) {
+    console.log("All restaurants in scripts/restaurant-queue.json have already been scouted!");
+    return;
+  }
+
+  const prompt = `
 Find verified menu items, prices, opening hours, address, and phone number for these Houston, TX restaurants from their official websites or direct ordering pages:
-${TARGET_RESTAURANTS.map((r, i) => `${i + 1}. ${r}`).join("\n")}
+${nextBatch.map((r, i) => `${i + 1}. ${r}`).join("\n")}
 
 Return ONLY a valid raw JSON array (no markdown fences) matching this exact structure:
 [
@@ -48,9 +68,6 @@ Return ONLY a valid raw JSON array (no markdown fences) matching this exact stru
 Rules: Never guess or invent prices, descriptions, or hours. Use null for missing prices and "" for missing descriptions.
 `;
 
-async function run() {
-  if (!API_KEY) throw new Error("GEMINI_API_KEY secret is missing.");
-
   const res = await fetch(
     `https://googleapis.com{API_KEY}`,
     {
@@ -68,24 +85,12 @@ async function run() {
   if (!rawText) throw new Error("Gemini API error: " + JSON.stringify(data));
 
   const newMenus = JSON.parse(rawText);
-  const currentTs = fs.readFileSync(MENU_FILE, "utf8");
-
-  // Matches your exported array (houstonSampleMenus, houstonMenus, etc.)
-  const arrayRegex = /(export const \w*Menu\w*[^=]*=\s*)(\[[\s\S]*?\]);/i;
-  const match = currentTs.match(arrayRegex);
-
-  if (!match) {
-    throw new Error(`Could not find exported menu array in ${MENU_FILE}. Check the variable name.`);
-  }
-
-  // Keep existing non-placeholder restaurants and add/update new ones
-  const existing = JSON.parse(match[2]).filter(m => !m.isPlaceholder && !newMenus.some(n => n.id === m.id));
   const combined = [...existing, ...newMenus];
 
   const updatedTs = currentTs.replace(arrayRegex, `${match[1]}${JSON.stringify(combined, null, 2)};`);
   fs.writeFileSync(MENU_FILE, updatedTs);
 
-  console.log(`Saved ${combined.length} total restaurants to ${MENU_FILE}.`);
+  console.log(`Added ${newMenus.length} new restaurants. Total saved: ${combined.length}.`);
 }
 
 run();
