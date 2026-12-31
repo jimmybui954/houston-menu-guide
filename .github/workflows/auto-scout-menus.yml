@@ -2,11 +2,16 @@ name: Auto Scout Houston Menus
 
 on:
   schedule:
-    - cron: "0 12 * * *" # Runs daily at 6:00 AM Houston time (12:00 UTC)
-  workflow_dispatch:      # Lets you click "Run workflow" manually anytime
+    - cron: "*/10 * * * *" # Runs every 10 minutes (change to */15 or */30 to use fewer daily API calls)
+  workflow_dispatch:       # Keeps the manual "Run workflow" button
 
 permissions:
   contents: write
+
+# Prevents two runs from editing houstonMenus.ts at the exact same time
+concurrency:
+  group: scout-houston-menus
+  cancel-in-progress: false
 
 jobs:
   scout:
@@ -14,11 +19,6 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: "20"
 
       - name: Run Gemini Houston Menu Scout
         env:
