@@ -66,8 +66,8 @@ export function SiteHeader() {
             }}
           >
             <SelectTrigger aria-label={t("lang.label")} className="w-44">
-              <span className="flex items-center gap-2">
-                <Languages className="size-4 shrink-0" aria-hidden="true" />
+              <Languages className="size-4 shrink-0" aria-hidden="true" />
+              <span className="flex-1 text-left">
                 <SelectValue />
               </span>
             </SelectTrigger>

@@ -101,7 +101,7 @@ function RestaurantError({ reset }: ErrorComponentProps) {
   );
 }
 
-const crumbLinkClass = "text-link inline-flex min-h-11 items-center";
+const crumbLinkClass = "text-link inline-flex min-h-11 min-w-11 items-center justify-center";
 
 function DishCard({ item }: { item: MenuItem }) {
   const { lang } = useI18n();
@@ -304,7 +304,7 @@ function RestaurantPage() {
           <h2 id={`category-${category.id}-heading`} className="text-3xl font-semibold">
             {localize(category.name, lang)}
           </h2>
-          <ul className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="mt-4 grid items-start gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {category.items.map((item) => (
               <DishCard key={item.id} item={item} />
             ))}

@@ -643,11 +643,10 @@ function SubmitPage() {
                     <Button
                       type="button"
                       variant="outline"
-                      aria-label={t("queue.remove", { name: entry.restaurant.name })}
                       onClick={() => removeFromQueue(entry)}
                     >
                       <Trash2 aria-hidden="true" />
-                      {t("photo.remove").split(" ")[0]}
+                      {t("queue.remove", { name: entry.restaurant.name })}
                     </Button>
                   </div>
                 </li>

@@ -28,3 +28,11 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Client-only for now: no server functions, API routes, database or API keys. Why: the owner wants the first version to run with zero external setup.
+- Menu data lives in `src/data/houstonMenus.ts` (`RestaurantMenu`); all UI text lives in `src/data/translations.ts`. Never hard-code visible or ARIA text in components — add a key for every language. Why: five-language switching must cover everything.
+- Browser-only APIs (`localStorage`, `speechSynthesis`, `URL.createObjectURL`) are reached only through guarded helpers (`src/utils/safeStorage.ts`, `src/hooks/useSpeech.ts`) or inside effects/handlers. Why: pages are server-rendered first.
+- Interactive targets are at least 44×44px (`min-h-11`), colors come from tokens in `src/styles.css` (light + `.hc` high-contrast), and state is never shown by color alone. Why: WCAG 2.2 AA is a hard requirement.
+- Pure rules (filters, price/text fallback, JSON import) live in `src/utils/` with tests in `src/test/menu-rules.test.ts`.
