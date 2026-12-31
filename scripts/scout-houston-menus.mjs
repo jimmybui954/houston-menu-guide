@@ -73,7 +73,7 @@ Rules:
 `;
 
   const host = ["generativelanguage", "googleapis", "com"].join(".");
-  const endpoint = `https://${host}/v1beta/models/gemini-2.5-flash:generateContent?key=${API_KEY}`;
+  const endpoint = `https://${host}/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${API_KEY}`;
 
   const res = await fetch(endpoint, {
     method: "POST",
