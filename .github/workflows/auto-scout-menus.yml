@@ -2,13 +2,12 @@ name: Auto Scout Houston Menus
 
 on:
   schedule:
-    - cron: "*/15 * * * *" # Runs every 10 minutes (change to */15 or */30 to use fewer daily API calls)
+    - cron: "*/15 * * * *" # Runs automatically every 15 minutes (adds up to 3 full restaurants per run)
   workflow_dispatch:       # Keeps the manual "Run workflow" button
 
 permissions:
   contents: write
 
-# Prevents two runs from editing houstonMenus.ts at the exact same time
 concurrency:
   group: scout-houston-menus
   cancel-in-progress: false
@@ -29,6 +28,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@https://github.com"
-          git add src/data/houstonMenus.ts
+          git add src/data/houstonMenus.ts scripts/restaurant-queue.json
           git diff --staged --quiet || git commit -m "chore: update Houston restaurant menus"
           git push
