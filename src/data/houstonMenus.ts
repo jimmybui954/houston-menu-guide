@@ -93,105 +93,6 @@ function hours(open: string, close: string): DayHours {
 
 export const houstonMenus: RestaurantMenu[] = [
   {
-    "id": "mala-sichuan-bistro-bellaire",
-    "name": "Mala Sichuan Bistro",
-    "city": "Houston",
-    "state": "TX",
-    "neighborhood": "Chinatown / Bellaire",
-    "zip": "77036",
-    "address": "9348 Bellaire Blvd, Houston, TX 77036",
-    "phone": "(737) 300-8888",
-    "openingHours": {
-      "mon": {
-        "open": "11:00",
-        "close": "21:30"
-      },
-      "tue": {
-        "open": "11:00",
-        "close": "21:30"
-      },
-      "wed": {
-        "open": "11:00",
-        "close": "21:30"
-      },
-      "thu": {
-        "open": "11:00",
-        "close": "21:30"
-      },
-      "fri": {
-        "open": "11:00",
-        "close": "22:00"
-      },
-      "sat": {
-        "open": "11:00",
-        "close": "22:00"
-      },
-      "sun": {
-        "open": "11:00",
-        "close": "21:30"
-      }
-    },
-    "lastVerified": "2026-12-31",
-    "sourceUrl": "https://www.malasichuan.com",
-    "isPlaceholder": false,
-    "categories": [
-      {
-        "id": "cold-appetizers",
-        "name": {
-          "en": "Cold Appetizers",
-          "es": "Entradas frías",
-          "zh-CN": "凉菜",
-          "vi": "Khai vị lạnh",
-          "tl": "Malamig na Pampagana"
-        },
-        "items": [
-          {
-            "id": "red-oil-dumplings",
-            "name": {
-              "en": "Red Oil Dumplings",
-              "es": "Dumplings en aceite rojo",
-              "zh-CN": "红油抄手",
-              "vi": "Hoành thánh sốt dầu ớt",
-              "tl": "Dumpling sa Pulang Langis"
-            },
-            "description": {
-              "en": "Pork dumplings served in a signature spicy red oil sauce.",
-              "es": "Dumplings de cerdo servidos en una salsa picante característica de aceite rojo.",
-              "zh-CN": "猪肉抄手，配招牌红油酱汁。",
-              "vi": "Hoành thánh nhân thịt heo sốt dầu ớt cay đặc trưng.",
-              "tl": "Dumpling na baboy na may espesyal na maanghang na pulang langis."
-            },
-            "price": 9.5,
-            "dietaryTags": [],
-            "imageUrl": null,
-            "imageAlt": null
-          },
-          {
-            "id": "water-boiled-fish",
-            "name": {
-              "en": "Water Boiled Fish",
-              "es": "Pescado hervido en agua",
-              "zh-CN": "水煮鱼",
-              "vi": "Cá nấu nước sôi",
-              "tl": "Pinakuluang Isda"
-            },
-            "description": {
-              "en": "Tender fish fillets cooked in a fiery chili and Sichuan peppercorn broth.",
-              "es": "Filetes de pescado tierno cocidos en un caldo ardiente de chile y pimienta de Sichuan.",
-              "zh-CN": "鲜嫩鱼片煮入火辣的辣椒和花椒高汤中。",
-              "vi": "Phi lê cá mềm nấu trong nước dùng ớt và tiêu Tứ Xuyên cay nồng.",
-              "tl": "Malambot na hiwa ng isda na niluto sa maanghang na sabaw ng sili at Sichuan pepper."
-            },
-            "price": 24.5,
-            "dietaryTags": [],
-            "imageUrl": null,
-            "imageAlt": null
-          }
-        ]
-      }
-    ]
-  },
-  {
     "id": "pho-binh-by-night",
     "name": "Pho Binh By Night",
     "city": "Houston",
@@ -344,6 +245,480 @@ export const houstonMenus: RestaurantMenu[] = [
             ],
             "imageUrl": null,
             "imageAlt": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mala-sichuan-bistro-bellaire",
+    "name": "Mala Sichuan Bistro",
+    "city": "Houston",
+    "state": "TX",
+    "neighborhood": "Chinatown / Bellaire",
+    "zip": "77036",
+    "address": "9348 Bellaire Blvd, Houston, TX 77036",
+    "phone": "(713) 995-1889",
+    "openingHours": {
+      "mon": {
+        "open": "11:00",
+        "close": "21:30"
+      },
+      "tue": {
+        "open": "11:00",
+        "close": "21:30"
+      },
+      "wed": {
+        "open": "11:00",
+        "close": "21:30"
+      },
+      "thu": {
+        "open": "11:00",
+        "close": "21:30"
+      },
+      "fri": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "sat": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "sun": {
+        "open": "11:00",
+        "close": "21:30"
+      }
+    },
+    "lastVerified": "2026-12-31",
+    "sourceUrl": "https://www.malasichuan.com",
+    "isPlaceholder": false,
+    "categories": [
+      {
+        "id": "cold-appetizers",
+        "name": {
+          "en": "Cold Appetizers",
+          "es": "Entradas frías",
+          "zh-CN": "凉菜",
+          "vi": "Khai vị lạnh",
+          "tl": "Malamig na Pampagana"
+        },
+        "items": [
+          {
+            "id": "red-oil-dumplings",
+            "name": {
+              "en": "Red Oil Dumplings",
+              "es": "Dumplings en aceite rojo",
+              "zh-CN": "红油抄手",
+              "vi": "Hoành thánh sốt dầu ớt",
+              "tl": "Dumpling sa Pulang Langis"
+            },
+            "description": {
+              "en": "Pork dumplings served in a signature spicy red oil sauce.",
+              "es": "Dumplings de cerdo servidos en una salsa picante característica de aceite rojo.",
+              "zh-CN": "猪肉抄手，配招牌红油酱汁。",
+              "vi": "Hoành thánh nhân thịt heo sốt dầu ớt cay đặc trưng.",
+              "tl": "Dumpling na baboy na may espesyal na maanghang na pulang langis."
+            },
+            "price": 9.5,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Pork dumplings in red oil sauce",
+              "es": "Dumplings de cerdo en salsa de aceite rojo",
+              "zh-CN": "红油抄手",
+              "vi": "Hoành thánh sốt dầu ớt",
+              "tl": "Dumpling na baboy sa pulang langis"
+            }
+          },
+          {
+            "id": "sliced-beef-and-ox-tongue-in-chili-sauce",
+            "name": {
+              "en": "Sliced Beef and Ox Tongue in Chili Sauce",
+              "es": "Carne de res y lengua de buey en salsa de chile",
+              "zh-CN": "夫妻肺片",
+              "vi": "Thịt bò và lưỡi bò thái lát sốt ớt",
+              "tl": "Hiniwang Baka at Dila ng Baka sa Sising Sili"
+            },
+            "description": {
+              "en": "Traditional cold dish featuring tender beef and ox tongue tossed in a spicy chili oil dressing.",
+              "es": "Plato frío tradicional con carne de res tierna y lengua de buey en aderezo de aceite de chile picante.",
+              "zh-CN": "传统凉菜，鲜嫩牛肉和牛舌拌入香辣红油。",
+              "vi": "Món khai vị lạnh truyền thống gồm thịt bò và lưỡi bò mềm trộn sốt dầu ớt cay.",
+              "tl": "Tradisyonal na malamig na putahe ng malambot na baka at dila na hinaluan ng maanghang na langis ng sili."
+            },
+            "price": 13.5,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Sliced beef and ox tongue in chili sauce",
+              "es": "Carne de res y lengua de buey en salsa de chile",
+              "zh-CN": "夫妻肺片",
+              "vi": "Thịt bò và lưỡi bò thái lát sốt ớt",
+              "tl": "Hiniwang baka at dila ng baka sa sising sili"
+            }
+          },
+          {
+            "id": "bang-bang-chicken",
+            "name": {
+              "en": "Bang Bang Chicken",
+              "es": "Pollo Bang Bang",
+              "zh-CN": "棒棒鸡",
+              "vi": "Gà Bang Bang",
+              "tl": "Manok na Bang Bang"
+            },
+            "description": {
+              "en": "Shredded chicken served in a savory, nutty sesame and chili sauce.",
+              "es": "Pollo desmenuzado servido en una sabrosa salsa de sésamo y chile.",
+              "zh-CN": "手撕鸡，配浓郁芝麻辣椒酱。",
+              "vi": "Gà xé phay sốt mè và ớt thơm ngon, đậm đà.",
+              "tl": "Ginayat na manok sa masarap, mani at sesameng sili na sarsa."
+            },
+            "price": 11.5,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Shredded chicken in sesame and chili sauce",
+              "es": "Pollo desmenuzado en salsa de sésamo y chile",
+              "zh-CN": "棒棒鸡",
+              "vi": "Gà xé phay sốt mè ớt",
+              "tl": "Ginayat na manok sa sarsang linga at sili"
+            }
+          }
+        ]
+      },
+      {
+        "id": "hot-appetizers",
+        "name": {
+          "en": "Hot Appetizers",
+          "es": "Entradas calientes",
+          "zh-CN": "热菜前菜",
+          "vi": "Khai vị nóng",
+          "tl": "Mainit na Pampagana"
+        },
+        "items": [
+          {
+            "id": "mala-chicken-wings",
+            "name": {
+              "en": "Mala Chicken Wings",
+              "es": "Alitas de pollo Mala",
+              "zh-CN": "麻辣鸡翅",
+              "vi": "Cánh gà Mala",
+              "tl": "Pakpak ng Manok na Mala"
+            },
+            "description": {
+              "en": "Crispy chicken wings tossed in Mala spices and dried chilies.",
+              "es": "Alitas de pollo crujientes con especias Mala y chiles secos.",
+              "zh-CN": "香脆鸡翅，配麻辣香料和干辣椒。",
+              "vi": "Cánh gà giòn trộn gia vị Mala và ớt khô.",
+              "tl": "Malutong na pakpak ng manok na may mga pampalasa ng Mala at tuyong sili."
+            },
+            "price": 12.5,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Crispy chicken wings with spices",
+              "es": "Alitas de pollo crujientes con especias",
+              "zh-CN": "麻辣鸡翅",
+              "vi": "Cánh gà giòn tẩm gia vị",
+              "tl": "Malutong na pakpak ng manok na may pampalasa"
+            }
+          }
+        ]
+      },
+      {
+        "id": "entrees",
+        "name": {
+          "en": "Entrees",
+          "es": "Platos Principales",
+          "zh-CN": "主菜",
+          "vi": "Món chính",
+          "tl": "Mga Pangunahing Putahe"
+        },
+        "items": [
+          {
+            "id": "water-boiled-fish",
+            "name": {
+              "en": "Water Boiled Fish",
+              "es": "Pescado hervido en agua",
+              "zh-CN": "水煮鱼",
+              "vi": "Cá nấu nước sôi",
+              "tl": "Pinakuluang Isda"
+            },
+            "description": {
+              "en": "Tender fish fillets cooked in a fiery chili and Sichuan peppercorn broth.",
+              "es": "Filetes de pescado tierno cocidos en un caldo ardiente de chile y pimienta de Sichuan.",
+              "zh-CN": "鲜嫩鱼片煮入火辣的辣椒和花椒高汤中。",
+              "vi": "Phi lê cá mềm nấu trong nước dùng ớt và tiêu Tứ Xuyên cay nồng.",
+              "tl": "Malambot na hiwa ng isda na niluto sa maanghang na sabaw ng sili at Sichuan pepper."
+            },
+            "price": 26.5,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Fish fillets in chili broth",
+              "es": "Filetes de pescado en caldo de chile",
+              "zh-CN": "水煮鱼",
+              "vi": "Phi lê cá nấu nước dùng ớt",
+              "tl": "Hiwa ng isda sa sabaw ng sili"
+            }
+          },
+          {
+            "id": "mrs-hs-authentic-tofu",
+            "name": {
+              "en": "Mrs. H's Authentic Tofu (Mapo Tofu)",
+              "es": "Tofu auténtico de la Sra. H (Mapo Tofu)",
+              "zh-CN": "麻婆豆腐",
+              "vi": "Đậu hũ Mapo chính gốc",
+              "tl": "Tunay na Tofu ni Mrs. H (Mapo Tofu)"
+            },
+            "description": {
+              "en": "Classic Sichuan tofu dish with minced pork in a spicy, numbing bean paste sauce.",
+              "es": "Plato clásico de tofu de Sichuan con cerdo picado en una salsa de pasta de frijol picante y adormecedora.",
+              "zh-CN": "经典川菜麻婆豆腐，配猪肉末和豆瓣酱。",
+              "vi": "Món đậu hũ Tứ Xuyên kinh điển với thịt heo băm trong sốt đậu cay tê.",
+              "tl": "Klasikong putahe ng tofu mula sa Sichuan na may giniling na baboy sa maanghang na sarsa."
+            },
+            "price": 16.5,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Mapo tofu with minced pork",
+              "es": "Mapo tofu con cerdo picado",
+              "zh-CN": "麻婆豆腐",
+              "vi": "Đậu hũ Mapo thịt băm",
+              "tl": "Mapo tofu na may giniling na baboy"
+            }
+          },
+          {
+            "id": "tea-smoked-duck",
+            "name": {
+              "en": "Tea Smoked Duck",
+              "es": "Pato ahumado al té",
+              "zh-CN": "樟茶鸭",
+              "vi": "Vịt xông khói trà",
+              "tl": "Duck na Inusukan sa Tsaa"
+            },
+            "description": {
+              "en": "Duck marinated with Sichuan spices, smoked over tea leaves and camphor wood, then fried crispy.",
+              "es": "Pato marinado con especias de Sichuan, ahumado con hojas de té y madera de alcanfor, luego frito crujiente.",
+              "zh-CN": "川味香料腌制鸭肉，经茶叶和樟木熏制后炸至香脆。",
+              "vi": "Vịt tẩm ướp gia vị Tứ Xuyên, xông khói bằng lá trà và gỗ long não rồi chiên giòn.",
+              "tl": "Itik na mininade sa mga pampalasa ng Sichuan, inusukan sa dahon ng tsaa, at pinirito hanggang lumutong."
+            },
+            "price": 25.5,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Crispy tea smoked duck slices",
+              "es": "Rebanadas de pato ahumado al té crujientes",
+              "zh-CN": "樟茶鸭",
+              "vi": "Thịt vịt xông khói trà giòn",
+              "tl": "Hiwa ng inusukang itik sa tsaa"
+            }
+          },
+          {
+            "id": "twice-cooked-pork",
+            "name": {
+              "en": "Twice Cooked Pork",
+              "es": "Cerdo cocinado dos veces",
+              "zh-CN": "回锅肉",
+              "vi": "Thịt heo xào hai lần lửa",
+              "tl": "Dalawang Beses Nilutong Baboy"
+            },
+            "description": {
+              "en": "Belly pork boiled then stir-fried with leeks, fermented black beans, and chili paste.",
+              "es": "Panza de cerdo hervida y luego salteada con puerros, frijoles negros fermentados y pasta de chile.",
+              "zh-CN": "五花肉煮熟后与蒜苗、豆豉和辣椒酱翻炒。",
+              "vi": "Thịt ba chỉ luộc chín rồi xào với tỏi tây, đậu đen lên men và sốt ớt.",
+              "tl": "Tiyan ng baboy na pinakuluan at pagkatapos ay iginisa sa sibuyas, itim na beans, at sili."
+            },
+            "price": 18.5,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Twice cooked pork belly slices",
+              "es": "Rebanadas de panza de cerdo cocinadas dos veces",
+              "zh-CN": "回锅肉",
+              "vi": "Thịt ba chỉ xào hai lần lửa",
+              "tl": "Hiwa ng dalawang beses nilutong baboy"
+            }
+          },
+          {
+            "id": "dan-dan-noodles",
+            "name": {
+              "en": "Dan Dan Noodles",
+              "es": "Fideos Dan Dan",
+              "zh-CN": "担担面",
+              "vi": "Mì Dan Dan",
+              "tl": "Noodles na Dan Dan"
+            },
+            "description": {
+              "en": "Wheat noodles served in a rich sesame paste and chili oil sauce with minced pork and scallions.",
+              "es": "Fideos de trigo servidos en una rica salsa de sésamo y aceite de chile con cerdo picado y cebollino.",
+              "zh-CN": "小麦面条，配浓郁芝麻酱、红油、猪肉末和葱花。",
+              "vi": "Mì tươi trong sốt mè và dầu ớt đậm đà với thịt heo băm và hành lá.",
+              "tl": "Noodles ng trigo sa malapot na sesameng sarsa at pulang langis na may giniling na baboy."
+            },
+            "price": 9.5,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Dan Dan noodles with spicy sesame sauce",
+              "es": "Fideos Dan Dan con salsa picante de sésamo",
+              "zh-CN": "担担面",
+              "vi": "Mì Dan Dan sốt mè cay",
+              "tl": "Dan Dan noodles na may maanghang na sesameng sarsa"
+            }
+          }
+        ]
+      },
+      {
+        "id": "vegetables",
+        "name": {
+          "en": "Vegetables",
+          "es": "Verduras",
+          "zh-CN": "蔬菜类",
+          "vi": "Rau củ",
+          "tl": "Mga Gulay"
+        },
+        "items": [
+          {
+            "id": "dry-fried-string-beans",
+            "name": {
+              "en": "Dry Fried String Beans",
+              "es": "Judías verdes fritas en seco",
+              "zh-CN": "干煸四季豆",
+              "vi": "Đậu đũa xào khô",
+              "tl": "Tuyong Pinritong String Beans"
+            },
+            "description": {
+              "en": "Crisp green beans blistered in a wok with garlic, Sichuan preserved mustard greens, and minced pork.",
+              "es": "Judías verdes crujientes salteadas en wok con ajo, verduras de mostaza preservadas de Sichuan y cerdo picado.",
+              "zh-CN": "四季豆干煸至起皱，配大蒜、芽菜和猪肉末。",
+              "vi": "Đậu cô ve xào khô trong chảo với tỏi, cải muối Tứ Xuyên và thịt heo băm.",
+              "tl": "Malutong na string beans na iginisa sa bawang, mustasa ng Sichuan, at giniling na baboy."
+            },
+            "price": 14.5,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Dry fried string beans with minced pork",
+              "es": "Judías verdes fritas en seco con cerdo picado",
+              "zh-CN": "干煸四季豆",
+              "vi": "Đậu đũa xào khô thịt băm",
+              "tl": "Tuyong pinritong string beans na may giniling na baboy"
+            }
+          },
+          {
+            "id": "sichuan-cabbage",
+            "name": {
+              "en": "Sichuan Style Cabbage",
+              "es": "Repollo al estilo Sichuan",
+              "zh-CN": "手撕包菜",
+              "vi": "Bắp cải xào kiểu Tứ Xuyên",
+              "tl": "Repolyo sa Estilong Sichuan"
+            },
+            "description": {
+              "en": "Wok-charred cabbage tossed with dried chili peppers and vinegar for a smoky, tangy kick.",
+              "es": "Repollo salteado al wok con chiles secos y vinagre para un toque ahumado y acidito.",
+              "zh-CN": "大火翻炒包菜，配干辣椒和醋，带有锅气与酸辣风味。",
+              "vi": "Bắp cải xào lửa lớn với ớt khô và giấm tạo vị chua cay thơm ngon.",
+              "tl": "Repolyong inihaw sa wok na hinaluan ng tuyong sili at suka para sa maasim at maanghang na lasa."
+            },
+            "price": 13.5,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Wok-charred Sichuan cabbage",
+              "es": "Repollo al estilo Sichuan al wok",
+              "zh-CN": "手撕包菜",
+              "vi": "Bắp cải xào kiểu Tứ Xuyên",
+              "tl": "Repolyo sa estilong Sichuan"
+            }
+          }
+        ]
+      },
+      {
+        "id": "desserts",
+        "name": {
+          "en": "Desserts",
+          "es": "Postres",
+          "zh-CN": "甜点",
+          "vi": "Tráng miệng",
+          "tl": "Mga Matatamis"
+        },
+        "items": [
+          {
+            "id": "rice-cake-with-brown-sugar-syrup",
+            "name": {
+              "en": "Rice Cake with Brown Sugar Syrup",
+              "es": "Pastel de arroz con jarabe de azúcar morena",
+              "zh-CN": "红糖糍粑",
+              "vi": "Bánh nếp chiên sốt đường nâu",
+              "tl": "Kakanin na may Brown Sugar Syrup"
+            },
+            "description": {
+              "en": "Crispy fried glutinous rice cakes drizzled with a sweet brown sugar syrup.",
+              "es": "Pasteles de arroz glutinoso fritos y crujientes rociados con un dulce jarabe de azúcar morena.",
+              "zh-CN": "外酥内糯的糍粑，淋上香甜红糖浆。",
+              "vi": "Bánh nếp chiên giòn rưới nước sốt đường nâu ngọt ngào.",
+              "tl": "Malutong na pinritong kakanin na may matamis na brown sugar syrup."
+            },
+            "price": 8.5,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Fried rice cakes with brown sugar syrup",
+              "es": "Pasteles de arroz fritos con jarabe de azúcar morena",
+              "zh-CN": "红糖糍粑",
+              "vi": "Bánh nếp chiên đường nâu",
+              "tl": "Pinritong kakanin na may brown sugar syrup"
+            }
+          }
+        ]
+      },
+      {
+        "id": "drinks",
+        "name": {
+          "en": "Drinks",
+          "es": "Bebidas",
+          "zh-CN": "饮品",
+          "vi": "Đồ uống",
+          "tl": "Inumin"
+        },
+        "items": [
+          {
+            "id": "herbal-tea",
+            "name": {
+              "en": "Herbal Tea",
+              "es": "Té de hierbas",
+              "zh-CN": "凉茶",
+              "vi": "Trà thảo mộc",
+              "tl": "Herbal Tea"
+            },
+            "description": {
+              "en": "Traditional sweet cooling herbal tea to balance spicy foods.",
+              "es": "Té de hierbas dulce y refrescante tradicional para equilibrar las comidas picantes.",
+              "zh-CN": "传统清凉解辣甜凉茶。",
+              "vi": "Trà thảo mộc ngọt mát truyền thống giúp cân bằng vị cay.",
+              "tl": "Tradisyonal at matamis na malamig na herbal tea para sa maanghang na pagkain."
+            },
+            "price": 3.5,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Sweet herbal tea beverage",
+              "es": "Bebida de té de hierbas dulce",
+              "zh-CN": "凉茶",
+              "vi": "Thức uống trà thảo mộc",
+              "tl": "Inuming herbal tea"
+            }
           }
         ]
       }
