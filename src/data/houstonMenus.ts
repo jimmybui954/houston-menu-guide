@@ -651,10 +651,10 @@ export const houstonMenus: RestaurantMenu[] = [
     "name": "Pho Binh By Night",
     "city": "Houston",
     "state": "TX",
-    "neighborhood": "Alief",
+    "neighborhood": "Alief / Chinatown",
     "zip": "77072",
     "address": "12148 Bellaire Blvd, Houston, TX 77072",
-    "phone": "(281) 988-5000",
+    "phone": "(281) 530-7436",
     "openingHours": {
       "mon": {
         "open": "10:00",
@@ -693,124 +693,120 @@ export const houstonMenus: RestaurantMenu[] = [
         "id": "appetizers",
         "name": {
           "en": "Appetizers",
-          "es": "Aperitivos",
+          "es": "Entradas",
           "zh-CN": "开胃菜",
-          "vi": "Khai Vị",
+          "vi": "Khai vị",
           "tl": "Mga Pampagana"
         },
         "items": [
           {
-            "id": "cha-gio",
+            "id": "crispy-egg-rolls",
             "name": {
-              "en": "Egg Rolls (Cha Gio)",
-              "es": "Rollitos Primavera (Cha Gio)",
-              "zh-CN": "炸春卷",
+              "en": "Crispy Egg Rolls (Cha Gio)",
+              "es": "Rollitos de Huevo Crujientes (Cha Gio)",
+              "zh-CN": "香酥春卷 (Cha Gio)",
               "vi": "Chả Giò",
-              "tl": "Lumpiya (Cha Gio)"
+              "tl": "Crispy Egg Rolls (Cha Gio)"
             },
             "description": {
-              "en": "Crispy fried rolls filled with pork, clear noodles, and vegetables.",
-              "es": "Rollitos fritos crujientes rellenos de cerdo, fideos transparentes y verduras.",
-              "zh-CN": "香脆炸春卷，填有猪肉、粉丝和蔬菜。",
-              "vi": "Chả giò giòn nhân thịt heo, bún tàu và rau củ.",
-              "tl": "Malutong na pritong lumpiya na may laman na baboy, sotanghon, at mga gulay."
+              "en": "Deep-fried pork and vegetable egg rolls served with fish sauce.",
+              "es": "Rollitos de huevo fritos de cerdo y verduras servidos con salsa de pescado.",
+              "zh-CN": "炸猪肉蔬菜春卷，配鱼露。",
+              "vi": "Chả giò chiên giòn phục vụ kèm nước mắm.",
+              "tl": "Pinirito at malutong na pork at vegetable egg rolls na hinahain na may kasamang fish sauce."
             },
             "price": 7.5,
             "dietaryTags": [],
             "imageUrl": null,
-            "imageAlt": "Crispy fried egg rolls served with dipping sauce"
+            "imageAlt": "Crispy golden fried egg rolls served with fresh herbs and dipping sauce"
           },
           {
-            "id": "goi-cuon",
+            "id": "fresh-spring-rolls",
             "name": {
-              "en": "Spring Rolls (Goi Cuon)",
-              "es": "Rollitos de Primavera Frescos (Goi Cuon)",
-              "zh-CN": "鲜春卷",
-              "vi": "Gỏi Cuốn",
-              "tl": "Fresh Spring Rolls (Goi Cuon)"
+              "en": "Fresh Spring Rolls with Shrimp & Pork (Goi Cuon)",
+              "es": "Rollitos de Primavera Frescos con Camarón y Cerdo (Goi Cuon)",
+              "zh-CN": "鲜虾猪肉春卷 (Goi Cuon)",
+              "vi": "Gỏi Cuốn Tôm Thịt",
+              "tl": "Fresh Spring Rolls na may Hipon at Baboy (Goi Cuon)"
             },
             "description": {
-              "en": "Fresh rice paper rolls with shrimp, pork, vermicelli, and fresh herbs.",
-              "es": "Rollitos frescos de papel de arroz con camarones, cerdo, fideos y hierbas frescas.",
-              "zh-CN": "鲜米纸卷，内含鲜虾、猪肉、粉丝和新鲜香草。",
-              "vi": "Gỏi cuốn tôm thịt, bún và rau thơm.",
-              "tl": "Sariwang rice paper roll na may hipon, baboy, bihon, at mga sariwang damong pampalasa."
+              "en": "Rice paper wrapped with shrimp, sliced pork, vermicelli, and fresh herbs, served with peanut sauce.",
+              "es": "Papel de arroz envuelto con camarón, cerdo en rodajas, fideos de arroz y hierbas frescas, servido con salsa de maní.",
+              "zh-CN": "米纸包裹着鲜虾、切片猪肉、粉丝和新鲜香草，配花生酱。",
+              "vi": "Bánh tráng cuốn tôm, thịt luộc, bún và rau thơm, ăn kèm tương đậu phộng.",
+              "tl": "Rice paper na nakabalot sa hipon, hiwa-hiwang baboy, vermicelli, at sariwang gulay, hinahain na may peanut sauce."
             },
-            "price": 7.5,
+            "price": 7,
             "dietaryTags": [
               "gluten-free"
             ],
             "imageUrl": null,
-            "imageAlt": "Fresh rice paper spring rolls with shrimp and herbs"
+            "imageAlt": "Fresh translucent spring rolls filled with shrimp, pork, and herbs, next to peanut dipping sauce"
           }
         ]
       },
       {
-        "id": "pho-noodle-soups",
+        "id": "pho-noodle-soup",
         "name": {
-          "en": "Pho Noodle Soups",
-          "es": "Sopas de Fideos Pho",
+          "en": "Pho Noodle Soup",
+          "es": "Sopa de Fideos Pho",
           "zh-CN": "越南河粉",
           "vi": "Phở",
-          "tl": "Pho Noodle Soups"
+          "tl": "Pho Noodle Soup"
         },
         "items": [
           {
             "id": "pho-dac-biet",
             "name": {
-              "en": "House Special Beef Noodle Soup (Pho Dac Biet)",
-              "es": "Sopa de Fideos Especial de la Casa (Pho Dac Biet)",
-              "zh-CN": "招牌火车头河粉",
+              "en": "Special Combination Pho (Pho Dac Biet)",
+              "es": "Pho Especial Combinado (Pho Dac Biet)",
+              "zh-CN": "招牌综合河粉 (Pho Dac Biet)",
               "vi": "Phở Đặc Biệt",
-              "tl": "Special Beef Noodle Soup (Pho Dac Biet)"
+              "tl": "Special Combination Pho (Pho Dac Biet)"
             },
             "description": {
-              "en": "Rice noodle soup with rare steak, well-done flank, brisket, tendon, tripe, and meatballs.",
-              "es": "Sopa de fideos de arroz con bistec crudo, falda bien cocida, pecho, tendón, callo y albóndigas.",
-              "zh-CN": "河粉配生牛肉片、熟牛腩、牛筋、百叶和牛肉丸。",
-              "vi": "Phở tái, nạm, gân, sách, viên.",
-              "tl": "Pho na may hilaw na karne, brisket, litid, tuwalya ng baka, at bola-bola."
+              "en": "Rice noodle soup with rare steak, well-done brisket, flank, tendon, tripe, and beef meatballs.",
+              "es": "Sopa de fideos de arroz con bistec crudo, falda bien cocida, flanco, tendón, callo y albóndigas de res.",
+              "zh-CN": "河粉配生牛肉眼、熟牛腩、牛 flank、牛筋、牛肚和牛肉丸。",
+              "vi": "Phở bò tái, nạm, gân, sách, viên.",
+              "tl": "Rice noodle soup na may hilaw na karne, brisket, flank, tendon, tripe, at beef meatballs."
             },
-            "price": 13.95,
-            "dietaryTags": [
-              "gluten-free"
-            ],
+            "price": 14.5,
+            "dietaryTags": [],
             "imageUrl": null,
-            "imageAlt": "Bowl of traditional Vietnamese beef noodle soup with various cuts of beef"
+            "imageAlt": "Hot bowl of Vietnamese pho soup with sliced beef, herbs, and rice noodles"
           },
           {
             "id": "pho-tai",
             "name": {
-              "en": "Rare Steak Noodle Soup (Pho Tai)",
-              "es": "Sopa de Fideos con Bistec Crudo (Pho Tai)",
-              "zh-CN": "生牛肉河粉",
+              "en": "Rare Steak Pho (Pho Tai)",
+              "es": "Pho de Bistec Crudo (Pho Tai)",
+              "zh-CN": "生牛肉河粉 (Pho Tai)",
               "vi": "Phở Tái",
-              "tl": "Rare Steak Noodle Soup (Pho Tai)"
+              "tl": "Rare Steak Pho (Pho Tai)"
             },
             "description": {
-              "en": "Rice noodle soup with tender slices of rare steak.",
-              "es": "Sopa de fideos de arroz con tiernas lonchas de bistec crudo.",
-              "zh-CN": "河粉配嫩生牛肉片。",
-              "vi": "Phở tái.",
-              "tl": "Pho na may malambot na hiwa ng hilaw na karne."
+              "en": "Traditional beef broth with rice noodles and tender slices of rare flank steak.",
+              "es": "Caldo de res tradicional con fideos de arroz y tiernas rodajas de bistec crudo.",
+              "zh-CN": "传统牛肉高汤配河粉和嫩生牛肉片。",
+              "vi": "Phở bò tái truyền thống.",
+              "tl": "Tradisyunal na sabaw ng baka na may rice noodles at manipis na hiwa ng hilaw na karne."
             },
-            "price": 12.95,
-            "dietaryTags": [
-              "gluten-free"
-            ],
+            "price": 13.5,
+            "dietaryTags": [],
             "imageUrl": null,
-            "imageAlt": "Bowl of beef noodle soup with rare steak slices"
+            "imageAlt": "Bowl of Pho Tai topped with sliced rare beef and green onions"
           }
         ]
       },
       {
-        "id": "rice-and-vermicelli-plates",
+        "id": "rice-and-vermicelli",
         "name": {
-          "en": "Rice & Vermicelli Plates",
+          "en": "Rice & Vermicelli Dishes",
           "es": "Platos de Arroz y Fideos Vermicelli",
-          "zh-CN": "饭类与米粉盘",
-          "vi": "Cơm & Bún",
-          "tl": "Mga Pinggan ng Kanin at Vermicelli"
+          "zh-CN": "米饭与细米粉面类",
+          "vi": "Cơm và Bún",
+          "tl": "Mga Pagkaing Kanin at Vermicelli"
         },
         "items": [
           {
@@ -818,21 +814,42 @@ export const houstonMenus: RestaurantMenu[] = [
             "name": {
               "en": "Broken Rice with Grilled Pork Chop (Com Tam Suon Nuong)",
               "es": "Arroz Roto con Chuleta de Cerdo Asada (Com Tam Suon Nuong)",
-              "zh-CN": "碎饭配烤猪排",
+              "zh-CN": "碎米饭配烤猪排 (Com Tam Suon Nuong)",
               "vi": "Cơm Tấm Sườn Nướng",
-              "tl": "Broken Rice na may Inihaw na Pork Chop (Com Tam Suon Nuong)"
+              "tl": "Broken Rice na may Grilled Pork Chop (Com Tam Suon Nuong)"
             },
             "description": {
-              "en": "Broken rice served with grilled marinated pork chop, pickled vegetables, and fish sauce.",
-              "es": "Arroz roto servido con chuleta de cerdo marinada a la parrilla, verduras encurtidas y salsa de pescado.",
-              "zh-CN": "碎饭配烤腌猪排、腌制蔬菜和鱼露。",
-              "vi": "Cơm tấm sườn nướng kèm đồ chua và nước mắm.",
-              "tl": "Broken rice na inihain na may inihaw na marinated pork chop, atsara, at patis."
+              "en": "Vietnamese broken rice served with a savory grilled pork chop, pickled vegetables, and fish sauce.",
+              "es": "Arroz roto vietnamita servido con una sabrosa chuleta de cerdo a la parrilla, verduras encurtidas y salsa de pescado.",
+              "zh-CN": "越南碎米饭，配美味烤猪排、腌制蔬菜和鱼露。",
+              "vi": "Cơm tấm sườn nướng thơm lừng ăn kèm đồ chua và nước mắm.",
+              "tl": "Vietnamese broken rice na hinahain na may masarap na grilled pork chop, pickled vegetables, at fish sauce."
             },
-            "price": 13.5,
+            "price": 15,
             "dietaryTags": [],
             "imageUrl": null,
-            "imageAlt": "Broken rice plate with grilled pork chop and pickled vegetables"
+            "imageAlt": "Broken rice plate with a charred grilled pork chop and pickled vegetables"
+          },
+          {
+            "id": "bun-thit-nuong-cha-gio",
+            "name": {
+              "en": "Vermicelli with Grilled Pork & Egg Rolls (Bun Thit Nuong Cha Gio)",
+              "es": "Vermicelli con Cerdo Asado y Rollitos de Huevo (Bun Thit Nuong Cha Gio)",
+              "zh-CN": "细米粉配烤猪肉与春卷 (Bun Thit Nuong Cha Gio)",
+              "vi": "Bún Thịt Nướng Chả Giò",
+              "tl": "Vermicelli na may Grilled Pork at Egg Rolls (Bun Thit Nuong Cha Gio)"
+            },
+            "description": {
+              "en": "Vermicelli noodles topped with grilled pork, crispy egg rolls, peanuts, fresh herbs, and fish sauce.",
+              "es": "Fideos vermicelli con cerdo asado, rollitos de huevo crujientes, maní, hierbas frescas y salsa de pescado.",
+              "zh-CN": "粉丝配烤猪肉、香酥春卷、花生、新鲜香草和鱼露。",
+              "vi": "Bún thịt nướng chả giò chan nước mắm chua ngọt.",
+              "tl": "Vermicelli noodles na may grilled pork, crispy egg rolls, mani, sariwang gulay, at fish sauce."
+            },
+            "price": 14.5,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": "Bowl of vermicelli noodles with sliced grilled pork, egg rolls, and herbs"
           }
         ]
       },
@@ -841,59 +858,58 @@ export const houstonMenus: RestaurantMenu[] = [
         "name": {
           "en": "Beverages",
           "es": "Bebidas",
-          "zh-CN": "饮料",
-          "vi": "Giải Khát",
+          "zh-CN": "饮品",
+          "vi": "Giải khát",
           "tl": "Mga Inumin"
         },
         "items": [
           {
-            "id": "ca-phe-sua-da",
+            "id": "vietnamese-iced-coffee",
             "name": {
               "en": "Vietnamese Iced Coffee (Ca Phe Sua Da)",
               "es": "Café Helado Vietnamita (Ca Phe Sua Da)",
-              "zh-CN": "越南冰咖啡",
+              "zh-CN": "越南冰咖啡 (Ca Phe Sua Da)",
               "vi": "Cà Phê Sữa Đá",
               "tl": "Vietnamese Iced Coffee (Ca Phe Sua Da)"
             },
             "description": {
-              "en": "Strong drip coffee mixed with sweetened condensed milk over ice.",
-              "es": "Café de goteo fuerte mezclado con leche condensada azucarada sobre hielo.",
-              "zh-CN": "浓缩滴漏咖啡加炼乳与冰块。",
-              "vi": "Cà phê phin pha với sữa đặc có đường và đá.",
+              "en": "Strong dark roast coffee dripped with sweetened condensed milk over ice.",
+              "es": "Café oscuro de tueste fuerte goteado con leche condensada azucarada sobre hielo.",
+              "zh-CN": "浓郁深焙滴漏咖啡，加炼乳和冰块。",
+              "vi": "Cà phê phin truyền thống pha sữa đặc có đường và đá.",
               "tl": "Matapang na kape na hinaluan ng condensed milk at yelo."
             },
-            "price": 5,
+            "price": 5.25,
             "dietaryTags": [
               "vegetarian",
               "gluten-free"
             ],
             "imageUrl": null,
-            "imageAlt": "Glass of Vietnamese iced coffee with layers of coffee and condensed milk"
+            "imageAlt": "Glass of layered Vietnamese iced coffee with dark coffee and condensed milk"
           },
           {
-            "id": "tra-da",
+            "id": "fresh-squeezed-lemonade",
             "name": {
-              "en": "Iced Tea (Tra Da)",
-              "es": "Té Helado (Tra Da)",
-              "zh-CN": "冰茶",
-              "vi": "Trà Đá",
-              "tl": "Iced Tea (Tra Da)"
+              "en": "Fresh Squeezed Lemonade (Da Chanh)",
+              "es": "Limonada Exprimida Fresca (Da Chanh)",
+              "zh-CN": "鲜榨柠檬汁 (Da Chanh)",
+              "vi": "Nước Chanh Tươi",
+              "tl": "Fresh Squeezed Lemonade (Da Chanh)"
             },
             "description": {
-              "en": "Refreshing cold brewed tea.",
-              "es": "Té frío refrescante.",
-              "zh-CN": "清爽冰茶。",
-              "vi": "Trà đá giải khát.",
-              "tl": "Nakahandang malamig na tsaa."
+              "en": "Refreshing sweet and sour fresh squeezed lemonade over ice.",
+              "es": "Limonada fresca agridulce refrescante sobre hielo.",
+              "zh-CN": "清爽酸甜的冰镇鲜榨柠檬汁。",
+              "vi": "Nước chanh tươi vắt nguyên chất giải khát.",
+              "tl": "Malamig at nakakarereshing sariwang katas ng limon na may yelo."
             },
-            "price": 2,
+            "price": 4.5,
             "dietaryTags": [
               "vegan",
-              "vegetarian",
               "gluten-free"
             ],
             "imageUrl": null,
-            "imageAlt": "Glass of iced tea"
+            "imageAlt": "Glass of fresh squeezed lemonade garnished with a lemon slice"
           }
         ]
       }
