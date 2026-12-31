@@ -13,10 +13,11 @@ async function run() {
   const match = currentTs.match(arrayRegex);
   if (!match) throw new Error(`Could not find exported menu array in ${MENU_FILE}.`);
 
-  const existing = JSON.parse(match[2]).filter(m => !m.isPlaceholder);
+  // Safely parse TypeScript array (works whether keys are quoted or unquoted)
+  const parsedExisting = new Function(`return ${match[2]};`)();
+  const existing = parsedExisting.filter(m => !m.isPlaceholder);
   const existingNames = existing.map(m => m.name.toLowerCase());
 
-  // Pick the next 3 restaurants from the queue that are NOT already in houstonMenus.ts
   const queue = JSON.parse(fs.readFileSync(QUEUE_FILE, "utf8"));
   const nextBatch = queue
     .filter(entry => {
