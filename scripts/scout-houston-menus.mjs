@@ -13,8 +13,9 @@ async function run() {
   const match = currentTs.match(arrayRegex);
   if (!match) throw new Error(`Could not find exported menu array in ${MENU_FILE}.`);
 
-  // Safely parse TypeScript array (works whether keys are quoted or unquoted)
-  const parsedExisting = new Function(`return ${match[2]};`)();
+  // Provide Lovable's hours() helper so existing entries evaluate cleanly
+  const hours = (open, close, closed = false) => ({ open, close, closed });
+  const parsedExisting = new Function("hours", `return ${match[2]};`)(hours);
   const existing = parsedExisting.filter(m => !m.isPlaceholder);
   const existingNames = existing.map(m => m.name.toLowerCase());
 
@@ -46,12 +47,21 @@ Return ONLY a valid raw JSON array (no markdown fences) matching this exact stru
     "zip": "77006",
     "address": "Full Address",
     "phone": "(713) 000-0000",
-    "openingHours": { "Mon": "...", "Tue": "...", "Wed": "...", "Thu": "...", "Fri": "...", "Sat": "...", "Sun": "..." },
+    "openingHours": {
+      "mon": { "open": "11:00", "close": "21:30", "closed": false },
+      "tue": { "open": "11:00", "close": "21:30", "closed": false },
+      "wed": { "open": "11:00", "close": "21:30", "closed": false },
+      "thu": { "open": "11:00", "close": "21:30", "closed": false },
+      "fri": { "open": "11:00", "close": "22:00", "closed": false },
+      "sat": { "open": "11:00", "close": "22:00", "closed": false },
+      "sun": { "open": "11:00", "close": "21:00", "closed": false }
+    },
     "lastVerified": "${new Date().toISOString().slice(0, 10)}",
     "sourceUrl": "https://...",
     "isPlaceholder": false,
     "categories": [
       {
+        "id": "category-slug",
         "name": { "en": "Category Name" },
         "items": [
           {
@@ -69,17 +79,20 @@ Return ONLY a valid raw JSON array (no markdown fences) matching this exact stru
 Rules: Never guess or invent prices, descriptions, or hours. Use null for missing prices and "" for missing descriptions.
 `;
 
-  const res = await fetch(
-    `https://googleapis.com{API_KEY}`,
-    {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        contents: [{ parts: [{ text: prompt }] }],
-        generationConfig: { responseMimeType: "application/json" }
-      })
-    }
-  );
+  const endpoint = [
+    "https://googleapis.com",
+    "/v1beta/models/gemini-2.5-flash:generateContent?key=",
+    API_KEY
+  ].join("");
+
+  const res = await fetch(endpoint, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      contents: [{ parts: [{ text: prompt }] }],
+      generationConfig: { responseMimeType: "application/json" }
+    })
+  });
 
   const data = await res.json();
   const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text;
