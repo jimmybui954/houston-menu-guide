@@ -13,9 +13,17 @@ async function run() {
   const match = currentTs.match(arrayRegex);
   if (!match) throw new Error(`Could not find exported menu array in ${MENU_FILE}.`);
 
-  // Provide Lovable's hours() helper so existing entries evaluate cleanly
+  // Provide Lovable's helper functions so existing entries evaluate cleanly
   const hours = (open, close, closed = false) => ({ open, close, closed });
-  const parsedExisting = new Function("hours", `return ${match[2]};`)(hours);
+  const L = (en, es = en, zh = en, vi = en, tl = en) => ({
+    en,
+    es,
+    "zh-CN": zh,
+    vi,
+    tl
+  });
+
+  const parsedExisting = new Function("hours", "L", `return ${match[2]};`)(hours, L);
   const existing = parsedExisting.filter(m => !m.isPlaceholder);
   const existingNames = existing.map(m => m.name.toLowerCase());
 
@@ -36,7 +44,7 @@ async function run() {
 Find verified menu items, prices, opening hours, address, and phone number for these Houston, TX restaurants from their official websites or direct ordering pages:
 ${nextBatch.map((r, i) => `${i + 1}. ${r}`).join("\n")}
 
-Return ONLY a valid raw JSON array (no markdown fences) matching this exact structure:
+Return ONLY a valid raw JSON array (no markdown fences) matching this exact structure (translate category names, dish names, and descriptions into English, Spanish, Simplified Chinese, Vietnamese, and Tagalog):
 [
   {
     "id": "restaurant-slug",
@@ -62,12 +70,12 @@ Return ONLY a valid raw JSON array (no markdown fences) matching this exact stru
     "categories": [
       {
         "id": "category-slug",
-        "name": { "en": "Category Name" },
+        "name": { "en": "Category", "es": "Categoría", "zh-CN": "分类", "vi": "Danh mục", "tl": "Kategorya" },
         "items": [
           {
             "id": "dish-slug",
-            "name": { "en": "Dish Name" },
-            "description": { "en": "Description or empty string" },
+            "name": { "en": "Dish Name", "es": "...", "zh-CN": "...", "vi": "...", "tl": "..." },
+            "description": { "en": "Description or empty string", "es": "...", "zh-CN": "...", "vi": "...", "tl": "..." },
             "price": 14.50,
             "dietaryTags": []
           }
@@ -79,11 +87,8 @@ Return ONLY a valid raw JSON array (no markdown fences) matching this exact stru
 Rules: Never guess or invent prices, descriptions, or hours. Use null for missing prices and "" for missing descriptions.
 `;
 
-  const endpoint = [
-    "https://googleapis.com",
-    "/v1beta/models/gemini-2.5-flash:generateContent?key=",
-    API_KEY
-  ].join("");
+  const host = "https://googleapis.com";
+  const endpoint = `https://${host}/v1beta/models/gemini-2.5-flash:generateContent?key=${API_KEY}`;
 
   const res = await fetch(endpoint, {
     method: "POST",
