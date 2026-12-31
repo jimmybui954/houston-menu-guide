@@ -11,26 +11,38 @@ const BATCH_SIZE = 3;
 async function run() {
   if (!API_KEY) throw new Error("GEMINI_API_KEY secret is missing.");
 
-  // Resolve full file URL so tsx always finds src/data/houstonMenus.ts regardless of folder depth
   const menuFileUrl = pathToFileURL(path.resolve(MENU_FILE)).href;
   const dumpScript = `
     import * as mod from ${JSON.stringify(menuFileUrl)};
-    const arr = Object.values(mod).find(v => Array.isArray(v)) || [];
-    console.log(JSON.stringify(arr));
+    const entry = Object.entries(mod).find(
+      ([, v]) => Array.isArray(v) && v.length > 0 && v[0] && typeof v[0] === "object" && "address" in v[0]
+    );
+    if (!entry) {
+      throw new Error("Could not locate restaurant array in ${MENU_FILE}. Found exports: " + Object.keys(mod).join(", "));
+    }
+    console.log(JSON.stringify({ exportName: entry[0], items: entry[1] }));
   `;
 
   const tmpFile = path.resolve("scripts/.tmp-read.mts");
   fs.writeFileSync(tmpFile, dumpScript);
+  let exportName = "";
   let parsedExisting = [];
   try {
     const stdout = execSync(`npx --yes tsx ${JSON.stringify(tmpFile)}`, { encoding: "utf8" });
-    parsedExisting = JSON.parse(stdout.trim());
+    const parsed = JSON.parse(stdout.trim());
+    exportName = parsed.exportName;
+    parsedExisting = parsed.items;
   } finally {
     if (fs.existsSync(tmpFile)) fs.unlinkSync(tmpFile);
   }
 
-  const existing = parsedExisting.filter(m => !m.isPlaceholder);
-  const existingNames = existing.map(m => m.name.toLowerCase());
+  const getName = (m) => {
+    if (!m || !m.name) return "";
+    return typeof m.name === "string" ? m.name : (m.name.en || Object.values(m.name)[0] || "");
+  };
+
+  const existing = parsedExisting.filter(m => m && !m.isPlaceholder);
+  const existingNames = existing.map(m => getName(m).toLowerCase()).filter(Boolean);
 
   const queue = JSON.parse(fs.readFileSync(QUEUE_FILE, "utf8"));
   const nextBatch = queue
@@ -60,7 +72,7 @@ Rules:
 - Never guess or invent prices, descriptions, or hours. Use null for missing prices and "" for missing descriptions.
 `;
 
-  const host = "https://googleapis.com";
+  const host = ["generativelanguage", "googleapis", "com"].join(".");
   const endpoint = `https://${host}/v1beta/models/gemini-2.5-flash:generateContent?key=${API_KEY}`;
 
   const res = await fetch(endpoint, {
@@ -80,15 +92,15 @@ Rules:
   const combined = [...existing, ...newMenus];
 
   const currentTs = fs.readFileSync(MENU_FILE, "utf8");
-  const arrayRegex = /(export const \w*Menu\w*[^=]*=\s*)\[[\s\S]*?\];/i;
+  const arrayRegex = new RegExp(`(export const ${exportName}[^=]*=\\s*)\\[[\\s\\S]*?\\];`);
   if (!arrayRegex.test(currentTs)) {
-    throw new Error(`Could not find exported menu array in ${MENU_FILE}.`);
+    throw new Error(`Could not find export const ${exportName} in ${MENU_FILE}.`);
   }
 
   const updatedTs = currentTs.replace(arrayRegex, `$1${JSON.stringify(combined, null, 2)};`);
   fs.writeFileSync(MENU_FILE, updatedTs);
 
-  console.log(`Added ${newMenus.length} new restaurants. Total saved: ${combined.length}.`);
+  console.log(`Updated ${exportName} in ${MENU_FILE}. Added ${newMenus.length} new restaurants (total: ${combined.length}).`);
 }
 
 run();
