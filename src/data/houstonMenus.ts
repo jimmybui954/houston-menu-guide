@@ -654,23 +654,23 @@ export const houstonMenus: RestaurantMenu[] = [
     "neighborhood": "Alief",
     "zip": "77072",
     "address": "12148 Bellaire Blvd, Houston, TX 77072",
-    "phone": "(281) 988-5080",
+    "phone": "(281) 988-5000",
     "openingHours": {
       "mon": {
         "open": "10:00",
-        "close": "02:00"
+        "close": "03:00"
       },
       "tue": {
         "open": "10:00",
-        "close": "02:00"
+        "close": "03:00"
       },
       "wed": {
         "open": "10:00",
-        "close": "02:00"
+        "close": "03:00"
       },
       "thu": {
         "open": "10:00",
-        "close": "02:00"
+        "close": "03:00"
       },
       "fri": {
         "open": "10:00",
@@ -682,43 +682,66 @@ export const houstonMenus: RestaurantMenu[] = [
       },
       "sun": {
         "open": "10:00",
-        "close": "02:00"
+        "close": "03:00"
       }
     },
     "lastVerified": "2026-12-31",
-    "sourceUrl": "https://www.phobinhbynight.com",
+    "sourceUrl": "https://www.phobinh.com",
     "isPlaceholder": false,
     "categories": [
       {
         "id": "appetizers",
         "name": {
           "en": "Appetizers",
-          "es": "Entradas",
+          "es": "Aperitivos",
           "zh-CN": "开胃菜",
-          "vi": "Món Khai Vị",
-          "tl": "Mga Appetizer"
+          "vi": "Khai Vị",
+          "tl": "Mga Pampagana"
         },
         "items": [
           {
             "id": "cha-gio",
             "name": {
               "en": "Egg Rolls (Cha Gio)",
-              "es": "Rollo de Huevo (Chả Giò)",
+              "es": "Rollitos Primavera (Cha Gio)",
               "zh-CN": "炸春卷",
               "vi": "Chả Giò",
-              "tl": "Egg Rolls (Cha Gio)"
+              "tl": "Lumpiya (Cha Gio)"
             },
             "description": {
-              "en": "Crispy fried spring rolls filled with pork and vegetables.",
-              "es": "Rollitos de primavera fritos y crujientes rellenos de cerdo y verduras.",
-              "zh-CN": "酥脆炸春卷，内陷猪肉和蔬菜。",
-              "vi": "Chả giò chiên giòn nhân thịt heo và rau củ.",
-              "tl": "Malutong na pritong lumpia na may lamang baboy at mga gulay."
+              "en": "Crispy fried rolls filled with pork, clear noodles, and vegetables.",
+              "es": "Rollitos fritos crujientes rellenos de cerdo, fideos transparentes y verduras.",
+              "zh-CN": "香脆炸春卷，填有猪肉、粉丝和蔬菜。",
+              "vi": "Chả giò giòn nhân thịt heo, bún tàu và rau củ.",
+              "tl": "Malutong na pritong lumpiya na may laman na baboy, sotanghon, at mga gulay."
             },
-            "price": 6.5,
+            "price": 7.5,
             "dietaryTags": [],
             "imageUrl": null,
-            "imageAlt": "Crispy fried spring rolls served with dipping sauce"
+            "imageAlt": "Crispy fried egg rolls served with dipping sauce"
+          },
+          {
+            "id": "goi-cuon",
+            "name": {
+              "en": "Spring Rolls (Goi Cuon)",
+              "es": "Rollitos de Primavera Frescos (Goi Cuon)",
+              "zh-CN": "鲜春卷",
+              "vi": "Gỏi Cuốn",
+              "tl": "Fresh Spring Rolls (Goi Cuon)"
+            },
+            "description": {
+              "en": "Fresh rice paper rolls with shrimp, pork, vermicelli, and fresh herbs.",
+              "es": "Rollitos frescos de papel de arroz con camarones, cerdo, fideos y hierbas frescas.",
+              "zh-CN": "鲜米纸卷，内含鲜虾、猪肉、粉丝和新鲜香草。",
+              "vi": "Gỏi cuốn tôm thịt, bún và rau thơm.",
+              "tl": "Sariwang rice paper roll na may hipon, baboy, bihon, at mga sariwang damong pampalasa."
+            },
+            "price": 7.5,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": "Fresh rice paper spring rolls with shrimp and herbs"
           }
         ]
       },
@@ -735,23 +758,142 @@ export const houstonMenus: RestaurantMenu[] = [
           {
             "id": "pho-dac-biet",
             "name": {
-              "en": "Special Beef Noodle Soup (Pho Dac Biet)",
-              "es": "Sopa Especial de Fideos con Res (Phở Đặc Biệt)",
-              "zh-CN": "特色牛肉河粉",
+              "en": "House Special Beef Noodle Soup (Pho Dac Biet)",
+              "es": "Sopa de Fideos Especial de la Casa (Pho Dac Biet)",
+              "zh-CN": "招牌火车头河粉",
               "vi": "Phở Đặc Biệt",
               "tl": "Special Beef Noodle Soup (Pho Dac Biet)"
             },
             "description": {
-              "en": "Combination beef noodle soup with rare steak, flank, brisket, tendon, and tripe.",
-              "es": "Sopa de fideos con res combinada con bistec crudo, falda, pecho, tendón y mondongo.",
-              "zh-CN": "综合牛肉河粉，含生牛肉、牛腩、牛筋和牛肚。",
+              "en": "Rice noodle soup with rare steak, well-done flank, brisket, tendon, tripe, and meatballs.",
+              "es": "Sopa de fideos de arroz con bistec crudo, falda bien cocida, pecho, tendón, callo y albóndigas.",
+              "zh-CN": "河粉配生牛肉片、熟牛腩、牛筋、百叶和牛肉丸。",
               "vi": "Phở tái, nạm, gân, sách, viên.",
-              "tl": "Kombinasyong sabaw ng noodles na may hilaw na karne, brisket, litid, at tripe."
+              "tl": "Pho na may hilaw na karne, brisket, litid, tuwalya ng baka, at bola-bola."
             },
-            "price": 11.95,
+            "price": 13.95,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": "Bowl of traditional Vietnamese beef noodle soup with various cuts of beef"
+          },
+          {
+            "id": "pho-tai",
+            "name": {
+              "en": "Rare Steak Noodle Soup (Pho Tai)",
+              "es": "Sopa de Fideos con Bistec Crudo (Pho Tai)",
+              "zh-CN": "生牛肉河粉",
+              "vi": "Phở Tái",
+              "tl": "Rare Steak Noodle Soup (Pho Tai)"
+            },
+            "description": {
+              "en": "Rice noodle soup with tender slices of rare steak.",
+              "es": "Sopa de fideos de arroz con tiernas lonchas de bistec crudo.",
+              "zh-CN": "河粉配嫩生牛肉片。",
+              "vi": "Phở tái.",
+              "tl": "Pho na may malambot na hiwa ng hilaw na karne."
+            },
+            "price": 12.95,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": "Bowl of beef noodle soup with rare steak slices"
+          }
+        ]
+      },
+      {
+        "id": "rice-and-vermicelli-plates",
+        "name": {
+          "en": "Rice & Vermicelli Plates",
+          "es": "Platos de Arroz y Fideos Vermicelli",
+          "zh-CN": "饭类与米粉盘",
+          "vi": "Cơm & Bún",
+          "tl": "Mga Pinggan ng Kanin at Vermicelli"
+        },
+        "items": [
+          {
+            "id": "com-tam-suon-nuong",
+            "name": {
+              "en": "Broken Rice with Grilled Pork Chop (Com Tam Suon Nuong)",
+              "es": "Arroz Roto con Chuleta de Cerdo Asada (Com Tam Suon Nuong)",
+              "zh-CN": "碎饭配烤猪排",
+              "vi": "Cơm Tấm Sườn Nướng",
+              "tl": "Broken Rice na may Inihaw na Pork Chop (Com Tam Suon Nuong)"
+            },
+            "description": {
+              "en": "Broken rice served with grilled marinated pork chop, pickled vegetables, and fish sauce.",
+              "es": "Arroz roto servido con chuleta de cerdo marinada a la parrilla, verduras encurtidas y salsa de pescado.",
+              "zh-CN": "碎饭配烤腌猪排、腌制蔬菜和鱼露。",
+              "vi": "Cơm tấm sườn nướng kèm đồ chua và nước mắm.",
+              "tl": "Broken rice na inihain na may inihaw na marinated pork chop, atsara, at patis."
+            },
+            "price": 13.5,
             "dietaryTags": [],
             "imageUrl": null,
-            "imageAlt": "Bowl of traditional Vietnamese pho with mixed beef cuts"
+            "imageAlt": "Broken rice plate with grilled pork chop and pickled vegetables"
+          }
+        ]
+      },
+      {
+        "id": "beverages",
+        "name": {
+          "en": "Beverages",
+          "es": "Bebidas",
+          "zh-CN": "饮料",
+          "vi": "Giải Khát",
+          "tl": "Mga Inumin"
+        },
+        "items": [
+          {
+            "id": "ca-phe-sua-da",
+            "name": {
+              "en": "Vietnamese Iced Coffee (Ca Phe Sua Da)",
+              "es": "Café Helado Vietnamita (Ca Phe Sua Da)",
+              "zh-CN": "越南冰咖啡",
+              "vi": "Cà Phê Sữa Đá",
+              "tl": "Vietnamese Iced Coffee (Ca Phe Sua Da)"
+            },
+            "description": {
+              "en": "Strong drip coffee mixed with sweetened condensed milk over ice.",
+              "es": "Café de goteo fuerte mezclado con leche condensada azucarada sobre hielo.",
+              "zh-CN": "浓缩滴漏咖啡加炼乳与冰块。",
+              "vi": "Cà phê phin pha với sữa đặc có đường và đá.",
+              "tl": "Matapang na kape na hinaluan ng condensed milk at yelo."
+            },
+            "price": 5,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": "Glass of Vietnamese iced coffee with layers of coffee and condensed milk"
+          },
+          {
+            "id": "tra-da",
+            "name": {
+              "en": "Iced Tea (Tra Da)",
+              "es": "Té Helado (Tra Da)",
+              "zh-CN": "冰茶",
+              "vi": "Trà Đá",
+              "tl": "Iced Tea (Tra Da)"
+            },
+            "description": {
+              "en": "Refreshing cold brewed tea.",
+              "es": "Té frío refrescante.",
+              "zh-CN": "清爽冰茶。",
+              "vi": "Trà đá giải khát.",
+              "tl": "Nakahandang malamig na tsaa."
+            },
+            "price": 2,
+            "dietaryTags": [
+              "vegan",
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": "Glass of iced tea"
           }
         ]
       }
