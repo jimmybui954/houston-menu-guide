@@ -23,6 +23,29 @@ function normalizeCategory(raw: string): string {
   if (s.includes('dessert') || s.includes('sweet')) return 'Desserts';
   return 'Entrees';
 }
+function formatFullAddress(restaurant: any): string {
+  const street = getText(restaurant?.address || restaurant?.street || restaurant?.streetAddress, 'en').trim();
+  const city = getText(restaurant?.city, 'en').trim();
+  const state = getText(restaurant?.state, 'en').trim() || (city ? 'TX' : '');
+  const zip = getText(restaurant?.zip || restaurant?.zipCode || restaurant?.postalCode, 'en').trim();
+
+  if (!street && !city && !state && !zip) return '';
+
+  const hasZipAlready = /\b\d{5}(?:-\d{4})?\b/.test(street);
+  if (hasZipAlready) return street;
+
+  const cityStateZip = [city, [state, zip].filter(Boolean).join(' ')].filter(Boolean).join(', ');
+
+  if (!street) return cityStateZip;
+  if (!cityStateZip) return street;
+
+  if (city && street.toLowerCase().includes(city.toLowerCase())) {
+    const tail = [state, zip].filter(Boolean).join(' ');
+    return tail ? `${street}, ${tail}` : street;
+  }
+
+  return `${street}, ${cityStateZip}`;
+}
 
 function RestaurantDetailPage() {
   const { restaurantId } = Route.useParams();
@@ -133,7 +156,11 @@ function RestaurantDetailPage() {
                 .filter(Boolean)
                 .join(' • ')}
             </p>
-            {restaurant.address && <p className="mt-2 text-sm text-slate-600">Address: {getText(restaurant.address, 'en')}</p>}
+            {formatFullAddress(restaurant) && (
+              <p className="mt-2 text-sm text-slate-600">
+                <span className="font-semibold text-slate-800">Address:</span> {formatFullAddress(restaurant)}
+              </p>
+            )}
             {restaurant.hours && <p className="mt-1 text-sm text-slate-600">Hours: {getText(restaurant.hours, 'en')}</p>}
           </div>
           <div className="flex items-center gap-2">
