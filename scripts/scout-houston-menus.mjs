@@ -101,7 +101,6 @@ function loadExistingMenus() {
   const { startIdx, endIdx } = extractArraySpan(source);
   const arrayLiteral = source.slice(startIdx, endIdx);
 
-  // Evaluate array safely even if it uses helper functions like hours(...) or L(...) or asset variables
   const sandbox = {
     hours: (...args) => (args.length === 1 ? args[0] : args.join(" | ")),
     L: (en) => en,
@@ -251,6 +250,39 @@ function mergeRestaurantData(existing, fresh) {
   };
 }
 
+async function processSingleRestaurant(entry, existingMenus, menuIndexMap, processedQueueKeys) {
+  const target = entry.data;
+  console.log("[" + entry.mode + "] Scouting full menu for: " + target.name + " (" + (target.city || "TX") + ")...");
+
+  try {
+    const prompt = buildMenuPrompt(target);
+    const freshData = await callGeminiWithRetry(prompt);
+    const { merged, newlyAdded } = mergeRestaurantData(target, freshData);
+
+    const lookupKey =
+      target.id || (target.name || "").trim().toLowerCase() + "|" + (target.city || "").trim().toLowerCase();
+
+    if (menuIndexMap.has(lookupKey)) {
+      existingMenus[menuIndexMap.get(lookupKey)] = merged;
+    } else {
+      existingMenus.push(merged);
+      menuIndexMap.set(merged.id, existingMenus.length - 1);
+    }
+
+    if (entry.mode === "NEW") {
+      processedQueueKeys.add((target.name || "").trim().toLowerCase() + "|" + (target.city || "").trim().toLowerCase());
+    }
+
+    console.log(
+      "  Saved " + merged.name + ": " + merged.items.length + " total items (+" + newlyAdded + " new items added)."
+    );
+    return newlyAdded;
+  } catch (err) {
+    console.error("  Failed to scout " + target.name + ":", err.message);
+    return 0;
+  }
+}
+
 async function main() {
   console.log("Loading existing menus and queue...");
   const { prefix, suffix, menus: existingMenus } = loadExistingMenus();
@@ -268,66 +300,35 @@ async function main() {
       return new Date(a.lastVerified) - new Date(b.lastVerified);
     });
 
-  const refreshBatch = dueForRefresh.slice(0, REFRESH_SLOTS);
-
-  const existingKeys = new Set(
-    existingMenus.map((r) => (r.name || "").trim().toLowerCase() + "|" + (r.city || "").trim().toLowerCase())
-  );
-
-  const unseenQueue = queue.filter(
-    (q) => !existingKeys.has((q.name || "").trim().toLowerCase() + "|" + (q.city || "").trim().toLowerCase())
-  );
-
-  const newSlots = Math.max(0, BATCH_SIZE - refreshBatch.length);
-  const newBatch = unseenQueue.slice(0, newSlots);
-
-  const currentBatch = [
-    ...refreshBatch.map((r) => ({ data: r, mode: "REFRESH" })),
-    ...newBatch.map((r) => ({ data: r, mode: "NEW" })),
-  ];
-
-  if (currentBatch.length === 0) {
-    console.log("No restaurants due for refresh and queue is empty. Exiting.");
-    return;
-  }
-
-  console.log(
-    "Batch ready: " + refreshBatch.length + " existing menus to complete/verify + " + newBatch.length + " new restaurants."
-  );
-
-  const menuIndexMap = new Map();
-  existingMenus.forEach((m, idx) => {
-    const key = m.id || (m.name || "").trim().toLowerCase() + "|" + (m.city || "").trim().toLowerCase();
+const refreshBatch = dueForRefresh.slice(0, REFRESH_SLOTS);
+const existingKeys = new Set(
+existingMenus.map((r) => (r.name || "").trim().toLowerCase() + "|" + (r.city || "").trim().toLowerCase())
+);
+const unseenQueue = queue.filter(
+(q) => !existingKeys.has((q.name || "").trim().toLowerCase() + "|" + (q.city || "").trim().toLowerCase())
+);
+const newSlots = Math.max(0, BATCH_SIZE - refreshBatch.length);
+const newBatch = unseenQueue.slice(0, newSlots);
+const currentBatch = [
+...refreshBatch.map((r) => ({ data: r, mode: "REFRESH" })),
+...newBatch.map((r) => ({ data: r, mode: "NEW" })),
+];
+if (currentBatch.length === 0) {
+console.log("No restaurants due for refresh and queue is empty. Exiting.");
+return;
+console.log(
+"Batch ready: " + refreshBatch.length + " existing menus to complete/verify + " + newBatch.length + " new restaurants."
+const menuIndexMap = new Map();
+existingMenus.forEach((m, idx) => {
+const key = m.id || (m.name || "").trim().toLowerCase() + "|" + (m.city || "").trim().toLowerCase();
 menuIndexMap.set(key, idx);
 const processedQueueKeys = new Set();
 let runItemsAdded = 0;
 for (const entry of currentBatch) {
-const target = entry.data;
-console.log("[" + entry.mode + "] Scouting full menu for: " + target.name + " (" + (target.city || "TX") + ")...");
-try {
-const prompt = buildMenuPrompt(target);
-const freshData = await callGeminiWithRetry(prompt);
-const { merged, newlyAdded } = mergeRestaurantData(target, freshData);
-const lookupKey =
-target.id || (target.name || "").trim().toLowerCase() + "|" + (target.city || "").trim().toLowerCase();
-if (menuIndexMap.has(lookupKey)) {
-existingMenus[menuIndexMap.get(lookupKey)] = merged;
-} else {
-existingMenus.push(merged);
-menuIndexMap.set(merged.id, existingMenus.length - 1);
-}
-if (entry.mode === "NEW") {
-processedQueueKeys.add((target.name || "").trim().toLowerCase() + "|" + (target.city || "").trim().toLowerCase());
-}
-runItemsAdded += newlyAdded;
-console.log(
-"  Saved " + merged.name + ": " + merged.items.length + " total items (+" + newlyAdded + " new items added)."
-);
-} catch (err) {
-console.error("  Failed to scout " + target.name + ":", err.message);
-}
+const added = await processSingleRestaurant(entry, existingMenus, menuIndexMap, processedQueueKeys);
+runItemsAdded += added;
 await sleep(4500);
-}
+
 saveMenusFile(prefix, suffix, existingMenus);
 const updatedQueue = unseenQueue.filter(
 (q) => !processedQueueKeys.has((q.name || "").trim().toLowerCase() + "|" + (q.city || "").trim().toLowerCase())
@@ -340,7 +341,6 @@ writeJson(PROGRESS_FILE, progress);
 console.log(
 "Done! Total restaurants in houstonMenus.ts: " + existingMenus.length + ". Items added this run: " + runItemsAdded + "."
 );
-}
 main().catch((err) => {
 console.error("Fatal script error:", err);
 process.exit(1);
