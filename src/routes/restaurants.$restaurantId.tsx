@@ -105,7 +105,7 @@ function RestaurantDetailPage() {
     if (!restaurant) return [];
     let raw: any[] = [];
     if (Array.isArray(remoteMenu)) raw = remoteMenu;
-    elde if (Array.isArray(restaurant.menu)) raw = restaurant.menu;
+    else if (Array.isArray(restaurant.menu)) raw = restaurant.menu;
     else if (Array.isArray(restaurant.items)) raw = restaurant.items;
     else if (Array.isArray(restaurant.dishes)) raw = restaurant.dishes;
     else if (Array.isArray(restaurant.menuItems)) raw = restaurant.menuItems;
