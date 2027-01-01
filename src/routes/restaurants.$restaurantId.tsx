@@ -46,6 +46,44 @@ function formatFullAddress(restaurant: any): string {
 
   return `${street}, ${cityStateZip}`;
 }
+function getDietaryTags(item: any): string[] {
+  const tags = new Set<string>();
+
+  // 1. Read explicit arrays (dietary, tags, allergens/labels)
+  const rawList = [
+    ...(Array.isArray(item?.dietary) ? item.dietary : []),
+    ...(Array.isArray(item?.tags) ? item.tags : []),
+    ...(Array.isArray(item?.dietaryInfo) ? item.dietaryInfo : []),
+  ];
+  rawList.forEach((t: unknown) => {
+    const label = getText(t, 'en').trim();
+    if (label) tags.add(label);
+  });
+
+  // 2. Read explicit boolean flags if present
+  if (item?.vegan || item?.isVegan) tags.add('Vegan');
+  if (item?.vegetarian || item?.isVegetarian) tags.add('Vegetarian');
+  if (item?.glutenFree || item?.isGlutenFree) tags.add('Gluten-Free');
+  if (item?.keto || item?.isKeto) tags.add('Keto');
+  if (item?.paleo || item?.isPaleo) tags.add('Paleo');
+  if (item?.dairyFree || item?.isDairyFree) tags.add('Dairy-Free');
+  if (item?.halal || item?.isHalal) tags.add('Halal');
+
+  // 3. Auto-detect from English name + description if no explicit tags exist
+  const text = `${getText(item?.name, 'en')} ${getText(item?.description, 'en')}`.toLowerCase();
+  if (/\bvegan\b|\bplant[- ]based\b/.test(text)) tags.add('Vegan');
+  if (/\bvegetarian\b|\bveggie\b/.test(text)) tags.add('Vegetarian');
+  if (/\bgluten[- ]free\b|\bgf\b/.test(text)) tags.add('Gluten-Free');
+  if (/\bketo\b|\blow[- ]carb\b|\bcauliflower rice\b|\bzoodles\b/.test(text)) tags.add('Keto');
+  if (/\bpaleo\b|\bwhole30\b/.test(text)) tags.add('Paleo');
+  if (/\bdairy[- ]free\b/.test(text)) tags.add('Dairy-Free');
+  if (/\bhalal\b/.test(text)) tags.add('Halal');
+
+  // Vegan dishes are also Vegetarian
+  if (tags.has('Vegan')) tags.add('Vegetarian');
+
+  return Array.from(tags);
+}
 
 function RestaurantDetailPage() {
   const { restaurantId } = Route.useParams();
@@ -104,7 +142,7 @@ function RestaurantDetailPage() {
         typeof item?.price === 'number'
           ? `$${item.price.toFixed(2)}`
           : getText(item?.price, 'en') || 'Market Price',
-      dietary: Array.isArray(item?.dietary)
+      dietary: getDietaryTags(item),
         ? item.dietary
         : Array.isArray(item?.tags)
         ? item.tags
