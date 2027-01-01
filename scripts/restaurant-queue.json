@@ -1,47 +1,5 @@
 [
   {
-    "name": "Mongers Market + Kitchen",
-    "city": "Austin",
-    "address": "2401 Manor Rd",
-    "cuisine": "Seafood"
-  },
-  {
-    "name": "Picnik",
-    "city": "Austin",
-    "address": "4801 Burnet Rd",
-    "cuisine": "Gluten-Free"
-  },
-  {
-    "name": "Pool Burger",
-    "city": "Austin",
-    "address": "2315 Lake Austin Blvd",
-    "cuisine": "Burgers"
-  },
-  {
-    "name": "Swedish Hill",
-    "city": "Austin",
-    "address": "1120 W 6th St",
-    "cuisine": "Bakery & Deli"
-  },
-  {
-    "name": "Barley Swine",
-    "city": "Austin",
-    "address": "6555 Burnet Rd",
-    "cuisine": "New American"
-  },
-  {
-    "name": "Pecan Lodge",
-    "city": "Dallas",
-    "address": "2702 Main St, Dallas, TX 75226",
-    "cuisine": "Barbecue"
-  },
-  {
-    "name": "Uchi Dallas",
-    "city": "Dallas",
-    "address": "2817 Maple Ave, Dallas, TX 75201",
-    "cuisine": "Japanese"
-  },
-  {
     "name": "Lucia",
     "city": "Dallas",
     "address": "287 Mennonite St, Dallas, TX 75208",
