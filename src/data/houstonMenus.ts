@@ -93,86 +93,6 @@ function hours(open: string, close: string): DayHours {
 
 export const houstonMenus: RestaurantMenu[] = [
   {
-    "id": "hugos-houston",
-    "name": "Hugo's",
-    "city": "Houston",
-    "state": "TX",
-    "neighborhood": "Montrose",
-    "zip": "77006",
-    "address": "1600 Westheimer Rd, Houston, TX 77006",
-    "phone": "(713) 524-7744",
-    "openingHours": {
-      "mon": {
-        "open": "11:00",
-        "close": "22:00"
-      },
-      "tue": {
-        "open": "11:00",
-        "close": "22:00"
-      },
-      "wed": {
-        "open": "11:00",
-        "close": "22:00"
-      },
-      "thu": {
-        "open": "11:00",
-        "close": "22:00"
-      },
-      "fri": {
-        "open": "11:00",
-        "close": "23:00"
-      },
-      "sat": {
-        "open": "10:00",
-        "close": "23:00"
-      },
-      "sun": {
-        "open": "10:00",
-        "close": "21:30"
-      }
-    },
-    "lastVerified": "2026-12-31",
-    "sourceUrl": "https://www.hugosrestaurant.net",
-    "isPlaceholder": false,
-    "categories": [
-      {
-        "id": "antojitos",
-        "name": {
-          "en": "Antojitos",
-          "es": "Antojitos",
-          "zh-CN": "墨西哥小吃",
-          "vi": "Món ăn vặt Mexico",
-          "tl": "Mga Antojitos"
-        },
-        "items": [
-          {
-            "id": "lechon",
-            "name": {
-              "en": "Lechón",
-              "es": "Lechón",
-              "zh-CN": "烤乳猪",
-              "vi": "Thịt heo quay",
-              "tl": "Lechón"
-            },
-            "description": {
-              "en": "Crisp slow-roasted suckling pig with habanero salsa and handmade corn tortillas.",
-              "es": "Lechón crujiente horneado lentamente con salsa de habanero y tortillas de maíz hechas a mano.",
-              "zh-CN": "香脆慢烤乳猪，配哈瓦那辣椒酱和手工玉米饼。",
-              "vi": "Thịt heo sữa quay giòn chậm kèm sốt habanero và bánh tráng ngô làm thủ công.",
-              "tl": "Malutong at mabagal na iniihaw na biik na may habanero salsa at gawang-kamay na corn tortilla."
-            },
-            "price": 32,
-            "dietaryTags": [
-              "gluten-free"
-            ],
-            "imageUrl": null,
-            "imageAlt": null
-          }
-        ]
-      }
-    ]
-  },
-  {
     "id": "mala-sichuan-bistro-bellaire",
     "name": "Mala Sichuan Bistro",
     "city": "Houston",
@@ -910,6 +830,957 @@ export const houstonMenus: RestaurantMenu[] = [
             ],
             "imageUrl": null,
             "imageAlt": "Glass of fresh squeezed lemonade garnished with a lemon slice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hugos-houston",
+    "name": "Hugo's",
+    "city": "Houston",
+    "state": "TX",
+    "neighborhood": "Montrose",
+    "zip": "77006",
+    "address": "1600 Westheimer Rd, Houston, TX 77006",
+    "phone": "(713) 524-7744",
+    "openingHours": {
+      "mon": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "tue": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "wed": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "thu": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "fri": {
+        "open": "11:00",
+        "close": "23:00"
+      },
+      "sat": {
+        "open": "10:00",
+        "close": "23:00"
+      },
+      "sun": {
+        "open": "10:00",
+        "close": "21:30"
+      }
+    },
+    "lastVerified": "2027-01-01",
+    "sourceUrl": "https://www.hugosrestaurant.net",
+    "isPlaceholder": false,
+    "categories": [
+      {
+        "id": "antojitos",
+        "name": {
+          "en": "Antojitos",
+          "es": "Antojitos",
+          "zh-CN": "墨西哥小吃",
+          "vi": "Món ăn vặt Mexico",
+          "tl": "Mga Antojitos"
+        },
+        "items": [
+          {
+            "id": "guacamole",
+            "name": {
+              "en": "Guacamole",
+              "es": "Guacamole",
+              "zh-CN": "牛油果酱",
+              "vi": "Sốt bơ guacamole",
+              "tl": "Guacamole"
+            },
+            "description": {
+              "en": "Traditional guacamole prepared tableside or fresh to order with chicharrones and warm tortilla chips.",
+              "es": "Guacamole tradicional preparado en la mesa o fresco al momento con chicharrones y totopos calientes.",
+              "zh-CN": "传统牛油果酱，配有猪皮脆和温热的玉米片。",
+              "vi": "Sốt bơ truyền thống phục vụ kèm tóp mỡ và bánh tráng ngô giòn ấm.",
+              "tl": "Tradisyunal na guacamole na may mga chicharron at mainit na tortilla chips."
+            },
+            "price": 18,
+            "dietaryTags": [
+              "gluten-free",
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Guacamole with chicharrones and warm tortilla chips",
+              "es": "Guacamole con chicharrones y totopos calientes",
+              "zh-CN": "配有猪皮脆和温热玉米片的牛油果酱",
+              "vi": "Sốt bơ guacamole kèm tóp mỡ và bánh tráng ngô ấm",
+              "tl": "Guacamole na may mga chicharron at mainit na tortilla chips"
+            }
+          },
+          {
+            "id": "ceviche-de-pescado",
+            "name": {
+              "en": "Ceviche de Pescado",
+              "es": "Ceviche de Pescado",
+              "zh-CN": "青柠腌鱼",
+              "vi": "Gỏi cá hồi/cá sống",
+              "tl": "Ceviche de Pescado"
+            },
+            "description": {
+              "en": "Fresh fish cured in lime juice with red onion, serrano chile, cilantro, and avocado.",
+              "es": "Pescado fresco curado en jugo de limón con cebolla morada, chile serrano, cilantro y aguacate.",
+              "zh-CN": "新鲜鱼肉用青柠汁腌制，配红洋葱、塞拉诺辣椒、香菜和牛油果。",
+              "vi": "Cá tươi ướp nước chanh với hành tím, ớt serrano, ngò rí và bơ.",
+              "tl": "Sariwang isda na binabad sa katas ng dayap na may pulang sibuyas, sili, cilantro, at abukado."
+            },
+            "price": 22,
+            "dietaryTags": [
+              "gluten-free",
+              "seafood"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Ceviche de Pescado with lime, red onion, and avocado",
+              "es": "Ceviche de Pescado con limón, cebolla morada y aguacate",
+              "zh-CN": "青柠红洋葱牛油果腌鱼",
+              "vi": "Gỏi cá Ceviche de Pescado với chanh, hành tím và bơ",
+              "tl": "Ceviche de Pescado na may dayap, pulang sibuyas, at abukado"
+            }
+          },
+          {
+            "id": "oatmeal-tamal",
+            "name": {
+              "en": "Tamal de Elote",
+              "es": "Tamal de Elote",
+              "zh-CN": "玉米粉蒸肉",
+              "vi": "Bánh tamal ngô",
+              "tl": "Tamal de Elote"
+            },
+            "description": {
+              "en": "Sweet corn tamal with crema fresca and fresh cheese.",
+              "es": "Tamal de elote dulce con crema fresca y queso fresco.",
+              "zh-CN": "甜玉米粉蒸肉，配新鲜奶油和鲜奶酪。",
+              "vi": "Bánh tamal ngô ngọt với kem tươi và phô mai tươi.",
+              "tl": "Matamis na corn tamal na may crema fresca at sariwang keso."
+            },
+            "price": 14,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Sweet corn tamal with crema fresca and fresh cheese",
+              "es": "Tamal de elote dulce con crema fresca y queso fresco",
+              "zh-CN": "配新鲜奶油和鲜奶酪的甜玉米粉蒸肉",
+              "vi": "Bánh tamal ngô ngọt với kem tươi và phô mai tươi",
+              "tl": "Matamis na corn tamal na may crema fresca at sariwang keso"
+            }
+          }
+        ]
+      },
+      {
+        "id": "platos-fuertes",
+        "name": {
+          "en": "Platos Fuertes",
+          "es": "Platos Fuertes",
+          "zh-CN": "主菜",
+          "vi": "Món chính",
+          "tl": "Mga Pangunahing Pinggan"
+        },
+        "items": [
+          {
+            "id": "lechon",
+            "name": {
+              "en": "Lechón",
+              "es": "Lechón",
+              "zh-CN": "烤乳猪",
+              "vi": "Thịt heo quay",
+              "tl": "Lechón"
+            },
+            "description": {
+              "en": "Crisp slow-roasted suckling pig with habanero salsa and handmade corn tortillas.",
+              "es": "Lechón crujiente horneado lentamente con salsa de habanero y tortillas de maíz hechas a mano.",
+              "zh-CN": "香脆慢烤乳猪，配哈瓦那辣椒酱和手工玉米饼。",
+              "vi": "Thịt heo sữa quay giòn chậm kèm sốt habanero và bánh tráng ngô làm thủ công.",
+              "tl": "Malutong at mabagal na iniihaw na biik na may habanero salsa at gawang-kamay na corn tortilla."
+            },
+            "price": 34,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Crisp slow-roasted suckling pig with habanero salsa",
+              "es": "Lechón crujiente horneado lentamente con salsa de habanero",
+              "zh-CN": "香脆慢烤乳猪配哈瓦那辣椒酱",
+              "vi": "Thịt heo sữa quay giòn chậm kèm sốt habanero",
+              "tl": "Malutong at mabagal na iniihaw na biik na may habanero salsa"
+            }
+          },
+          {
+            "id": "pato-pibil",
+            "name": {
+              "en": "Pato Pibil",
+              "es": "Pato Pibil",
+              "zh-CN": "烤鸭",
+              "vi": "Vịt Pibil",
+              "tl": "Pato Pibil"
+            },
+            "description": {
+              "en": "Slow-roasted duck wrapped in banana leaves, achiote, pickled red onion, black bean puree.",
+              "es": "Pato horneado lentamente envuelto en hojas de plátano, achiote, cebolla morada en escabeche, puré de frijol negro.",
+              "zh-CN": "香蕉叶慢烤鸭肉，配胭脂树红、腌红洋葱和黑豆泥。",
+              "vi": "Vịt quay chậm gói lá chuối, xốt achiote, hành tím ngâm chua, sốt đậu đen nhuyễn.",
+              "tl": "Mabagal na inihaw na pato na nakabalot sa dahon ng saging, achiote, atsarang pulang sibuyas, purong itim na sitaw."
+            },
+            "price": 36,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Slow-roasted duck wrapped in banana leaves with black bean puree",
+              "es": "Pato horneado lentamente envuelto en hojas de plátano con puré de frijol negro",
+              "zh-CN": "香蕉叶慢烤鸭配黑豆泥",
+              "vi": "Vịt quay chậm gói lá chuối với sốt đậu đen nhuyễn",
+              "tl": "Mabagal na inihaw na pato na nakabalot sa dahon ng saging na may purong itim na sitaw"
+            }
+          },
+          {
+            "id": "huachinango-a-la-veracruzana",
+            "name": {
+              "en": "Huachinango a la Veracruzana",
+              "es": "Huachinango a la Veracruzana",
+              "zh-CN": "韦拉克鲁斯风味红鱼",
+              "vi": "Cá hồng sốt Veracruz",
+              "tl": "Huachinango a la Veracruzana"
+            },
+            "description": {
+              "en": "Pan-roasted Gulf red snapper with tomato, capers, olives, güero chiles, rice.",
+              "es": "Huachinango del Golfo rostizado a la sartén con jitomate, alcaparras, aceitunas, chiles güeros, arroz.",
+              "zh-CN": "煎海湾红鲷鱼，配番茄、酸豆、橄榄、绿辣椒和米饭。",
+              "vi": "Cá hồng vịnh Mexico áp chảo với cà chua, nụ bạch hoa, ô liu, ớt güero, cơm.",
+              "tl": "Pan-roasted Gulf red snapper na may kamatis, capers, olives, güero chiles, kanin."
+            },
+            "price": 38,
+            "dietaryTags": [
+              "gluten-free",
+              "seafood"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Pan-roasted Gulf red snapper with tomatoes and capers",
+              "es": "Huachinango del Golfo rostizado a la sartén con jitomate y alcaparras",
+              "zh-CN": "煎海湾红鲷鱼配番茄和酸豆",
+              "vi": "Cá hồng vịnh Mexico áp chảo với cà chua và nụ bạch hoa",
+              "tl": "Pan-roasted Gulf red snapper na may kamatis at capers"
+            }
+          }
+        ]
+      },
+      {
+        "id": "postres",
+        "name": {
+          "en": "Postres",
+          "es": "Postres",
+          "zh-CN": "甜点",
+          "vi": "Món tráng miệng",
+          "tl": "Mga Dessert"
+        },
+        "items": [
+          {
+            "id": "pastel-de-tres-leches",
+            "name": {
+              "en": "Pastel de Tres Leches",
+              "es": "Pastel de Tres Leches",
+              "zh-CN": "三奶蛋糕",
+              "vi": "Bánh ba loại sữa",
+              "tl": "Pastel de Tres Leches"
+            },
+            "description": {
+              "en": "Traditional three-milk sponge cake with fresh berries and cajeta.",
+              "es": "Tradicional pastel de tres leches con bayas frescas y cajeta.",
+              "zh-CN": "传统三奶海绵蛋糕，配新鲜浆果和焦糖酱。",
+              "vi": "Bánh bông lan ba loại sữa truyền thống với dâu tươi và sốt kẹo sữa cajeta.",
+              "tl": "Tradisyunal na tatlong-gatas na esponghang cake na may sariwang berry at cajeta."
+            },
+            "price": 12,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Traditional three-milk sponge cake with fresh berries",
+              "es": "Tradicional pastel de tres leches con bayas frescas",
+              "zh-CN": "配新鲜浆果的三奶海绵蛋糕",
+              "vi": "Bánh bông lan ba loại sữa với dâu tươi",
+              "tl": "Tradisyunal na tatlong-gatas na esponghang cake na may sariwang berry"
+            }
+          },
+          {
+            "id": "churros-rellenos",
+            "name": {
+              "en": "Churros Rellenos",
+              "es": "Churros Rellenos",
+              "zh-CN": "夹心吉事果",
+              "vi": "Bánh churros nhân",
+              "tl": "Churros Rellenos"
+            },
+            "description": {
+              "en": "Crispy fried dough filled with cajeta, served with Mexican chocolate dipping sauce.",
+              "es": "Masa frita crujiente rellena de cajeta, servida con salsa de chocolate mexicano.",
+              "zh-CN": "酥脆炸面团填入焦糖，配墨西哥热巧克力蘸酱。",
+              "vi": "Bánh rán giòn nhân kẹo sữa cajeta, phục vụ kèm sốt sô cô la Mexico.",
+              "tl": "Malutong na pritong minasa na may laman na cajeta, na isinasawsaw sa mainit na tsokolateng Mehikano."
+            },
+            "price": 13,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Crispy fried dough filled with cajeta and chocolate sauce",
+              "es": "Masa frita crujiente rellena de cajeta con salsa de chocolate",
+              "zh-CN": "配焦糖和巧克力酱的酥脆夹心炸面团",
+              "vi": "Bánh churros chiên giòn nhân cajeta kèm sốt sô cô la",
+              "tl": "Malutong na pritong minasa na may laman na cajeta at tsokolateng sarsa"
+            }
+          }
+        ]
+      },
+      {
+        "id": "bebidas",
+        "name": {
+          "en": "Beverages",
+          "es": "Bebidas",
+          "zh-CN": "饮料",
+          "vi": "Đồ uống",
+          "tl": "Mga Inumin"
+        },
+        "items": [
+          {
+            "id": "margarita-tradicional",
+            "name": {
+              "en": "Hugo's Margarita",
+              "es": "Margarita de Hugo",
+              "zh-CN": "雨果招牌玛格丽特",
+              "vi": "Margarita Hugo's",
+              "tl": "Hugo's Margarita"
+            },
+            "description": {
+              "en": "100% Agave tequila, fresh lime juice, orange liqueur, agave nectar.",
+              "es": "Tequila 100% de agave, jugo de limón fresco, licor de naranja, néctar de agave.",
+              "zh-CN": "100%龙舌兰酒，鲜青柠汁，橙味利口酒，龙舌兰花蜜。",
+              "vi": "Rượu tequila 100% agave, nước cốt chanh tươi, rượu mùi cam, mật hoa agave.",
+              "tl": "100% Agave tequila, sariwang katas ng dayap, orange liqueur, agave nectar."
+            },
+            "price": 16,
+            "dietaryTags": [
+              "gluten-free",
+              "vegan",
+              "alcohol"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Hugo's Margarita with 100% agave tequila and lime",
+              "es": "Margarita de Hugo con tequila 100% de agave y limón",
+              "zh-CN": "雨果招牌玛格丽特，含100%龙舌兰酒和青柠",
+              "vi": "Margarita Hugo's với rượu tequila 100% agave và chanh",
+              "tl": "Hugo's Margarita na may 100% agave tequila at dayap"
+            }
+          },
+          {
+            "id": "aguas-frescas",
+            "name": {
+              "en": "Agua Fresca of the Day",
+              "es": "Agua Fresca del Día",
+              "zh-CN": "每日鲜榨果汁",
+              "vi": "Nước trái cây tươi trong ngày",
+              "tl": "Agua Fresca ng Araw"
+            },
+            "description": {
+              "en": "Refreshing house-made artisanal fresh fruit beverage.",
+              "es": "Refrescante bebida artesanal de fruta fresca hecha en casa.",
+              "zh-CN": "清爽的自制手工新鲜水果饮料。",
+              "vi": "Đồ uống trái cây tươi làm thủ công nhà làm giải khát.",
+              "tl": "Naka-refresh na gawang-bahay na sariwang prutas na inumin."
+            },
+            "price": 6,
+            "dietaryTags": [
+              "gluten-free",
+              "vegan"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Refreshing house-made artisanal fresh fruit beverage",
+              "es": "Refrescante bebida artesanal de fruta fresca hecha en casa",
+              "zh-CN": "清爽的自制手工新鲜水果饮料",
+              "vi": "Đồ uống trái cây tươi làm thủ công giải khát",
+              "tl": "Naka-refresh na gawang-bahay na sariwang prutas na inumin"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "truth-bbq-houston",
+    "name": "Truth BBQ",
+    "city": "Houston",
+    "state": "TX",
+    "neighborhood": "The Heights",
+    "zip": "77007",
+    "address": "110 S Heights Blvd, Houston, TX 77007",
+    "phone": "(832) 835-0001",
+    "openingHours": {
+      "mon": null,
+      "tue": null,
+      "wed": {
+        "open": "11:00",
+        "close": "15:00"
+      },
+      "thu": {
+        "open": "11:00",
+        "close": "15:00"
+      },
+      "fri": {
+        "open": "11:00",
+        "close": "15:00"
+      },
+      "sat": {
+        "open": "11:00",
+        "close": "15:00"
+      },
+      "sun": {
+        "open": "11:00",
+        "close": "15:00"
+      }
+    },
+    "lastVerified": "2026-03-31",
+    "sourceUrl": "https://truthbbq.com",
+    "isPlaceholder": false,
+    "categories": [
+      {
+        "id": "meats",
+        "name": {
+          "en": "Meats by the Pound",
+          "es": "Carnes por libra",
+          "zh-CN": "按磅计重肉类",
+          "vi": "Thịt tính theo cân",
+          "tl": "Mga Karne kada Paund"
+        },
+        "items": [
+          {
+            "id": "brisket",
+            "name": {
+              "en": "Prime Brisket",
+              "es": "Brisket Prime",
+              "zh-CN": "特级牛胸肉",
+              "vi": "Thịt ức bò Thượng hạng",
+              "tl": "Prime Brisket"
+            },
+            "description": {
+              "en": "Slow-smoked prime beef brisket, sold by the pound.",
+              "es": "Brisket de res prime ahumado lentamente, vendido por libra.",
+              "zh-CN": "慢熏特级牛胸肉，按磅出售。",
+              "vi": "Thịt ức bò thượng hạng hun khói chậm, bán theo cân.",
+              "tl": "Mabagal na inusok na prime beef brisket, ibineenta kada paund."
+            },
+            "price": null,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": null,
+              "es": null,
+              "zh-CN": null,
+              "vi": null,
+              "tl": null
+            }
+          },
+          {
+            "id": "pork-ribs",
+            "name": {
+              "en": "Pork Ribs",
+              "es": "Costillas de Cerdo",
+              "zh-CN": "猪排",
+              "vi": "Sườn heo",
+              "tl": "Mga Pork Rib"
+            },
+            "description": {
+              "en": "Tender pit-smoked pork ribs, sold by the pound.",
+              "es": "Costillas de cerdo ahumadas al pit tiernas, vendidas por libra.",
+              "zh-CN": "鲜嫩坑烤猪排，按磅出售。",
+              "vi": "Sườn heo hun khói mềm, bán theo cân.",
+              "tl": "Malambot na pit-smoked pork ribs, ibineenta kada paund."
+            },
+            "price": null,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": null,
+              "es": null,
+              "zh-CN": null,
+              "vi": null,
+              "tl": null
+            }
+          },
+          {
+            "id": "turkey",
+            "name": {
+              "en": "Smoked Turkey",
+              "es": "Pavo Ahumado",
+              "zh-CN": "熏火鸡",
+              "vi": "Gà tây hun khói",
+              "tl": "Smoked Turkey"
+            },
+            "description": {
+              "en": "Juicy smoked turkey breast, sold by the pound.",
+              "es": "Pechuga de pavo ahumada jugosa, vendida por libra.",
+              "zh-CN": "多汁烟熏火鸡胸肉，按磅出售。",
+              "vi": "Ức gà tây hun khói mọng nước, bán theo cân.",
+              "tl": "Makatas na smoked turkey breast, ibineenta kada paund."
+            },
+            "price": null,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": null,
+              "es": null,
+              "zh-CN": null,
+              "vi": null,
+              "tl": null
+            }
+          },
+          {
+            "id": "pulled-pork",
+            "name": {
+              "en": "Pulled Pork",
+              "es": "Cerdo Deshebrado",
+              "zh-CN": "手撕猪肉",
+              "vi": "Thịt heo xé sợi",
+              "tl": "Pulled Pork"
+            },
+            "description": {
+              "en": "Slow-cooked, hand-pulled pork shoulder.",
+              "es": "Espalda de cerdo cocinada lentamente y deshebrada a mano.",
+              "zh-CN": "慢火手撕猪肩肉。",
+              "vi": "Vai heo nấu chậm, xé bằng tay.",
+              "tl": "Mabagal na niluto, hinimay na balikat ng baboy."
+            },
+            "price": null,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": null,
+              "es": null,
+              "zh-CN": null,
+              "vi": null,
+              "tl": null
+            }
+          },
+          {
+            "id": "jalapeno-cheddar-sausage",
+            "name": {
+              "en": "Jalapeño Cheddar Sausage",
+              "es": "Salchicha de Jalapeño y Cheddar",
+              "zh-CN": "墨西哥辣椒切达干酪香肠",
+              "vi": "Xúc xích ớt Jalapeño phô mai Cheddar",
+              "tl": "Jalapeño Cheddar Sausage"
+            },
+            "description": {
+              "en": "House-made sausage stuffed with jalapeños and cheddar cheese.",
+              "es": "Salchicha casera rellena de jalapeños y queso cheddar.",
+              "zh-CN": "自制香肠，内含墨西哥辣椒和切达干酪。",
+              "vi": "Xúc xích làm tại nhà nhồi ớt jalapeño và phô mai cheddar.",
+              "tl": "Gawang-bahay na sausage na may laman na jalapeño at cheddar cheese."
+            },
+            "price": null,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": null,
+              "es": null,
+              "zh-CN": null,
+              "vi": null,
+              "tl": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "sandwiches",
+        "name": {
+          "en": "Sandwiches",
+          "es": "Sándwiches",
+          "zh-CN": "三明治",
+          "vi": "Bánh mì kẹp",
+          "tl": "Mga Sandwich"
+        },
+        "items": [
+          {
+            "id": "brisket-sandwich",
+            "name": {
+              "en": "Brisket Sandwich",
+              "es": "Sándwich de Brisket",
+              "zh-CN": "牛胸肉三明治",
+              "vi": "Bánh mì kẹp thịt ức bò",
+              "tl": "Brisket Sandwich"
+            },
+            "description": {
+              "en": "Chopped or sliced prime brisket served on a fresh bun.",
+              "es": "Brisket prime picado o en rebanadas servido en un pan fresco.",
+              "zh-CN": "切碎或切片的特级牛胸肉，配新鲜面包卷。",
+              "vi": "Thịt ức bò thượng hạng thái nhỏ hoặc lát mỏng kẹp trong bánh mì tươi.",
+              "tl": "Tinadtad o hiniwang prime brisket na inihain sa sariwang tinapay."
+            },
+            "price": null,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": null,
+              "es": null,
+              "zh-CN": null,
+              "vi": null,
+              "tl": null
+            }
+          },
+          {
+            "id": "turkey-sandwich",
+            "name": {
+              "en": "Turkey Sandwich",
+              "es": "Sándwich de Pavo",
+              "zh-CN": "火鸡三明治",
+              "vi": "Bánh mì kẹp gà tây",
+              "tl": "Turkey Sandwich"
+            },
+            "description": {
+              "en": "Smoked turkey breast served on a fresh bun.",
+              "es": "Pechuga de pavo ahumada servida en un pan fresco.",
+              "zh-CN": "烟熏火鸡胸肉，配新鲜面包卷。",
+              "vi": "Ức gà tây hun khói kẹp trong bánh mì tươi.",
+              "tl": "Smoked turkey breast na inihain sa sariwang tinapay."
+            },
+            "price": null,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": null,
+              "es": null,
+              "zh-CN": null,
+              "vi": null,
+              "tl": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "sides",
+        "name": {
+          "en": "Sides",
+          "es": "Acompañamientos",
+          "zh-CN": "配菜",
+          "vi": "Món ăn kèm",
+          "tl": "Mga Tagiliran"
+        },
+        "items": [
+          {
+            "id": "mac-and-cheese",
+            "name": {
+              "en": "Mac & Cheese",
+              "es": "Macarrones con Queso",
+              "zh-CN": "芝士通心粉",
+              "vi": "Mì ống phô mai",
+              "tl": "Mac & Cheese"
+            },
+            "description": {
+              "en": "Rich and creamy homemade macaroni and cheese.",
+              "es": "Macarrones con queso caseros, cremosos y ricos.",
+              "zh-CN": "浓郁香滑的自制芝士通心粉。",
+              "vi": "Mì ống phô mai nhà làm đậm đà và béo ngậy.",
+              "tl": "Malinamnam at creamy na gawang-bahay na macaroni and cheese."
+            },
+            "price": null,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": null,
+              "es": null,
+              "zh-CN": null,
+              "vi": null,
+              "tl": null
+            }
+          },
+          {
+            "id": "corn-casserole",
+            "name": {
+              "en": "Corn Casserole",
+              "es": "Caserola de Maíz",
+              "zh-CN": "玉米砂锅",
+              "vi": "Bánh bắp nướng",
+              "tl": "Corn Casserole"
+            },
+            "description": {
+              "en": "Sweet and savory traditional corn casserole.",
+              "es": "Tradicional caserola de maíz dulce y salada.",
+              "zh-CN": "香甜可口的传统玉米砂锅。",
+              "vi": "Món bắp nướng truyền thống vị ngọt và mặn đậm đà.",
+              "tl": "Matamis at malinamnam na tradisyonal na corn casserole."
+            },
+            "price": null,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": null,
+              "es": null,
+              "zh-CN": null,
+              "vi": null,
+              "tl": null
+            }
+          },
+          {
+            "id": "potato-salad",
+            "name": {
+              "en": "Potato Salad",
+              "es": "Ensalada de Papa",
+              "zh-CN": "土豆沙拉",
+              "vi": "Salad khoai tây",
+              "tl": "Potato Salad"
+            },
+            "description": {
+              "en": "Classic southern-style potato salad.",
+              "es": "Ensalada de papa clásica al estilo sureño.",
+              "zh-CN": "经典南方风味土豆沙拉。",
+              "vi": "Salad khoai tây kiểu miền Nam cổ điển.",
+              "tl": "Klasikong southern-style potato salad."
+            },
+            "price": null,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": null,
+              "es": null,
+              "zh-CN": null,
+              "vi": null,
+              "tl": null
+            }
+          },
+          {
+            "id": "collard-greens",
+            "name": {
+              "en": "Collard Greens",
+              "es": "Hojas de Berza",
+              "zh-CN": "羽衣甘蓝/芥蓝叶",
+              "vi": "Rau cải xanh nấu",
+              "tl": "Collard Greens"
+            },
+            "description": {
+              "en": "Slow-cooked collard greens simmered with smoked meat.",
+              "es": "Hojas de berza cocinadas lentamente a fuego lento con carne ahumada.",
+              "zh-CN": "慢火炖煮的羽衣甘蓝，带有烟熏肉香。",
+              "vi": "Rau cải xanh nấu chậm ninh cùng thịt hun khói.",
+              "tl": "Mabagal na nilutong collard greens na hinaluan ng inusok na karne."
+            },
+            "price": null,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": null,
+              "es": null,
+              "zh-CN": null,
+              "vi": null,
+              "tl": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "desserts",
+        "name": {
+          "en": "Desserts",
+          "es": "Postres",
+          "zh-CN": "甜点",
+          "vi": "Tráng miệng",
+          "tl": "Mga Dessert"
+        },
+        "items": [
+          {
+            "id": "banana-pudding",
+            "name": {
+              "en": "Banana Pudding",
+              "es": "Pudin de Plátano",
+              "zh-CN": "香蕉布丁",
+              "vi": "Chè chuối / Pudding chuối",
+              "tl": "Banana Pudding"
+            },
+            "description": {
+              "en": "Legendary homemade southern banana pudding with layers of vanilla wafers and fresh bananas.",
+              "es": "Legendario pudin de plátano sureño casero con capas de galletas de vainilla y plátanos frescos.",
+              "zh-CN": "传奇自制南方香蕉布丁，层层叠有香草威化饼干和新鲜香蕉。",
+              "vi": "Món pudding chuối miền Nam tự làm huyền thoại với các lớp bánh quy vani và chuối tươi.",
+              "tl": "Alamat na gawang-bahay na southern banana pudding na may mga patong ng vanilla wafer at sariwang saging."
+            },
+            "price": null,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": null,
+              "es": null,
+              "zh-CN": null,
+              "vi": null,
+              "tl": null
+            }
+          },
+          {
+            "id": "cake",
+            "name": {
+              "en": "Daily Cake",
+              "es": "Pastel del Día",
+              "zh-CN": "每日蛋糕",
+              "vi": "Bánh ngọt trong ngày",
+              "tl": "Cake ng Araw"
+            },
+            "description": {
+              "en": "Rotating selection of homemade cakes.",
+              "es": "Selección rotativa de pasteles caseros.",
+              "zh-CN": "轮换精选自制蛋糕。",
+              "vi": "Các loại bánh ngọt tự làm thay đổi theo ngày.",
+              "tl": "Nagpapalit-palit na seleksyon ng mga gawang-bahay na cake."
+            },
+            "price": null,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": null,
+              "es": null,
+              "zh-CN": null,
+              "vi": null,
+              "tl": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "beverages",
+        "name": {
+          "en": "Beverages",
+          "es": "Bebidas",
+          "zh-CN": "饮品",
+          "vi": "Đồ uống",
+          "tl": "Mga Inumin"
+        },
+        "items": [
+          {
+            "id": "sweet-tea",
+            "name": {
+              "en": "Sweet Tea",
+              "es": "Té Dulce",
+              "zh-CN": "甜茶",
+              "vi": "Trà ngọt",
+              "tl": "Sweet Tea"
+            },
+            "description": {
+              "en": "Classic southern sweet iced tea.",
+              "es": "Clásico té helado dulce sureño.",
+              "zh-CN": "经典南方甜冰茶。",
+              "vi": "Trà đá ngọt kiểu miền Nam cổ điển.",
+              "tl": "Klasikong southern sweet iced tea."
+            },
+            "price": null,
+            "dietaryTags": [
+              "vegan",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": null,
+              "es": null,
+              "zh-CN": null,
+              "vi": null,
+              "tl": null
+            }
+          },
+          {
+            "id": "unsweet-tea",
+            "name": {
+              "en": "Unsweet Tea",
+              "es": "Té sin Azúcar",
+              "zh-CN": "无糖茶",
+              "vi": "Trà không đường",
+              "tl": "Unsweet Tea"
+            },
+            "description": {
+              "en": "Freshly brewed iced tea.",
+              "es": "Té helado recién preparado.",
+              "zh-CN": "鲜酿冰茶。",
+              "vi": "Trà đá mới pha.",
+              "tl": "Sariwang gawang iced tea."
+            },
+            "price": null,
+            "dietaryTags": [
+              "vegan",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": null,
+              "es": null,
+              "zh-CN": null,
+              "vi": null,
+              "tl": null
+            }
+          },
+          {
+            "id": "bottled-soda",
+            "name": {
+              "en": "Bottled Soda",
+              "es": "Refresco en Botella",
+              "zh-CN": "瓶装苏打水",
+              "vi": "Nước ngọt đóng chai",
+              "tl": "Bottled Soda"
+            },
+            "description": {
+              "en": "Selection of bottled soft drinks.",
+              "es": "Selección de refrescos embotellados.",
+              "zh-CN": "精选瓶装碳酸饮料。",
+              "vi": "Các loại nước ngọt đóng chai.",
+              "tl": "Seleksyon ng mga boteng soft drink."
+            },
+            "price": null,
+            "dietaryTags": [
+              "vegan",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": null,
+              "es": null,
+              "zh-CN": null,
+              "vi": null,
+              "tl": null
+            }
           }
         ]
       }
