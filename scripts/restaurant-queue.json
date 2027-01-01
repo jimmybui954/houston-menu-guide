@@ -1,47 +1,5 @@
 [
   {
-    "name": "Ramen Tatsu-Ya",
-    "city": "Austin",
-    "address": "1600 E 6th St",
-    "cuisine": "Ramen"
-  },
-  {
-    "name": "Emmer & Rye",
-    "city": "Austin",
-    "address": "51 Rainey St",
-    "cuisine": "Contemporary American"
-  },
-  {
-    "name": "Justine's Brasserie",
-    "city": "Austin",
-    "address": "4710 E 5th St",
-    "cuisine": "French"
-  },
-  {
-    "name": "Clark's Oyster Bar",
-    "city": "Austin",
-    "address": "1200 W 6th St",
-    "cuisine": "Seafood"
-  },
-  {
-    "name": "Jeffrey's",
-    "city": "Austin",
-    "address": "1204 W Lynn St",
-    "cuisine": "Upscale American"
-  },
-  {
-    "name": "Josephine House",
-    "city": "Austin",
-    "address": "1601 Waterston Ave",
-    "cuisine": "New American"
-  },
-  {
-    "name": "Banger's Sausage House & Beer Garden",
-    "city": "Austin",
-    "address": "79 Rainey St",
-    "cuisine": "Beer Garden"
-  },
-  {
     "name": "Veracruz All Natural",
     "city": "Austin",
     "address": "1704 E Cesar Chavez St",
@@ -112,5 +70,245 @@
     "city": "Austin",
     "address": "6555 Burnet Rd",
     "cuisine": "New American"
+  },
+  {
+    "name": "Pecan Lodge",
+    "city": "Dallas",
+    "address": "2702 Main St, Dallas, TX 75226",
+    "cuisine": "Barbecue"
+  },
+  {
+    "name": "Uchi Dallas",
+    "city": "Dallas",
+    "address": "2817 Maple Ave, Dallas, TX 75201",
+    "cuisine": "Japanese"
+  },
+  {
+    "name": "Lucia",
+    "city": "Dallas",
+    "address": "287 Mennonite St, Dallas, TX 75208",
+    "cuisine": "Italian"
+  },
+  {
+    "name": "Tei-An",
+    "city": "Dallas",
+    "address": "1720 Routh St #110, Dallas, TX 75201",
+    "cuisine": "Japanese"
+  },
+  {
+    "name": "Manny's Uptown Tex-Mex",
+    "city": "Dallas",
+    "address": "3014 McKinney Ave, Dallas, TX 75204",
+    "cuisine": "Tex-Mex"
+  },
+  {
+    "name": "Neighborhood Services",
+    "city": "Dallas",
+    "address": "5027 W Lovers Ln, Dallas, TX 75209",
+    "cuisine": "American"
+  },
+  {
+    "name": "The Mansion Restaurant",
+    "city": "Dallas",
+    "address": "2821 Turtle Creek Blvd, Dallas, TX 75219",
+    "cuisine": "Fine Dining"
+  },
+  {
+    "name": "Mot Hai Ba",
+    "city": "Dallas",
+    "address": "604 M.A.C. St, Dallas, TX 75207",
+    "cuisine": "Vietnamese"
+  },
+  {
+    "name": "Homewood",
+    "city": "Dallas",
+    "address": "4519 McKinney Ave, Dallas, TX 75205",
+    "cuisine": "American"
+  },
+  {
+    "name": "Monarch",
+    "city": "Dallas",
+    "address": "1401 Elm St 49th Floor, Dallas, TX 75202",
+    "cuisine": "Italian"
+  },
+  {
+    "name": "Mia's Tex-Mex Restaurant",
+    "city": "Dallas",
+    "address": "2900 Lemmon Ave, Dallas, TX 75204",
+    "cuisine": "Tex-Mex"
+  },
+  {
+    "name": "Cattaneo Bros Market & Deli",
+    "city": "Dallas",
+    "address": "2504 McKinney Ave, Dallas, TX 75201",
+    "cuisine": "Italian"
+  },
+  {
+    "name": "Meridian",
+    "city": "Dallas",
+    "address": "5307 E Mockingbird Ln, Dallas, TX 75206",
+    "cuisine": "Brazilian"
+  },
+  {
+    "name": "Bullion",
+    "city": "Dallas",
+    "address": "400 S Record St #150, Dallas, TX 75202",
+    "cuisine": "French"
+  },
+  {
+    "name": "Sachet",
+    "city": "Dallas",
+    "address": "4270 Oak Lawn Ave, Dallas, TX 75219",
+    "cuisine": "Mediterranean"
+  },
+  {
+    "name": "Petra and the Beast",
+    "city": "Dallas",
+    "address": "601 N Haskell Ave, Dallas, TX 75246",
+    "cuisine": "New American"
+  },
+  {
+    "name": "Cattleack Barbeque",
+    "city": "Dallas",
+    "address": "13628 Outlet Dr, Dallas, TX 75240",
+    "cuisine": "Barbecue"
+  },
+  {
+    "name": "Al Biernat's",
+    "city": "Dallas",
+    "address": "4217 Oak Lawn Ave, Dallas, TX 75219",
+    "cuisine": "Steakhouse"
+  },
+  {
+    "name": "The French Room",
+    "city": "Dallas",
+    "address": "1321 Commerce St, Dallas, TX 75202",
+    "cuisine": "French"
+  },
+  {
+    "name": "Town Hearth",
+    "city": "Dallas",
+    "address": "1617 Hi Line Dr, Dallas, TX 75207",
+    "cuisine": "Steakhouse"
+  },
+  {
+    "name": "Nam Hai",
+    "city": "Dallas",
+    "address": "9811 Walnut St, Dallas, TX 75243",
+    "cuisine": "Vietnamese"
+  },
+  {
+    "name": "Tatsu Dallas",
+    "city": "Dallas",
+    "address": "3307 Teeton Dr, Dallas, TX 75234",
+    "cuisine": "Japanese"
+  },
+  {
+    "name": "Katy Trail Ice House",
+    "city": "Dallas",
+    "address": "3127 Routh St, Dallas, TX 75201",
+    "cuisine": "American"
+  },
+  {
+    "name": "Revolver Taco Lounge",
+    "city": "Dallas",
+    "address": "2701 Main St, Dallas, TX 75226",
+    "cuisine": "Mexican"
+  },
+  {
+    "name": "CiboDivino Marketplace",
+    "city": "Dallas",
+    "address": "1861 S Riverfront Blvd, Dallas, TX 75207",
+    "cuisine": "Italian"
+  },
+  {
+    "name": "Kellers Drive-In",
+    "city": "Dallas",
+    "address": "6537 E Northwest Hwy, Dallas, TX 75231",
+    "cuisine": "Burgers"
+  },
+  {
+    "name": "Jose",
+    "city": "Dallas",
+    "address": "4931 W Lovers Ln, Dallas, TX 75209",
+    "cuisine": "Mexican"
+  },
+  {
+    "name": "Fachini",
+    "city": "Dallas",
+    "address": "3311 McKinney Ave, Dallas, TX 75204",
+    "cuisine": "Italian"
+  },
+  {
+    "name": "Quarter Acre",
+    "city": "Dallas",
+    "address": "2039 Greenville Ave, Dallas, TX 75206",
+    "cuisine": "New American"
+  },
+  {
+    "name": "Shoyo",
+    "city": "Dallas",
+    "address": "1916 Greenville Ave, Dallas, TX 75206",
+    "cuisine": "Japanese"
+  },
+  {
+    "name": "Knox Bistro",
+    "city": "Dallas",
+    "address": "3230 Knox St #140, Dallas, TX 75205",
+    "cuisine": "French"
+  },
+  {
+    "name": "Snooze, an A.M. Eatery",
+    "city": "Dallas",
+    "address": "3000 Blackburn St #140, Dallas, TX 75204",
+    "cuisine": "Breakfast"
+  },
+  {
+    "name": "Deli News",
+    "city": "Dallas",
+    "address": "17062 Preston Rd, Dallas, TX 75248",
+    "cuisine": "Deli"
+  },
+  {
+    "name": "Eataly Dallas",
+    "city": "Dallas",
+    "address": "8687 N Central Expy, Dallas, TX 75225",
+    "cuisine": "Italian"
+  },
+  {
+    "name": "Maple & Motor",
+    "city": "Dallas",
+    "address": "4810 Maple Ave, Dallas, TX 75219",
+    "cuisine": "Burgers"
+  },
+  {
+    "name": "Cidercade Dallas",
+    "city": "Dallas",
+    "address": "2777 Irving Blvd, Dallas, TX 75207",
+    "cuisine": "Pizza"
+  },
+  {
+    "name": "El Si Hay",
+    "city": "Dallas",
+    "address": "2420 S Windomere Ave, Dallas, TX 75216",
+    "cuisine": "Tacos"
+  },
+  {
+    "name": "Goodfriend Beer Garden & Burger House",
+    "city": "Dallas",
+    "address": "1154 Peavy Rd, Dallas, TX 75218",
+    "cuisine": "Burgers"
+  },
+  {
+    "name": "NN Burger",
+    "city": "Dallas",
+    "address": "1801 N Lamar St, Dallas, TX 75202",
+    "cuisine": "Burgers"
+  },
+  {
+    "name": "Bob's Steak & Chop House",
+    "city": "Dallas",
+    "address": "4300 Lemmon Ave, Dallas, TX 75219",
+    "cuisine": "Steakhouse"
   }
 ]
