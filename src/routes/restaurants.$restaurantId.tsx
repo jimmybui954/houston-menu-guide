@@ -1,307 +1,196 @@
-import {
-  Link,
-  createFileRoute,
-  notFound,
-  useRouter,
-  type ErrorComponentProps,
-} from "@tanstack/react-router";
-import { ExternalLink, Phone } from "lucide-react";
-import { Fragment } from "react";
+import React, { useMemo, useState } from 'react';
+import { createFileRoute, Link } from '@tanstack/react-router';
+import { houstonMenus } from '../data/houstonMenus';
 
-import { DietaryTagList } from "@/components/DietaryTags";
-import { ReadAloudToolbar } from "@/components/ReadAloudToolbar";
-import { SampleBadge } from "@/components/SampleBadge";
-import {
-  Breadcrumb,
-  BreadcrumbItem,
-  BreadcrumbLink,
-  BreadcrumbList,
-  BreadcrumbPage,
-  BreadcrumbSeparator,
-} from "@/components/ui/breadcrumb";
-import { Button } from "@/components/ui/button";
-import { useI18n } from "@/context/preferences";
-import {
-  DAY_KEYS,
-  houstonMenus,
-  type MenuItem,
-  type RestaurantMenu,
-} from "@/data/houstonMenus";
-import { localize } from "@/data/translations";
-import { formatDate, formatHours, formatPrice, telHref } from "@/utils/menuFormat";
-
-function findRestaurantSafely(rawId: string): RestaurantMenu | undefined {
-  const cleanId = decodeURIComponent(rawId || "")
-    .replace(/^\/?restaurants\//i, "")
-    .trim();
-  const found = houstonMenus.find((r) => r.id === cleanId || r.id === rawId);
-  if (!found) return undefined;
-  return {
-    ...found,
-    categories: Array.isArray(found.categories)
-      ? found.categories.map((cat, idx) => ({
-          ...cat,
-          id: cat.id || `category-${idx + 1}`,
-          items: Array.isArray(cat.items) ? cat.items : [],
-        }))
-      : [],
-  };
-}
-
-export const Route = createFileRoute("/restaurants/$restaurantId")({
-  loader: ({ params }) => {
-    const restaurant = findRestaurantSafely(params.restaurantId);
-    if (!restaurant) throw notFound();
-    return {
-      id: restaurant.id,
-      name: restaurant.name,
-      neighborhood: restaurant.neighborhood,
-    };
-  },
-  head: ({ loaderData }) => {
-    if (!loaderData) {
-      return {
-        meta: [
-          { title: "Restaurant not found — Houston Menu Directory" },
-          { name: "robots", content: "noindex" },
-        ],
-      };
-    }
-    const title = `${loaderData.name} menu — ${loaderData.neighborhood}, Houston | Houston Menu Directory`;
-    const description = `Menu, hours, address and phone for ${loaderData.name} in ${loaderData.neighborhood}, Houston, TX, in five languages with read-aloud.`;
-    return {
-      meta: [
-        { title },
-        { name: "description", content: description },
-        { property: "og:title", content: title },
-        { property: "og:description", content: description },
-        { property: "og:type", content: "website" },
-        { name: "twitter:card", content: "summary_large_image" },
-      ],
-    };
-  },
-  component: RestaurantPage,
-  notFoundComponent: RestaurantNotFound,
-  errorComponent: RestaurantError,
+export const Route = createFileRoute('/restaurants/$restaurantId')({
+  component: RestaurantDetailPage,
 });
 
-function RestaurantNotFound() {
-  const { t } = useI18n();
-  return (
-    <div className="mx-auto max-w-2xl px-4 py-16">
-      <h1 className="text-4xl font-semibold">{t("nf.title")}</h1>
-      <p className="mt-3 text-lg text-muted-foreground">{t("nf.body")}</p>
-      <p className="mt-6">
-        <Link to="/" className="text-link inline-flex min-h-11 items-center">
-          {t("nf.back")}
-        </Link>
-      </p>
-    </div>
-  );
+function getText(value: unknown, lang = 'en'): string {
+  if (!value) return '';
+  if (typeof value === 'string' || typeof value === 'number') return String(value);
+  if (typeof value === 'object') {
+    const rec = value as Record<string, string>;
+    return rec[lang] || rec.en || Object.values(rec)[0] || '';
+  }
+  return '';
 }
 
-function RestaurantError({ reset }: ErrorComponentProps) {
-  const { t } = useI18n();
-  const router = useRouter();
-  return (
-    <div className="mx-auto max-w-2xl px-4 py-16">
-      <h1 className="text-4xl font-semibold">{t("nf.title")}</h1>
-      <div className="mt-6 flex flex-wrap items-center gap-4">
-        <Button
-          type="button"
-          onClick={() => {
-            void router.invalidate();
-            reset();
-          }}
-        >
-          Try again
-        </Button>
-        <Link to="/" className="text-link inline-flex min-h-11 items-center">
-          {t("nf.back")}
-        </Link>
-      </div>
-    </div>
-  );
+function normalizeCategory(raw: string): string {
+  const s = raw.toLowerCase();
+  if (s.includes('app') || s.includes('starter') || s.includes('side')) return 'Appetizers';
+  if (s.includes('drink') || s.includes('bev') || s.includes('tea') || s.includes('coffee')) return 'Drinks';
+  if (s.includes('dessert') || s.includes('sweet')) return 'Desserts';
+  return 'Entrees';
 }
 
-const crumbLinkClass = "text-link inline-flex min-h-11 min-w-11 items-center justify-center";
+function RestaurantDetailPage() {
+  const { restaurantId } = Route.useParams();
+  const [selectedCategory, setSelectedCategory] = useState('All');
+  const [language, setLanguage] = useState('en');
 
-function DishCard({ item }: { item: MenuItem }) {
-  const { lang } = useI18n();
+  const restaurant = useMemo(() => {
+    const list = Array.isArray(houstonMenus) ? houstonMenus : [];
+    return list.find(
+      (r: any) => String(r?.id) === String(restaurantId) || String(r?.slug) === String(restaurantId)
+    );
+  }, [restaurantId]);
+
+  const menuItems = useMemo(() => {
+    if (!restaurant) return [];
+    const rawItems = Array.isArray(restaurant.menu)
+      ? restaurant.menu
+      : Array.isArray(restaurant.items)
+      ? restaurant.items
+      : [];
+    return rawItems.map((item: any, idx: number) => ({
+      id: item?.id ? String(item.id) : `${restaurantId}-item-${idx}`,
+      name: getText(item?.name, language) || `Menu Item ${idx + 1}`,
+      description: getText(item?.description, language),
+      category: normalizeCategory(getText(item?.category, 'en') || 'Entrees'),
+      price:
+        typeof item?.price === 'number'
+          ? `$${item.price.toFixed(2)}`
+          : getText(item?.price, 'en') || 'Market Price',
+      dietary: Array.isArray(item?.dietary) ? item.dietary : [],
+    }));
+  }, [restaurant, restaurantId, language]);
+
+  const categories = useMemo(() => {
+    const base = ['All', 'Appetizers', 'Entrees', 'Drinks'];
+    return menuItems.some((i) => i.category === 'Desserts') ? [...base, 'Desserts'] : base;
+  }, [menuItems]);
+
+  const filteredItems = useMemo(
+    () => (selectedCategory === 'All' ? menuItems : menuItems.filter((i) => i.category === selectedCategory)),
+    [menuItems, selectedCategory]
+  );
+
+  const relatedRestaurants = useMemo(() => {
+    const list = Array.isArray(houstonMenus) ? houstonMenus : [];
+    return list.filter((r: any) => String(r?.id) !== String(restaurantId)).slice(0, 4);
+  }, [restaurantId]);
+
+  if (!restaurant) {
+    return (
+      <main className="mx-auto max-w-4xl px-4 py-12 text-center">
+        <h1 className="text-2xl font-bold text-slate-900">Restaurant Not Found</h1>
+        <p className="mt-2 text-slate-600">No menu data found for &ldquo;{restaurantId}&rdquo;.</p>
+        <Link to="/" className="mt-6 inline-block rounded-lg bg-slate-900 px-5 py-2.5 text-sm font-semibold text-white">
+          Back to All Restaurants
+        </Link>
+      </main>
+    );
+  }
+
   return (
-    <li className="flex flex-col overflow-hidden rounded-lg border-2 border-foreground/20 bg-card">
-      {item.imageUrl !== null ? (
-        <img
-          src={item.imageUrl}
-          alt={item.imageAlt ? localize(item.imageAlt, lang) : ""}
-          width={960}
-          height={720}
-          loading="lazy"
-          className="aspect-4/3 w-full object-cover"
-        />
-      ) : null}
-      <div className="flex flex-1 flex-col gap-2 p-4">
-        <h3 className="text-xl font-semibold">{localize(item.name, lang)}</h3>
-        <p className="text-lg font-semibold">{formatPrice(item.price, lang)}</p>
-        <p className="text-base">{localize(item.description, lang)}</p>
-        <div className="mt-auto pt-1">
-          <DietaryTagList tags={item.dietaryTags ?? []} />
+    <main className="mx-auto max-w-5xl px-4 py-8">
+      <nav aria-label="Breadcrumb" className="mb-6">
+        <Link to="/" className="text-sm font-medium text-blue-700 hover:underline">
+          &larr; Back to Directory
+        </Link>
+      </nav>
+
+      <header className="mb-8 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+        <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-start">
+          <div>
+            <h1 className="text-3xl font-extrabold text-slate-900">{getText(restaurant.name, language)}</h1>
+            <p className="mt-1 text-base font-medium text-slate-600">
+              {[getText(restaurant.cuisine, language), getText(restaurant.neighborhood || restaurant.city, 'en')]
+                .filter(Boolean)
+                .join(' • ')}
+            </p>
+            {restaurant.address && <p className="mt-2 text-sm text-slate-600">Address: {getText(restaurant.address, 'en')}</p>}
+            {restaurant.hours && <p className="mt-1 text-sm text-slate-600">Hours: {getText(restaurant.hours, 'en')}</p>}
+          </div>
+          <div className="flex items-center gap-2">
+            <label htmlFor="lang-select" className="text-sm font-medium text-slate-700">Language:</label>
+            <select
+              id="lang-select"
+              value={language}
+              onChange={(e) => setLanguage(e.target.value)}
+              className="rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm"
+            >
+              <option value="en">English</option>
+              <option value="es">Español</option>
+              <option value="zh">中文</option>
+              <option value="vi">Tiếng Việt</option>
+              <option value="tl">Tagalog</option>
+            </select>
+          </div>
         </div>
-      </div>
-    </li>
-  );
-}
+      </header>
 
-function RestaurantPage() {
-  const { t, lang } = useI18n();
-  const { id } = Route.useLoaderData();
-  const restaurant = findRestaurantSafely(id);
-  if (!restaurant) return <RestaurantNotFound />;
+      <nav aria-label="Menu Categories" className="mb-6 flex flex-wrap gap-2 border-b border-slate-200 pb-4">
+        {categories.map((cat) => {
+          const count = cat === 'All' ? menuItems.length : menuItems.filter((i) => i.category === cat).length;
+          return (
+            <button
+              key={`tab-${cat}`}
+              type="button"
+              onClick={() => setSelectedCategory(cat)}
+              aria-pressed={selectedCategory === cat}
+              className={`rounded-full px-4 py-2 text-sm font-semibold ${
+                selectedCategory === cat ? 'bg-slate-900 text-white' : 'bg-slate-100 text-slate-800 hover:bg-slate-200'
+              }`}
+            >
+              {cat} ({count})
+            </button>
+          );
+        })}
+      </nav>
 
-  const categories = restaurant.categories ?? [];
-
-  const crumbs = [
-    { label: t("crumb.home"), search: {} },
-    { label: t("state.TX"), search: { city: "all" } },
-    { label: restaurant.city, search: {} },
-    { label: restaurant.neighborhood, search: { hood: `zip-${restaurant.zip}` } },
-  ];
-
-  return (
-    <div className="mx-auto max-w-6xl px-4 py-6">
-      <Breadcrumb aria-label={t("crumb.label")}>
-        <BreadcrumbList className="gap-x-2 gap-y-0 text-base text-foreground sm:gap-x-2">
-          {crumbs.map((crumb, index) => (
-            <Fragment key={index}>
-              <BreadcrumbItem>
-                <BreadcrumbLink asChild>
-                  <Link to="/" search={crumb.search} className={crumbLinkClass}>
-                    {crumb.label}
-                  </Link>
-                </BreadcrumbLink>
-              </BreadcrumbItem>
-              <BreadcrumbSeparator />
-            </Fragment>
-          ))}
-          <BreadcrumbItem>
-            <BreadcrumbPage className="inline-flex min-h-11 items-center font-semibold">
-              {restaurant.name}
-            </BreadcrumbPage>
-          </BreadcrumbItem>
-        </BreadcrumbList>
-      </Breadcrumb>
-
-      <div className="mt-4 flex flex-col items-start gap-3">
-        <h1 className="text-4xl font-semibold sm:text-5xl">{restaurant.name}</h1>
-        {restaurant.isPlaceholder ? <SampleBadge /> : null}
-      </div>
-
-      <div className="mt-8 grid gap-6 lg:grid-cols-2">
-        <section
-          aria-labelledby="details-heading"
-          className="rounded-lg border-2 border-foreground/20 bg-card p-4 sm:p-5"
-        >
-          <h2 id="details-heading" className="text-xl font-semibold">
-            {t("r.details")}
-          </h2>
-          <dl className="mt-3 grid gap-3 text-base">
-            <div>
-              <dt className="font-semibold">{t("r.address")}</dt>
-              <dd>
-                <address className="not-italic">{restaurant.address}</address>
-              </dd>
-            </div>
-            {restaurant.phone !== "" ? (
-              <div>
-                <dt className="font-semibold">{t("r.phone")}</dt>
-                <dd>
-                  <a
-                    href={telHref(restaurant.phone)}
-                    aria-label={t("r.call", { name: restaurant.name, phone: restaurant.phone })}
-                    className="text-link inline-flex min-h-11 items-center gap-1.5"
-                  >
-                    <Phone className="size-4 shrink-0" aria-hidden="true" />
-                    {restaurant.phone}
-                  </a>
-                </dd>
-              </div>
-            ) : null}
-            <div>
-              <dt className="font-semibold">{t("r.source")}</dt>
-              <dd>
-                {restaurant.sourceUrl !== null ? (
-                  <a
-                    href={restaurant.sourceUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-link inline-flex min-h-11 items-center gap-1.5"
-                  >
-                    {t("r.sourceLink")}
-                    <ExternalLink className="size-4 shrink-0" aria-hidden="true" />
-                  </a>
-                ) : (
-                  t("r.noSource")
+      <section aria-label={`${selectedCategory} Menu Items`}>
+        {filteredItems.length === 0 ? (
+          <div className="rounded-xl border border-dashed border-slate-300 bg-slate-50 p-8 text-center">
+            <p className="text-base font-medium text-slate-700">No items listed under {selectedCategory} yet.</p>
+          </div>
+        ) : (
+          <div className="grid gap-4 sm:grid-cols-2">
+            {filteredItems.map((item) => (
+              <article key={item.id} className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+                <div className="flex items-start justify-between gap-3">
+                  <h2 className="text-lg font-bold text-slate-900">{item.name}</h2>
+                  <span className="rounded-md bg-emerald-50 px-2.5 py-1 text-sm font-bold text-emerald-800">{item.price}</span>
+                </div>
+                <p className="mt-1 text-xs font-semibold uppercase text-slate-500">{item.category}</p>
+                {item.description && <p className="mt-2 text-sm text-slate-600">{item.description}</p>}
+                {item.dietary.length > 0 && (
+                  <div className="mt-3 flex flex-wrap gap-1.5">
+                    {item.dietary.map((tag: string, idx: number) => (
+                      <span key={`${item.id}-tag-${idx}`} className="rounded bg-slate-100 px-2 py-0.5 text-xs text-slate-700">
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
                 )}
-              </dd>
-            </div>
-            <div>
-              <dt className="font-semibold">{t("r.lastVerified")}</dt>
-              <dd>
-                {restaurant.lastVerified !== null ? (
-                  <time dateTime={restaurant.lastVerified}>
-                    {formatDate(restaurant.lastVerified, lang)}
-                  </time>
-                ) : (
-                  t("r.notVerified")
-                )}
-              </dd>
-            </div>
-          </dl>
+              </article>
+            ))}
+          </div>
+        )}
+      </section>
+
+      {relatedRestaurants.length > 0 && (
+        <section aria-label="Explore More Menus" className="mt-12 border-t border-slate-200 pt-8">
+          <h2 className="mb-4 text-xl font-bold text-slate-900">Explore More Menus</h2>
+          <div className="grid gap-4 sm:grid-cols-2">
+            {relatedRestaurants.map((rel: any, idx: number) => {
+              const relId = String(rel?.id || rel?.slug || idx);
+              return (
+                <Link
+                  key={`rel-${relId}`}
+                  to="/restaurants/$restaurantId"
+                  params={{ restaurantId: relId }}
+                  className="rounded-xl border border-slate-200 bg-white p-4 hover:border-blue-600"
+                >
+                  <p className="font-bold text-slate-900">{getText(rel?.name, language) || 'Restaurant'}</p>
+                  <p className="text-sm text-slate-600">{getText(rel?.cuisine, language)}</p>
+                </Link>
+              );
+            })}
+          </div>
         </section>
-
-        <section
-          aria-labelledby="hours-heading"
-          className="rounded-lg border-2 border-foreground/20 bg-card p-4 sm:p-5"
-        >
-          <h2 id="hours-heading" className="text-xl font-semibold">
-            {t("r.hours")}
-          </h2>
-          {restaurant.openingHours === null ? (
-            <p className="mt-3 text-base">{t("r.hoursNotListed")}</p>
-          ) : (
-            <table aria-labelledby="hours-heading" className="mt-3 w-full text-left text-base">
-              <thead className="sr-only">
-                <tr>
-                  <th scope="col">{t("r.day")}</th>
-                  <th scope="col">{t("r.hours")}</th>
-                </tr>
-              </thead>
-              <tbody>
-                {DAY_KEYS.map((day) => {
-                  const hours = restaurant.openingHours?.[day] ?? null;
-                  return (
-                    <tr key={day} className="border-b border-border last:border-b-0">
-                      <th scope="row" className="py-1.5 pr-4 font-semibold">
-                        {t(`day.${day}`)}
-                      </th>
-                      <td className="py-1.5">
-{hours === null ? t("r.closed") : formatHours(hours, lang)}
-
-
-);
-})}
-
-
-)}
-{categories.length > 0 ? (
-{t("r.jump")}
-{categories.map((category, idx) => ())}
-) : null}
-{categories.map((category, idx) => (
-<h2 id={category-${category.id}-heading} className="text-3xl font-semibold">
-{localize(category.name, lang)}
-{(category.items ?? []).map((item, itemIdx) => ())}
-))}
-
-);
+      )}
+    </main>
+  );
 }
