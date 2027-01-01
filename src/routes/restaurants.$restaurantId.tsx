@@ -24,21 +24,21 @@ function normalizeCategory(raw: string): string {
   return 'Entrees';
 }
 
-function formatFullAddress(restaurant: any): string {
-  const street = getText(restaurant?.address || restaurant?.street || restaurant?.streetAddress, 'en').trim();
-  const city = getText(restaurant?.city, 'en').trim();
-  const state = getText(restaurant?.state, 'en').trim() || (city ? 'TX' : '');
-  const zip = getText(restaurant?.zip || restaurant?.zipCode || restaurant?.postalCode, 'en').trim();
+function formatFullAddress(r: any): string {
+  const street = getText(r?.address || r?.street || r?.streetAddress, 'en').trim();
+  const city = getText(r?.city, 'en').trim();
+  const state = getText(r?.state, 'en').trim() || (city ? 'TX' : '');
+  const zip = getText(r?.zip || r?.zipCode || r?.postalCode, 'en').trim();
   if (!street && !city && !state && !zip) return '';
   if (/\b\d{5}(?:-\d{4})?\b/.test(street)) return street;
-  const cityStateZip = [city, [state, zip].filter(Boolean).join(' ')].filter(Boolean).join(', ');
-  if (!street) return cityStateZip;
-  if (!cityStateZip) return street;
+  const csz = [city, [state, zip].filter(Boolean).join(' ')].filter(Boolean).join(', ');
+  if (!street) return csz;
+  if (!csz) return street;
   if (city && street.toLowerCase().includes(city.toLowerCase())) {
     const tail = [state, zip].filter(Boolean).join(' ');
     return tail ? `${street}, ${tail}` : street;
   }
-  return `${street}, ${cityStateZip}`;
+  return `${street}, ${csz}`;
 }
 
 function getDietaryTags(item: any): string[] {
@@ -52,7 +52,6 @@ function getDietaryTags(item: any): string[] {
     const label = getText(t, 'en').trim();
     if (label) tags.add(label);
   });
-
   if (item?.vegan || item?.isVegan) tags.add('Vegan');
   if (item?.vegetarian || item?.isVegetarian) tags.add('Vegetarian');
   if (item?.glutenFree || item?.isGlutenFree) tags.add('Gluten-Free');
@@ -63,28 +62,17 @@ function getDietaryTags(item: any): string[] {
 
   const text = `${getText(item?.name, 'en')} ${getText(item?.description, 'en')}`.toLowerCase();
   const hasMeat = /\b(beef|pork|chicken|steak|ribeye|brisket|bacon|ham|sausage|shrimp|crab|lobster|fish|salmon|tuna|duck|lamb|meatball|pepperoni|wings)\b/.test(text);
-  const hasDairyOrEgg = /\b(cheese|cream|butter|milk|egg|mayo|yogurt|paneer|queso)\b/.test(text);
+  const hasDairy = /\b(cheese|cream|butter|milk|egg|mayo|yogurt|paneer|queso)\b/.test(text);
   const hasGluten = /\b(bread|bun|noodle|pasta|flour|tortilla|dumpling|wonton|battered|breaded|crispy|fried|croissant|pancake|waffle|pita|naan|soy sauce)\b/.test(text);
-  const hasHighCarb = /\b(rice|noodle|pasta|bread|bun|potato|fries|sugar|sweet|honey|syrup|cake|pie|tortilla|beans|corn)\b/.test(text);
+  const hasCarb = /\b(rice|noodle|pasta|bread|bun|potato|fries|sugar|sweet|honey|syrup|cake|pie|tortilla|beans|corn)\b/.test(text);
 
-  if (/\bvegan\b|\bplant[- ]based\b/.test(text) || (!hasMeat && !hasDairyOrEgg && /\b(tofu|edamame|seaweed|avocado|vegetable|veggie|mushroom|bok choy|broccoli)\b/.test(text))) {
-    tags.add('Vegan');
-  }
-  if (/\bvegetarian\b|\bveggie\b/.test(text) || (!hasMeat && /\b(tofu|cheese|egg|vegetable|veggie|mushroom|salad|paneer)\b/.test(text))) {
-    tags.add('Vegetarian');
-  }
-  if (/\bgluten[- ]free\b|\bgf\b/.test(text) || (!hasGluten && /\b(grilled|steamed|sashimi|salad|rice bowl|steak)\b/.test(text))) {
-    tags.add('Gluten-Free');
-  }
-  if (/\bketo\b|\blow[- ]carb\b|\bcauliflower rice\b/.test(text) || (hasMeat && !hasHighCarb && !hasGluten)) {
-    tags.add('Keto');
-  }
-  if (/\bpaleo\b|\bwhole30\b/.test(text) || (hasMeat && !hasHighCarb && !hasDairyOrEgg && !hasGluten)) {
-    tags.add('Paleo');
-  }
+  if (/\bvegan\b|\bplant[- ]based\b/.test(text) || (!hasMeat && !hasDairy && /\b(tofu|edamame|seaweed|avocado|vegetable|veggie|mushroom|bok choy|broccoli)\b/.test(text))) tags.add('Vegan');
+  if (/\bvegetarian\b|\bveggie\b/.test(text) || (!hasMeat && /\b(tofu|cheese|egg|vegetable|veggie|mushroom|salad|paneer)\b/.test(text))) tags.add('Vegetarian');
+  if (/\bgluten[- ]free\b|\bgf\b/.test(text) || (!hasGluten && /\b(grilled|steamed|sashimi|salad|rice bowl|steak)\b/.test(text))) tags.add('Gluten-Free');
+  if (/\bketo\b|\blow[- ]carb\b|\bcauliflower rice\b/.test(text) || (hasMeat && !hasCarb && !hasGluten)) tags.add('Keto');
+  if (/\bpaleo\b|\bwhole30\b/.test(text) || (hasMeat && !hasCarb && !hasDairy && !hasGluten)) tags.add('Paleo');
   if (/\bdairy[- ]free\b/.test(text)) tags.add('Dairy-Free');
   if (/\bhalal\b/.test(text)) tags.add('Halal');
-
   if (tags.has('Vegan')) tags.add('Vegetarian');
   return Array.from(tags);
 }
@@ -101,25 +89,25 @@ function RestaurantDetailPage() {
 
   const menuItems = useMemo(() => {
     if (!restaurant) return [];
-    let rawItems: any[] = [];
-    if (Array.isArray(restaurant.menu)) rawItems = restaurant.menu;
-    else if (Array.isArray(restaurant.items)) rawItems = restaurant.items;
-    else if (Array.isArray(restaurant.dishes)) rawItems = restaurant.dishes;
-    else if (Array.isArray(restaurant.menuItems)) rawItems = restaurant.menuItems;
+    let raw: any[] = [];
+    if (Array.isArray(restaurant.menu)) raw = restaurant.menu;
+    else if (Array.isArray(restaurant.items)) raw = restaurant.items;
+    else if (Array.isArray(restaurant.dishes)) raw = restaurant.dishes;
+    else if (Array.isArray(restaurant.menuItems)) raw = restaurant.menuItems;
     else if (Array.isArray(restaurant.categories)) {
-      rawItems = restaurant.categories.flatMap((cat: any) => {
-        const catName = getText(cat?.name || cat?.category || cat?.title, 'en') || 'Entrees';
-        const nested = Array.isArray(cat?.items) ? cat.items : Array.isArray(cat?.dishes) ? cat.dishes : Array.isArray(cat?.menuItems) ? cat.menuItems : [];
-        return nested.map((dish: any) => ({ ...dish, category: dish?.category || catName }));
+      raw = restaurant.categories.flatMap((c: any) => {
+        const cn = getText(c?.name || c?.category || c?.title, 'en') || 'Entrees';
+        const sub = Array.isArray(c?.items) ? c.items : Array.isArray(c?.dishes) ? c.dishes : Array.isArray(c?.menuItems) ? c.menuItems : [];
+        return sub.map((d: any) => ({ ...d, category: d?.category || cn }));
       });
     } else if (Array.isArray(restaurant.sections)) {
-      rawItems = restaurant.sections.flatMap((sec: any) => {
-        const secName = getText(sec?.name || sec?.title, 'en') || 'Entrees';
-        const nested = Array.isArray(sec?.items) ? sec.items : Array.isArray(sec?.dishes) ? sec.dishes : [];
-        return nested.map((dish: any) => ({ ...dish, category: dish?.category || secName }));
+      raw = restaurant.sections.flatMap((s: any) => {
+        const sn = getText(s?.name || s?.title, 'en') || 'Entrees';
+        const sub = Array.isArray(s?.items) ? s.items : Array.isArray(s?.dishes) ? s.dishes : [];
+        return sub.map((d: any) => ({ ...d, category: d?.category || sn }));
       });
     }
-    return rawItems.map((item: any, idx: number) => ({
+    return raw.map((item: any, idx: number) => ({
       id: item?.id ? String(item.id) : `${restaurantId}-item-${idx}`,
       name: getText(item?.name || item?.title || item?.dishName, language) || `Menu Item ${idx + 1}`,
       description: getText(item?.description || item?.desc, language),
@@ -170,17 +158,11 @@ function RestaurantDetailPage() {
             <p className="mt-1 text-base font-medium text-slate-600">
               {[getText(restaurant.cuisine, language), getText(restaurant.neighborhood || restaurant.city, 'en')].filter(Boolean).join(' • ')}
             </p>
-            {fullAddress && (
-              <p className="mt-2 text-sm text-slate-600">
-                <span className="font-semibold text-slate-800">Address:</span> {fullAddress}
-              </p>
-            )}
+            {fullAddress && <p className="mt-2 text-sm text-slate-600"><span className="font-semibold text-slate-800">Address:</span> {fullAddress}</p>}
             {phoneText && (
               <p className="mt-1 text-sm text-slate-600">
                 <span className="font-semibold text-slate-800">Phone:</span>{' '}
-                <a href={`tel:${phoneText.replace(/[^+\d]/g, '')}`} className="text-blue-700 hover:underline">
-                  {phoneText}
-                </a>
+                <a href={`tel:${phoneText.replace(/[^+\d]/g, '')}`} className="text-blue-700 hover:underline">{phoneText}</a>
               </p>
             )}
             {restaurant.hours && <p className="mt-1 text-sm text-slate-600">Hours: {getText(restaurant.hours, 'en')}</p>}
@@ -192,14 +174,17 @@ function RestaurantDetailPage() {
               <option value="es">Español</option>
               <option value="zh">中文</option>
               <option value="vi">Tiếng Việt</option>
-Tagalog
+              <option value="tl">Tagalog</option>
+            </select>
+          </div>
+        </div>
+      </header>
 
-
-
-{categories.map((cat) => {
-const count = cat === 'All' ? menuItems.length : menuItems.filter((i) => i.category === cat).length;
-return (
-<button
+      <nav aria-label="Menu Categories" className="mb-6 flex flex-wrap gap-2 border-b border-slate-200 pb-4">
+        {categories.map((cat) => {
+          const count = cat === 'All' ? menuItems.length : menuItems.filter((i) => i.category === cat).length;
+          return (
+            <button
 key={tab-${cat}}
 type="button"
 onClick={() => setSelectedCategory(cat)}
@@ -224,9 +209,7 @@ No items listed under {selectedCategory} yet.
 {item.dietary.length > 0 && (
 
 {item.dietary.map((tag: string, idx: number) => (
-<span key={${item.id}-tag-${idx}} className="rounded bg-slate-100 px-2 py-0.5 text-xs font-medium text-slate-700">
-{tag}
-
+<span key={${item.id}-tag-${idx}} className="rounded bg-slate-100 px-2 py-0.5 text-xs font-medium text-slate-700">{tag}
 ))}
 
 )}
