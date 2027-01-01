@@ -38,21 +38,54 @@ function RestaurantDetailPage() {
 
   const menuItems = useMemo(() => {
     if (!restaurant) return [];
-    const rawItems = Array.isArray(restaurant.menu)
-      ? restaurant.menu
-      : Array.isArray(restaurant.items)
-      ? restaurant.items
-      : [];
+
+    // 1. Check common flat array property names
+    let rawItems: any[] = [];
+    if (Array.isArray(restaurant.menu)) rawItems = restaurant.menu;
+    else if (Array.isArray(restaurant.items)) rawItems = restaurant.items;
+    else if (Array.isArray(restaurant.dishes)) rawItems = restaurant.dishes;
+    else if (Array.isArray(restaurant.menuItems)) rawItems = restaurant.menuItems;
+    // 2. Check nested category/section structures (e.g. categories: [{ name, items }])
+    else if (Array.isArray(restaurant.categories)) {
+      rawItems = restaurant.categories.flatMap((cat: any) => {
+        const catName = getText(cat?.name || cat?.category || cat?.title, 'en') || 'Entrees';
+        const nested = Array.isArray(cat?.items)
+          ? cat.items
+          : Array.isArray(cat?.dishes)
+          ? cat.dishes
+          : Array.isArray(cat?.menuItems)
+          ? cat.menuItems
+          : [];
+        return nested.map((dish: any) => ({
+          ...dish,
+          category: dish?.category || catName,
+        }));
+      });
+    } else if (Array.isArray(restaurant.sections)) {
+      rawItems = restaurant.sections.flatMap((sec: any) => {
+        const secName = getText(sec?.name || sec?.title, 'en') || 'Entrees';
+        const nested = Array.isArray(sec?.items) ? sec.items : Array.isArray(sec?.dishes) ? sec.dishes : [];
+        return nested.map((dish: any) => ({
+          ...dish,
+          category: dish?.category || secName,
+        }));
+      });
+    }
+
     return rawItems.map((item: any, idx: number) => ({
       id: item?.id ? String(item.id) : `${restaurantId}-item-${idx}`,
-      name: getText(item?.name, language) || `Menu Item ${idx + 1}`,
-      description: getText(item?.description, language),
-      category: normalizeCategory(getText(item?.category, 'en') || 'Entrees'),
+      name: getText(item?.name || item?.title || item?.dishName, language) || `Menu Item ${idx + 1}`,
+      description: getText(item?.description || item?.desc, language),
+      category: normalizeCategory(getText(item?.category || item?.section, 'en') || 'Entrees'),
       price:
         typeof item?.price === 'number'
           ? `$${item.price.toFixed(2)}`
           : getText(item?.price, 'en') || 'Market Price',
-      dietary: Array.isArray(item?.dietary) ? item.dietary : [],
+      dietary: Array.isArray(item?.dietary)
+        ? item.dietary
+        : Array.isArray(item?.tags)
+        ? item.tags
+        : [],
     }));
   }, [restaurant, restaurantId, language]);
 
