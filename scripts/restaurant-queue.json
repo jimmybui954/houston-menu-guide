@@ -1,1 +1,200 @@
-[]
+[
+  {
+    "name": "Jo's Coffee",
+    "city": "Austin",
+    "address": "1300 S Congress Ave",
+    "cuisine": "Cafe"
+  },
+  {
+    "name": "Hopdoddy Burger Bar",
+    "city": "Austin",
+    "address": "1400 S Congress Ave",
+    "cuisine": "Burgers"
+  },
+  {
+    "name": "Torchy's Tacos",
+    "city": "Austin",
+    "address": "2805 S Lamar Blvd",
+    "cuisine": "Tacos"
+  },
+  {
+    "name": "Terry Black's Barbecue",
+    "city": "Austin",
+    "address": "1003 Barton Springs Rd",
+    "cuisine": "Barbecue"
+  },
+  {
+    "name": "Chuy's",
+    "city": "Austin",
+    "address": "1728 Barton Springs Rd",
+    "cuisine": "Tex-Mex"
+  },
+  {
+    "name": "Odd Duck",
+    "city": "Austin",
+    "address": "1201 S Lamar Blvd",
+    "cuisine": "New American"
+  },
+  {
+    "name": "Salvation Pizza",
+    "city": "Austin",
+    "address": "1624 Rainey St",
+    "cuisine": "Pizza"
+  },
+  {
+    "name": "Easy Tiger",
+    "city": "Austin",
+    "address": "3504 Ranch Rd 2222",
+    "cuisine": "Bakery & Beer Garden"
+  },
+  {
+    "name": "Café No Sé",
+    "city": "Austin",
+    "address": "1603 S Congress Ave",
+    "cuisine": "Californian"
+  },
+  {
+    "name": "Honest Mary's",
+    "city": "Austin",
+    "address": "9828 Great Hills Trail",
+    "cuisine": "Healthy"
+  },
+  {
+    "name": "Dai Due",
+    "city": "Austin",
+    "address": "2406 Manor Rd",
+    "cuisine": "Butcher Shop & Restaurant"
+  },
+  {
+    "name": "Contigo",
+    "city": "Austin",
+    "address": "2027 Anchor Ln",
+    "cuisine": "Ranch House"
+  },
+  {
+    "name": "Licha's Cantina",
+    "city": "Austin",
+    "address": "1306 E 6th St",
+    "cuisine": "Mexican"
+  },
+  {
+    "name": "Gus's World Famous Fried Chicken",
+    "city": "Austin",
+    "address": "117 San Jacinto Blvd",
+    "cuisine": "Southern Fried Chicken"
+  },
+  {
+    "name": "Ramen Tatsu-Ya",
+    "city": "Austin",
+    "address": "1600 E 6th St",
+    "cuisine": "Ramen"
+  },
+  {
+    "name": "Emmer & Rye",
+    "city": "Austin",
+    "address": "51 Rainey St",
+    "cuisine": "Contemporary American"
+  },
+  {
+    "name": "Justine's Brasserie",
+    "city": "Austin",
+    "address": "4710 E 5th St",
+    "cuisine": "French"
+  },
+  {
+    "name": "Clark's Oyster Bar",
+    "city": "Austin",
+    "address": "1200 W 6th St",
+    "cuisine": "Seafood"
+  },
+  {
+    "name": "Jeffrey's",
+    "city": "Austin",
+    "address": "1204 W Lynn St",
+    "cuisine": "Upscale American"
+  },
+  {
+    "name": "Josephine House",
+    "city": "Austin",
+    "address": "1601 Waterston Ave",
+    "cuisine": "New American"
+  },
+  {
+    "name": "Banger's Sausage House & Beer Garden",
+    "city": "Austin",
+    "address": "79 Rainey St",
+    "cuisine": "Beer Garden"
+  },
+  {
+    "name": "Veracruz All Natural",
+    "city": "Austin",
+    "address": "1704 E Cesar Chavez St",
+    "cuisine": "Tacos"
+  },
+  {
+    "name": "Leroy and Lewis Barbecue",
+    "city": "Austin",
+    "address": "121 Elizabeth St",
+    "cuisine": "Barbecue"
+  },
+  {
+    "name": "InterStellar BBQ",
+    "city": "Austin",
+    "address": "12233 Ranch Rd 620 N",
+    "cuisine": "Barbecue"
+  },
+  {
+    "name": "Suerte",
+    "city": "Austin",
+    "address": "1800 E 6th St",
+    "cuisine": "Mexican"
+  },
+  {
+    "name": "Este",
+    "city": "Austin",
+    "address": "2113 E Yager Ln",
+    "cuisine": "Coastal Mexican"
+  },
+  {
+    "name": "Pondicheri",
+    "city": "Austin",
+    "address": "3801 N Capital of Texas Hwy",
+    "cuisine": "Indian"
+  },
+  {
+    "name": "Mattie's",
+    "city": "Austin",
+    "address": "811 W Live Oak St",
+    "cuisine": "Southern"
+  },
+  {
+    "name": "Mongers Market + Kitchen",
+    "city": "Austin",
+    "address": "2401 Manor Rd",
+    "cuisine": "Seafood"
+  },
+  {
+    "name": "Picnik",
+    "city": "Austin",
+    "address": "4801 Burnet Rd",
+    "cuisine": "Gluten-Free"
+  },
+  {
+    "name": "Pool Burger",
+    "city": "Austin",
+    "address": "2315 Lake Austin Blvd",
+    "cuisine": "Burgers"
+  },
+  {
+    "name": "Swedish Hill",
+    "city": "Austin",
+    "address": "1120 W 6th St",
+    "cuisine": "Bakery & Deli"
+  },
+  {
+    "name": "Barley Swine",
+    "city": "Austin",
+    "address": "6555 Burnet Rd",
+    "cuisine": "New American"
+  }
+]
