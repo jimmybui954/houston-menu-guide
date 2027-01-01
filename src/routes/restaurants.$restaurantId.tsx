@@ -29,19 +29,15 @@ function formatFullAddress(restaurant: any): string {
   const city = getText(restaurant?.city, 'en').trim();
   const state = getText(restaurant?.state, 'en').trim() || (city ? 'TX' : '');
   const zip = getText(restaurant?.zip || restaurant?.zipCode || restaurant?.postalCode, 'en').trim();
-
   if (!street && !city && !state && !zip) return '';
   if (/\b\d{5}(?:-\d{4})?\b/.test(street)) return street;
-
   const cityStateZip = [city, [state, zip].filter(Boolean).join(' ')].filter(Boolean).join(', ');
   if (!street) return cityStateZip;
   if (!cityStateZip) return street;
-
   if (city && street.toLowerCase().includes(city.toLowerCase())) {
     const tail = [state, zip].filter(Boolean).join(' ');
     return tail ? `${street}, ${tail}` : street;
   }
-
   return `${street}, ${cityStateZip}`;
 }
 
@@ -56,7 +52,6 @@ function getDietaryTags(item: any): string[] {
     const label = getText(t, 'en').trim();
     if (label) tags.add(label);
   });
-
   if (item?.vegan || item?.isVegan) tags.add('Vegan');
   if (item?.vegetarian || item?.isVegetarian) tags.add('Vegetarian');
   if (item?.glutenFree || item?.isGlutenFree) tags.add('Gluten-Free');
@@ -73,7 +68,6 @@ function getDietaryTags(item: any): string[] {
   if (/\bpaleo\b|\bwhole30\b/.test(text)) tags.add('Paleo');
   if (/\bdairy[- ]free\b/.test(text)) tags.add('Dairy-Free');
   if (/\bhalal\b/.test(text)) tags.add('Halal');
-
   if (tags.has('Vegan')) tags.add('Vegetarian');
   return Array.from(tags);
 }
@@ -85,9 +79,7 @@ function RestaurantDetailPage() {
 
   const restaurant = useMemo(() => {
     const list = Array.isArray(houstonMenus) ? houstonMenus : [];
-    return list.find(
-      (r: any) => String(r?.id) === String(restaurantId) || String(r?.slug) === String(restaurantId)
-    );
+    return list.find((r: any) => String(r?.id) === String(restaurantId) || String(r?.slug) === String(restaurantId));
   }, [restaurantId]);
 
   const menuItems = useMemo(() => {
@@ -100,13 +92,7 @@ function RestaurantDetailPage() {
     else if (Array.isArray(restaurant.categories)) {
       rawItems = restaurant.categories.flatMap((cat: any) => {
         const catName = getText(cat?.name || cat?.category || cat?.title, 'en') || 'Entrees';
-        const nested = Array.isArray(cat?.items)
-          ? cat.items
-          : Array.isArray(cat?.dishes)
-          ? cat.dishes
-          : Array.isArray(cat?.menuItems)
-          ? cat.menuItems
-          : [];
+        const nested = Array.isArray(cat?.items) ? cat.items : Array.isArray(cat?.dishes) ? cat.dishes : Array.isArray(cat?.menuItems) ? cat.menuItems : [];
         return nested.map((dish: any) => ({ ...dish, category: dish?.category || catName }));
       });
     } else if (Array.isArray(restaurant.sections)) {
@@ -116,16 +102,12 @@ function RestaurantDetailPage() {
         return nested.map((dish: any) => ({ ...dish, category: dish?.category || secName }));
       });
     }
-
     return rawItems.map((item: any, idx: number) => ({
       id: item?.id ? String(item.id) : `${restaurantId}-item-${idx}`,
       name: getText(item?.name || item?.title || item?.dishName, language) || `Menu Item ${idx + 1}`,
       description: getText(item?.description || item?.desc, language),
       category: normalizeCategory(getText(item?.category || item?.section, 'en') || 'Entrees'),
-      price:
-        typeof item?.price === 'number'
-          ? `$${item.price.toFixed(2)}`
-          : getText(item?.price, 'en') || 'Market Price',
+      price: typeof item?.price === 'number' ? `$${item.price.toFixed(2)}` : getText(item?.price, 'en') || 'Market Price',
       dietary: getDietaryTags(item),
     }));
   }, [restaurant, restaurantId, language]);
@@ -150,9 +132,7 @@ function RestaurantDetailPage() {
       <main className="mx-auto max-w-4xl px-4 py-12 text-center">
         <h1 className="text-2xl font-bold text-slate-900">Restaurant Not Found</h1>
         <p className="mt-2 text-slate-600">No menu data found for &ldquo;{restaurantId}&rdquo;.</p>
-        <Link to="/" className="mt-6 inline-block rounded-lg bg-slate-900 px-5 py-2.5 text-sm font-semibold text-white">
-          Back to All Restaurants
-        </Link>
+        <Link to="/" className="mt-6 inline-block rounded-lg bg-slate-900 px-5 py-2.5 text-sm font-semibold text-white">Back to All Restaurants</Link>
       </main>
     );
   }
@@ -162,9 +142,7 @@ function RestaurantDetailPage() {
   return (
     <main className="mx-auto max-w-5xl px-4 py-8">
       <nav aria-label="Breadcrumb" className="mb-6">
-        <Link to="/" className="text-sm font-medium text-blue-700 hover:underline">
-          &larr; Back to Directory
-        </Link>
+        <Link to="/" className="text-sm font-medium text-blue-700 hover:underline">&larr; Back to Directory</Link>
       </nav>
 
       <header className="mb-8 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
@@ -172,25 +150,14 @@ function RestaurantDetailPage() {
           <div>
             <h1 className="text-3xl font-extrabold text-slate-900">{getText(restaurant.name, language)}</h1>
             <p className="mt-1 text-base font-medium text-slate-600">
-              {[getText(restaurant.cuisine, language), getText(restaurant.neighborhood || restaurant.city, 'en')]
-                .filter(Boolean)
-                .join(' • ')}
+              {[getText(restaurant.cuisine, language), getText(restaurant.neighborhood || restaurant.city, 'en')].filter(Boolean).join(' • ')}
             </p>
-            {fullAddress && (
-              <p className="mt-2 text-sm text-slate-600">
-                <span className="font-semibold text-slate-800">Address:</span> {fullAddress}
-              </p>
-            )}
+            {fullAddress && <p className="mt-2 text-sm text-slate-600"><span className="font-semibold text-slate-800">Address:</span> {fullAddress}</p>}
             {restaurant.hours && <p className="mt-1 text-sm text-slate-600">Hours: {getText(restaurant.hours, 'en')}</p>}
           </div>
           <div className="flex items-center gap-2">
             <label htmlFor="lang-select" className="text-sm font-medium text-slate-700">Language:</label>
-            <select
-              id="lang-select"
-              value={language}
-              onChange={(e) => setLanguage(e.target.value)}
-              className="rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm"
-            >
+            <select id="lang-select" value={language} onChange={(e) => setLanguage(e.target.value)} className="rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm">
               <option value="en">English</option>
               <option value="es">Español</option>
               <option value="zh">中文</option>
@@ -210,9 +177,7 @@ function RestaurantDetailPage() {
               type="button"
               onClick={() => setSelectedCategory(cat)}
               aria-pressed={selectedCategory === cat}
-              className={`rounded-full px-4 py-2 text-sm font-semibold ${
-                selectedCategory === cat ? 'bg-slate-900 text-white' : 'bg-slate-100 text-slate-800 hover:bg-slate-200'
-              }`}
+              className={`rounded-full px-4 py-2 text-sm font-semibold ${selectedCategory === cat ? 'bg-slate-900 text-white' : 'bg-slate-100 text-slate-800 hover:bg-slate-200'}`}
             >
               {cat} ({count})
             </button>
@@ -225,26 +190,19 @@ function RestaurantDetailPage() {
           <div className="rounded-xl border border-dashed border-slate-300 bg-slate-50 p-8 text-center">
             <p className="text-base font-medium text-slate-700">No items listed under {selectedCategory} yet.</p>
           </div>
-) : (
-
-{filteredItems.map((item) => (
-
-
+        ) : (
+          <div className="grid gap-4 sm:grid-cols-2">
+            {filteredItems.map((item) => (
+              <article key={item.id} className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+                <div className="flex items-start justify-between gap-3">
 {item.name}
-
 {item.price}
-
 {item.category}
 {item.description && {item.description}}
 {item.dietary.length > 0 && (
 
 {item.dietary.map((tag: string, idx: number) => (
-<span
-key={${item.id}-tag-${idx}}
-className="rounded bg-slate-100 px-2 py-0.5 text-xs font-medium text-slate-700"
->
-{tag}
-
+<span key={${item.id}-tag-${idx}} className="rounded bg-slate-100 px-2 py-0.5 text-xs font-medium text-slate-700">{tag}
 ))}
 
 )}
