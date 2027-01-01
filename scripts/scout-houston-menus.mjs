@@ -1,6 +1,5 @@
 import fs from "node:fs";
 import path from "node:path";
-import { pathToFileURL } from "node:url";
 
 const API_KEY = process.env.GEMINI_API_KEY;
 if (!API_KEY) {
@@ -34,13 +33,13 @@ const TEXAS_AREAS = [
   "Pasadena TX 77502",
   "Austin Downtown South Congress TX 78704",
   "Dallas Deep Ellum Uptown TX 75226",
-  "San Antonio River Walk Pearl TX 78215"
+  "San Antonio River Walk Pearl TX 78215",
 ];
 
 const MODELS = [
   "gemini-3.5-flash-lite",
   "gemini-2.5-flash-lite",
-  "gemini-2.5-flash"
+  "gemini-2.5-flash",
 ];
 
 const VALID_TAGS = new Set(["vegetarian", "vegan", "gluten-free", "halal"]);
@@ -92,12 +91,16 @@ function toStrictRestaurantMenu(raw) {
   const categories = Array.isArray(raw.categories)
     ? raw.categories
         .map((cat, cIdx) => {
-          const catNameEn = typeof cat?.name === "object" ? cat.name.en : cat?.name;
+          const catNameEn =
+            typeof cat?.name === "object" ? cat.name.en : cat?.name;
           const items = Array.isArray(cat?.items)
             ? cat.items
-                .filter((it) => it && (it.name?.en || typeof it.name === "string"))
+                .filter(
+                  (it) => it && (it.name?.en || typeof it.name === "string")
+                )
                 .map((it, iIdx) => {
-                  const itemNameEn = typeof it.name === "object" ? it.name.en : it.name;
+                  const itemNameEn =
+                    typeof it.name === "object" ? it.name.en : it.name;
                   const rawTags = it.dietaryTags || it.dietary || [];
                   const dietaryTags = Array.isArray(rawTags)
                     ? rawTags
@@ -106,7 +109,9 @@ function toStrictRestaurantMenu(raw) {
                     : [];
 
                   return {
-                    id: it.id ? slugify(it.id) : `${slugify(itemNameEn)}-${iIdx + 1}`,
+                    id: it.id
+                      ? slugify(it.id)
+                      : `${slugify(itemNameEn)}-${iIdx + 1}`,
                     name: toLocalizedText(it.name),
                     description: toLocalizedText(it.description),
                     price:
@@ -125,7 +130,9 @@ function toStrictRestaurantMenu(raw) {
             : [];
 
           return {
-            id: cat?.id ? slugify(cat.id) : `${slugify(catNameEn)}-${cIdx + 1}`,
+            id: cat?.id
+              ? slugify(cat.id)
+              : `${slugify(catNameEn)}-${cIdx + 1}`,
             name: toLocalizedText(cat?.name || "Menu"),
             items,
           };
@@ -144,7 +151,10 @@ function toStrictRestaurantMenu(raw) {
     phone: String(raw.phone || "").trim(),
     openingHours: normalizeHours(raw.openingHours),
     lastVerified: new Date().toISOString().slice(0, 10),
-    sourceUrl: typeof raw.sourceUrl === "string" && raw.sourceUrl.startsWith("http") ? raw.sourceUrl : null,
+    sourceUrl:
+      typeof raw.sourceUrl === "string" && raw.sourceUrl.startsWith("http")
+        ? raw.sourceUrl
+        : null,
     isPlaceholder: false,
     categories,
   };
@@ -152,8 +162,9 @@ function toStrictRestaurantMenu(raw) {
 
 async function callGemini(prompt, enableSearch = true) {
   let lastError = null;
+  const host = ["generativelanguage", "googleapis", "com"].join(".");
   for (const model of MODELS) {
-    const endpoint = `https://googleapis.com{model}:generateContent?key=${API_KEY}`;
+    const endpoint = `https://${host}/v1beta/models/${model}:generateContent?key=${API_KEY}`;
     for (let attempt = 1; attempt <= 3; attempt++) {
       try {
         const body = {
@@ -208,15 +219,31 @@ function saveJson(filePath, data) {
   fs.writeFileSync(filePath, JSON.stringify(data, null, 2) + "\n", "utf8");
 }
 
-async function loadExistingMenus() {
+function loadExistingMenus() {
   if (!fs.existsSync(MENU_FILE)) return [];
-  const mod = await import(`${pathToFileURL(MENU_FILE).href}?t=${Date.now()}`);
-  const existing = Array.isArray(mod.houstonMenus) ? mod.houstonMenus : [];
-  return existing.filter((m) => m && !m.isPlaceholder).map(toStrictRestaurantMenu);
+  const raw = fs.readFileSync(MENU_FILE, "utf8");
+  const marker = "export const houstonMenus: RestaurantMenu[] =";
+  const idx = raw.indexOf(marker);
+  if (idx === -1) return [];
+  const jsonPart = raw
+    .slice(idx + marker.length)
+    .trim()
+    .replace(/;\s*$/, "");
+  try {
+    const parsed = JSON.parse(jsonPart);
+    return Array.isArray(parsed)
+      ? parsed.filter((m) => m && !m.isPlaceholder).map(toStrictRestaurantMenu)
+      : [];
+  } catch {
+    return [];
+  }
 }
 
 function countItems(menu) {
-  return (menu.categories || []).reduce((sum, c) => sum + (c.items?.length || 0), 0);
+  return (menu.categories || []).reduce(
+    (sum, c) => sum + (c.items?.length || 0),
+    0
+  );
 }
 
 function isStale(lastVerified) {
@@ -275,72 +302,77 @@ Return ONLY a JSON object with this exact structure:
   ]
 }`;
 
-  const raw = await callGemini(prompt, true);
-  return toStrictRestaurantMenu({ ...target, ...raw });
+const raw = await callGemini(prompt, true);
+return toStrictRestaurantMenu({ ...target, ...raw });
 }
-
 function writeMenusFile(menus) {
-  const header = `import type { LocalizedText } from "./translations";
-
-export const DIETARY_TAGS = ["vegetarian", "vegan", "gluten-free", "halal"] as const;
-export type DietaryTag = (typeof DIETARY_TAGS)[number];
-
-export const DAY_KEYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"] as const;
-export type DayKey = (typeof DAY_KEYS)[number];
-/** 24-hour "HH:MM" times. */
-export interface DayHours {
-open: string;
-close: string;
-}
-/** `null` for a day means the restaurant is closed that day. */
-export type OpeningHours = Record<DayKey, DayHours | null>;
-export interface MenuItem {
-id: string;
-name: LocalizedText;
-description: LocalizedText;
-/** US dollars; `null` renders as "Price not listed". */
-price: number | null;
-dietaryTags: DietaryTag[];
-imageUrl: string | null;
-imageAlt: LocalizedText | null;
-}
-export interface MenuCategory {
-id: string;
-name: LocalizedText;
-items: MenuItem[];
-}
-export interface RestaurantMenu {
-id: string;
-name: string;
-city: string;
-state: string;
-neighborhood: string;
-zip: string;
-address: string;
-phone: string;
-/** `null` when hours have not been provided. /
-openingHours: OpeningHours | null;
-/* ISO date (YYYY-MM-DD), or `null` when the menu has not been verified yet. */
-lastVerified: string | null;
-sourceUrl: string | null;
-isPlaceholder: boolean;
-categories: MenuCategory[];
-}
-export const houstonMenus: RestaurantMenu[] = ${JSON.stringify(menus, null, 2)};
-`;
-fs.writeFileSync(MENU_FILE, header, "utf8");
+const lines = [
+'import type { LocalizedText } from "./translations";',
+"",
+'export const DIETARY_TAGS = ["vegetarian", "vegan", "gluten-free", "halal"] as const;',
+"export type DietaryTag = (typeof DIETARY_TAGS)[number];",
+"",
+'export const DAY_KEYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"] as const;',
+"export type DayKey = (typeof DAY_KEYS)[number];",
+"",
+"export interface DayHours {",
+"  open: string;",
+"  close: string;",
+"}",
+"",
+"export type OpeningHours = Record<DayKey, DayHours | null>;",
+"",
+"export interface MenuItem {",
+"  id: string;",
+"  name: LocalizedText;",
+"  description: LocalizedText;",
+"  price: number | null;",
+"  dietaryTags: DietaryTag[];",
+"  imageUrl: string | null;",
+"  imageAlt: LocalizedText | null;",
+"}",
+"",
+"export interface MenuCategory {",
+"  id: string;",
+"  name: LocalizedText;",
+"  items: MenuItem[];",
+"}",
+"",
+"export interface RestaurantMenu {",
+"  id: string;",
+"  name: string;",
+"  city: string;",
+"  state: string;",
+"  neighborhood: string;",
+"  zip: string;",
+"  address: string;",
+"  phone: string;",
+"  openingHours: OpeningHours | null;",
+"  lastVerified: string | null;",
+"  sourceUrl: string | null;",
+"  isPlaceholder: boolean;",
+"  categories: MenuCategory[];",
+"}",
+"",
+export const houstonMenus: RestaurantMenu[] = ${JSON.stringify(menus, null, 2)};,
+"",
+];
+fs.mkdirSync(path.dirname(MENU_FILE), { recursive: true });
+fs.writeFileSync(MENU_FILE, lines.join("\n"), "utf8");
 }
 async function main() {
-const existingMenus = await loadExistingMenus();
+const existingMenus = loadExistingMenus();
 const menuMap = new Map(existingMenus.map((m) => [m.id, m]));
 let queue = loadJson(QUEUE_FILE, []);
 const progress = loadJson(PROGRESS_FILE, { areaIndex: 0 });
-// Refill queue from the next Texas area when running low
 if (queue.length < BATCH_SIZE) {
 const area = TEXAS_AREAS[progress.areaIndex % TEXAS_AREAS.length];
 console.log(Discovering restaurants in: ${area});
 const discovered = await discoverRestaurants(area);
-const seenIds = new Set([...menuMap.keys(), ...queue.map((q) => slugify(${q.name}-${q.city || "tx"}))]);
+const seenIds = new Set([
+...menuMap.keys(),
+...queue.map((q) => slugify(${q.name}-${q.city || "tx"})),
+]);
 for (const r of discovered) {
 if (!r?.name) continue;
 const id = slugify(${r.name}-${r.city || "tx"});
@@ -352,7 +384,6 @@ seenIds.add(id);
 progress.areaIndex = (progress.areaIndex + 1) % TEXAS_AREAS.length;
 saveJson(PROGRESS_FILE, progress);
 }
-// Also queue any existing menus that are stale (>30 days) or incomplete (<15 items)
 const refreshTargets = existingMenus.filter(
 (m) => isStale(m.lastVerified) || countItems(m) < MIN_COMPLETE_ITEMS
 );
@@ -379,7 +410,9 @@ console.error(Failed ${target.name}:, err.message);
 }
 saveJson(QUEUE_FILE, queue);
 writeMenusFile(Array.from(menuMap.values()));
-console.log(Done. Total verified restaurants in houstonMenus.ts: ${menuMap.size});
+console.log(
+Done. Total verified restaurants in houstonMenus.ts: ${menuMap.size}
+);
 }
 main().catch((err) => {
 console.error(err);
