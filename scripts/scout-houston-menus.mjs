@@ -10,10 +10,10 @@ const QUEUE_FILE = path.join(ROOT_DIR, "scripts", "restaurant-queue.json");
 const PROGRESS_FILE = path.join(ROOT_DIR, "scripts", "texas-progress.json");
 
 const BATCH_SIZE = 15;
-const REFRESH_SLOTS = 8;
-const REFRESH_DAYS = 7;
+const REFRESH_SLOTS = 8; // Always double-check 8 existing restaurants on EVERY run
 const API_KEY = process.env.GEMINI_API_KEY;
 const MODELS = ["gemini-3.5-flash-lite", "gemini-2.5-flash"];
+const TX_AREAS = ["Houston", "Austin", "Dallas", "San Antonio", "Fort Worth", "El Paso", "Plano", "Arlington", "Corpus Christi", "Katy", "Sugar Land", "The Woodlands", "Frisco", "Round Rock", "Fredericksburg"];
 
 if (!API_KEY) { console.error("Missing GEMINI_API_KEY"); process.exit(1); }
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -61,7 +61,7 @@ async function callGemini(prompt) {
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({
             contents: [{ parts: [{ text: prompt }] }],
-            generationConfig: { temperature: 0.2, responseMimeType: "application/json" },
+            generationConfig: { temperature: 0.1, responseMimeType: "application/json" },
           }),
         });
         if (res.status === 429 || res.status === 503) { await sleep(attempt * 6000); continue; }
@@ -69,7 +69,6 @@ async function callGemini(prompt) {
         const data = await res.json();
         return JSON.parse(data?.candidates?.[0]?.content?.parts?.[0]?.text || "{}");
       } catch (e) {
-        console.warn("[" + model + "] try " + attempt + " failed: " + e.message);
         if (attempt < 4) await sleep(attempt * 4000);
       }
     }
@@ -77,13 +76,31 @@ async function callGemini(prompt) {
   throw new Error("All Gemini models failed.");
 }
 
+async function refillQueueIfLow(unseen, existingKeys, progress) {
+  if (unseen.length >= 25) return unseen;
+  const idx = (progress.areaIndex || 0) % TX_AREAS.length;
+  const area = TX_AREAS[idx];
+  progress.areaIndex = idx + 1;
+  console.log("Queue low (" + unseen.length + "). Scouting 40 real restaurants in " + area + ", TX...");
+  try {
+    const res = await callGemini(
+      'List 40 real, well-known and local restaurants in "' + area + ', Texas" with publicly available menus. Return ONLY JSON: { "restaurants": [{ "name": "Exact Restaurant Name", "city": "' + area + '", "address": "Street address if known", "cuisine": "Cuisine" }] }'
+    );
+    const added = (res.restaurants || []).filter((r) => r?.name && !existingKeys.has(keyOf(r)));
+    return [...unseen, ...added];
+  } catch (e) {
+    console.warn("Queue refill failed:", e.message);
+    return unseen;
+  }
+}
+
 function buildPrompt(r) {
-  const saved = (r.items || []).map((i) => i.name).filter(Boolean).join(", ");
+  const saved = (r.items || []).map((i) => i.name + (i.price != null ? " ($" + i.price + ")" : "")).join(", ");
   return [
-    'Build a 100% complete, unabridged replica of the full restaurant menu for "' + r.name + '" in "' + (r.city || "Texas") + '" (' + (r.address || "") + ").",
-    saved ? "ALREADY SAVED ITEMS (Keep all valid ones and find EVERY SINGLE MISSING DISH, SIDE, DRINK, AND CATEGORY): " + saved : "",
-    "Extract EVERY item across ALL sections: Appetizers, Soups/Salads, Main Entrees, Tacos/Burgers/Sandwiches/Pizza/Pasta, Sides/Extras, Kids/Lunch Specials, Desserts, and ALL Beverages.",
-    "Rules: Never summarize or limit to popular items. Use exact numeric prices or null if unknown. Return ONLY JSON: { name, city, state, address, cuisine, hours, items: [{ name, category, price, description, dietary }] }.",
+    'Audit and build an EXACT, 100% complete match to the publicly available menu for "' + r.name + '" in "' + (r.city || "Texas") + '" (' + (r.address || "") + ").",
+    saved ? "CURRENTLY SAVED ITEMS (Verify accuracy, update changed prices/descriptions, and find EVERY SINGLE MISSING ITEM): " + saved : "",
+    "Cross-check ALL public menu categories: Appetizers/Starters, Soups/Salads, Main Entrees/Specialties, Tacos/Burgers/Sandwiches/Pizza/Pasta, Sides/Add-ons/Sauces, Kids/Lunch Specials, Desserts, and ALL Beverages (sodas, teas, coffees, juices, smoothies, mocktails).",
+    "Strict Rules: Never summarize or omit items. Match exact public dish names and numeric prices (use null if unlisted). Return ONLY JSON: { name, city, state, address, cuisine, hours, items: [{ name, category, price, description, dietary }] }.",
   ].filter(Boolean).join("\n");
 }
 
@@ -106,29 +123,31 @@ function mergeRestaurant(existing, fresh) {
 
 async function main() {
   const { prefix, suffix, menus } = loadExistingMenus();
-  const queue = readJson(QUEUE_FILE, []);
-  const progress = readJson(PROGRESS_FILE, { totalRuns: 0, totalItemsAdded: 0 });
-  const cutoff = Date.now() - REFRESH_DAYS * 86400000;
-
-  const due = menus
-    .filter((r) => !r.lastVerified || new Date(r.lastVerified).getTime() < cutoff)
-    .sort((a, b) => (!a.lastVerified ? -1 : !b.lastVerified ? 1 : new Date(a.lastVerified) - new Date(b.lastVerified)));
-
-  const refreshBatch = due.slice(0, REFRESH_SLOTS);
+  const progress = readJson(PROGRESS_FILE, { totalRuns: 0, totalItemsAdded: 0, areaIndex: 0 });
   const existingKeys = new Set(menus.map(keyOf));
-  const unseen = queue.filter((q) => !existingKeys.has(keyOf(q)));
+  let unseen = readJson(QUEUE_FILE, []).filter((q) => !existingKeys.has(keyOf(q)));
+
+  unseen = await refillQueueIfLow(unseen, existingKeys, progress);
+
+  // ALWAYS take the 8 least-recently-verified existing restaurants on EVERY run (no 7-day wait)
+  const sortedExisting = [...menus].sort((a, b) => {
+    if (!a.lastVerified && !b.lastVerified) return 0;
+    if (!a.lastVerified) return -1;
+    if (!b.lastVerified) return 1;
+    return new Date(a.lastVerified) - new Date(b.lastVerified);
+  });
+
+  const refreshBatch = sortedExisting.slice(0, REFRESH_SLOTS);
   const newBatch = unseen.slice(0, Math.max(0, BATCH_SIZE - refreshBatch.length));
-  const batch = [...refreshBatch.map((d) => ({ d, m: "REFRESH" })), ...newBatch.map((d) => ({ d, m: "NEW" }))];
+  const batch = [...refreshBatch.map((d) => ({ d, m: "AUDIT" })), ...newBatch.map((d) => ({ d, m: "NEW" }))];
 
-  if (!batch.length) { console.log("Nothing to process."); return; }
-  console.log("Batch: " + refreshBatch.length + " refresh + " + newBatch.length + " new.");
-
+  console.log("Run batch: " + refreshBatch.length + " full menu audits + " + newBatch.length + " new restaurants.");
   const idxMap = new Map(menus.map((m, i) => [m.id || keyOf(m), i]));
   const doneKeys = new Set();
   let totalAdded = 0;
 
   for (const { d, m } of batch) {
-    console.log("[" + m + "] Scouting: " + d.name);
+    console.log("[" + m + "] " + d.name + " (" + (d.city || "TX") + ")...");
     try {
       const fresh = await callGemini(buildPrompt(d));
       const { merged, added } = mergeRestaurant(d, fresh);
@@ -145,7 +164,7 @@ async function main() {
   fs.writeFileSync(MENUS_FILE, prefix + JSON.stringify(menus, null, 2) + suffix, "utf8");
   writeJson(QUEUE_FILE, unseen.filter((q) => !doneKeys.has(keyOf(q))));
   writeJson(PROGRESS_FILE, { ...progress, totalRuns: (progress.totalRuns || 0) + 1, totalItemsAdded: (progress.totalItemsAdded || 0) + totalAdded, lastRun: new Date().toISOString() });
-  console.log("Done! Total restaurants: " + menus.length + ". Items added: " + totalAdded);
+  console.log("Done! Total restaurants: " + menus.length + ". Items added this run: " + totalAdded);
 }
 
 main().catch((e) => { console.error("Fatal:", e); process.exit(1); });
