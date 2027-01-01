@@ -1,47 +1,5 @@
 [
   {
-    "name": "Lucia",
-    "city": "Dallas",
-    "address": "287 Mennonite St, Dallas, TX 75208",
-    "cuisine": "Italian"
-  },
-  {
-    "name": "Tei-An",
-    "city": "Dallas",
-    "address": "1720 Routh St #110, Dallas, TX 75201",
-    "cuisine": "Japanese"
-  },
-  {
-    "name": "Manny's Uptown Tex-Mex",
-    "city": "Dallas",
-    "address": "3014 McKinney Ave, Dallas, TX 75204",
-    "cuisine": "Tex-Mex"
-  },
-  {
-    "name": "Neighborhood Services",
-    "city": "Dallas",
-    "address": "5027 W Lovers Ln, Dallas, TX 75209",
-    "cuisine": "American"
-  },
-  {
-    "name": "The Mansion Restaurant",
-    "city": "Dallas",
-    "address": "2821 Turtle Creek Blvd, Dallas, TX 75219",
-    "cuisine": "Fine Dining"
-  },
-  {
-    "name": "Mot Hai Ba",
-    "city": "Dallas",
-    "address": "604 M.A.C. St, Dallas, TX 75207",
-    "cuisine": "Vietnamese"
-  },
-  {
-    "name": "Homewood",
-    "city": "Dallas",
-    "address": "4519 McKinney Ave, Dallas, TX 75205",
-    "cuisine": "American"
-  },
-  {
     "name": "Monarch",
     "city": "Dallas",
     "address": "1401 Elm St 49th Floor, Dallas, TX 75202",

@@ -28389,7 +28389,7 @@ export const houstonMenus: RestaurantMenu[] = [
         "close": "21:30"
       }
     },
-    "lastVerified": "2027-01-01T16:39:09.599Z",
+    "lastVerified": "2027-01-01T18:34:19.997Z",
     "sourceUrl": "https://www.malasichuan.com",
     "isPlaceholder": false,
     "categories": [
@@ -28400,10 +28400,9 @@ export const houstonMenus: RestaurantMenu[] = [
             "name": "Mystery Queso & Chips",
             "category": "Appetizers/Starters",
             "price": 8.99,
-            "description": "Warm, creamy secret-blend cheese dip served with house-made tortilla chips.",
+            "description": "Warm, creamy queso with a secret blend of spices, served with fresh tortilla chips.",
             "dietary": [
-              "Vegetarian",
-              "Gluten-Free"
+              "Vegetarian"
             ],
             "id": "mystery-queso-chips",
             "image": "/placeholder.svg"
@@ -28412,7 +28411,7 @@ export const houstonMenus: RestaurantMenu[] = [
             "name": "Crispy Calamari",
             "category": "Appetizers/Starters",
             "price": 12.5,
-            "description": "Lightly breaded and flash-fried calamari served with spicy marinara and lemon garlic aioli.",
+            "description": "Lightly battered and fried calamari served with house-made marinara and lemon aioli.",
             "dietary": [],
             "id": "crispy-calamari",
             "image": "/placeholder.svg"
@@ -28421,10 +28420,8 @@ export const houstonMenus: RestaurantMenu[] = [
             "name": "Loaded Potato Skins",
             "category": "Appetizers/Starters",
             "price": 9.75,
-            "description": "Crispy potato skins filled with melted cheddar, bacon bits, green onions, and side of sour cream.",
-            "dietary": [
-              "Gluten-Free"
-            ],
+            "description": "Crispy potato skins stuffed with melted cheddar, bacon bits, green onions, and side of sour cream.",
+            "dietary": [],
             "id": "loaded-potato-skins",
             "image": "/placeholder.svg"
           }
@@ -28437,9 +28434,10 @@ export const houstonMenus: RestaurantMenu[] = [
             "name": "Undefined House Salad",
             "category": "Soups/Salads",
             "price": 7.99,
-            "description": "Mixed greens, cherry tomatoes, cucumbers, red onions, croutons, and choice of dressing.",
+            "description": "Mixed greens, cherry tomatoes, cucumbers, red onions, and croutons with choice of dressing.",
             "dietary": [
-              "Vegetarian"
+              "Vegetarian",
+              "Vegan"
             ],
             "id": "undefined-house-salad",
             "image": "/placeholder.svg"
@@ -28448,7 +28446,7 @@ export const houstonMenus: RestaurantMenu[] = [
             "name": "Classic Caesar Salad",
             "category": "Soups/Salads",
             "price": 8.5,
-            "description": "Crisp romaine lettuce tossed in creamy Caesar dressing, parmesan cheese, and garlic croutons.",
+            "description": "Crisp romaine lettuce, parmesan cheese, garlic croutons, and tossed in creamy Caesar dressing.",
             "dietary": [
               "Vegetarian"
             ],
@@ -28459,10 +28457,8 @@ export const houstonMenus: RestaurantMenu[] = [
             "name": "Tortilla Soup",
             "category": "Soups/Salads",
             "price": 6.99,
-            "description": "Hearty chicken and tomato broth loaded with tortilla strips, avocado, and shredded cheese.",
-            "dietary": [
-              "Gluten-Free"
-            ],
+            "description": "Hearty chicken and tomato broth loaded with tortilla strips, avocado, and Monterey Jack cheese.",
+            "dietary": [],
             "id": "tortilla-soup",
             "image": "/placeholder.svg"
           }
@@ -28475,7 +28471,7 @@ export const houstonMenus: RestaurantMenu[] = [
             "name": "Grilled Ribeye Steak",
             "category": "Main Entrees/Specialties",
             "price": 28.99,
-            "description": "Hand-cut 14oz prime ribeye grilled to perfection, served with garlic mashed potatoes and seasonal vegetables.",
+            "description": "14oz hand-cut ribeye grilled to perfection, served with garlic mashed potatoes and seasonal vegetables.",
             "dietary": [
               "Gluten-Free"
             ],
@@ -28497,7 +28493,7 @@ export const houstonMenus: RestaurantMenu[] = [
             "name": "Chicken Fried Steak",
             "category": "Main Entrees/Specialties",
             "price": 17.5,
-            "description": "Traditional Texas-style hand-battered steak fried golden brown and topped with rich country gravy.",
+            "description": "Hand-battered beef cutlet fried golden brown and smothered in rich country pepper gravy.",
             "dietary": [],
             "id": "chicken-fried-steak",
             "image": "/placeholder.svg"
@@ -28511,7 +28507,7 @@ export const houstonMenus: RestaurantMenu[] = [
             "name": "Texas Street Tacos",
             "category": "Tacos/Burgers/Sandwiches/Pizza/Pasta",
             "price": 13.99,
-            "description": "Three corn tortillas filled with grilled beef, onions, cilantro, cotija cheese, and salsa verde.",
+            "description": "Three corn tortillas filled with grilled beef, cilantro, onions, queso fresco, and salsa verde.",
             "dietary": [
               "Gluten-Free"
             ],
@@ -28522,7 +28518,7 @@ export const houstonMenus: RestaurantMenu[] = [
             "name": "The Undefined Burger",
             "category": "Tacos/Burgers/Sandwiches/Pizza/Pasta",
             "price": 14.5,
-            "description": "Half-pound Angus beef patty, signature sauce, cheddar cheese, lettuce, tomato, and onion on a brioche bun.",
+            "description": "Half-pound Angus beef patty, cheddar cheese, bacon, lettuce, tomato, and special sauce on a brioche bun.",
             "dietary": [],
             "id": "the-undefined-burger",
             "image": "/placeholder.svg"
@@ -28531,7 +28527,7 @@ export const houstonMenus: RestaurantMenu[] = [
             "name": "Classic Club Sandwich",
             "category": "Tacos/Burgers/Sandwiches/Pizza/Pasta",
             "price": 12.99,
-            "description": "Triple-decker sandwich with roasted turkey, ham, bacon, lettuce, tomato, and mayo on toasted wheat bread.",
+            "description": "Sliced turkey, ham, bacon, cheddar, Swiss, lettuce, tomato, and mayo on toasted sourdough.",
             "dietary": [],
             "id": "classic-club-sandwich",
             "image": "/placeholder.svg"
@@ -28540,7 +28536,7 @@ export const houstonMenus: RestaurantMenu[] = [
             "name": "Margherita Pizza",
             "category": "Tacos/Burgers/Sandwiches/Pizza/Pasta",
             "price": 15,
-            "description": "Hand-tossed crust topped with fresh mozzarella, sliced tomatoes, basil, and a balsamic glaze drizzle.",
+            "description": "Hand-tossed crust topped with fresh mozzarella, sliced tomatoes, basil, and a balsamic glaze.",
             "dietary": [
               "Vegetarian"
             ],
@@ -28551,7 +28547,7 @@ export const houstonMenus: RestaurantMenu[] = [
             "name": "Fettuccine Alfredo",
             "category": "Tacos/Burgers/Sandwiches/Pizza/Pasta",
             "price": 16,
-            "description": "Fettuccine pasta tossed in a rich, creamy parmesan garlic alfredo sauce with garlic bread.",
+            "description": "Fettuccine pasta tossed in a rich, creamy garlic parmesan alfredo sauce.",
             "dietary": [
               "Vegetarian"
             ],
@@ -28567,8 +28563,9 @@ export const houstonMenus: RestaurantMenu[] = [
             "name": "French Fries",
             "category": "Sides/Add-ons",
             "price": 4.5,
-            "description": "Crispy golden french fries seasoned with sea salt.",
+            "description": "Crispy golden french fries seasoned with house salt.",
             "dietary": [
+              "Vegetarian",
               "Vegan",
               "Gluten-Free"
             ],
@@ -28593,6 +28590,7 @@ export const houstonMenus: RestaurantMenu[] = [
             "price": 4.99,
             "description": "Chef's selection of fresh seasonal vegetables lightly sautéed.",
             "dietary": [
+              "Vegetarian",
               "Vegan",
               "Gluten-Free"
             ],
@@ -28617,7 +28615,7 @@ export const houstonMenus: RestaurantMenu[] = [
             "name": "Kids Mac & Cheese",
             "category": "Kids/Lunch Specials",
             "price": 6.99,
-            "description": "Classic elbow macaroni smothered in a creamy cheddar cheese sauce.",
+            "description": "Classic macaroni pasta tossed in a creamy, melted cheese sauce.",
             "dietary": [
               "Vegetarian"
             ],
@@ -28628,7 +28626,7 @@ export const houstonMenus: RestaurantMenu[] = [
             "name": "Lunch Burger Combo",
             "category": "Kids/Lunch Specials",
             "price": 10.99,
-            "description": "Smaller portion burger served with french fries and a draft soda during lunch hours.",
+            "description": "Smaller portion burger served with french fries and a draft soda.",
             "dietary": [],
             "id": "lunch-burger-combo",
             "image": "/placeholder.svg"
@@ -28642,7 +28640,7 @@ export const houstonMenus: RestaurantMenu[] = [
             "name": "Texas Pecan Pie",
             "category": "Desserts",
             "price": 8,
-            "description": "Rich and gooey traditional Texas pecan pie served warm with a scoop of vanilla ice cream.",
+            "description": "Traditional southern pecan pie served warm with a scoop of vanilla ice cream.",
             "dietary": [
               "Vegetarian"
             ],
@@ -28653,7 +28651,7 @@ export const houstonMenus: RestaurantMenu[] = [
             "name": "Chocolate Lava Cake",
             "category": "Desserts",
             "price": 8.5,
-            "description": "Warm chocolate cake with a molten chocolate center, served with whipped cream.",
+            "description": "Rich chocolate cake with a molten warm chocolate center, served with whipped cream.",
             "dietary": [
               "Vegetarian"
             ],
@@ -28669,8 +28667,9 @@ export const houstonMenus: RestaurantMenu[] = [
             "name": "Draft Soda",
             "category": "Beverages",
             "price": 3.25,
-            "description": "Choice of fountain sodas with free refills.",
+            "description": "Choice of cola, diet cola, lemon-lime, or root beer.",
             "dietary": [
+              "Vegetarian",
               "Vegan",
               "Gluten-Free"
             ],
@@ -28681,8 +28680,9 @@ export const houstonMenus: RestaurantMenu[] = [
             "name": "Iced Tea",
             "category": "Beverages",
             "price": 3,
-            "description": "Freshly brewed sweet or unsweetened iced tea.",
+            "description": "Freshly brewed sweet or unsweetened black tea.",
             "dietary": [
+              "Vegetarian",
               "Vegan",
               "Gluten-Free"
             ],
@@ -28693,10 +28693,10 @@ export const houstonMenus: RestaurantMenu[] = [
             "name": "Craft Local IPA",
             "category": "Beverages",
             "price": 6.5,
-            "description": "Rotating selection of Austin local craft IPA on tap.",
+            "description": "Rotational local craft IPA brewed right here in Austin, TX.",
             "dietary": [
-              "Vegan",
-              "Gluten-Free"
+              "Vegetarian",
+              "Vegan"
             ],
             "id": "craft-local-ipa",
             "image": "/placeholder.svg"
@@ -28705,8 +28705,9 @@ export const houstonMenus: RestaurantMenu[] = [
             "name": "House Margarita",
             "category": "Beverages",
             "price": 9,
-            "description": "Classic tequila margarita with fresh lime juice and triple sec, served on the rocks.",
+            "description": "Classic house margarita made with tequila, triple sec, and fresh lime juice on the rocks.",
             "dietary": [
+              "Vegetarian",
               "Vegan",
               "Gluten-Free"
             ],
@@ -28723,10 +28724,9 @@ export const houstonMenus: RestaurantMenu[] = [
         "name": "Mystery Queso & Chips",
         "category": "Appetizers/Starters",
         "price": 8.99,
-        "description": "Warm, creamy secret-blend cheese dip served with house-made tortilla chips.",
+        "description": "Warm, creamy queso with a secret blend of spices, served with fresh tortilla chips.",
         "dietary": [
-          "Vegetarian",
-          "Gluten-Free"
+          "Vegetarian"
         ],
         "id": "mystery-queso-chips",
         "image": "/placeholder.svg"
@@ -28735,7 +28735,7 @@ export const houstonMenus: RestaurantMenu[] = [
         "name": "Crispy Calamari",
         "category": "Appetizers/Starters",
         "price": 12.5,
-        "description": "Lightly breaded and flash-fried calamari served with spicy marinara and lemon garlic aioli.",
+        "description": "Lightly battered and fried calamari served with house-made marinara and lemon aioli.",
         "dietary": [],
         "id": "crispy-calamari",
         "image": "/placeholder.svg"
@@ -28744,10 +28744,8 @@ export const houstonMenus: RestaurantMenu[] = [
         "name": "Loaded Potato Skins",
         "category": "Appetizers/Starters",
         "price": 9.75,
-        "description": "Crispy potato skins filled with melted cheddar, bacon bits, green onions, and side of sour cream.",
-        "dietary": [
-          "Gluten-Free"
-        ],
+        "description": "Crispy potato skins stuffed with melted cheddar, bacon bits, green onions, and side of sour cream.",
+        "dietary": [],
         "id": "loaded-potato-skins",
         "image": "/placeholder.svg"
       },
@@ -28755,9 +28753,10 @@ export const houstonMenus: RestaurantMenu[] = [
         "name": "Undefined House Salad",
         "category": "Soups/Salads",
         "price": 7.99,
-        "description": "Mixed greens, cherry tomatoes, cucumbers, red onions, croutons, and choice of dressing.",
+        "description": "Mixed greens, cherry tomatoes, cucumbers, red onions, and croutons with choice of dressing.",
         "dietary": [
-          "Vegetarian"
+          "Vegetarian",
+          "Vegan"
         ],
         "id": "undefined-house-salad",
         "image": "/placeholder.svg"
@@ -28766,7 +28765,7 @@ export const houstonMenus: RestaurantMenu[] = [
         "name": "Classic Caesar Salad",
         "category": "Soups/Salads",
         "price": 8.5,
-        "description": "Crisp romaine lettuce tossed in creamy Caesar dressing, parmesan cheese, and garlic croutons.",
+        "description": "Crisp romaine lettuce, parmesan cheese, garlic croutons, and tossed in creamy Caesar dressing.",
         "dietary": [
           "Vegetarian"
         ],
@@ -28777,10 +28776,8 @@ export const houstonMenus: RestaurantMenu[] = [
         "name": "Tortilla Soup",
         "category": "Soups/Salads",
         "price": 6.99,
-        "description": "Hearty chicken and tomato broth loaded with tortilla strips, avocado, and shredded cheese.",
-        "dietary": [
-          "Gluten-Free"
-        ],
+        "description": "Hearty chicken and tomato broth loaded with tortilla strips, avocado, and Monterey Jack cheese.",
+        "dietary": [],
         "id": "tortilla-soup",
         "image": "/placeholder.svg"
       },
@@ -28788,7 +28785,7 @@ export const houstonMenus: RestaurantMenu[] = [
         "name": "Grilled Ribeye Steak",
         "category": "Main Entrees/Specialties",
         "price": 28.99,
-        "description": "Hand-cut 14oz prime ribeye grilled to perfection, served with garlic mashed potatoes and seasonal vegetables.",
+        "description": "14oz hand-cut ribeye grilled to perfection, served with garlic mashed potatoes and seasonal vegetables.",
         "dietary": [
           "Gluten-Free"
         ],
@@ -28810,7 +28807,7 @@ export const houstonMenus: RestaurantMenu[] = [
         "name": "Chicken Fried Steak",
         "category": "Main Entrees/Specialties",
         "price": 17.5,
-        "description": "Traditional Texas-style hand-battered steak fried golden brown and topped with rich country gravy.",
+        "description": "Hand-battered beef cutlet fried golden brown and smothered in rich country pepper gravy.",
         "dietary": [],
         "id": "chicken-fried-steak",
         "image": "/placeholder.svg"
@@ -28819,7 +28816,7 @@ export const houstonMenus: RestaurantMenu[] = [
         "name": "Texas Street Tacos",
         "category": "Tacos/Burgers/Sandwiches/Pizza/Pasta",
         "price": 13.99,
-        "description": "Three corn tortillas filled with grilled beef, onions, cilantro, cotija cheese, and salsa verde.",
+        "description": "Three corn tortillas filled with grilled beef, cilantro, onions, queso fresco, and salsa verde.",
         "dietary": [
           "Gluten-Free"
         ],
@@ -28830,7 +28827,7 @@ export const houstonMenus: RestaurantMenu[] = [
         "name": "The Undefined Burger",
         "category": "Tacos/Burgers/Sandwiches/Pizza/Pasta",
         "price": 14.5,
-        "description": "Half-pound Angus beef patty, signature sauce, cheddar cheese, lettuce, tomato, and onion on a brioche bun.",
+        "description": "Half-pound Angus beef patty, cheddar cheese, bacon, lettuce, tomato, and special sauce on a brioche bun.",
         "dietary": [],
         "id": "the-undefined-burger",
         "image": "/placeholder.svg"
@@ -28839,7 +28836,7 @@ export const houstonMenus: RestaurantMenu[] = [
         "name": "Classic Club Sandwich",
         "category": "Tacos/Burgers/Sandwiches/Pizza/Pasta",
         "price": 12.99,
-        "description": "Triple-decker sandwich with roasted turkey, ham, bacon, lettuce, tomato, and mayo on toasted wheat bread.",
+        "description": "Sliced turkey, ham, bacon, cheddar, Swiss, lettuce, tomato, and mayo on toasted sourdough.",
         "dietary": [],
         "id": "classic-club-sandwich",
         "image": "/placeholder.svg"
@@ -28848,7 +28845,7 @@ export const houstonMenus: RestaurantMenu[] = [
         "name": "Margherita Pizza",
         "category": "Tacos/Burgers/Sandwiches/Pizza/Pasta",
         "price": 15,
-        "description": "Hand-tossed crust topped with fresh mozzarella, sliced tomatoes, basil, and a balsamic glaze drizzle.",
+        "description": "Hand-tossed crust topped with fresh mozzarella, sliced tomatoes, basil, and a balsamic glaze.",
         "dietary": [
           "Vegetarian"
         ],
@@ -28859,7 +28856,7 @@ export const houstonMenus: RestaurantMenu[] = [
         "name": "Fettuccine Alfredo",
         "category": "Tacos/Burgers/Sandwiches/Pizza/Pasta",
         "price": 16,
-        "description": "Fettuccine pasta tossed in a rich, creamy parmesan garlic alfredo sauce with garlic bread.",
+        "description": "Fettuccine pasta tossed in a rich, creamy garlic parmesan alfredo sauce.",
         "dietary": [
           "Vegetarian"
         ],
@@ -28870,8 +28867,9 @@ export const houstonMenus: RestaurantMenu[] = [
         "name": "French Fries",
         "category": "Sides/Add-ons",
         "price": 4.5,
-        "description": "Crispy golden french fries seasoned with sea salt.",
+        "description": "Crispy golden french fries seasoned with house salt.",
         "dietary": [
+          "Vegetarian",
           "Vegan",
           "Gluten-Free"
         ],
@@ -28896,6 +28894,7 @@ export const houstonMenus: RestaurantMenu[] = [
         "price": 4.99,
         "description": "Chef's selection of fresh seasonal vegetables lightly sautéed.",
         "dietary": [
+          "Vegetarian",
           "Vegan",
           "Gluten-Free"
         ],
@@ -28915,7 +28914,7 @@ export const houstonMenus: RestaurantMenu[] = [
         "name": "Kids Mac & Cheese",
         "category": "Kids/Lunch Specials",
         "price": 6.99,
-        "description": "Classic elbow macaroni smothered in a creamy cheddar cheese sauce.",
+        "description": "Classic macaroni pasta tossed in a creamy, melted cheese sauce.",
         "dietary": [
           "Vegetarian"
         ],
@@ -28926,7 +28925,7 @@ export const houstonMenus: RestaurantMenu[] = [
         "name": "Lunch Burger Combo",
         "category": "Kids/Lunch Specials",
         "price": 10.99,
-        "description": "Smaller portion burger served with french fries and a draft soda during lunch hours.",
+        "description": "Smaller portion burger served with french fries and a draft soda.",
         "dietary": [],
         "id": "lunch-burger-combo",
         "image": "/placeholder.svg"
@@ -28935,7 +28934,7 @@ export const houstonMenus: RestaurantMenu[] = [
         "name": "Texas Pecan Pie",
         "category": "Desserts",
         "price": 8,
-        "description": "Rich and gooey traditional Texas pecan pie served warm with a scoop of vanilla ice cream.",
+        "description": "Traditional southern pecan pie served warm with a scoop of vanilla ice cream.",
         "dietary": [
           "Vegetarian"
         ],
@@ -28946,7 +28945,7 @@ export const houstonMenus: RestaurantMenu[] = [
         "name": "Chocolate Lava Cake",
         "category": "Desserts",
         "price": 8.5,
-        "description": "Warm chocolate cake with a molten chocolate center, served with whipped cream.",
+        "description": "Rich chocolate cake with a molten warm chocolate center, served with whipped cream.",
         "dietary": [
           "Vegetarian"
         ],
@@ -28957,8 +28956,9 @@ export const houstonMenus: RestaurantMenu[] = [
         "name": "Draft Soda",
         "category": "Beverages",
         "price": 3.25,
-        "description": "Choice of fountain sodas with free refills.",
+        "description": "Choice of cola, diet cola, lemon-lime, or root beer.",
         "dietary": [
+          "Vegetarian",
           "Vegan",
           "Gluten-Free"
         ],
@@ -28969,8 +28969,9 @@ export const houstonMenus: RestaurantMenu[] = [
         "name": "Iced Tea",
         "category": "Beverages",
         "price": 3,
-        "description": "Freshly brewed sweet or unsweetened iced tea.",
+        "description": "Freshly brewed sweet or unsweetened black tea.",
         "dietary": [
+          "Vegetarian",
           "Vegan",
           "Gluten-Free"
         ],
@@ -28981,10 +28982,10 @@ export const houstonMenus: RestaurantMenu[] = [
         "name": "Craft Local IPA",
         "category": "Beverages",
         "price": 6.5,
-        "description": "Rotating selection of Austin local craft IPA on tap.",
+        "description": "Rotational local craft IPA brewed right here in Austin, TX.",
         "dietary": [
-          "Vegan",
-          "Gluten-Free"
+          "Vegetarian",
+          "Vegan"
         ],
         "id": "craft-local-ipa",
         "image": "/placeholder.svg"
@@ -28993,8 +28994,9 @@ export const houstonMenus: RestaurantMenu[] = [
         "name": "House Margarita",
         "category": "Beverages",
         "price": 9,
-        "description": "Classic tequila margarita with fresh lime juice and triple sec, served on the rocks.",
+        "description": "Classic house margarita made with tequila, triple sec, and fresh lime juice on the rocks.",
         "dietary": [
+          "Vegetarian",
           "Vegan",
           "Gluten-Free"
         ],
@@ -55596,6 +55598,3851 @@ export const houstonMenus: RestaurantMenu[] = [
         "description": "haku vodka, lychee, dry vermouth",
         "dietary": [],
         "id": "hi-tini",
+        "image": "/placeholder.svg"
+      }
+    ],
+    "image": "/placeholder.svg"
+  },
+  {
+    "id": "lucia-dallas",
+    "name": "Lucia",
+    "city": "Dallas",
+    "state": "TX",
+    "neighborhood": "Chinatown / Bellaire",
+    "zip": "77036",
+    "address": "287 Mennonite St, Dallas, TX 75208",
+    "phone": "(713) 995-1889",
+    "openingHours": {
+      "mon": {
+        "open": "11:00",
+        "close": "21:30"
+      },
+      "tue": {
+        "open": "11:00",
+        "close": "21:30"
+      },
+      "wed": {
+        "open": "11:00",
+        "close": "21:30"
+      },
+      "thu": {
+        "open": "11:00",
+        "close": "21:30"
+      },
+      "fri": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "sat": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "sun": {
+        "open": "11:00",
+        "close": "21:30"
+      }
+    },
+    "lastVerified": "2027-01-01T18:34:29.389Z",
+    "sourceUrl": "https://www.malasichuan.com",
+    "isPlaceholder": false,
+    "categories": [
+      {
+        "name": "Antipasti",
+        "items": [
+          {
+            "name": "Salumi e Formaggi",
+            "category": "Antipasti",
+            "price": 26,
+            "description": "Chef's selection of house-cured salumi and artisanal cheeses with traditional accompaniments.",
+            "dietary": [],
+            "id": "salumi-e-formaggi",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Chicken Liver Crostini",
+            "category": "Antipasti",
+            "price": 18,
+            "description": "Rich chicken liver pate on grilled artisan bread with pickled shallots and Saba.",
+            "dietary": [],
+            "id": "chicken-liver-crostini",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Beef Tartare",
+            "category": "Antipasti",
+            "price": 22,
+            "description": "Hand-cut Piedmontese beef with quail egg, capers, mustard, and crostini.",
+            "dietary": [],
+            "id": "beef-tartare",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Octopus",
+            "category": "Antipasti",
+            "price": 24,
+            "description": "Braised and charred octopus with potatoes, caperberries, and salmoriglio.",
+            "dietary": [
+              "gluten-free"
+            ],
+            "id": "octopus",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Insalate",
+        "items": [
+          {
+            "name": "Little Gem Lettuce",
+            "category": "Insalate",
+            "price": 16,
+            "description": "Caesar dressing, crisp pangrattato, and Parmigiano-Reggiano.",
+            "dietary": [
+              "vegetarian"
+            ],
+            "id": "little-gem-lettuce",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Beets",
+            "category": "Insalate",
+            "price": 17,
+            "description": "Roasted red and golden beets with goat cheese crema, pistachios, and aged balsamic.",
+            "dietary": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "id": "beets",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Pasta",
+        "items": [
+          {
+            "name": "Tajarin al Ragu",
+            "category": "Pasta",
+            "price": 28,
+            "description": "Hand-cut thin egg tagliolini with traditional meat ragu and Parmigiano-Reggiano.",
+            "dietary": [],
+            "id": "tajarin-al-ragu",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Garganelli",
+            "category": "Pasta",
+            "price": 27,
+            "description": "Rolled pasta with house-made pork sausage, sweet peppers, and fennel.",
+            "dietary": [],
+            "id": "garganelli",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Pork Agnolotti",
+            "category": "Pasta",
+            "price": 29,
+            "description": "Pillows of pasta stuffed with braised pork, served in brodo with brown butter and sage.",
+            "dietary": [],
+            "id": "pork-agnolotti",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Ricotta Gnocchi",
+            "category": "Pasta",
+            "price": 26,
+            "description": "Light potato and ricotta gnocchi with wild mushrooms and truffle butter.",
+            "dietary": [
+              "vegetarian"
+            ],
+            "id": "ricotta-gnocchi",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Secondi",
+        "items": [
+          {
+            "name": "Porchetta",
+            "category": "Secondi",
+            "price": 38,
+            "description": "Crispy-skinned rolled pork belly stuffed with herbs and garlic, served with polenta.",
+            "dietary": [
+              "gluten-free"
+            ],
+            "id": "porchetta",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Beef Braciole",
+            "category": "Secondi",
+            "price": 42,
+            "description": "Slow-braised beef flank roll stuffed with pine nuts, raisins, and pecorino in tomato sauce.",
+            "dietary": [],
+            "id": "beef-braciole",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Whole Branzino",
+            "category": "Secondi",
+            "price": 46,
+            "description": "Wood-roasted Mediterranean sea bass with charred lemon, herbs, and olive oil.",
+            "dietary": [
+              "gluten-free"
+            ],
+            "id": "whole-branzino",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Contorni",
+        "items": [
+          {
+            "name": "Patate Arrosto",
+            "category": "Contorni",
+            "price": 12,
+            "description": "Crispy roasted potatoes with rosemary and garlic.",
+            "dietary": [
+              "vegan",
+              "gluten-free"
+            ],
+            "id": "patate-arrosto",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Broccolini",
+            "category": "Contorni",
+            "price": 13,
+            "description": "Sautéed broccolini with garlic, chili flake, and lemon.",
+            "dietary": [
+              "vegan",
+              "gluten-free"
+            ],
+            "id": "broccolini",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Dolci",
+        "items": [
+          {
+            "name": "Tiramisu",
+            "category": "Dolci",
+            "price": 14,
+            "description": "Traditional layered dessert with espresso-soaked ladyfingers and mascarpone cream.",
+            "dietary": [
+              "vegetarian"
+            ],
+            "id": "tiramisu",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Panna Cotta",
+            "category": "Dolci",
+            "price": 13,
+            "description": "Silky vanilla bean cream with seasonal fruit compote.",
+            "dietary": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "id": "panna-cotta",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Bomboloni",
+            "category": "Dolci",
+            "price": 13,
+            "description": "Italian doughnuts filled with pastry cream and dusted with powdered sugar.",
+            "dietary": [
+              "vegetarian"
+            ],
+            "id": "bomboloni",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Beverages",
+        "items": [
+          {
+            "name": "Negroni",
+            "category": "Beverages",
+            "price": 16,
+            "description": "Gin, Campari, sweet vermouth.",
+            "dietary": [],
+            "id": "negroni",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Aperol Spritz",
+            "category": "Beverages",
+            "price": 15,
+            "description": "Aperol, prosecco, club soda, orange.",
+            "dietary": [],
+            "id": "aperol-spritz",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Espresso",
+            "category": "Beverages",
+            "price": 5,
+            "description": "Single shot of Italian roast espresso.",
+            "dietary": [
+              "vegan",
+              "gluten-free"
+            ],
+            "id": "espresso",
+            "image": "/placeholder.svg"
+          }
+        ]
+      }
+    ],
+    "cuisine": "Italian",
+    "hours": "Mon-Sun 11:00 AM - 9:30 PM",
+    "items": [
+      {
+        "name": "Salumi e Formaggi",
+        "category": "Antipasti",
+        "price": 26,
+        "description": "Chef's selection of house-cured salumi and artisanal cheeses with traditional accompaniments.",
+        "dietary": [],
+        "id": "salumi-e-formaggi",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Chicken Liver Crostini",
+        "category": "Antipasti",
+        "price": 18,
+        "description": "Rich chicken liver pate on grilled artisan bread with pickled shallots and Saba.",
+        "dietary": [],
+        "id": "chicken-liver-crostini",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Beef Tartare",
+        "category": "Antipasti",
+        "price": 22,
+        "description": "Hand-cut Piedmontese beef with quail egg, capers, mustard, and crostini.",
+        "dietary": [],
+        "id": "beef-tartare",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Octopus",
+        "category": "Antipasti",
+        "price": 24,
+        "description": "Braised and charred octopus with potatoes, caperberries, and salmoriglio.",
+        "dietary": [
+          "gluten-free"
+        ],
+        "id": "octopus",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Little Gem Lettuce",
+        "category": "Insalate",
+        "price": 16,
+        "description": "Caesar dressing, crisp pangrattato, and Parmigiano-Reggiano.",
+        "dietary": [
+          "vegetarian"
+        ],
+        "id": "little-gem-lettuce",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Beets",
+        "category": "Insalate",
+        "price": 17,
+        "description": "Roasted red and golden beets with goat cheese crema, pistachios, and aged balsamic.",
+        "dietary": [
+          "vegetarian",
+          "gluten-free"
+        ],
+        "id": "beets",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Tajarin al Ragu",
+        "category": "Pasta",
+        "price": 28,
+        "description": "Hand-cut thin egg tagliolini with traditional meat ragu and Parmigiano-Reggiano.",
+        "dietary": [],
+        "id": "tajarin-al-ragu",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Garganelli",
+        "category": "Pasta",
+        "price": 27,
+        "description": "Rolled pasta with house-made pork sausage, sweet peppers, and fennel.",
+        "dietary": [],
+        "id": "garganelli",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Pork Agnolotti",
+        "category": "Pasta",
+        "price": 29,
+        "description": "Pillows of pasta stuffed with braised pork, served in brodo with brown butter and sage.",
+        "dietary": [],
+        "id": "pork-agnolotti",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Ricotta Gnocchi",
+        "category": "Pasta",
+        "price": 26,
+        "description": "Light potato and ricotta gnocchi with wild mushrooms and truffle butter.",
+        "dietary": [
+          "vegetarian"
+        ],
+        "id": "ricotta-gnocchi",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Porchetta",
+        "category": "Secondi",
+        "price": 38,
+        "description": "Crispy-skinned rolled pork belly stuffed with herbs and garlic, served with polenta.",
+        "dietary": [
+          "gluten-free"
+        ],
+        "id": "porchetta",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Beef Braciole",
+        "category": "Secondi",
+        "price": 42,
+        "description": "Slow-braised beef flank roll stuffed with pine nuts, raisins, and pecorino in tomato sauce.",
+        "dietary": [],
+        "id": "beef-braciole",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Whole Branzino",
+        "category": "Secondi",
+        "price": 46,
+        "description": "Wood-roasted Mediterranean sea bass with charred lemon, herbs, and olive oil.",
+        "dietary": [
+          "gluten-free"
+        ],
+        "id": "whole-branzino",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Patate Arrosto",
+        "category": "Contorni",
+        "price": 12,
+        "description": "Crispy roasted potatoes with rosemary and garlic.",
+        "dietary": [
+          "vegan",
+          "gluten-free"
+        ],
+        "id": "patate-arrosto",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Broccolini",
+        "category": "Contorni",
+        "price": 13,
+        "description": "Sautéed broccolini with garlic, chili flake, and lemon.",
+        "dietary": [
+          "vegan",
+          "gluten-free"
+        ],
+        "id": "broccolini",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Tiramisu",
+        "category": "Dolci",
+        "price": 14,
+        "description": "Traditional layered dessert with espresso-soaked ladyfingers and mascarpone cream.",
+        "dietary": [
+          "vegetarian"
+        ],
+        "id": "tiramisu",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Panna Cotta",
+        "category": "Dolci",
+        "price": 13,
+        "description": "Silky vanilla bean cream with seasonal fruit compote.",
+        "dietary": [
+          "vegetarian",
+          "gluten-free"
+        ],
+        "id": "panna-cotta",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Bomboloni",
+        "category": "Dolci",
+        "price": 13,
+        "description": "Italian doughnuts filled with pastry cream and dusted with powdered sugar.",
+        "dietary": [
+          "vegetarian"
+        ],
+        "id": "bomboloni",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Negroni",
+        "category": "Beverages",
+        "price": 16,
+        "description": "Gin, Campari, sweet vermouth.",
+        "dietary": [],
+        "id": "negroni",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Aperol Spritz",
+        "category": "Beverages",
+        "price": 15,
+        "description": "Aperol, prosecco, club soda, orange.",
+        "dietary": [],
+        "id": "aperol-spritz",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Espresso",
+        "category": "Beverages",
+        "price": 5,
+        "description": "Single shot of Italian roast espresso.",
+        "dietary": [
+          "vegan",
+          "gluten-free"
+        ],
+        "id": "espresso",
+        "image": "/placeholder.svg"
+      }
+    ],
+    "image": "/placeholder.svg"
+  },
+  {
+    "id": "tei-an-dallas",
+    "name": "Tei-An",
+    "city": "Dallas",
+    "state": "TX",
+    "neighborhood": "Chinatown / Bellaire",
+    "zip": "77036",
+    "address": "1720 Routh St #110, Dallas, TX 75201",
+    "phone": "(713) 995-1889",
+    "openingHours": {
+      "mon": {
+        "open": "11:00",
+        "close": "21:30"
+      },
+      "tue": {
+        "open": "11:00",
+        "close": "21:30"
+      },
+      "wed": {
+        "open": "11:00",
+        "close": "21:30"
+      },
+      "thu": {
+        "open": "11:00",
+        "close": "21:30"
+      },
+      "fri": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "sat": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "sun": {
+        "open": "11:00",
+        "close": "21:30"
+      }
+    },
+    "lastVerified": "2027-01-01T18:34:37.547Z",
+    "sourceUrl": "https://www.malasichuan.com",
+    "isPlaceholder": false,
+    "categories": [
+      {
+        "name": "Appetizers",
+        "items": [
+          {
+            "name": "Edamame",
+            "category": "Appetizers",
+            "price": 7,
+            "description": "Boiled and lightly salted young soybeans.",
+            "dietary": [
+              "Vegan",
+              "Gluten-Free"
+            ],
+            "id": "edamame",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Shishito Peppers",
+            "category": "Appetizers",
+            "price": 10,
+            "description": "Blistered Japanese peppers with bonito flakes and soy.",
+            "dietary": [
+              "Vegetarian"
+            ],
+            "id": "shishito-peppers",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Tuna Tartare",
+            "category": "Appetizers",
+            "price": 22,
+            "description": "Fresh bigeye tuna with caviar, avocado, and spicy soy dressing.",
+            "dietary": [
+              "Gluten-Free"
+            ],
+            "id": "tuna-tartare",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Wagyu Beef Tataki",
+            "category": "Appetizers",
+            "price": 26,
+            "description": "Seared A5 Wagyu beef slices with ponzu and garlic chips.",
+            "dietary": [
+              "Gluten-Free"
+            ],
+            "id": "wagyu-beef-tataki",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Goma-Ae",
+            "category": "Appetizers",
+            "price": 9,
+            "description": "Blanched spinach dressed in sweet sesame sauce.",
+            "dietary": [
+              "Vegan",
+              "Gluten-Free"
+            ],
+            "id": "goma-ae",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Soups & Salads",
+        "items": [
+          {
+            "name": "House Green Salad",
+            "category": "Soups & Salads",
+            "price": 12,
+            "description": "Mixed greens with house-made wafu dressing.",
+            "dietary": [
+              "Vegan"
+            ],
+            "id": "house-green-salad",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Seaweed Salad",
+            "category": "Soups & Salads",
+            "price": 11,
+            "description": "Assorted marinated seaweeds with sesame oil.",
+            "dietary": [
+              "Vegan"
+            ],
+            "id": "seaweed-salad",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Miso Soup",
+            "category": "Soups & Salads",
+            "price": 6,
+            "description": "Traditional dashi broth with tofu, seaweed, and scallions.",
+            "dietary": [
+              "Gluten-Free"
+            ],
+            "id": "miso-soup",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Main Entrees",
+        "items": [
+          {
+            "name": "Zaru Soba",
+            "category": "Main Entrees",
+            "price": 18,
+            "description": "Traditional chilled buckwheat noodles served with dipping sauce.",
+            "dietary": [
+              "Vegan"
+            ],
+            "id": "zaru-soba",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Kake Soba",
+            "category": "Main Entrees",
+            "price": 18,
+            "description": "Hot buckwheat noodles in a savory dashi broth.",
+            "dietary": [
+              "Vegetarian"
+            ],
+            "id": "kake-soba",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Tempura Soba",
+            "category": "Main Entrees",
+            "price": 28,
+            "description": "Hot or cold soba noodles served with shrimp and vegetable tempura.",
+            "dietary": [],
+            "id": "tempura-soba",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "鴨南蛮鴨せいろ (Duck Soba)",
+            "category": "Main Entrees",
+            "price": 32,
+            "description": "Buckwheat noodles served with warm duck and leek broth.",
+            "dietary": [],
+            "id": "duck-soba",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Uni Soba",
+            "category": "Main Entrees",
+            "price": 45,
+            "description": "Cold soba noodles topped with fresh sea urchin and special sauce.",
+            "dietary": [],
+            "id": "uni-soba",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Wagyu Shabu Shabu",
+            "category": "Main Entrees",
+            "price": 85,
+            "description": "Thinly sliced A5 Wagyu beef cooked in hot broth at the table.",
+            "dietary": [],
+            "id": "wagyu-shabu-shabu",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Black Cod Saikyo Yaki",
+            "category": "Main Entrees",
+            "price": 38,
+            "description": "Alaskan black cod marinated in sweet Kyoto white miso.",
+            "dietary": [
+              "Gluten-Free"
+            ],
+            "id": "black-cod-saikyo-yaki",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Chicken Teriyaki",
+            "category": "Main Entrees",
+            "price": 26,
+            "description": "Grilled organic chicken breast with house-made teriyaki glaze.",
+            "dietary": [],
+            "id": "chicken-teriyaki",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Sides",
+        "items": [
+          {
+            "name": "Shrimp Tempura",
+            "category": "Sides",
+            "price": 16,
+            "description": "Lightly battered and crispy fried prawns.",
+            "dietary": [],
+            "id": "shrimp-tempura",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Vegetable Tempura",
+            "category": "Sides",
+            "price": 14,
+            "description": "Assorted seasonal vegetables lightly fried in tempura batter.",
+            "dietary": [
+              "Vegetarian"
+            ],
+            "id": "vegetable-tempura",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Steamed Rice",
+            "category": "Sides",
+            "price": 4,
+            "description": "Bowl of premium Japanese short-grain rice.",
+            "dietary": [
+              "Vegan",
+              "Gluten-Free"
+            ],
+            "id": "steamed-rice",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "items": [
+          {
+            "name": "Matcha Ice Cream",
+            "category": "Desserts",
+            "price": 9,
+            "description": "Rich and creamy green tea ice cream.",
+            "dietary": [
+              "Vegetarian"
+            ],
+            "id": "matcha-ice-cream",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Black Sesame Ice Cream",
+            "category": "Desserts",
+            "price": 9,
+            "description": "Nutty and distinct roasted black sesame ice cream.",
+            "dietary": [
+              "Vegetarian"
+            ],
+            "id": "black-sesame-ice-cream",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Mochi Trio",
+            "category": "Desserts",
+            "price": 12,
+            "description": "Selection of three traditional Japanese rice cake sweets.",
+            "dietary": [
+              "Vegetarian"
+            ],
+            "id": "mochi-trio",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Beverages",
+        "items": [
+          {
+            "name": "Hot Green Tea",
+            "category": "Beverages",
+            "price": 4,
+            "description": "Pot of premium Japanese green tea.",
+            "dietary": [
+              "Vegan",
+              "Gluten-Free"
+            ],
+            "id": "hot-green-tea",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Iced Green Tea",
+            "category": "Beverages",
+            "price": 4,
+            "description": "Refreshing freshly brewed iced green tea.",
+            "dietary": [
+              "Vegan",
+              "Gluten-Free"
+            ],
+            "id": "iced-green-tea",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Perrier Sparkling Water",
+            "category": "Beverages",
+            "price": 6,
+            "description": "Bottled sparkling mineral water.",
+            "dietary": [
+              "Vegan",
+              "Gluten-Free"
+            ],
+            "id": "perrier-sparkling-water",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Coke",
+            "category": "Beverages",
+            "price": 4,
+            "description": "Classic Coca-Cola.",
+            "dietary": [
+              "Vegan",
+              "Gluten-Free"
+            ],
+            "id": "coke",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Diet Coke",
+            "category": "Beverages",
+            "price": 4,
+            "description": "Diet Coca-Cola.",
+            "dietary": [
+              "Vegan",
+              "Gluten-Free"
+            ],
+            "id": "diet-coke",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Sprite",
+            "category": "Beverages",
+            "price": 4,
+            "description": "Lemon-lime soda.",
+            "dietary": [
+              "Vegan",
+              "Gluten-Free"
+            ],
+            "id": "sprite",
+            "image": "/placeholder.svg"
+          }
+        ]
+      }
+    ],
+    "cuisine": "Japanese",
+    "hours": "Mon-Sun 11:00 AM - 9:30 PM",
+    "items": [
+      {
+        "name": "Edamame",
+        "category": "Appetizers",
+        "price": 7,
+        "description": "Boiled and lightly salted young soybeans.",
+        "dietary": [
+          "Vegan",
+          "Gluten-Free"
+        ],
+        "id": "edamame",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Shishito Peppers",
+        "category": "Appetizers",
+        "price": 10,
+        "description": "Blistered Japanese peppers with bonito flakes and soy.",
+        "dietary": [
+          "Vegetarian"
+        ],
+        "id": "shishito-peppers",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Tuna Tartare",
+        "category": "Appetizers",
+        "price": 22,
+        "description": "Fresh bigeye tuna with caviar, avocado, and spicy soy dressing.",
+        "dietary": [
+          "Gluten-Free"
+        ],
+        "id": "tuna-tartare",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Wagyu Beef Tataki",
+        "category": "Appetizers",
+        "price": 26,
+        "description": "Seared A5 Wagyu beef slices with ponzu and garlic chips.",
+        "dietary": [
+          "Gluten-Free"
+        ],
+        "id": "wagyu-beef-tataki",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Goma-Ae",
+        "category": "Appetizers",
+        "price": 9,
+        "description": "Blanched spinach dressed in sweet sesame sauce.",
+        "dietary": [
+          "Vegan",
+          "Gluten-Free"
+        ],
+        "id": "goma-ae",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "House Green Salad",
+        "category": "Soups & Salads",
+        "price": 12,
+        "description": "Mixed greens with house-made wafu dressing.",
+        "dietary": [
+          "Vegan"
+        ],
+        "id": "house-green-salad",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Seaweed Salad",
+        "category": "Soups & Salads",
+        "price": 11,
+        "description": "Assorted marinated seaweeds with sesame oil.",
+        "dietary": [
+          "Vegan"
+        ],
+        "id": "seaweed-salad",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Miso Soup",
+        "category": "Soups & Salads",
+        "price": 6,
+        "description": "Traditional dashi broth with tofu, seaweed, and scallions.",
+        "dietary": [
+          "Gluten-Free"
+        ],
+        "id": "miso-soup",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Zaru Soba",
+        "category": "Main Entrees",
+        "price": 18,
+        "description": "Traditional chilled buckwheat noodles served with dipping sauce.",
+        "dietary": [
+          "Vegan"
+        ],
+        "id": "zaru-soba",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Kake Soba",
+        "category": "Main Entrees",
+        "price": 18,
+        "description": "Hot buckwheat noodles in a savory dashi broth.",
+        "dietary": [
+          "Vegetarian"
+        ],
+        "id": "kake-soba",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Tempura Soba",
+        "category": "Main Entrees",
+        "price": 28,
+        "description": "Hot or cold soba noodles served with shrimp and vegetable tempura.",
+        "dietary": [],
+        "id": "tempura-soba",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "鴨南蛮鴨せいろ (Duck Soba)",
+        "category": "Main Entrees",
+        "price": 32,
+        "description": "Buckwheat noodles served with warm duck and leek broth.",
+        "dietary": [],
+        "id": "duck-soba",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Uni Soba",
+        "category": "Main Entrees",
+        "price": 45,
+        "description": "Cold soba noodles topped with fresh sea urchin and special sauce.",
+        "dietary": [],
+        "id": "uni-soba",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Wagyu Shabu Shabu",
+        "category": "Main Entrees",
+        "price": 85,
+        "description": "Thinly sliced A5 Wagyu beef cooked in hot broth at the table.",
+        "dietary": [],
+        "id": "wagyu-shabu-shabu",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Black Cod Saikyo Yaki",
+        "category": "Main Entrees",
+        "price": 38,
+        "description": "Alaskan black cod marinated in sweet Kyoto white miso.",
+        "dietary": [
+          "Gluten-Free"
+        ],
+        "id": "black-cod-saikyo-yaki",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Chicken Teriyaki",
+        "category": "Main Entrees",
+        "price": 26,
+        "description": "Grilled organic chicken breast with house-made teriyaki glaze.",
+        "dietary": [],
+        "id": "chicken-teriyaki",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Shrimp Tempura",
+        "category": "Sides",
+        "price": 16,
+        "description": "Lightly battered and crispy fried prawns.",
+        "dietary": [],
+        "id": "shrimp-tempura",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Vegetable Tempura",
+        "category": "Sides",
+        "price": 14,
+        "description": "Assorted seasonal vegetables lightly fried in tempura batter.",
+        "dietary": [
+          "Vegetarian"
+        ],
+        "id": "vegetable-tempura",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Steamed Rice",
+        "category": "Sides",
+        "price": 4,
+        "description": "Bowl of premium Japanese short-grain rice.",
+        "dietary": [
+          "Vegan",
+          "Gluten-Free"
+        ],
+        "id": "steamed-rice",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Matcha Ice Cream",
+        "category": "Desserts",
+        "price": 9,
+        "description": "Rich and creamy green tea ice cream.",
+        "dietary": [
+          "Vegetarian"
+        ],
+        "id": "matcha-ice-cream",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Black Sesame Ice Cream",
+        "category": "Desserts",
+        "price": 9,
+        "description": "Nutty and distinct roasted black sesame ice cream.",
+        "dietary": [
+          "Vegetarian"
+        ],
+        "id": "black-sesame-ice-cream",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Mochi Trio",
+        "category": "Desserts",
+        "price": 12,
+        "description": "Selection of three traditional Japanese rice cake sweets.",
+        "dietary": [
+          "Vegetarian"
+        ],
+        "id": "mochi-trio",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Hot Green Tea",
+        "category": "Beverages",
+        "price": 4,
+        "description": "Pot of premium Japanese green tea.",
+        "dietary": [
+          "Vegan",
+          "Gluten-Free"
+        ],
+        "id": "hot-green-tea",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Iced Green Tea",
+        "category": "Beverages",
+        "price": 4,
+        "description": "Refreshing freshly brewed iced green tea.",
+        "dietary": [
+          "Vegan",
+          "Gluten-Free"
+        ],
+        "id": "iced-green-tea",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Perrier Sparkling Water",
+        "category": "Beverages",
+        "price": 6,
+        "description": "Bottled sparkling mineral water.",
+        "dietary": [
+          "Vegan",
+          "Gluten-Free"
+        ],
+        "id": "perrier-sparkling-water",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Coke",
+        "category": "Beverages",
+        "price": 4,
+        "description": "Classic Coca-Cola.",
+        "dietary": [
+          "Vegan",
+          "Gluten-Free"
+        ],
+        "id": "coke",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Diet Coke",
+        "category": "Beverages",
+        "price": 4,
+        "description": "Diet Coca-Cola.",
+        "dietary": [
+          "Vegan",
+          "Gluten-Free"
+        ],
+        "id": "diet-coke",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Sprite",
+        "category": "Beverages",
+        "price": 4,
+        "description": "Lemon-lime soda.",
+        "dietary": [
+          "Vegan",
+          "Gluten-Free"
+        ],
+        "id": "sprite",
+        "image": "/placeholder.svg"
+      }
+    ],
+    "image": "/placeholder.svg"
+  },
+  {
+    "id": "manny-s-uptown-tex-mex-dallas",
+    "name": "Manny's Uptown Tex-Mex",
+    "city": "Dallas",
+    "state": "TX",
+    "neighborhood": "Chinatown / Bellaire",
+    "zip": "77036",
+    "address": "3014 McKinney Ave, Dallas, TX 75204",
+    "phone": "(713) 995-1889",
+    "openingHours": {
+      "mon": {
+        "open": "11:00",
+        "close": "21:30"
+      },
+      "tue": {
+        "open": "11:00",
+        "close": "21:30"
+      },
+      "wed": {
+        "open": "11:00",
+        "close": "21:30"
+      },
+      "thu": {
+        "open": "11:00",
+        "close": "21:30"
+      },
+      "fri": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "sat": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "sun": {
+        "open": "11:00",
+        "close": "21:30"
+      }
+    },
+    "lastVerified": "2027-01-01T18:34:48.874Z",
+    "sourceUrl": "https://www.malasichuan.com",
+    "isPlaceholder": false,
+    "categories": [
+      {
+        "name": "Appetizers",
+        "items": [
+          {
+            "name": "Guacamole",
+            "category": "Appetizers",
+            "price": 8.99,
+            "description": "Freshly mashed avocados with tomatoes, onions, cilantro, and lime juice.",
+            "dietary": [
+              "Vegetarian",
+              "Gluten-Free"
+            ],
+            "id": "guacamole",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Chile Con Queso",
+            "category": "Appetizers",
+            "price": 7.99,
+            "description": "A warm blend of melted cheeses and mild green chiles.",
+            "dietary": [
+              "Vegetarian",
+              "Gluten-Free"
+            ],
+            "id": "chile-con-queso",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Botana Platter",
+            "category": "Appetizers",
+            "price": 14.99,
+            "description": "A sampling of beef and chicken fajita nachos, flautas, quesadillas, guacamole, and sour cream.",
+            "dietary": [],
+            "id": "botana-platter",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Quesadillas",
+            "category": "Appetizers",
+            "price": 10.99,
+            "description": "Flour tortillas filled with melted cheese, served with guacamole, sour cream, and pico de gallo.",
+            "dietary": [
+              "Vegetarian"
+            ],
+            "id": "quesadillas",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Soups & Salads",
+        "items": [
+          {
+            "name": "Tortilla Soup",
+            "category": "Soups & Salads",
+            "price": 6.99,
+            "description": "Traditional chicken broth with shredded chicken, tortilla strips, avocado, and melted cheese.",
+            "dietary": [
+              "Gluten-Free"
+            ],
+            "id": "tortilla-soup",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Taco Salad",
+            "category": "Soups & Salads",
+            "price": 11.99,
+            "description": "Crispy tortilla bowl filled with mixed greens, ground beef or shredded chicken, beans, cheese, tomatoes, and sour cream.",
+            "dietary": [],
+            "id": "taco-salad",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Fajita Salad",
+            "category": "Soups & Salads",
+            "price": 13.99,
+            "description": "Grilled beef or chicken fajita strips over mixed greens with bell peppers, onions, cheese, and avocado.",
+            "dietary": [],
+            "id": "fajita-salad",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Main Entrees",
+        "items": [
+          {
+            "name": "Beef Fajitas",
+            "category": "Main Entrees",
+            "price": 18.99,
+            "description": "Sizzling marinated beef skirt steak with grilled onions and bell peppers. Served with rice, beans, guacamole, sour cream, pico de gallo, and warm tortillas.",
+            "dietary": [],
+            "id": "beef-fajitas",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Chicken Fajitas",
+            "category": "Main Entrees",
+            "price": 16.99,
+            "description": "Sizzling marinated chicken breast with grilled onions and bell peppers. Served with rice, beans, guacamole, sour cream, pico de gallo, and warm tortillas.",
+            "dietary": [],
+            "id": "chicken-fajitas",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Combo Fajitas",
+            "category": "Main Entrees",
+            "price": 19.99,
+            "description": "A combination of beef and chicken fajitas. Served with rice, beans, guacamole, sour cream, pico de gallo, and warm tortillas.",
+            "dietary": [],
+            "id": "combo-fajitas",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Cheese Enchiladas",
+            "category": "Main Entrees",
+            "price": 11.99,
+            "description": "Three corn tortillas filled with cheddar cheese, topped with chili con carne and melted cheese. Served with rice and beans.",
+            "dietary": [
+              "Vegetarian"
+            ],
+            "id": "cheese-enchiladas",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Beef Enchiladas",
+            "category": "Main Entrees",
+            "price": 12.99,
+            "description": "Three corn tortillas filled with seasoned ground beef, topped with chili con carne and cheese. Served with rice and beans.",
+            "dietary": [],
+            "id": "beef-enchiladas",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Chicken Enchiladas",
+            "category": "Main Entrees",
+            "price": 12.99,
+            "description": "Three corn tortillas filled with shredded chicken, topped with sour cream sauce or salsa verde and cheese. Served with rice and beans.",
+            "dietary": [],
+            "id": "chicken-enchiladas",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Chimichanga",
+            "category": "Main Entrees",
+            "price": 13.99,
+            "description": "Deep-fried flour tortilla stuffed with shredded chicken or beef, covered with queso. Served with rice, beans, and guacamole.",
+            "dietary": [],
+            "id": "chimichanga",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Carne Asada",
+            "category": "Main Entrees",
+            "price": 20.99,
+            "description": "Grilled marinated skirt steak served with rice, beans, guacamole, pico de gallo, and corn tortillas.",
+            "dietary": [],
+            "id": "carne-asada",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Tacos & Burritos",
+        "items": [
+          {
+            "name": "Crispy Tacos",
+            "category": "Tacos & Burritos",
+            "price": 10.99,
+            "description": "Three crispy corn tortillas filled with ground beef or shredded chicken, lettuce, tomatoes, and cheese. Served with rice and beans.",
+            "dietary": [],
+            "id": "crispy-tacos",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Soft Tacos",
+            "category": "Tacos & Burritos",
+            "price": 11.99,
+            "description": "Three soft flour tortillas filled with beef or chicken, lettuce, tomatoes, and cheese. Served with rice and beans.",
+            "dietary": [],
+            "id": "soft-tacos",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Street Tacos",
+            "category": "Tacos & Burritos",
+            "price": 13.99,
+            "description": "Four mini corn tortillas with grilled steak or pastor, cilantro, onions, lime, and spicy salsa. Served with charro beans.",
+            "dietary": [],
+            "id": "street-tacos",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Burrito Texano",
+            "category": "Tacos & Burritos",
+            "price": 12.99,
+            "description": "Large flour tortilla stuffed with fajita beef or chicken, rice, and beans, topped with chile con queso.",
+            "dietary": [],
+            "id": "burrito-texano",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Sides & Add-ons",
+        "items": [
+          {
+            "name": "Mexican Rice",
+            "category": "Sides & Add-ons",
+            "price": 2.99,
+            "description": "Traditional seasoned red Mexican rice.",
+            "dietary": [
+              "Vegetarian",
+              "Gluten-Free"
+            ],
+            "id": "mexican-rice",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Refried Beans",
+            "category": "Sides & Add-ons",
+            "price": 2.99,
+            "description": "Traditional refried pinto beans topped with cheese.",
+            "dietary": [
+              "Vegetarian",
+              "Gluten-Free"
+            ],
+            "id": "refried-beans",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Charro Beans",
+            "category": "Sides & Add-ons",
+            "price": 2.99,
+            "description": "Whole pinto beans cooked with bacon, tomatoes, and onions.",
+            "dietary": [],
+            "id": "charro-beans",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Sour Cream",
+            "category": "Sides & Add-ons",
+            "price": 1.49,
+            "description": "Fresh sour cream.",
+            "dietary": [
+              "Vegetarian",
+              "Gluten-Free"
+            ],
+            "id": "sour-cream",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Pico de Gallo",
+            "category": "Sides & Add-ons",
+            "price": 1.49,
+            "description": "Diced tomatoes, onions, cilantro, and jalapeños.",
+            "dietary": [
+              "Vegan",
+              "Gluten-Free"
+            ],
+            "id": "pico-de-gallo",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Kids Menu",
+        "items": [
+          {
+            "name": "Kids Enchilada Plate",
+            "category": "Kids Menu",
+            "price": 6.99,
+            "description": "One cheese or beef enchilada served with rice and beans.",
+            "dietary": [
+              "Vegetarian"
+            ],
+            "id": "kids-enchilada-plate",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Kids Taco Plate",
+            "category": "Kids Menu",
+            "price": 6.99,
+            "description": "One crispy or soft taco with beef or chicken, served with rice and beans.",
+            "dietary": [],
+            "id": "kids-taco-plate",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Kids Quesadilla",
+            "category": "Kids Menu",
+            "price": 6.99,
+            "description": "Cheese quesadilla served with rice and beans.",
+            "dietary": [
+              "Vegetarian"
+            ],
+            "id": "kids-quesadilla",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Kids Chicken Tenders",
+            "category": "Kids Menu",
+            "price": 6.99,
+            "description": "Served with French fries.",
+            "dietary": [],
+            "id": "kids-chicken-tenders",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "items": [
+          {
+            "name": "Flan",
+            "category": "Desserts",
+            "price": 5.99,
+            "description": "Traditional Mexican vanilla custard with caramel sauce.",
+            "dietary": [
+              "Vegetarian",
+              "Gluten-Free"
+            ],
+            "id": "flan",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Sopapillas",
+            "category": "Desserts",
+            "price": 5.99,
+            "description": "Light, puffy Mexican pastries dusted with cinnamon sugar and served with honey.",
+            "dietary": [
+              "Vegetarian"
+            ],
+            "id": "sopapillas",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Tres Leches Cake",
+            "category": "Desserts",
+            "price": 6.49,
+            "description": "Sponge cake soaked in three sweet milks, topped with whipped cream.",
+            "dietary": [
+              "Vegetarian"
+            ],
+            "id": "tres-leches-cake",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Beverages",
+        "items": [
+          {
+            "name": "Manny's House Margarita",
+            "category": "Beverages",
+            "price": 8.5,
+            "description": "Our signature frozen or on-the-rocks margarita made with premium tequila and fresh lime juice.",
+            "dietary": [
+              "Vegan",
+              "Gluten-Free"
+            ],
+            "id": "manny-s-house-margarita",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Mexican Bottled Coke",
+            "category": "Beverages",
+            "price": 3.5,
+            "description": "Made with real cane sugar.",
+            "dietary": [
+              "Vegan",
+              "Gluten-Free"
+            ],
+            "id": "mexican-bottled-coke",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Bottled Water",
+            "category": "Beverages",
+            "price": 2.5,
+            "description": "Purified bottled water.",
+            "dietary": [
+              "Vegan",
+              "Gluten-Free"
+            ],
+            "id": "bottled-water",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Horchata",
+            "category": "Beverages",
+            "price": 3.5,
+            "description": "Traditional sweet rice milk drink with a hint of cinnamon.",
+            "dietary": [
+              "Vegetarian",
+              "Gluten-Free"
+            ],
+            "id": "horchata",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Iced Tea",
+            "category": "Beverages",
+            "price": 2.99,
+            "description": "Freshly brewed iced tea (sweet or unsweet).",
+            "dietary": [
+              "Vegan",
+              "Gluten-Free"
+            ],
+            "id": "iced-tea",
+            "image": "/placeholder.svg"
+          }
+        ]
+      }
+    ],
+    "cuisine": "Tex-Mex",
+    "hours": "Mon-Sun 11:00 AM - 9:30 PM",
+    "items": [
+      {
+        "name": "Guacamole",
+        "category": "Appetizers",
+        "price": 8.99,
+        "description": "Freshly mashed avocados with tomatoes, onions, cilantro, and lime juice.",
+        "dietary": [
+          "Vegetarian",
+          "Gluten-Free"
+        ],
+        "id": "guacamole",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Chile Con Queso",
+        "category": "Appetizers",
+        "price": 7.99,
+        "description": "A warm blend of melted cheeses and mild green chiles.",
+        "dietary": [
+          "Vegetarian",
+          "Gluten-Free"
+        ],
+        "id": "chile-con-queso",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Botana Platter",
+        "category": "Appetizers",
+        "price": 14.99,
+        "description": "A sampling of beef and chicken fajita nachos, flautas, quesadillas, guacamole, and sour cream.",
+        "dietary": [],
+        "id": "botana-platter",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Quesadillas",
+        "category": "Appetizers",
+        "price": 10.99,
+        "description": "Flour tortillas filled with melted cheese, served with guacamole, sour cream, and pico de gallo.",
+        "dietary": [
+          "Vegetarian"
+        ],
+        "id": "quesadillas",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Tortilla Soup",
+        "category": "Soups & Salads",
+        "price": 6.99,
+        "description": "Traditional chicken broth with shredded chicken, tortilla strips, avocado, and melted cheese.",
+        "dietary": [
+          "Gluten-Free"
+        ],
+        "id": "tortilla-soup",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Taco Salad",
+        "category": "Soups & Salads",
+        "price": 11.99,
+        "description": "Crispy tortilla bowl filled with mixed greens, ground beef or shredded chicken, beans, cheese, tomatoes, and sour cream.",
+        "dietary": [],
+        "id": "taco-salad",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Fajita Salad",
+        "category": "Soups & Salads",
+        "price": 13.99,
+        "description": "Grilled beef or chicken fajita strips over mixed greens with bell peppers, onions, cheese, and avocado.",
+        "dietary": [],
+        "id": "fajita-salad",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Beef Fajitas",
+        "category": "Main Entrees",
+        "price": 18.99,
+        "description": "Sizzling marinated beef skirt steak with grilled onions and bell peppers. Served with rice, beans, guacamole, sour cream, pico de gallo, and warm tortillas.",
+        "dietary": [],
+        "id": "beef-fajitas",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Chicken Fajitas",
+        "category": "Main Entrees",
+        "price": 16.99,
+        "description": "Sizzling marinated chicken breast with grilled onions and bell peppers. Served with rice, beans, guacamole, sour cream, pico de gallo, and warm tortillas.",
+        "dietary": [],
+        "id": "chicken-fajitas",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Combo Fajitas",
+        "category": "Main Entrees",
+        "price": 19.99,
+        "description": "A combination of beef and chicken fajitas. Served with rice, beans, guacamole, sour cream, pico de gallo, and warm tortillas.",
+        "dietary": [],
+        "id": "combo-fajitas",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Cheese Enchiladas",
+        "category": "Main Entrees",
+        "price": 11.99,
+        "description": "Three corn tortillas filled with cheddar cheese, topped with chili con carne and melted cheese. Served with rice and beans.",
+        "dietary": [
+          "Vegetarian"
+        ],
+        "id": "cheese-enchiladas",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Beef Enchiladas",
+        "category": "Main Entrees",
+        "price": 12.99,
+        "description": "Three corn tortillas filled with seasoned ground beef, topped with chili con carne and cheese. Served with rice and beans.",
+        "dietary": [],
+        "id": "beef-enchiladas",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Chicken Enchiladas",
+        "category": "Main Entrees",
+        "price": 12.99,
+        "description": "Three corn tortillas filled with shredded chicken, topped with sour cream sauce or salsa verde and cheese. Served with rice and beans.",
+        "dietary": [],
+        "id": "chicken-enchiladas",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Chimichanga",
+        "category": "Main Entrees",
+        "price": 13.99,
+        "description": "Deep-fried flour tortilla stuffed with shredded chicken or beef, covered with queso. Served with rice, beans, and guacamole.",
+        "dietary": [],
+        "id": "chimichanga",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Carne Asada",
+        "category": "Main Entrees",
+        "price": 20.99,
+        "description": "Grilled marinated skirt steak served with rice, beans, guacamole, pico de gallo, and corn tortillas.",
+        "dietary": [],
+        "id": "carne-asada",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Crispy Tacos",
+        "category": "Tacos & Burritos",
+        "price": 10.99,
+        "description": "Three crispy corn tortillas filled with ground beef or shredded chicken, lettuce, tomatoes, and cheese. Served with rice and beans.",
+        "dietary": [],
+        "id": "crispy-tacos",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Soft Tacos",
+        "category": "Tacos & Burritos",
+        "price": 11.99,
+        "description": "Three soft flour tortillas filled with beef or chicken, lettuce, tomatoes, and cheese. Served with rice and beans.",
+        "dietary": [],
+        "id": "soft-tacos",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Street Tacos",
+        "category": "Tacos & Burritos",
+        "price": 13.99,
+        "description": "Four mini corn tortillas with grilled steak or pastor, cilantro, onions, lime, and spicy salsa. Served with charro beans.",
+        "dietary": [],
+        "id": "street-tacos",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Burrito Texano",
+        "category": "Tacos & Burritos",
+        "price": 12.99,
+        "description": "Large flour tortilla stuffed with fajita beef or chicken, rice, and beans, topped with chile con queso.",
+        "dietary": [],
+        "id": "burrito-texano",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Mexican Rice",
+        "category": "Sides & Add-ons",
+        "price": 2.99,
+        "description": "Traditional seasoned red Mexican rice.",
+        "dietary": [
+          "Vegetarian",
+          "Gluten-Free"
+        ],
+        "id": "mexican-rice",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Refried Beans",
+        "category": "Sides & Add-ons",
+        "price": 2.99,
+        "description": "Traditional refried pinto beans topped with cheese.",
+        "dietary": [
+          "Vegetarian",
+          "Gluten-Free"
+        ],
+        "id": "refried-beans",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Charro Beans",
+        "category": "Sides & Add-ons",
+        "price": 2.99,
+        "description": "Whole pinto beans cooked with bacon, tomatoes, and onions.",
+        "dietary": [],
+        "id": "charro-beans",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Sour Cream",
+        "category": "Sides & Add-ons",
+        "price": 1.49,
+        "description": "Fresh sour cream.",
+        "dietary": [
+          "Vegetarian",
+          "Gluten-Free"
+        ],
+        "id": "sour-cream",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Pico de Gallo",
+        "category": "Sides & Add-ons",
+        "price": 1.49,
+        "description": "Diced tomatoes, onions, cilantro, and jalapeños.",
+        "dietary": [
+          "Vegan",
+          "Gluten-Free"
+        ],
+        "id": "pico-de-gallo",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Kids Enchilada Plate",
+        "category": "Kids Menu",
+        "price": 6.99,
+        "description": "One cheese or beef enchilada served with rice and beans.",
+        "dietary": [
+          "Vegetarian"
+        ],
+        "id": "kids-enchilada-plate",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Kids Taco Plate",
+        "category": "Kids Menu",
+        "price": 6.99,
+        "description": "One crispy or soft taco with beef or chicken, served with rice and beans.",
+        "dietary": [],
+        "id": "kids-taco-plate",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Kids Quesadilla",
+        "category": "Kids Menu",
+        "price": 6.99,
+        "description": "Cheese quesadilla served with rice and beans.",
+        "dietary": [
+          "Vegetarian"
+        ],
+        "id": "kids-quesadilla",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Kids Chicken Tenders",
+        "category": "Kids Menu",
+        "price": 6.99,
+        "description": "Served with French fries.",
+        "dietary": [],
+        "id": "kids-chicken-tenders",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Flan",
+        "category": "Desserts",
+        "price": 5.99,
+        "description": "Traditional Mexican vanilla custard with caramel sauce.",
+        "dietary": [
+          "Vegetarian",
+          "Gluten-Free"
+        ],
+        "id": "flan",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Sopapillas",
+        "category": "Desserts",
+        "price": 5.99,
+        "description": "Light, puffy Mexican pastries dusted with cinnamon sugar and served with honey.",
+        "dietary": [
+          "Vegetarian"
+        ],
+        "id": "sopapillas",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Tres Leches Cake",
+        "category": "Desserts",
+        "price": 6.49,
+        "description": "Sponge cake soaked in three sweet milks, topped with whipped cream.",
+        "dietary": [
+          "Vegetarian"
+        ],
+        "id": "tres-leches-cake",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Manny's House Margarita",
+        "category": "Beverages",
+        "price": 8.5,
+        "description": "Our signature frozen or on-the-rocks margarita made with premium tequila and fresh lime juice.",
+        "dietary": [
+          "Vegan",
+          "Gluten-Free"
+        ],
+        "id": "manny-s-house-margarita",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Mexican Bottled Coke",
+        "category": "Beverages",
+        "price": 3.5,
+        "description": "Made with real cane sugar.",
+        "dietary": [
+          "Vegan",
+          "Gluten-Free"
+        ],
+        "id": "mexican-bottled-coke",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Bottled Water",
+        "category": "Beverages",
+        "price": 2.5,
+        "description": "Purified bottled water.",
+        "dietary": [
+          "Vegan",
+          "Gluten-Free"
+        ],
+        "id": "bottled-water",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Horchata",
+        "category": "Beverages",
+        "price": 3.5,
+        "description": "Traditional sweet rice milk drink with a hint of cinnamon.",
+        "dietary": [
+          "Vegetarian",
+          "Gluten-Free"
+        ],
+        "id": "horchata",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Iced Tea",
+        "category": "Beverages",
+        "price": 2.99,
+        "description": "Freshly brewed iced tea (sweet or unsweet).",
+        "dietary": [
+          "Vegan",
+          "Gluten-Free"
+        ],
+        "id": "iced-tea",
+        "image": "/placeholder.svg"
+      }
+    ],
+    "image": "/placeholder.svg"
+  },
+  {
+    "id": "neighborhood-services-dallas",
+    "name": "Neighborhood Services",
+    "city": "Dallas",
+    "state": "TX",
+    "neighborhood": "Chinatown / Bellaire",
+    "zip": "77036",
+    "address": "5027 W Lovers Ln, Dallas, TX 75209",
+    "phone": "(713) 995-1889",
+    "openingHours": {
+      "mon": {
+        "open": "11:00",
+        "close": "21:30"
+      },
+      "tue": {
+        "open": "11:00",
+        "close": "21:30"
+      },
+      "wed": {
+        "open": "11:00",
+        "close": "21:30"
+      },
+      "thu": {
+        "open": "11:00",
+        "close": "21:30"
+      },
+      "fri": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "sat": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "sun": {
+        "open": "11:00",
+        "close": "21:30"
+      }
+    },
+    "lastVerified": "2027-01-01T18:34:59.111Z",
+    "sourceUrl": "https://www.malasichuan.com",
+    "isPlaceholder": false,
+    "categories": [
+      {
+        "name": "Appetizers/Starters",
+        "items": [
+          {
+            "name": "Crisp Oysters 'Bloody Mary'",
+            "category": "Appetizers/Starters",
+            "price": 18,
+            "description": "Crispy oysters served with bloody mary cocktail sauce.",
+            "dietary": [
+              "seafood"
+            ],
+            "id": "crisp-oysters-bloody-mary",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Pan Roasted Mussels",
+            "category": "Appetizers/Starters",
+            "price": 19,
+            "description": "Fresh mussels prepared in a savory broth with herbs and grilled bread.",
+            "dietary": [
+              "seafood"
+            ],
+            "id": "pan-roasted-mussels",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Bacon Wrapped Jalapeños",
+            "category": "Appetizers/Starters",
+            "price": 16,
+            "description": "Stuffed jalapeños wrapped in thick-cut bacon.",
+            "dietary": [
+              "spicy",
+              "pork"
+            ],
+            "id": "bacon-wrapped-jalape-os",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Warm Goat Cheese",
+            "category": "Appetizers/Starters",
+            "price": 17,
+            "description": "Baked goat cheese served with marinara and grilled crusty bread.",
+            "dietary": [
+              "vegetarian"
+            ],
+            "id": "warm-goat-cheese",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Soups/Salads",
+        "items": [
+          {
+            "name": "Classic Caesar Salad",
+            "category": "Soups/Salads",
+            "price": 14,
+            "description": "Crisp romaine, parmesan cheese, house-made croutons, classic Caesar dressing.",
+            "dietary": [
+              "vegetarian"
+            ],
+            "id": "classic-caesar-salad",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Neighborhood Salad",
+            "category": "Soups/Salads",
+            "price": 15,
+            "description": "Mixed greens, seasonal vegetables, house vinaigrette.",
+            "dietary": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "id": "neighborhood-salad",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Baby Wedge Salad",
+            "category": "Soups/Salads",
+            "price": 16,
+            "description": "Iceberg lettuce, bacon, blue cheese crumbles, cherry tomatoes, buttermilk ranch.",
+            "dietary": [
+              "pork"
+            ],
+            "id": "baby-wedge-salad",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Tacos/Burgers/Sandwiches/Pizza/Pasta",
+        "items": [
+          {
+            "name": "HN&B Cheeseburger",
+            "category": "Tacos/Burgers/Sandwiches/Pizza/Pasta",
+            "price": 22,
+            "description": "Double patty, American cheese, dijonnaise, house pickles, served with fries.",
+            "dietary": [],
+            "id": "hn-b-cheeseburger",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Crispy Chicken Sandwich",
+            "category": "Tacos/Burgers/Sandwiches/Pizza/Pasta",
+            "price": 20,
+            "description": "Fried chicken breast, spicy slaw, pickles, brioche bun, served with fries.",
+            "dietary": [
+              "spicy"
+            ],
+            "id": "crispy-chicken-sandwich",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Main Entrees/Specialties",
+        "items": [
+          {
+            "name": "Steak Frites",
+            "category": "Main Entrees/Specialties",
+            "price": 42,
+            "description": "Hanger steak, garlic herb butter, hand-cut french fries.",
+            "dietary": [
+              "gluten-free"
+            ],
+            "id": "steak-frites",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Pan Roasted Salmon",
+            "category": "Main Entrees/Specialties",
+            "price": 36,
+            "description": "Fresh Atlantic salmon, seasonal vegetables, lemon butter sauce.",
+            "dietary": [
+              "seafood",
+              "gluten-free"
+            ],
+            "id": "pan-roasted-salmon",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "The Daily Roast",
+            "category": "Main Entrees/Specialties",
+            "price": 39,
+            "description": "Chef's daily selection of slow-roasted meat with traditional accompaniments.",
+            "dietary": [],
+            "id": "the-daily-roast",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Brick Chicken",
+            "category": "Main Entrees/Specialties",
+            "price": 32,
+            "description": "Pressed and crisp half chicken, pan jus, garlic mashed potatoes.",
+            "dietary": [],
+            "id": "brick-chicken",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Sides/Add-ons",
+        "items": [
+          {
+            "name": "Hand-Cut French Fries",
+            "category": "Sides/Add-ons",
+            "price": 8,
+            "description": "Crispy house-cut fries with sea salt.",
+            "dietary": [
+              "vegetarian",
+              "vegan",
+              "gluten-free"
+            ],
+            "id": "hand-cut-french-fries",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Mac & Cheese",
+            "category": "Sides/Add-ons",
+            "price": 12,
+            "description": "Cavatappi pasta, rich multi-cheese blend, toasted breadcrumbs.",
+            "dietary": [
+              "vegetarian"
+            ],
+            "id": "mac-cheese",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Roasted Broccolini",
+            "category": "Sides/Add-ons",
+            "price": 10,
+            "description": "Garlic, lemon, olive oil, parmesan.",
+            "dietary": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "id": "roasted-broccolini",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "items": [
+          {
+            "name": "Warm Butter Cake",
+            "category": "Desserts",
+            "price": 14,
+            "description": "Served warm with vanilla bean ice cream and seasonal berries.",
+            "dietary": [
+              "vegetarian"
+            ],
+            "id": "warm-butter-cake",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Chocolate Pot de Crème",
+            "category": "Desserts",
+            "price": 12,
+            "description": "Rich dark chocolate custard with whipped cream.",
+            "dietary": [
+              "vegetarian"
+            ],
+            "id": "chocolate-pot-de-cr-me",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Beverages",
+        "items": [
+          {
+            "name": "Neighborhood Old Fashioned",
+            "category": "Beverages",
+            "price": 16,
+            "description": "Bourbon, bitters, Demerara sugar, orange peel, large ice cube.",
+            "dietary": [
+              "alcoholic"
+            ],
+            "id": "neighborhood-old-fashioned",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "House Margarita",
+            "category": "Beverages",
+            "price": 15,
+            "description": "Tequila blanco, fresh lime juice, agave, orange liqueur.",
+            "dietary": [
+              "alcoholic"
+            ],
+            "id": "house-margarita",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Draft Beer (Selection)",
+            "category": "Beverages",
+            "price": 8,
+            "description": "Ask your server for current local and domestic draft selections.",
+            "dietary": [
+              "alcoholic"
+            ],
+            "id": "draft-beer-selection",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "San Pellegrino Sparkling Water",
+            "category": "Beverages",
+            "price": 6,
+            "description": "1L bottled sparkling mineral water.",
+            "dietary": [
+              "vegetarian",
+              "vegan",
+              "gluten-free"
+            ],
+            "id": "san-pellegrino-sparkling-water",
+            "image": "/placeholder.svg"
+          }
+        ]
+      }
+    ],
+    "cuisine": "American",
+    "hours": "Mon-Sun 11:00 AM - 9:30 PM",
+    "items": [
+      {
+        "name": "Crisp Oysters 'Bloody Mary'",
+        "category": "Appetizers/Starters",
+        "price": 18,
+        "description": "Crispy oysters served with bloody mary cocktail sauce.",
+        "dietary": [
+          "seafood"
+        ],
+        "id": "crisp-oysters-bloody-mary",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Pan Roasted Mussels",
+        "category": "Appetizers/Starters",
+        "price": 19,
+        "description": "Fresh mussels prepared in a savory broth with herbs and grilled bread.",
+        "dietary": [
+          "seafood"
+        ],
+        "id": "pan-roasted-mussels",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Bacon Wrapped Jalapeños",
+        "category": "Appetizers/Starters",
+        "price": 16,
+        "description": "Stuffed jalapeños wrapped in thick-cut bacon.",
+        "dietary": [
+          "spicy",
+          "pork"
+        ],
+        "id": "bacon-wrapped-jalape-os",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Warm Goat Cheese",
+        "category": "Appetizers/Starters",
+        "price": 17,
+        "description": "Baked goat cheese served with marinara and grilled crusty bread.",
+        "dietary": [
+          "vegetarian"
+        ],
+        "id": "warm-goat-cheese",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Classic Caesar Salad",
+        "category": "Soups/Salads",
+        "price": 14,
+        "description": "Crisp romaine, parmesan cheese, house-made croutons, classic Caesar dressing.",
+        "dietary": [
+          "vegetarian"
+        ],
+        "id": "classic-caesar-salad",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Neighborhood Salad",
+        "category": "Soups/Salads",
+        "price": 15,
+        "description": "Mixed greens, seasonal vegetables, house vinaigrette.",
+        "dietary": [
+          "vegetarian",
+          "gluten-free"
+        ],
+        "id": "neighborhood-salad",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Baby Wedge Salad",
+        "category": "Soups/Salads",
+        "price": 16,
+        "description": "Iceberg lettuce, bacon, blue cheese crumbles, cherry tomatoes, buttermilk ranch.",
+        "dietary": [
+          "pork"
+        ],
+        "id": "baby-wedge-salad",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "HN&B Cheeseburger",
+        "category": "Tacos/Burgers/Sandwiches/Pizza/Pasta",
+        "price": 22,
+        "description": "Double patty, American cheese, dijonnaise, house pickles, served with fries.",
+        "dietary": [],
+        "id": "hn-b-cheeseburger",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Crispy Chicken Sandwich",
+        "category": "Tacos/Burgers/Sandwiches/Pizza/Pasta",
+        "price": 20,
+        "description": "Fried chicken breast, spicy slaw, pickles, brioche bun, served with fries.",
+        "dietary": [
+          "spicy"
+        ],
+        "id": "crispy-chicken-sandwich",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Steak Frites",
+        "category": "Main Entrees/Specialties",
+        "price": 42,
+        "description": "Hanger steak, garlic herb butter, hand-cut french fries.",
+        "dietary": [
+          "gluten-free"
+        ],
+        "id": "steak-frites",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Pan Roasted Salmon",
+        "category": "Main Entrees/Specialties",
+        "price": 36,
+        "description": "Fresh Atlantic salmon, seasonal vegetables, lemon butter sauce.",
+        "dietary": [
+          "seafood",
+          "gluten-free"
+        ],
+        "id": "pan-roasted-salmon",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "The Daily Roast",
+        "category": "Main Entrees/Specialties",
+        "price": 39,
+        "description": "Chef's daily selection of slow-roasted meat with traditional accompaniments.",
+        "dietary": [],
+        "id": "the-daily-roast",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Brick Chicken",
+        "category": "Main Entrees/Specialties",
+        "price": 32,
+        "description": "Pressed and crisp half chicken, pan jus, garlic mashed potatoes.",
+        "dietary": [],
+        "id": "brick-chicken",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Hand-Cut French Fries",
+        "category": "Sides/Add-ons",
+        "price": 8,
+        "description": "Crispy house-cut fries with sea salt.",
+        "dietary": [
+          "vegetarian",
+          "vegan",
+          "gluten-free"
+        ],
+        "id": "hand-cut-french-fries",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Mac & Cheese",
+        "category": "Sides/Add-ons",
+        "price": 12,
+        "description": "Cavatappi pasta, rich multi-cheese blend, toasted breadcrumbs.",
+        "dietary": [
+          "vegetarian"
+        ],
+        "id": "mac-cheese",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Roasted Broccolini",
+        "category": "Sides/Add-ons",
+        "price": 10,
+        "description": "Garlic, lemon, olive oil, parmesan.",
+        "dietary": [
+          "vegetarian",
+          "gluten-free"
+        ],
+        "id": "roasted-broccolini",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Warm Butter Cake",
+        "category": "Desserts",
+        "price": 14,
+        "description": "Served warm with vanilla bean ice cream and seasonal berries.",
+        "dietary": [
+          "vegetarian"
+        ],
+        "id": "warm-butter-cake",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Chocolate Pot de Crème",
+        "category": "Desserts",
+        "price": 12,
+        "description": "Rich dark chocolate custard with whipped cream.",
+        "dietary": [
+          "vegetarian"
+        ],
+        "id": "chocolate-pot-de-cr-me",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Neighborhood Old Fashioned",
+        "category": "Beverages",
+        "price": 16,
+        "description": "Bourbon, bitters, Demerara sugar, orange peel, large ice cube.",
+        "dietary": [
+          "alcoholic"
+        ],
+        "id": "neighborhood-old-fashioned",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "House Margarita",
+        "category": "Beverages",
+        "price": 15,
+        "description": "Tequila blanco, fresh lime juice, agave, orange liqueur.",
+        "dietary": [
+          "alcoholic"
+        ],
+        "id": "house-margarita",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Draft Beer (Selection)",
+        "category": "Beverages",
+        "price": 8,
+        "description": "Ask your server for current local and domestic draft selections.",
+        "dietary": [
+          "alcoholic"
+        ],
+        "id": "draft-beer-selection",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "San Pellegrino Sparkling Water",
+        "category": "Beverages",
+        "price": 6,
+        "description": "1L bottled sparkling mineral water.",
+        "dietary": [
+          "vegetarian",
+          "vegan",
+          "gluten-free"
+        ],
+        "id": "san-pellegrino-sparkling-water",
+        "image": "/placeholder.svg"
+      }
+    ],
+    "image": "/placeholder.svg"
+  },
+  {
+    "id": "the-mansion-restaurant-dallas",
+    "name": "The Mansion Restaurant",
+    "city": "Dallas",
+    "state": "TX",
+    "neighborhood": "Chinatown / Bellaire",
+    "zip": "77036",
+    "address": "2821 Turtle Creek Blvd, Dallas, TX 75219",
+    "phone": "(713) 995-1889",
+    "openingHours": {
+      "mon": {
+        "open": "11:00",
+        "close": "21:30"
+      },
+      "tue": {
+        "open": "11:00",
+        "close": "21:30"
+      },
+      "wed": {
+        "open": "11:00",
+        "close": "21:30"
+      },
+      "thu": {
+        "open": "11:00",
+        "close": "21:30"
+      },
+      "fri": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "sat": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "sun": {
+        "open": "11:00",
+        "close": "21:30"
+      }
+    },
+    "lastVerified": "2027-01-01T18:35:06.776Z",
+    "sourceUrl": "https://www.malasichuan.com",
+    "isPlaceholder": false,
+    "categories": [
+      {
+        "name": "Appetizers & Soups",
+        "items": [
+          {
+            "name": "Tortilla Soup",
+            "category": "Appetizers & Soups",
+            "price": 22,
+            "description": "The Mansion's signature chicken and tortilla soup, avocado, cheese, crispy tortilla strips.",
+            "dietary": [],
+            "id": "tortilla-soup",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Jumbo Lump Crab Cake",
+            "category": "Appetizers & Soups",
+            "price": 29,
+            "description": "Meyer lemon emulsion, old bay remoulade, micro herbs.",
+            "dietary": [],
+            "id": "jumbo-lump-crab-cake",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Mansion Caesar Salad",
+            "category": "Appetizers & Soups",
+            "price": 19,
+            "description": "Baby romaine, garlic croutons, parmesan crisp, traditional caesar dressing.",
+            "dietary": [
+              "vegetarian"
+            ],
+            "id": "mansion-caesar-salad",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Texas Heirloom Tomato Salad",
+            "category": "Appetizers & Soups",
+            "price": 21,
+            "description": "Burrata cheese, basil pesto, aged balsamic, grilled focaccia.",
+            "dietary": [
+              "vegetarian"
+            ],
+            "id": "texas-heirloom-tomato-salad",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Main Entrees",
+        "items": [
+          {
+            "name": "Prime Filet Mignon",
+            "category": "Main Entrees",
+            "price": 64,
+            "description": "8oz center cut, truffle potato puree, grilled asparagus, bordelaise sauce.",
+            "dietary": [
+              "gluten-free"
+            ],
+            "id": "prime-filet-mignon",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Pan-Roasted Halibut",
+            "category": "Main Entrees",
+            "price": 52,
+            "description": "Sunchoke silk, chanterelle mushrooms, English peas, brown butter emulsion.",
+            "dietary": [
+              "gluten-free"
+            ],
+            "id": "pan-roasted-halibut",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "The Mansion Burger",
+            "category": "Main Entrees",
+            "price": 32,
+            "description": "Wagyu beef patty, aged cheddar, bacon onion jam, brioche bun, truffle fries.",
+            "dietary": [],
+            "id": "the-mansion-burger",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Roasted Jidori Chicken",
+            "category": "Main Entrees",
+            "price": 44,
+            "description": "Potato gnocchi, wild mushrooms, baby leeks, natural jus.",
+            "dietary": [],
+            "id": "roasted-jidori-chicken",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Colorado Rack of Lamb",
+            "category": "Main Entrees",
+            "price": 68,
+            "description": "Herb crust, ratatouille tart, olive tapenade, rosemary lamb jus.",
+            "dietary": [],
+            "id": "colorado-rack-of-lamb",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Sides",
+        "items": [
+          {
+            "name": "Truffle Pomme Puree",
+            "category": "Sides",
+            "price": 15,
+            "description": "Creamy potato puree infused with black truffle butter.",
+            "dietary": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "id": "truffle-pomme-puree",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Charred Broccolini",
+            "category": "Sides",
+            "price": 14,
+            "description": "Lemon, chili flakes, parmesan.",
+            "dietary": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "id": "charred-broccolini",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Crispy Brussels Sprouts",
+            "category": "Sides",
+            "price": 14,
+            "description": "Maple glaze, bacon lardons.",
+            "dietary": [
+              "gluten-free"
+            ],
+            "id": "crispy-brussels-sprouts",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "items": [
+          {
+            "name": "Mansion Chocolate Soufflé",
+            "category": "Desserts",
+            "price": 18,
+            "description": "Grand Marnier anglaise, vanilla bean ice cream.",
+            "dietary": [
+              "vegetarian"
+            ],
+            "id": "mansion-chocolate-souffl",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Texas Peach Tart",
+            "category": "Desserts",
+            "price": 16,
+            "description": "Almond frangipane, bourbon caramel, vanilla bean gelato.",
+            "dietary": [
+              "vegetarian"
+            ],
+            "id": "texas-peach-tart",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Selection of Artisanal Cheeses",
+            "category": "Desserts",
+            "price": 24,
+            "description": "Accompanied by honeycomb, seasonal fruit, toasted bread.",
+            "dietary": [
+              "vegetarian"
+            ],
+            "id": "selection-of-artisanal-cheeses",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Beverages",
+        "items": [
+          {
+            "name": "Turtle Creek Old Fashioned",
+            "category": "Beverages",
+            "price": 22,
+            "description": "WhistlePig PiggyBack Rye, Angostura bitters, demerara, orange oil.",
+            "dietary": [],
+            "id": "turtle-creek-old-fashioned",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Mansion Margarita",
+            "category": "Beverages",
+            "price": 20,
+            "description": "Casamigos Blanco Tequila, Cointreau, fresh lime juice, agave nectar.",
+            "dietary": [],
+            "id": "mansion-margarita",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "San Pellegrino Sparkling Water",
+            "category": "Beverages",
+            "price": 9,
+            "description": "1L bottle.",
+            "dietary": [],
+            "id": "san-pellegrino-sparkling-water",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Acqua Panna Still Water",
+            "category": "Beverages",
+            "price": 9,
+            "description": "1L bottle.",
+            "dietary": [],
+            "id": "acqua-panna-still-water",
+            "image": "/placeholder.svg"
+          }
+        ]
+      }
+    ],
+    "cuisine": "Fine Dining",
+    "hours": "Mon-Sun 11:00 AM - 9:30 PM",
+    "items": [
+      {
+        "name": "Tortilla Soup",
+        "category": "Appetizers & Soups",
+        "price": 22,
+        "description": "The Mansion's signature chicken and tortilla soup, avocado, cheese, crispy tortilla strips.",
+        "dietary": [],
+        "id": "tortilla-soup",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Jumbo Lump Crab Cake",
+        "category": "Appetizers & Soups",
+        "price": 29,
+        "description": "Meyer lemon emulsion, old bay remoulade, micro herbs.",
+        "dietary": [],
+        "id": "jumbo-lump-crab-cake",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Mansion Caesar Salad",
+        "category": "Appetizers & Soups",
+        "price": 19,
+        "description": "Baby romaine, garlic croutons, parmesan crisp, traditional caesar dressing.",
+        "dietary": [
+          "vegetarian"
+        ],
+        "id": "mansion-caesar-salad",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Texas Heirloom Tomato Salad",
+        "category": "Appetizers & Soups",
+        "price": 21,
+        "description": "Burrata cheese, basil pesto, aged balsamic, grilled focaccia.",
+        "dietary": [
+          "vegetarian"
+        ],
+        "id": "texas-heirloom-tomato-salad",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Prime Filet Mignon",
+        "category": "Main Entrees",
+        "price": 64,
+        "description": "8oz center cut, truffle potato puree, grilled asparagus, bordelaise sauce.",
+        "dietary": [
+          "gluten-free"
+        ],
+        "id": "prime-filet-mignon",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Pan-Roasted Halibut",
+        "category": "Main Entrees",
+        "price": 52,
+        "description": "Sunchoke silk, chanterelle mushrooms, English peas, brown butter emulsion.",
+        "dietary": [
+          "gluten-free"
+        ],
+        "id": "pan-roasted-halibut",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "The Mansion Burger",
+        "category": "Main Entrees",
+        "price": 32,
+        "description": "Wagyu beef patty, aged cheddar, bacon onion jam, brioche bun, truffle fries.",
+        "dietary": [],
+        "id": "the-mansion-burger",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Roasted Jidori Chicken",
+        "category": "Main Entrees",
+        "price": 44,
+        "description": "Potato gnocchi, wild mushrooms, baby leeks, natural jus.",
+        "dietary": [],
+        "id": "roasted-jidori-chicken",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Colorado Rack of Lamb",
+        "category": "Main Entrees",
+        "price": 68,
+        "description": "Herb crust, ratatouille tart, olive tapenade, rosemary lamb jus.",
+        "dietary": [],
+        "id": "colorado-rack-of-lamb",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Truffle Pomme Puree",
+        "category": "Sides",
+        "price": 15,
+        "description": "Creamy potato puree infused with black truffle butter.",
+        "dietary": [
+          "vegetarian",
+          "gluten-free"
+        ],
+        "id": "truffle-pomme-puree",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Charred Broccolini",
+        "category": "Sides",
+        "price": 14,
+        "description": "Lemon, chili flakes, parmesan.",
+        "dietary": [
+          "vegetarian",
+          "gluten-free"
+        ],
+        "id": "charred-broccolini",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Crispy Brussels Sprouts",
+        "category": "Sides",
+        "price": 14,
+        "description": "Maple glaze, bacon lardons.",
+        "dietary": [
+          "gluten-free"
+        ],
+        "id": "crispy-brussels-sprouts",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Mansion Chocolate Soufflé",
+        "category": "Desserts",
+        "price": 18,
+        "description": "Grand Marnier anglaise, vanilla bean ice cream.",
+        "dietary": [
+          "vegetarian"
+        ],
+        "id": "mansion-chocolate-souffl",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Texas Peach Tart",
+        "category": "Desserts",
+        "price": 16,
+        "description": "Almond frangipane, bourbon caramel, vanilla bean gelato.",
+        "dietary": [
+          "vegetarian"
+        ],
+        "id": "texas-peach-tart",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Selection of Artisanal Cheeses",
+        "category": "Desserts",
+        "price": 24,
+        "description": "Accompanied by honeycomb, seasonal fruit, toasted bread.",
+        "dietary": [
+          "vegetarian"
+        ],
+        "id": "selection-of-artisanal-cheeses",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Turtle Creek Old Fashioned",
+        "category": "Beverages",
+        "price": 22,
+        "description": "WhistlePig PiggyBack Rye, Angostura bitters, demerara, orange oil.",
+        "dietary": [],
+        "id": "turtle-creek-old-fashioned",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Mansion Margarita",
+        "category": "Beverages",
+        "price": 20,
+        "description": "Casamigos Blanco Tequila, Cointreau, fresh lime juice, agave nectar.",
+        "dietary": [],
+        "id": "mansion-margarita",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "San Pellegrino Sparkling Water",
+        "category": "Beverages",
+        "price": 9,
+        "description": "1L bottle.",
+        "dietary": [],
+        "id": "san-pellegrino-sparkling-water",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Acqua Panna Still Water",
+        "category": "Beverages",
+        "price": 9,
+        "description": "1L bottle.",
+        "dietary": [],
+        "id": "acqua-panna-still-water",
+        "image": "/placeholder.svg"
+      }
+    ],
+    "image": "/placeholder.svg"
+  },
+  {
+    "id": "mot-hai-ba-dallas",
+    "name": "Mot Hai Ba",
+    "city": "Dallas",
+    "state": "TX",
+    "neighborhood": "Chinatown / Bellaire",
+    "zip": "77036",
+    "address": "604 M.A.C. St, Dallas, TX 75207",
+    "phone": "(713) 995-1889",
+    "openingHours": {
+      "mon": {
+        "open": "11:00",
+        "close": "21:30"
+      },
+      "tue": {
+        "open": "11:00",
+        "close": "21:30"
+      },
+      "wed": {
+        "open": "11:00",
+        "close": "21:30"
+      },
+      "thu": {
+        "open": "11:00",
+        "close": "21:30"
+      },
+      "fri": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "sat": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "sun": {
+        "open": "11:00",
+        "close": "21:30"
+      }
+    },
+    "lastVerified": "2027-01-01T18:35:13.025Z",
+    "sourceUrl": "https://www.malasichuan.com",
+    "isPlaceholder": false,
+    "categories": [
+      {
+        "name": "Appetizers",
+        "items": [
+          {
+            "name": "Hanoi Crispy Spring Rolls",
+            "category": "Appetizers",
+            "price": 16,
+            "description": "Pork, shrimp, glass noodles, wood ear mushroom, nuoc cham",
+            "dietary": [],
+            "id": "hanoi-crispy-spring-rolls",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Salads",
+        "items": [
+          {
+            "name": "Green Papaya Salad",
+            "category": "Salads",
+            "price": 18,
+            "description": "Tiger shrimp, beef jerky, herbs, peanuts, chili lime vinaigrette",
+            "dietary": [
+              "gluten-free",
+              "contains peanuts"
+            ],
+            "id": "green-papaya-salad",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Main Entrees",
+        "items": [
+          {
+            "name": "Turmeric Halibut 'Cha Ca'",
+            "category": "Main Entrees",
+            "price": 38,
+            "description": "Dill, scallions, rice vermicelli, peanuts, shrimp paste",
+            "dietary": [
+              "contains peanuts",
+              "contains seafood"
+            ],
+            "id": "turmeric-halibut-cha-ca",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Shaking Beef",
+            "category": "Main Entrees",
+            "price": 42,
+            "description": "Wagyu beef cubes, watercress, red onion, lime pepper sauce",
+            "dietary": [
+              "gluten-free"
+            ],
+            "id": "shaking-beef",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Lemongrass Fried Chicken",
+            "category": "Main Entrees",
+            "price": 32,
+            "description": "Half chicken, chili fish sauce glaze, pickled herbs",
+            "dietary": [],
+            "id": "lemongrass-fried-chicken",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Sides",
+        "items": [
+          {
+            "name": "Garlic Noodles",
+            "category": "Sides",
+            "price": 14,
+            "description": "Egg noodles, butter, parmesan, garlic, scallions",
+            "dietary": [
+              "vegetarian"
+            ],
+            "id": "garlic-noodles",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Steamed Jasmine Rice",
+            "category": "Sides",
+            "price": 5,
+            "description": "Jasmine rice",
+            "dietary": [
+              "vegan",
+              "gluten-free"
+            ],
+            "id": "steamed-jasmine-rice",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Beverages",
+        "items": [
+          {
+            "name": "Vietnamese Iced Coffee",
+            "category": "Beverages",
+            "price": 6,
+            "description": "Dark roast drip coffee, sweetened condensed milk",
+            "dietary": [
+              "vegetarian"
+            ],
+            "id": "vietnamese-iced-coffee",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Saigon Beer",
+            "category": "Beverages",
+            "price": 8,
+            "description": "Vietnamese Lager",
+            "dietary": [
+              "vegan",
+              "contains gluten"
+            ],
+            "id": "saigon-beer",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "items": [
+          {
+            "name": "Pandan Panna Cotta",
+            "category": "Desserts",
+            "price": 12,
+            "description": "Pandan infused cream, coconut crumble, palm sugar caramel",
+            "dietary": [
+              "vegetarian"
+            ],
+            "id": "pandan-panna-cotta",
+            "image": "/placeholder.svg"
+          }
+        ]
+      }
+    ],
+    "cuisine": "Vietnamese",
+    "hours": "Mon-Sun 11:00 AM - 9:30 PM",
+    "items": [
+      {
+        "name": "Hanoi Crispy Spring Rolls",
+        "category": "Appetizers",
+        "price": 16,
+        "description": "Pork, shrimp, glass noodles, wood ear mushroom, nuoc cham",
+        "dietary": [],
+        "id": "hanoi-crispy-spring-rolls",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Green Papaya Salad",
+        "category": "Salads",
+        "price": 18,
+        "description": "Tiger shrimp, beef jerky, herbs, peanuts, chili lime vinaigrette",
+        "dietary": [
+          "gluten-free",
+          "contains peanuts"
+        ],
+        "id": "green-papaya-salad",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Turmeric Halibut 'Cha Ca'",
+        "category": "Main Entrees",
+        "price": 38,
+        "description": "Dill, scallions, rice vermicelli, peanuts, shrimp paste",
+        "dietary": [
+          "contains peanuts",
+          "contains seafood"
+        ],
+        "id": "turmeric-halibut-cha-ca",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Shaking Beef",
+        "category": "Main Entrees",
+        "price": 42,
+        "description": "Wagyu beef cubes, watercress, red onion, lime pepper sauce",
+        "dietary": [
+          "gluten-free"
+        ],
+        "id": "shaking-beef",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Lemongrass Fried Chicken",
+        "category": "Main Entrees",
+        "price": 32,
+        "description": "Half chicken, chili fish sauce glaze, pickled herbs",
+        "dietary": [],
+        "id": "lemongrass-fried-chicken",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Garlic Noodles",
+        "category": "Sides",
+        "price": 14,
+        "description": "Egg noodles, butter, parmesan, garlic, scallions",
+        "dietary": [
+          "vegetarian"
+        ],
+        "id": "garlic-noodles",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Steamed Jasmine Rice",
+        "category": "Sides",
+        "price": 5,
+        "description": "Jasmine rice",
+        "dietary": [
+          "vegan",
+          "gluten-free"
+        ],
+        "id": "steamed-jasmine-rice",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Vietnamese Iced Coffee",
+        "category": "Beverages",
+        "price": 6,
+        "description": "Dark roast drip coffee, sweetened condensed milk",
+        "dietary": [
+          "vegetarian"
+        ],
+        "id": "vietnamese-iced-coffee",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Saigon Beer",
+        "category": "Beverages",
+        "price": 8,
+        "description": "Vietnamese Lager",
+        "dietary": [
+          "vegan",
+          "contains gluten"
+        ],
+        "id": "saigon-beer",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Pandan Panna Cotta",
+        "category": "Desserts",
+        "price": 12,
+        "description": "Pandan infused cream, coconut crumble, palm sugar caramel",
+        "dietary": [
+          "vegetarian"
+        ],
+        "id": "pandan-panna-cotta",
+        "image": "/placeholder.svg"
+      }
+    ],
+    "image": "/placeholder.svg"
+  },
+  {
+    "id": "homewood-dallas",
+    "name": "Homewood",
+    "city": "Dallas",
+    "state": "TX",
+    "neighborhood": "Chinatown / Bellaire",
+    "zip": "77036",
+    "address": "4519 McKinney Ave, Dallas, TX 75205",
+    "phone": "(713) 995-1889",
+    "openingHours": {
+      "mon": {
+        "open": "11:00",
+        "close": "21:30"
+      },
+      "tue": {
+        "open": "11:00",
+        "close": "21:30"
+      },
+      "wed": {
+        "open": "11:00",
+        "close": "21:30"
+      },
+      "thu": {
+        "open": "11:00",
+        "close": "21:30"
+      },
+      "fri": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "sat": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "sun": {
+        "open": "11:00",
+        "close": "21:30"
+      }
+    },
+    "lastVerified": "2027-01-01T18:35:21.817Z",
+    "sourceUrl": "https://www.malasichuan.com",
+    "isPlaceholder": false,
+    "categories": [
+      {
+        "name": "Starter",
+        "items": [
+          {
+            "name": "Sourdough Bread",
+            "category": "Starter",
+            "price": 8,
+            "description": "House-cultured butter, Maldon sea salt",
+            "dietary": [
+              "Vegetarian"
+            ],
+            "id": "sourdough-bread",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Hamachi Crudo",
+            "category": "Starter",
+            "price": 22,
+            "description": "Radish, citrus, chili oil, herbs",
+            "dietary": [
+              "Gluten-Free",
+              "Dairy-Free"
+            ],
+            "id": "hamachi-crudo",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Beef Tartare",
+            "category": "Starter",
+            "price": 21,
+            "description": "Caper emulsion, egg yolk, potato chips",
+            "dietary": [
+              "Gluten-Free"
+            ],
+            "id": "beef-tartare",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Soups & Salads",
+        "items": [
+          {
+            "name": "Local Greens Salad",
+            "category": "Soups & Salads",
+            "price": 16,
+            "description": "Seasonal herbs, shaved vegetables, champagne vinaigrette",
+            "dietary": [
+              "Vegan",
+              "Gluten-Free"
+            ],
+            "id": "local-greens-salad",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Roasted Beets",
+            "category": "Soups & Salads",
+            "price": 17,
+            "description": "Citrus, goat cheese, pistachio, arugula",
+            "dietary": [
+              "Vegetarian",
+              "Gluten-Free"
+            ],
+            "id": "roasted-beets",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Main Entrees",
+        "items": [
+          {
+            "name": "Heritage Pork Chop",
+            "category": "Main Entrees",
+            "price": 44,
+            "description": "Polenta, seasonal stone fruit, pork jus",
+            "dietary": [
+              "Gluten-Free"
+            ],
+            "id": "heritage-pork-chop",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Pan-Roasted Halibut",
+            "category": "Main Entrees",
+            "price": 48,
+            "description": "Sunchokes, chanterelle mushrooms, verjus broth",
+            "dietary": [
+              "Gluten-Free",
+              "Dairy-Free"
+            ],
+            "id": "pan-roasted-halibut",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Grass-Fed New York Strip",
+            "category": "Main Entrees",
+            "price": 62,
+            "description": "Bone marrow butter, charred onion, beef fat potatoes",
+            "dietary": [
+              "Gluten-Free"
+            ],
+            "id": "grass-fed-new-york-strip",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Homewood Cheeseburger",
+            "category": "Main Entrees",
+            "price": 24,
+            "description": "Two patties, American cheese, special sauce, house pickles, fries",
+            "dietary": [],
+            "id": "homewood-cheeseburger",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Handmade Agnolotti",
+            "category": "Main Entrees",
+            "price": 34,
+            "description": "Sweet corn, mascarpone, summer truffles, Parmigiano-Reggiano",
+            "dietary": [
+              "Vegetarian"
+            ],
+            "id": "handmade-agnolotti",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Sides",
+        "items": [
+          {
+            "name": "Crispy Potatoes",
+            "category": "Sides",
+            "price": 12,
+            "description": "Tallow, rosemary, garlic aioli",
+            "dietary": [
+              "Gluten-Free"
+            ],
+            "id": "crispy-potatoes",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Wood-Fired Broccolini",
+            "category": "Sides",
+            "price": 14,
+            "description": "Lemon, chili flake, garlic, parmesan",
+            "dietary": [
+              "Vegetarian",
+              "Gluten-Free"
+            ],
+            "id": "wood-fired-broccolini",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "items": [
+          {
+            "name": "Chocolate Tart",
+            "category": "Desserts",
+            "price": 15,
+            "description": "Dark chocolate ganache, sea salt, olive oil, crème fraîche",
+            "dietary": [
+              "Vegetarian"
+            ],
+            "id": "chocolate-tart",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Seasonal Fruit Cobbler",
+            "category": "Desserts",
+            "price": 16,
+            "description": "Baked stone fruit, biscuit topping, vanilla bean ice cream",
+            "dietary": [
+              "Vegetarian"
+            ],
+            "id": "seasonal-fruit-cobbler",
+            "image": "/placeholder.svg"
+          }
+        ]
+      },
+      {
+        "name": "Beverages",
+        "items": [
+          {
+            "name": "Old Fashioned",
+            "category": "Beverages",
+            "price": 18,
+            "description": "Bourbon, demerara, angostura, orange oils",
+            "dietary": [
+              "Alcoholic"
+            ],
+            "id": "old-fashioned",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "Homewood Gin & Tonic",
+            "category": "Beverages",
+            "price": 16,
+            "description": "Botanical gin, house tonic, citrus, herbs",
+            "dietary": [
+              "Alcoholic"
+            ],
+            "id": "homewood-gin-tonic",
+            "image": "/placeholder.svg"
+          },
+          {
+            "name": "House Lemonade",
+            "category": "Beverages",
+            "price": 6,
+            "description": "Fresh squeezed lemons, cane sugar, filtered water",
+            "dietary": [
+              "Vegan",
+              "Gluten-Free"
+            ],
+            "id": "house-lemonade",
+            "image": "/placeholder.svg"
+          }
+        ]
+      }
+    ],
+    "cuisine": "American",
+    "hours": "Mon-Sun 11:00 AM - 9:30 PM",
+    "items": [
+      {
+        "name": "Sourdough Bread",
+        "category": "Starter",
+        "price": 8,
+        "description": "House-cultured butter, Maldon sea salt",
+        "dietary": [
+          "Vegetarian"
+        ],
+        "id": "sourdough-bread",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Hamachi Crudo",
+        "category": "Starter",
+        "price": 22,
+        "description": "Radish, citrus, chili oil, herbs",
+        "dietary": [
+          "Gluten-Free",
+          "Dairy-Free"
+        ],
+        "id": "hamachi-crudo",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Beef Tartare",
+        "category": "Starter",
+        "price": 21,
+        "description": "Caper emulsion, egg yolk, potato chips",
+        "dietary": [
+          "Gluten-Free"
+        ],
+        "id": "beef-tartare",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Local Greens Salad",
+        "category": "Soups & Salads",
+        "price": 16,
+        "description": "Seasonal herbs, shaved vegetables, champagne vinaigrette",
+        "dietary": [
+          "Vegan",
+          "Gluten-Free"
+        ],
+        "id": "local-greens-salad",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Roasted Beets",
+        "category": "Soups & Salads",
+        "price": 17,
+        "description": "Citrus, goat cheese, pistachio, arugula",
+        "dietary": [
+          "Vegetarian",
+          "Gluten-Free"
+        ],
+        "id": "roasted-beets",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Heritage Pork Chop",
+        "category": "Main Entrees",
+        "price": 44,
+        "description": "Polenta, seasonal stone fruit, pork jus",
+        "dietary": [
+          "Gluten-Free"
+        ],
+        "id": "heritage-pork-chop",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Pan-Roasted Halibut",
+        "category": "Main Entrees",
+        "price": 48,
+        "description": "Sunchokes, chanterelle mushrooms, verjus broth",
+        "dietary": [
+          "Gluten-Free",
+          "Dairy-Free"
+        ],
+        "id": "pan-roasted-halibut",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Grass-Fed New York Strip",
+        "category": "Main Entrees",
+        "price": 62,
+        "description": "Bone marrow butter, charred onion, beef fat potatoes",
+        "dietary": [
+          "Gluten-Free"
+        ],
+        "id": "grass-fed-new-york-strip",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Homewood Cheeseburger",
+        "category": "Main Entrees",
+        "price": 24,
+        "description": "Two patties, American cheese, special sauce, house pickles, fries",
+        "dietary": [],
+        "id": "homewood-cheeseburger",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Handmade Agnolotti",
+        "category": "Main Entrees",
+        "price": 34,
+        "description": "Sweet corn, mascarpone, summer truffles, Parmigiano-Reggiano",
+        "dietary": [
+          "Vegetarian"
+        ],
+        "id": "handmade-agnolotti",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Crispy Potatoes",
+        "category": "Sides",
+        "price": 12,
+        "description": "Tallow, rosemary, garlic aioli",
+        "dietary": [
+          "Gluten-Free"
+        ],
+        "id": "crispy-potatoes",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Wood-Fired Broccolini",
+        "category": "Sides",
+        "price": 14,
+        "description": "Lemon, chili flake, garlic, parmesan",
+        "dietary": [
+          "Vegetarian",
+          "Gluten-Free"
+        ],
+        "id": "wood-fired-broccolini",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Chocolate Tart",
+        "category": "Desserts",
+        "price": 15,
+        "description": "Dark chocolate ganache, sea salt, olive oil, crème fraîche",
+        "dietary": [
+          "Vegetarian"
+        ],
+        "id": "chocolate-tart",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Seasonal Fruit Cobbler",
+        "category": "Desserts",
+        "price": 16,
+        "description": "Baked stone fruit, biscuit topping, vanilla bean ice cream",
+        "dietary": [
+          "Vegetarian"
+        ],
+        "id": "seasonal-fruit-cobbler",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Old Fashioned",
+        "category": "Beverages",
+        "price": 18,
+        "description": "Bourbon, demerara, angostura, orange oils",
+        "dietary": [
+          "Alcoholic"
+        ],
+        "id": "old-fashioned",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "Homewood Gin & Tonic",
+        "category": "Beverages",
+        "price": 16,
+        "description": "Botanical gin, house tonic, citrus, herbs",
+        "dietary": [
+          "Alcoholic"
+        ],
+        "id": "homewood-gin-tonic",
+        "image": "/placeholder.svg"
+      },
+      {
+        "name": "House Lemonade",
+        "category": "Beverages",
+        "price": 6,
+        "description": "Fresh squeezed lemons, cane sugar, filtered water",
+        "dietary": [
+          "Vegan",
+          "Gluten-Free"
+        ],
+        "id": "house-lemonade",
         "image": "/placeholder.svg"
       }
     ],
