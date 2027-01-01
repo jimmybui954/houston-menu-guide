@@ -27,6 +27,7 @@ if (!API_KEY) {
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const slugify = (t) => String(t || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+const isLocObj = (v) => v && typeof v === "object" && !Array.isArray(v) && ("en" in v || "es" in v);
 
 function getText(val) {
   if (!val) return "";
@@ -35,11 +36,11 @@ function getText(val) {
   return String(val).trim();
 }
 
-function toLocalized(newStr, oldVal) {
-  const clean = getText(newStr);
-  if (oldVal && typeof oldVal === "object" && !Array.isArray(oldVal)) {
-    return { ...oldVal, en: clean || oldVal.en || "" };
-  }
+function formatField(val, shouldBeLocalized, fallbackObj) {
+  const clean = getText(val);
+  if (!shouldBeLocalized) return clean;
+  if (isLocObj(val)) return { ...val, en: clean || val.en || "" };
+  if (isLocObj(fallbackObj)) return { ...fallbackObj, en: clean || fallbackObj.en || "" };
   return { en: clean, es: clean, zh: clean, vi: clean, tl: clean };
 }
 
@@ -117,6 +118,62 @@ function extractAllDishes(restaurant) {
   return [];
 }
 
+// Detect exact field types from the first valid restaurant in houstonMenus.ts
+function detectSchemaShape(menus) {
+  const sample = menus[0] || {};
+  const sampleDishes = extractAllDishes(sample);
+  const sampleDish = sampleDishes[0] || {};
+  return {
+    restNameLoc: isLocObj(sample.name),
+    restCuisineLoc: isLocObj(sample.cuisine),
+    restAddressLoc: isLocObj(sample.address),
+    dishNameLoc: isLocObj(sampleDish.name),
+    dishCatLoc: isLocObj(sampleDish.category),
+    dishDescLoc: isLocObj(sampleDish.description),
+    template: sample,
+  };
+}
+
+// Normalize any restaurant object to strictly match the detected schema so React never crashes
+function normalizeRestaurantSchema(rest, shape) {
+  const dishes = extractAllDishes(rest).map((d) => ({
+    ...d,
+    id: d.id || slugify(getText(d.name)),
+    name: formatField(d.name, shape.dishNameLoc, d.name),
+    category: formatField(d.category || "Main Menu", shape.dishCatLoc, d.category),
+    description: formatField(d.description || "", shape.dishDescLoc, d.description),
+    price: typeof d.price === "number" ? d.price : Number(d.price) || 0,
+    image: d.image || "/placeholder.svg",
+    dietary: Array.isArray(d.dietary) ? d.dietary : [],
+  }));
+
+  const normalized = {
+    ...shape.template,
+    ...rest,
+    id: rest.id || slugify(getText(rest.name) + "-" + (getText(rest.city) || "tx")),
+    name: formatField(rest.name, shape.restNameLoc, rest.name),
+    city: getText(rest.city) || "Houston",
+    state: getText(rest.state) || "TX",
+    address: formatField(rest.address || "", shape.restAddressLoc, rest.address),
+    cuisine: formatField(rest.cuisine || "Restaurant", shape.restCuisineLoc, rest.cuisine),
+    hours: rest.hours && typeof rest.hours === "object" ? rest.hours : shape.template.hours || rest.hours || "",
+    image: rest.image || shape.template.image || "/placeholder.svg",
+    items: dishes,
+  };
+
+  if (Array.isArray(rest.menu) || Array.isArray(shape.template.menu)) normalized.menu = dishes;
+  if (Array.isArray(rest.categories) || Array.isArray(shape.template.categories)) {
+    const grouped = new Map();
+    for (const dish of dishes) {
+      const cat = getText(dish.category) || "Main Menu";
+      if (!grouped.has(cat)) grouped.set(cat, []);
+      grouped.get(cat).push(dish);
+    }
+    normalized.categories = Array.from(grouped.entries()).map(([name, items]) => ({ name, items }));
+  }
+  return normalized;
+}
+
 async function callGemini(prompt) {
   const host = ["https://generativelanguage", "googleapis", "com"].join(".");
   for (const model of MODELS) {
@@ -135,20 +192,15 @@ async function callGemini(prompt) {
           }),
         });
         if (res.status === 429 || res.status === 503) {
-          console.warn("  [" + model + "] Rate/load limit (" + res.status + "), retrying...");
           await sleep(attempt * 6000);
           continue;
         }
-        if (!res.ok) {
-          const errBody = await res.text();
-          throw new Error("HTTP " + res.status + ": " + errBody.slice(0, 160));
-        }
+        if (!res.ok) throw new Error("HTTP " + res.status);
         const data = await res.json();
         const raw = data?.candidates?.[0]?.content?.parts?.[0]?.text || "{}";
         const parsed = JSON.parse(raw);
         return Array.isArray(parsed) ? parsed[0] || {} : parsed;
       } catch (e) {
-        console.warn("  [" + model + "] Attempt " + attempt + " error: " + e.message);
         if (attempt < 4) await sleep(attempt * 4000);
       }
     }
@@ -163,18 +215,14 @@ async function ensureQueueHasRestaurants(unseen, existingKeys, progress) {
     const idx = (progress.areaIndex || 0) % TX_CITIES.length;
     const city = TX_CITIES[idx];
     progress.areaIndex = idx + 1;
-    console.log("Queue has " + unseen.length + " items. Scouting 40 real restaurants in " + city + ", TX...");
     try {
       const res = await callGemini(
-        'List 40 real, operating restaurants in "' + city + ', Texas" that have publicly available menus online. Include local favorites, neighborhood spots, and popular regional chains. Return ONLY a JSON object: { "restaurants": [{ "name": "Exact Name", "city": "' + city + '", "address": "Full street address", "cuisine": "Cuisine type" }] }'
+        'List 40 real, operating restaurants in "' + city + ', Texas" with publicly available menus. Return ONLY JSON: { "restaurants": [{ "name": "Exact Name", "city": "' + city + '", "address": "Full street address", "cuisine": "Cuisine type" }] }'
       );
       const list = Array.isArray(res?.restaurants) ? res.restaurants : Array.isArray(res) ? res : [];
       const freshOnes = list.filter((r) => getText(r?.name) && !existingKeys.has(keyOf(r)));
-      console.log("  Added " + freshOnes.length + " unseen restaurants from " + city + " to queue.");
       unseen = [...unseen, ...freshOnes];
-    } catch (e) {
-      console.warn("  Queue refill failed for " + city + ": " + e.message);
-    }
+    } catch {}
     await sleep(3000);
   }
   return unseen;
@@ -190,90 +238,76 @@ function buildMenuPrompt(r, existingDishes) {
     .join(", ");
 
   return [
-    'You are auditing and building an EXACT, 100% unabridged replica of the publicly available menu for "' + rName + '" located in "' + rCity + '" (' + rAddr + ").",
+    'Audit and build an EXACT, 100% unabridged replica of the publicly available menu for "' + rName + '" in "' + rCity + '" (' + rAddr + ").",
     savedList
-      ? "ALREADY SAVED ON OUR WEBSITE (" + existingDishes.length + " items): " + savedList + "\nYOUR TASK: Keep every valid item above, verify/update their prices, and find EVERY SINGLE MISSING DISH, SIDE, SAUCE, COMBO, AND DRINK from their public menu."
-      : "YOUR TASK: Extract EVERY SINGLE DISH, SIDE, COMBO, AND DRINK from their public menu.",
-    "Check ALL sections systematically: Appetizers/Starters, Soups/Salads, Main Entrees/Specialties, Tacos/Burgers/Sandwiches/Pizza/Pasta, Sides/Add-ons, Kids/Lunch Specials, Desserts, and ALL Beverages (sodas, teas, coffees, juices, smoothies, mocktails).",
-    "Strict Rules:",
-    "- Never summarize or limit to popular items; include the entire public menu.",
-    "- Use exact numeric prices (e.g., 13.50) when publicly listed, or null if unknown.",
-    '- Return ONLY a JSON object with exact keys: { "name": "' + rName + '", "city": "' + rCity + '", "state": "TX", "address": "Street address", "cuisine": "Cuisine", "hours": "Hours", "items": [{ "name": "Exact Dish Name", "category": "Section Name", "price": 12.99, "description": "Menu description", "dietary": [] }] }',
-  ].join("\n");
+      ? "ALREADY SAVED (" + existingDishes.length + " items): " + savedList + "\nKeep valid items, verify prices, and find EVERY SINGLE MISSING DISH, SIDE, SAUCE, COMBO, AND DRINK."
+      : "Extract EVERY SINGLE DISH, SIDE, COMBO, AND DRINK from their public menu.",
+    "Check ALL sections: Appetizers/Starters, Soups/Salads, Main Entrees/Specialties, Tacos/Burgers/Sandwiches/Pizza/Pasta, Sides/Add-ons, Kids/Lunch Specials, Desserts, and ALL Beverages.",
+'Return ONLY JSON: { "name": "' + rName + '", "city": "' + rCity + '", "state": "TX", "address": "Street address", "cuisine": "Cuisine", "items": [{ "name": "Exact Dish Name", "category": "Section Name", "price": 12.99, "description": "Menu description", "dietary": [] }] }',
+].join("\n");
 }
-
-function mergeRestaurant(existing, fresh, siteUsesLocalized) {
-  const oldDishes = extractAllDishes(existing);
-  const newDishes = extractAllDishes(fresh);
-  const usesLocalized =
-    siteUsesLocalized ||
-    (existing.name && typeof existing.name === "object") ||
-    (oldDishes[0] && typeof oldDishes[0].name === "object");
-
-  const map = new Map();
-  for (const old of oldDishes) {
-    const k = getText(old?.name).toLowerCase();
-    if (k) map.set(k, old);
-  }
-
-  let added = 0;
-  for (const item of newDishes) {
-    const rawName = getText(item?.name);
-    const k = rawName.toLowerCase();
-    if (!k) continue;
-    const prev = map.get(k);
-    if (!prev) added++;
-
-    const rawCat = getText(item.category) || getText(prev?.category) || "Main Menu";
-    const rawDesc = getText(item.description) || getText(prev?.description) || "";
-
-    map.set(k, {
-      ...prev,
-      ...item,
-      name: usesLocalized ? toLocalized(rawName, prev?.name) : rawName,
-      category: usesLocalized ? toLocalized(rawCat, prev?.category) : rawCat,
-      description: usesLocalized ? toLocalized(rawDesc, prev?.description) : rawDesc,
-      price: item.price ?? prev?.price ?? null,
-      dietary: Array.isArray(item.dietary) ? item.dietary : prev?.dietary || [],
-    });
-  }
-
-  const mergedItems = Array.from(map.values());
-const finalName = getText(existing.name) || getText(fresh.name);
-const finalCity = getText(existing.city) || getText(fresh.city) || "Houston";
-const updated = {
+function mergeRestaurant(existing, fresh, shape) {
+const oldDishes = extractAllDishes(existing);
+const newDishes = extractAllDishes(fresh);
+const map = new Map();
+for (const old of oldDishes) {
+const k = getText(old?.name).toLowerCase();
+if (k) map.set(k, old);
+}
+let added = 0;
+for (const item of newDishes) {
+const rawName = getText(item?.name);
+const k = rawName.toLowerCase();
+if (!k) continue;
+const prev = map.get(k);
+if (!prev) added++;
+map.set(k, {
+...prev,
+...item,
+id: prev?.id || slugify(rawName),
+name: formatField(rawName, shape.dishNameLoc, prev?.name),
+category: formatField(getText(item.category) || getText(prev?.category) || "Main Menu", shape.dishCatLoc, prev?.category),
+description: formatField(getText(item.description) || getText(prev?.description) || "", shape.dishDescLoc, prev?.description),
+price: typeof item.price === "number" ? item.price : prev?.price ?? 0,
+image: prev?.image || item.image || "/placeholder.svg",
+dietary: Array.isArray(item.dietary) ? item.dietary : prev?.dietary || [],
+});
+}
+const combined = {
 ...existing,
 ...fresh,
-id: existing.id || slugify(finalName + "-" + finalCity),
-name: usesLocalized ? toLocalized(finalName, existing.name) : finalName,
-city: finalCity,
-state: getText(existing.state) || getText(fresh.state) || "TX",
-address: getText(existing.address) || getText(fresh.address) || "",
-cuisine: usesLocalized
-? toLocalized(getText(existing.cuisine) || getText(fresh.cuisine), existing.cuisine)
-: getText(existing.cuisine) || getText(fresh.cuisine),
-items: mergedItems,
+name: existing.name || fresh.name,
+city: getText(existing.city) || getText(fresh.city) || "Houston",
+address: existing.address || fresh.address,
+cuisine: existing.cuisine || fresh.cuisine,
+hours: existing.hours && typeof existing.hours === "object" ? existing.hours : shape.template.hours || existing.hours,
+image: existing.image || shape.template.image || "/placeholder.svg",
+items: Array.from(map.values()),
 lastVerified: new Date().toISOString(),
 };
-if (Array.isArray(existing.menu)) updated.menu = mergedItems;
-if (Array.isArray(existing.categories)) {
-const grouped = new Map();
-for (const dish of mergedItems) {
-const cat = getText(dish.category) || "Main Menu";
-if (!grouped.has(cat)) grouped.set(cat, []);
-grouped.get(cat).push(dish);
-}
-updated.categories = Array.from(grouped.entries()).map(([name, items]) => ({ name, items }));
-}
-return { merged: updated, added, returnedCount: newDishes.length };
+return {
+merged: normalizeRestaurantSchema(combined, shape),
+added,
+returnedCount: newDishes.length,
+};
 }
 async function main() {
 const { prefix, suffix, menus } = loadExistingMenus();
-const siteUsesLocalized = menus.some((m) => m?.name && typeof m.name === "object");
+const shape = detectSchemaShape(menus);
+console.log("Detected schema shape:", JSON.stringify({
+restNameLoc: shape.restNameLoc,
+restCuisineLoc: shape.restCuisineLoc,
+dishNameLoc: shape.dishNameLoc,
+dishCatLoc: shape.dishCatLoc,
+dishDescLoc: shape.dishDescLoc,
+}));
+// Immediately repair any restaurants broken by previous runs so the frontend loads cleanly
+for (let i = 0; i < menus.length; i++) {
+menus[i] = normalizeRestaurantSchema(menus[i], shape);
+}
 const progress = readJson(PROGRESS_FILE, { totalRuns: 0, totalItemsAdded: 0, areaIndex: 0 });
 const existingKeys = new Set(menus.map(keyOf));
 let unseen = readJson(QUEUE_FILE, []).filter((q) => getText(q?.name) && !existingKeys.has(keyOf(q)));
-console.log("Loaded " + menus.length + " existing restaurants and " + unseen.length + " queued restaurants.");
 unseen = await ensureQueueHasRestaurants(unseen, existingKeys, progress);
 const sortedExisting = [...menus].sort((a, b) => {
 if (!a.lastVerified && !b.lastVerified) return 0;
@@ -287,7 +321,6 @@ const batch = [
 ...auditBatch.map((d) => ({ d, mode: "AUDIT" })),
 ...newBatch.map((d) => ({ d, mode: "NEW" })),
 ];
-console.log("Processing batch: " + auditBatch.length + " menu audits + " + newBatch.length + " new restaurants.");
 const idxMap = new Map(menus.map((m, i) => [m.id || keyOf(m), i]));
 const doneKeys = new Set();
 let totalAdded = 0;
@@ -298,9 +331,9 @@ const label = getText(d.name);
 console.log("[" + mode + "] " + label + " (" + (getText(d.city) || "TX") + ") — currently " + existingDishes.length + " items...");
 try {
 const fresh = await callGemini(buildMenuPrompt(d, existingDishes));
-const { merged, added, returnedCount } = mergeRestaurant(d, fresh, siteUsesLocalized);
+const { merged, added, returnedCount } = mergeRestaurant(d, fresh, shape);
 if (merged.items.length === 0) {
-console.warn("  WARNING: Gemini returned 0 dishes for " + label + " (raw returned: " + returnedCount + "). Skipping save.");
+console.warn("  WARNING: 0 dishes for " + label + " (raw: " + returnedCount + ").");
 } else {
 const lk = d.id || keyOf(d);
 if (idxMap.has(lk)) {
@@ -312,7 +345,7 @@ newRestaurantsAdded++;
 }
 if (mode === "NEW") doneKeys.add(keyOf(d));
 totalAdded += added;
-console.log("  SAVED " + getText(merged.name) + ": " + merged.items.length + " total items (+" + added + " new items).");
+console.log("  SAVED " + getText(merged.name) + ": " + merged.items.length + " total items (+" + added + " new).");
 }
 } catch (e) {
 console.error("  ERROR on " + label + ":", e.message);
