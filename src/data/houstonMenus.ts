@@ -1766,7 +1766,7 @@ export const houstonMenus: RestaurantMenu[] = [
     "neighborhood": "Southwest / Wilcrest",
     "zip": "77031",
     "address": "11842 Wilcrest Dr, Houston, TX 77031",
-    "phone": "(281) 530-8439",
+    "phone": "(832) 230-4920",
     "openingHours": {
       "mon": {
         "open": "11:00",
@@ -1797,8 +1797,8 @@ export const houstonMenus: RestaurantMenu[] = [
         "close": "22:00"
       }
     },
-    "lastVerified": "2026-03-30",
-    "sourceUrl": "https://www.agashightech.com",
+    "lastVerified": "2027-01-01",
+    "sourceUrl": "https://www.agasrestaurant.com",
     "isPlaceholder": false,
     "categories": [
       {
@@ -1808,7 +1808,7 @@ export const houstonMenus: RestaurantMenu[] = [
           "es": "Entradas",
           "zh-CN": "开胃菜",
           "vi": "Khai vị",
-          "tl": "Mga Pampagana"
+          "tl": "Pampagana"
         },
         "items": [
           {
@@ -1818,200 +1818,266 @@ export const houstonMenus: RestaurantMenu[] = [
               "es": "Pollo 65",
               "zh-CN": "65炸鸡",
               "vi": "Gà 65",
-              "tl": "Chicken 65"
+              "tl": "Manok 65"
             },
             "description": {
-              "en": "Spicy, deep-fried chicken chunks flavored with curry leaves and green chilies.",
-              "es": "Trozos de pollo picantes y fritos aromatizados con hojas de curry y chiles verdes.",
-              "zh-CN": "香辣酥脆炸鸡块，带有咖喱叶和青椒风味。",
-              "vi": "Gà chiên giòn cay đậm đà hương vị lá cà ri và ớt xanh.",
-              "tl": "Maanghang na pinritong manok na may dahon ng curry at berdeng sili."
+              "en": "Spicy, deep-fried chicken dish originating from South India, seasoned with curry leaves and chilies.",
+              "es": "Plato de pollo picante frito originario del sur de la India, sazonado con hojas de curry y chiles.",
+              "zh-CN": "源自南印度的香辣炸鸡，配咖喱叶和辣椒。",
+              "vi": "Món gà rán cay đặc sản Nam Ấn, tẩm ướp lá cà ri và ớt.",
+              "tl": "Maanghang at pinritong manok mula sa Timog Indya na may dahon ng curry at sili."
             },
-            "price": 14.99,
+            "price": 13.99,
             "dietaryTags": [],
             "imageUrl": null,
             "imageAlt": {
-              "en": "Chicken 65 spicy fried chicken",
-              "es": "Pollo frito picante Chicken 65",
-              "zh-CN": "65炸鸡",
-              "vi": "Gà 65",
-              "tl": "Chicken 65"
+              "en": "Spicy South Indian Chicken 65",
+              "es": "Pollo 65 picante del sur de la India",
+              "zh-CN": "南印度风味65炸鸡",
+              "vi": "Gà 65 cay Nam Ấn",
+              "tl": "Maanghang na Manok 65"
             }
           },
           {
-            "id": "chili-paneer",
+            "id": "agas-special-fried-fish",
             "name": {
-              "en": "Chili Paneer",
-              "es": "Paneer con chile",
-              "zh-CN": "辣椒乳酪",
-              "vi": "Phô mai Paneer xào ớt",
-              "tl": "Chili Paneer"
+              "en": "Aga's Special Fried Fish",
+              "es": "Pescado frito especial de Aga",
+              "zh-CN": "Aga特色炸鱼",
+              "vi": "Cá chiên đặc biệt Aga",
+              "tl": "Espesyal na Pinritong Isda ng Aga"
             },
             "description": {
-              "en": "Indian cottage cheese cubes sautéed with bell peppers, onions, and spicy chili sauce.",
-              "es": "Cubos de requesón indio salteados con pimientos, cebollas y salsa de chile picante.",
-              "zh-CN": "印度白乳酪块与灯笼椒、洋葱及特制辣酱翻炒。",
-              "vi": "Phô mai tươi Ấn Độ xào với ớt chuông, hành tây và sốt ớt cay.",
-              "tl": "Indian cottage cheese na iginisa sa bell peppers, sibuyas, at maanghang na sarsa ng sili."
-            },
-            "price": 15.99,
-            "dietaryTags": [
-              "vegetarian"
-            ],
-            "imageUrl": null,
-            "imageAlt": {
-              "en": "Chili Paneer stir-fry",
-              "es": "Salteado de Chili Paneer",
-              "zh-CN": "辣椒乳酪",
-              "vi": "Phô mai Paneer xào ớt",
-              "tl": "Chili Paneer"
-            }
-          },
-          {
-            "id": "reshmi-kebab",
-            "name": {
-              "en": "Reshmi Kebab",
-              "es": "Kebab Reshmi",
-              "zh-CN": "丝绒烤鸡肉串",
-              "vi": "Kebab gà Reshmi",
-              "tl": "Reshmi Kebab"
-            },
-            "description": {
-              "en": "Melt-in-your-mouth chicken breast chunks marinated in cream, yogurt, and mild spices.",
-              "es": "Trozos de pechuga de pollo muy tiernos marinados en crema, yogur y especias suaves.",
-              "zh-CN": "鲜嫩鸡胸肉块，用奶油、酸奶和温和香料腌制烤制。",
-              "vi": "Thịt ức gà mềm tan ướp kem, sữa chua và gia vị nhẹ nhàng.",
-              "tl": "Malambot na piraso ng dibdib ng manok na mininade sa cream, yogurt, at banayad na pampalasa."
+              "en": "Fresh fish fillets marinated in traditional Pakistani spices and deep-fried to perfection.",
+              "es": "Filetes de pescado fresco marinados en especias tradicionales pakistaníes y fritos a la perfección.",
+              "zh-CN": "新鲜鱼片以传统巴基斯坦香料腌制并炸至酥脆。",
+              "vi": "Phi lê cá tươi tẩm ướp gia vị truyền thống Pakistan và chiên giòn.",
+              "tl": "Sariwang isda na mininade sa tradisyonal na pampalasa ng Pakistan at pinirito."
             },
             "price": 16.99,
             "dietaryTags": [],
             "imageUrl": null,
             "imageAlt": {
-              "en": "Reshmi Kebab chicken skewers",
-              "es": "Brochetas de pollo Reshmi Kebab",
-              "zh-CN": "丝绒烤鸡肉串",
-              "vi": "Kebab gà Reshmi",
-              "tl": "Reshmi Kebab"
+              "en": "Crispy fried fish fillets",
+              "es": "Filetes de pescado frito crujientes",
+              "zh-CN": "香酥炸鱼片",
+              "vi": "Phi lê cá chiên giòn",
+              "tl": "Malutong na pinritong isda"
             }
           },
           {
-            "id": "seekh-kebab",
+            "id": "seekh-kebab-appetizer",
             "name": {
               "en": "Seekh Kebab",
-              "es": "Kebab Seekh",
-              "zh-CN": "肉末烤串",
-              "vi": "Kebab thịt băm Seekh",
+              "es": "Seekh Kebab",
+              "zh-CN": "烤肉串",
+              "vi": "Kebab thịt băm nướng",
               "tl": "Seekh Kebab"
             },
             "description": {
-              "en": "Minced beef seasoned with fresh herbs and spices, skewered and roasted in a clay oven.",
-              "es": "Carne de res picada sazonada con hierbas y especias frescas, en brocheta y asada en horno de barro.",
-              "zh-CN": "牛肉末配新鲜香草和香料，串起在泥炉中烤制。",
-              "vi": "Thịt bò băm nêm gia vị và thảo mộc tươi, xiên que nướng trong lò đất.",
-              "tl": "Giniling na baka na tinimplahan ng mga sariwang damo at pampalasa, inihaw sa clay oven."
+              "en": "Minced beef blended with special herbs and spices, skewered and cooked on charcoal.",
+              "es": "Carne picada de res mezclada con hierbas y especias especiales, en brocheta y cocinada al carbón.",
+              "zh-CN": "碎牛肉混合特制香草与香料，串在签上经炭火烤制。",
+              "vi": "Thịt bò băm trộn gia vị thảo mộc đặc biệt, xiên que nướng than hoa.",
+              "tl": "Giniling na baka na hinaluan ng mga espesyal na pampalasa, nakatusok sa tuhog at niluto sa uling."
             },
-            "price": 17.99,
+            "price": 11.99,
             "dietaryTags": [],
             "imageUrl": null,
             "imageAlt": {
-              "en": "Seekh Kebab minced beef skewers",
-              "es": "Brochetas de carne picada Seekh Kebab",
-              "zh-CN": "肉末烤串",
-              "vi": "Kebab thịt băm Seekh",
-              "tl": "Seekh Kebab"
+              "en": "Charcoal grilled seekh kebab",
+              "es": "Seekh kebab asado al carbón",
+              "zh-CN": "炭烤肉串",
+              "vi": "Kebab nướng than hoa",
+              "tl": "Seekh kebab na inihaw sa uling"
+            }
+          },
+          {
+            "id": "vegetable-samosa",
+            "name": {
+              "en": "Vegetable Samosa (2 pcs)",
+              "es": "Samosa de verduras (2 pzas)",
+              "zh-CN": "蔬菜咖喱角 (2个)",
+              "vi": "Bánh samosa rau củ (2 cái)",
+              "tl": "Vegetable Samosa (2 pcs)"
+            },
+            "description": {
+              "en": "Crispy pastry triangles stuffed with spiced potatoes and peas.",
+              "es": "Triángulos de masa crujientes rellenos de papas especiadas y guisantes.",
+              "zh-CN": "香脆面皮三角形，内馅为香料土豆和青豆。",
+              "vi": "Bánh pastry tam giác chiên giòn nhân khoai tây và đậu Hà Lan tẩm gia vị.",
+              "tl": "Malutong na pastry na may lamas na patatas at gisantes."
+            },
+            "price": 4.99,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Crispy vegetable samosas",
+              "es": "Samosas de verduras crujientes",
+              "zh-CN": "香脆蔬菜咖喱角",
+              "vi": "Bánh samosa rau củ chiên giòn",
+              "tl": "Malutong na vegetable samosa"
             }
           }
         ]
       },
       {
-        "id": "chef-specials",
+        "id": "barbecue-grill",
         "name": {
-          "en": "Chef's Specials",
-          "es": "Especialidades del Chef",
-          "zh-CN": "主厨推荐",
-          "vi": "Đặc sản của bếp trưởng",
-          "tl": "Mga Espesyal ng Chef"
+          "en": "Barbecue & Grill",
+          "es": "Barbacoa y Parrilla",
+          "zh-CN": "烧烤与铁板",
+          "vi": "Đồ nướng BBQ",
+          "tl": "Inihaw at Barbecue"
         },
         "items": [
           {
-            "id": "agas-special-mutton-karahi",
+            "id": "chicken-boti-kebab",
             "name": {
-              "en": "Aga's Special Mutton Karahi",
-              "es": "Karahi de cordero especial de Aga",
-              "zh-CN": "阿aga特色羊肉Karahi",
-              "vi": "Lẩu cừu Karahi đặc biệt Aga's",
-              "tl": "Espesyal na Mutton Karahi ng Aga"
+              "en": "Chicken Boti Kebab",
+              "es": "Chicken Boti Kebab",
+              "zh-CN": "鸡肉块烤串",
+              "vi": "Gà nướng Boti Kebab",
+              "tl": "Chicken Boti Kebab"
             },
             "description": {
-              "en": "Tender pieces of bone-in mutton cooked in a wok with fresh tomatoes, ginger, and green chilies.",
-              "es": "Trozos tiernos de cordero con hueso cocinados en un wok con tomates frescos, jengibre y chiles verdes.",
-              "zh-CN": "带骨嫩羊肉块，在炒锅中与鲜番茄、生姜和青椒一起烹制。",
-              "vi": "Thịt cừu non có xương mềm nấu trong chảo với cà chua tươi, gừng và ớt xanh.",
-              "tl": "Malambot na hiwa ng tupa na may buto na niluto sa kawali na may mga sariwang kamatis, luya, at berdeng sili."
+              "en": "Boneless chicken chunks marinated in yogurt, herbs, and spices, grilled in a clay oven.",
+              "es": "Trozos de pollo sin hueso marinados en yogur, hierbas y especias, asados en horno de barro.",
+              "zh-CN": "去骨鸡块以酸奶、香草和香料腌制，在泥炉中烤制。",
+              "vi": "Thịt gà không xương cắt khúc tẩm ướp sữa chua và gia vị, nướng lò đất.",
+              "tl": "Walang butong manok na mininade sa yogurt, mga damo at pampalasa, at inihaw sa oven."
+            },
+            "price": 15.99,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Grilled chicken boti kebab",
+              "es": "Chicken boti kebab a la parrilla",
+              "zh-CN": "烤鸡肉块",
+              "vi": "Gà nướng boti kebab",
+              "tl": "Inihaw na chicken boti kebab"
+            }
+          },
+          {
+            "id": "bihari-kebab",
+            "name": {
+              "en": "Bihari Kebab",
+              "es": "Bihari Kebab",
+              "zh-CN": "比哈尔烤肉",
+              "vi": "Thịt bò nướng Bihari Kebab",
+              "tl": "Bihari Kebab"
+            },
+            "description": {
+              "en": "Tender strips of beef marinated with raw papaya and a special blend of spices.",
+              "es": "Tiras tiernas de res marinadas con papaya verde y una mezcla especial de especias.",
+              "zh-CN": "嫩牛肉条以生木瓜和特制香料混合腌制。",
+              "vi": "Dải thịt bò mềm tẩm ướp đu đủ xanh và hỗn hợp gia vị đặc biệt.",
+              "tl": "Malambot na hiwa ng baka na mininade sa hilaw na papaya at espesyal na timpla ng pampalasa."
+            },
+            "price": 17.99,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Bihari beef kebab strips",
+              "es": "Tiras de beef bihari kebab",
+              "zh-CN": "比哈尔牛肉串",
+              "vi": "Thịt bò nướng bihari",
+              "tl": "Bihari beef kebab"
+            }
+          },
+          {
+            "id": "lamb-chops",
+            "name": {
+              "en": "Aga's Special Lamb Chops",
+              "es": "Chuletas de cordero especiales de Aga",
+              "zh-CN": "Aga特色羊排",
+              "vi": "Sườn cừu đặc biệt Aga",
+              "tl": "Espesyal na Tupa na Chops ng Aga"
+            },
+            "description": {
+              "en": "Juicy lamb chops marinated in exotic spices and grilled over open flame.",
+              "es": "Jugosas chuletas de cordero marinadas en especias exóticas y asadas a la llama abierta.",
+              "zh-CN": "多汁羊排以异国香料腌制并在明火上烤制。",
+              "vi": "Sườn cừu mọng nước tẩm ướp gia vị độc đáo và nướng lửa trực tiếp.",
+              "tl": "Makatas na tupa na chops na mininade sa kakaibang pampalasa at inihaw sa apoy."
             },
             "price": 24.99,
             "dietaryTags": [],
             "imageUrl": null,
             "imageAlt": {
-              "en": "Aga's Special Mutton Karahi",
-              "es": "Karahi de cordero especial de Aga",
-              "zh-CN": "阿aga特色羊肉Karahi",
-              "vi": "Lẩu cừu Karahi đặc biệt Aga's",
-              "tl": "Espesyal na Mutton Karahi ng Aga"
+              "en": "Grilled lamb chops",
+              "es": "Chuletas de cordero a la parrilla",
+              "zh-CN": "烤羊排",
+              "vi": "Sườn cừu nướng",
+              "tl": "Inihaw na tupa chops"
             }
-          },
+          }
+        ]
+      },
+      {
+        "id": "pakistani-specialties",
+        "name": {
+          "en": "Pakistani Specialties & Karahi",
+          "es": "Especialidades pakistaníes y Karahi",
+          "zh-CN": "巴基斯坦特色与咖喱锅",
+          "vi": "Đặc sản Pakistan & Karahi",
+          "tl": "Espesyalidad ng Pakistan at Karahi"
+        },
+        "items": [
           {
-            "id": "agas-special-chicken-karahi",
+            "id": "chicken-karahi",
             "name": {
-              "en": "Aga's Special Chicken Karahi",
-              "es": "Karahi de pollo especial de Aga",
-              "zh-CN": "阿aga特色鸡肉Karahi",
-              "vi": "Lẩu gà Karahi đặc biệt Aga's",
-              "tl": "Espesyal na Chicken Karahi ng Aga"
+              "en": "Chicken Karahi",
+              "es": "Chicken Karahi",
+              "zh-CN": "鸡肉Karahi锅",
+              "vi": "Gà sốt Karahi",
+              "tl": "Chicken Karahi"
             },
             "description": {
-              "en": "Juicy chicken pieces prepared in a traditional wok with an aromatic tomato-based gravy.",
-              "es": "Trozos jugosos de pollo preparados en un wok tradicional con una salsa aromática a base de tomate.",
-              "zh-CN": "多汁鸡肉块在传统炒锅中烹制，配香浓番茄酱汁。",
-              "vi": "Thịt gà mọng nước nấu trong chảo truyền thống với sốt cà chua thơm ngon.",
-              "tl": "Makatas na piraso ng manok na inihanda sa tradisyonal na kawali na may sarsang kamatis."
+              "en": "Tender chicken cooked in a wok-like iron pot with fresh tomatoes, ginger, garlic, and green chilies.",
+              "es": "Pollo tierno cocinado en una olla de hierro estilo wok con tomates frescos, jengibre, ajo y chiles verdes.",
+              "zh-CN": "嫩鸡肉在铁锅中与鲜番茄、生姜、大蒜和青椒一起烹制。",
+              "vi": "Thịt gà mềm nấu trong chảo sắt truyền thống với cà chua tươi, gừng, tỏi và ớt xanh.",
+              "tl": "Malambot na manok na niluto sa karahi kasama ang sariwang kamatis, luya, bawang, at sili."
             },
-            "price": 21.99,
+            "price": 18.99,
             "dietaryTags": [],
             "imageUrl": null,
             "imageAlt": {
-              "en": "Aga's Special Chicken Karahi",
-              "es": "Karahi de pollo especial de Aga",
-              "zh-CN": "阿aga特色鸡肉Karahi",
-              "vi": "Lẩu gà Karahi đặc biệt Aga's",
-              "tl": "Espesyal na Chicken Karahi ng Aga"
+              "en": "Chicken karahi in iron wok",
+              "es": "Chicken karahi en wok de hierro",
+              "zh-CN": "铁锅鸡肉Karahi",
+              "vi": "Gà karahi chảo gang",
+              "tl": "Chicken karahi"
             }
           },
           {
-            "id": "brain-masala",
+            "id": "goat-karahi",
             "name": {
-              "en": "Brain Masala",
-              "es": "Masala de sesos",
-              "zh-CN": "脑花玛沙拉",
-              "vi": "Óc xào Masala",
-              "tl": "Brain Masala"
+              "en": "Goat Karahi",
+              "es": "Goat Karahi",
+              "zh-CN": "羊肉Karahi锅",
+              "vi": "Thịt dê sốt Karahi",
+              "tl": "Goat Karahi"
             },
             "description": {
-              "en": "Delicately cooked goat brain sautéed with onions, tomatoes, and exotic spices.",
-              "es": "Sesos de cabra delicadamente cocinados y salteados con cebollas, tomates y especias exóticas.",
-              "zh-CN": "精心烹制的山羊脑，配洋葱、番茄和特色香料翻炒。",
-              "vi": "Óc dê nấu tinh tế xào cùng hành tây, cà chua và gia vị đặc trưng.",
-              "tl": "Maselang nilutong utak ng kambing na iginisa sa sibuyas, kamatis, at pampalasa."
+              "en": "Bone-in goat meat simmered in a rich tomato and herb gravy inside a traditional karahi.",
+              "es": "Carne de cabra con hueso cocinada a fuego lento en una salsa rica de tomate y hierbas dentro de un karahi tradicional.",
+              "zh-CN": "带骨羊肉在传统Karahi锅中与浓郁番茄香草酱汁慢炖。",
+              "vi": "Thịt dê có xương hầm trong nước sốt cà chua và thảo mộc đậm đà.",
+              "tl": "Karne ng kambing na may buto na nilaga sa masaganang sarsa ng kamatis sa isang karahi."
             },
-            "price": 19.99,
+            "price": 20.99,
             "dietaryTags": [],
             "imageUrl": null,
             "imageAlt": {
-              "en": "Brain Masala dish",
-              "es": "Plato de Masala de sesos",
-              "zh-CN": "脑花玛沙拉",
-              "vi": "Món óc xào Masala",
-              "tl": "Brain Masala"
+              "en": "Goat karahi dish",
+              "es": "Plato de goat karahi",
+              "zh-CN": "羊肉Karahi",
+              "vi": "Thịt dê karahi",
+              "tl": "Goat karahi"
             }
           },
           {
@@ -2019,26 +2085,26 @@ export const houstonMenus: RestaurantMenu[] = [
             "name": {
               "en": "Nihari",
               "es": "Nihari",
-              "zh-CN": "传统炖牛肉汤(Nihari)",
-              "vi": "Súp bò Nihari",
+              "zh-CN": "传统炖牛肉 Nihari",
+              "vi": "Món bò hầm Nihari",
               "tl": "Nihari"
             },
             "description": {
-              "en": "Slow-cooked beef stew with a rich, flavorful broth thickened with traditional spices.",
-              "es": "Estofado de res cocinado a fuego lento con un caldo rico y sabroso espesado con especias tradicionales.",
-              "zh-CN": "慢炖牛肉汤，汤汁浓郁醇厚，配传统香料。",
-              "vi": "Món thịt bò hầm chậm với nước dùng đậm đà, thơm ngon từ các loại gia vị truyền thống.",
-              "tl": "Mabagal na nilagang baka na may malapot at maslasang sabaw at tradisyonal na pampalasa."
+              "en": "Slow-cooked beef shank stew featuring a deeply flavorful, spicy broth garnished with ginger and cilantro.",
+              "es": "Guiso de osobuco de res cocinado a fuego lento con un caldo muy sabroso y picante, adornado con jengibre y cilantro.",
+              "zh-CN": "慢炖牛小排，汤汁浓郁香辣，撒有生姜和香菜。",
+              "vi": "Món thịt bò hầm nhừ nhuyễn với nước dùng cay đậm đà, trang trí gừng và ngò rí.",
+              "tl": "Mabagal na nilagang baka na may maanghang na sabaw na pinalamutian ng luya at cilantro."
             },
-            "price": 18.99,
+            "price": 16.99,
             "dietaryTags": [],
             "imageUrl": null,
             "imageAlt": {
-              "en": "Nihari slow-cooked beef stew",
-              "es": "Estofado de res Nihari",
-              "zh-CN": "传统炖牛肉汤",
-              "vi": "Món bò hầm Nihari",
-              "tl": "Nihari beef stew"
+              "en": "Traditional Pakistani Nihari",
+              "es": "Nihari tradicional pakistaní",
+              "zh-CN": "传统巴基斯坦Nihari牛肉",
+              "vi": "Nihari truyền thống Pakistan",
+              "tl": "Tradisyonal na Nihari ng Pakistan"
             }
           },
           {
@@ -2046,26 +2112,26 @@ export const houstonMenus: RestaurantMenu[] = [
             "name": {
               "en": "Haleem",
               "es": "Haleem",
-              "zh-CN": "Haleem慢炖肉麦粥",
+              "zh-CN": "炖肉麦粥 Haleem",
               "vi": "Cháo thịt hầm Haleem",
               "tl": "Haleem"
             },
             "description": {
-              "en": "A thick, hearty stew made from wheat, barley, meat, and lentils simmered for hours.",
-              "es": "Un estofado espeso y sustancioso hecho de trigo, cebada, carne y lentejas cocinado a fuego lento durante horas.",
-              "zh-CN": "浓稠丰盛的炖粥，由小麦、大麦、肉类和扁豆慢炖数小时而成。",
-              "vi": "Món hầm đặc sánh từ lúa mì, lúa mạch, thịt và đậu lăng được ninh trong nhiều giờ.",
-              "tl": "Isang malapot at masustansyang nilaga na gawa sa trigo, barley, karne, at lentils."
+              "en": "A thick, stew-like dish made of wheat, barley, lentils, and shredded beef, simmered for hours.",
+              "es": "Un plato espeso tipo guiso hecho de trigo, cebada, lentejas y carne de res desmenuzada, cocinado a fuego lento durante horas.",
+              "zh-CN": "由小麦、大麦、扁豆和手撕牛肉慢炖数小时而成的浓稠炖菜。",
+              "vi": "Món súp đặc nấu từ lúa mì, lúa mạch, đậu lăng và thịt bò xé nhỏ ninh nhừ nhiều giờ.",
+              "tl": "Isang malapot na putahe na gawa sa trigo, barley, lentils, at giniling na baka na niluto nang ilang oras."
             },
-            "price": 18.99,
+            "price": 15.99,
             "dietaryTags": [],
             "imageUrl": null,
             "imageAlt": {
-              "en": "Haleem meat and grain stew",
-              "es": "Estofado Haleem de carne y granos",
-              "zh-CN": "Haleem慢炖肉麦粥",
-              "vi": "Món hầm Haleem",
-              "tl": "Haleem stew"
+              "en": "Slow-cooked Haleem stew",
+              "es": "Guiso Haleem cocinado a fuego lento",
+              "zh-CN": "慢炖Haleem肉粥",
+              "vi": "Món Haleem hầm nhừ",
+              "tl": "Nilagang Haleem"
             }
           }
         ]
@@ -2076,7 +2142,7 @@ export const houstonMenus: RestaurantMenu[] = [
           "en": "Biryani & Rice",
           "es": "Biryani y Arroz",
           "zh-CN": "印度香饭与米饭",
-          "vi": "Cơm Biryani & Cơm trắng",
+          "vi": "Cơm Biryani & Cơm",
           "tl": "Biryani at Kanin"
         },
         "items": [
@@ -2084,81 +2150,54 @@ export const houstonMenus: RestaurantMenu[] = [
             "id": "agas-special-chicken-biryani",
             "name": {
               "en": "Aga's Special Chicken Biryani",
-              "es": "Biryani de pollo especial de Aga",
-              "zh-CN": "阿aga特色鸡肉香饭",
-              "vi": "Cơm gà Biryani đặc biệt Aga's",
+              "es": "Chicken Biryani especial de Aga",
+              "zh-CN": "Aga特色鸡肉Biryani",
+              "vi": "Cơm gà Biryani đặc biệt Aga",
               "tl": "Espesyal na Chicken Biryani ng Aga"
             },
             "description": {
-              "en": "Fragrant basmati rice layered with juicy spiced chicken and aromatic herbs.",
-              "es": "Arroz basmati aromático en capas con pollo especiado jugoso y hierbas aromáticas.",
-              "zh-CN": "香浓巴斯马蒂长粒米，夹层铺满多汁带香料的鸡肉和香草。",
-              "vi": "Cơm basmati thơm lừng được nấu tầng với thịt gà tẩm gia vị mọng nước và thảo mộc.",
-              "tl": "Mabangong basmati rice na may masasarap na manok at pampalasa."
+              "en": "Fragrant basmati rice cooked with spiced chicken, saffron, herbs, and caramelized onions.",
+              "es": "Arroz basmati aromático cocinado con pollo especiado, azafrán, hierbas y cebollas caramelizadas.",
+              "zh-CN": "香米与香料鸡肉、藏红花、香草及焦糖洋葱一起焖煮的印度香饭。",
+              "vi": "Cơm basmati thơm nấu cùng thịt gà tẩm gia vị, nghệ tây, thảo mộc và hành phi.",
+              "tl": "Mabangong basmati rice na niluto kasama ang maanghang na manok, saffron, mga damo, at sibuyas."
             },
-            "price": 17.99,
+            "price": 15.99,
             "dietaryTags": [],
             "imageUrl": null,
             "imageAlt": {
-              "en": "Aga's Special Chicken Biryani",
-              "es": "Biryani de pollo especial de Aga",
-              "zh-CN": "阿aga特色鸡肉香饭",
-              "vi": "Cơm gà Biryani đặc biệt",
-              "tl": "Chicken Biryani"
+              "en": "Chicken biryani with basmati rice",
+              "es": "Chicken biryani con arroz basmati",
+              "zh-CN": "鸡肉印度香饭",
+              "vi": "Cơm gà biryani",
+              "tl": "Chicken biryani"
             }
           },
           {
-            "id": "mutton-biryani",
+            "id": "agas-special-goat-biryani",
             "name": {
-              "en": "Mutton Biryani",
-              "es": "Biryani de cordero",
-              "zh-CN": "羊肉香饭",
-              "vi": "Cơm cừu Biryani",
-              "tl": "Mutton Biryani"
+              "en": "Aga's Special Goat Biryani",
+              "es": "Goat Biryani especial de Aga",
+              "zh-CN": "Aga特色羊肉Biryani",
+              "vi": "Cơm dê Biryani đặc biệt Aga",
+              "tl": "Espesyal na Goat Biryani ng Aga"
             },
             "description": {
-              "en": "Tender pieces of mutton cooked with saffron-infused basmati rice and traditional spices.",
-              "es": "Trozos tiernos de cordero cocinados con arroz basmati infusionado con azafrán y especias tradicionales.",
-              "zh-CN": "鲜嫩羊肉块与藏红花巴斯马蒂香米及传统香料一同焖煮。",
-              "vi": "Thịt cừu mềm nấu cùng cơm basmati thoảng hương nghệ tây và gia vị truyền thống.",
-              "tl": "Malambot na tupa na niluto sa saffron basmati rice at tradisyonal na pampalasa."
+              "en": "Tender pieces of bone-in goat layered with aromatic basmati rice and rich biryani spices.",
+              "es": "Trozos tiernos de cabra con hueso en capas con arroz basmati aromático y ricas especias para biryani.",
+              "zh-CN": "带骨嫩羊肉与香米及浓郁香料分层焖煮而成的羊肉饭。",
+              "vi": "Thịt dê có xương mềm xếp lớp cùng cơm basmati thơm và gia vị biryani đậm đà.",
+              "tl": "Malambot na karne ng kambing na hinaluan ng mabangong basmati rice at espesyal na pampalasa."
             },
-            "price": 19.99,
+            "price": 18.99,
             "dietaryTags": [],
             "imageUrl": null,
             "imageAlt": {
-              "en": "Mutton Biryani rice dish",
-              "es": "Plato de arroz Mutton Biryani",
-              "zh-CN": "羊肉香饭",
-              "vi": "Cơm cừu Biryani",
-              "tl": "Mutton Biryani"
-            }
-          },
-          {
-            "id": "shrimp-biryani",
-            "name": {
-              "en": "Shrimp Biryani",
-              "es": "Biryani de camarones",
-              "zh-CN": "虾仁香饭",
-              "vi": "Cơm tôm Biryani",
-              "tl": "Shrimp Biryani"
-            },
-            "description": {
-              "en": "Juicy shrimp cooked with seasoned basmati rice, herbs, and exotic spices.",
-              "es": "Camarones jugosos cocinados con arroz basmati sazonado, hierbas y especias exóticas.",
-              "zh-CN": "多汁虾仁与调味巴斯马蒂香米、香草及异国香料共同烹制。",
-              "vi": "Tôm mọng nước nấu cùng cơm basmati nêm gia vị, thảo mộc và gia vị thơm.",
-              "tl": "Makatas na hipon na niluto sa basmati rice, damo, at pampalasa."
-            },
-            "price": 20.99,
-            "dietaryTags": [],
-            "imageUrl": null,
-            "imageAlt": {
-              "en": "Shrimp Biryani",
-              "es": "Biryani de camarones",
-              "zh-CN": "虾仁香饭",
-              "vi": "Cơm tôm Biryani",
-              "tl": "Shrimp Biryani"
+              "en": "Goat biryani rice dish",
+              "es": "Plato de arroz goat biryani",
+              "zh-CN": "羊肉印度香饭",
+              "vi": "Cơm dê biryani",
+              "tl": "Goat biryani"
             }
           },
           {
@@ -2166,301 +2205,121 @@ export const houstonMenus: RestaurantMenu[] = [
             "name": {
               "en": "Vegetable Biryani",
               "es": "Biryani de verduras",
-              "zh-CN": "蔬菜香饭",
+              "zh-CN": "蔬菜印度香饭",
               "vi": "Cơm rau củ Biryani",
               "tl": "Vegetable Biryani"
             },
             "description": {
-              "en": "Mixed vegetables and basmati rice cooked together with fragrant herbs and spices.",
-              "es": "Verduras mixtas y arroz basmati cocinados juntos con hierbas aromáticas y especias.",
-              "zh-CN": "混合蔬菜与巴斯马蒂香米用芬芳的香草和香料一起烹制。",
-              "vi": "Rau củ hỗn hợp và cơm basmati nấu cùng thảo mộc và gia vị thơm ngon.",
-              "tl": "Halo-halong gulay at basmati rice na niluto kasama ang mga mababangong damo at pampalasa."
+              "en": "Basmati rice cooked with mixed vegetables, herbs, and mild aromatic spices.",
+              "es": "Arroz basmati cocinado con verduras mixtas, hierbas y especias aromáticas suaves.",
+              "zh-CN": "香米与什锦蔬菜、香草及温和香料焖煮。",
+              "vi": "Cơm basmati nấu cùng rau củ thập cẩm, thảo mộc và gia vị thơm nhẹ.",
+              "tl": "Basmati rice na niluto kasama ang halo-halong gulay, mga damo, at banayad na pampalasa."
             },
-            "price": 14.99,
+            "price": 12.99,
             "dietaryTags": [
               "vegetarian"
             ],
             "imageUrl": null,
             "imageAlt": {
-              "en": "Vegetable Biryani",
+              "en": "Vegetable biryani",
               "es": "Biryani de verduras",
-              "zh-CN": "蔬菜香饭",
-              "vi": "Cơm rau củ Biryani",
-              "tl": "Vegetable Biryani"
-            }
-          },
-          {
-            "id": "plain-basmati-rice",
-            "name": {
-              "en": "Plain Basmati Rice",
-              "es": "Arroz basmati simple",
-              "zh-CN": "清香巴斯马蒂白米饭",
-              "vi": "Cơm trắng Basmati",
-              "tl": "Plain Basmati Rice"
-            },
-            "description": {
-              "en": "Steamed long-grain aromatic basmati rice.",
-              "es": "Arroz basmati aromático de grano largo al vapor.",
-              "zh-CN": "清蒸长粒巴斯马蒂香米饭。",
-              "vi": "Cơm basmati hạt dài hấp thơm.",
-              "tl": "Pinakuluang long-grain aromatic basmati rice."
-            },
-            "price": 4.99,
-            "dietaryTags": [
-              "vegetarian"
-            ],
-            "imageUrl": null,
-            "imageAlt": {
-              "en": "Plain Basmati Rice",
-              "es": "Arroz basmati simple",
-              "zh-CN": "清香巴斯马蒂白米饭",
-              "vi": "Cơm trắng Basmati",
-              "tl": "Plain Basmati Rice"
+              "zh-CN": "蔬菜印度香饭",
+              "vi": "Cơm rau củ biryani",
+              "tl": "Vegetable biryani"
             }
           }
         ]
       },
       {
-        "id": "bbq-and-grill",
+        "id": "indo-chinese",
         "name": {
-          "en": "BBQ & Grill",
-          "es": "Barbacoa y Parrilla",
-          "zh-CN": "烧烤类",
-          "vi": "Đồ nướng BBQ",
-          "tl": "Mga Inihaw na BBQ"
+          "en": "Indo-Chinese",
+          "es": "Indochina",
+          "zh-CN": "中印融合菜",
+          "vi": "Món Ấn-Trung",
+          "tl": "Indo-Chinese"
         },
         "items": [
           {
-            "id": "tandoori-chicken",
+            "id": "hakka-noodles",
             "name": {
-              "en": "Tandoori Chicken",
-              "es": "Pollo Tandoori",
-              "zh-CN": "传统泥炉烤鸡",
-              "vi": "Gà nướng Tandoori",
-              "tl": "Tandoori Chicken"
+              "en": "Hakka Noodles (Chicken or Veg)",
+              "es": "Fideos Hakka (Pollo o Vegetales)",
+              "zh-CN": "客家炒面 (鸡肉或蔬菜)",
+              "vi": "Mì xào kiểu Hakka (Gà hoặc Rau củ)",
+              "tl": "Hakka Noodles (Manok o Gulay)"
             },
             "description": {
-              "en": "Chicken marinated in yogurt and traditional spices, roasted to perfection in a tandoor clay oven.",
-              "es": "Pollo marinado en yogur y especias tradicionales, asado a la perfección en un horno de barro tandoor.",
-              "zh-CN": "鸡肉用酸奶和传统香料腌制，在泥炉中烤制完美。",
-              "vi": "Thịt gà ướp sữa chua và gia vị truyền thống, nướng chín hoàn hảo trong lò đất tandoor.",
-              "tl": "Manok na mininade sa yogurt at tradisyonal na pampalasa, inihaw sa tandoor clay oven."
-            },
-            "price": 16.99,
-            "dietaryTags": [],
-            "imageUrl": null,
-            "imageAlt": {
-              "en": "Tandoori Chicken portions",
-              "es": "Porciones de pollo Tandoori",
-              "zh-CN": "传统泥炉烤鸡",
-              "vi": "Gà nướng Tandoori",
-              "tl": "Tandoori Chicken"
-            }
-          },
-          {
-            "id": "chicken-tikka",
-            "name": {
-              "en": "Chicken Tikka",
-              "es": "Chicken Tikka",
-              "zh-CN": "烤鸡块(Chicken Tikka)",
-              "vi": "Gà nướng Tikka",
-              "tl": "Chicken Tikka"
-            },
-            "description": {
-              "en": "Boneless chicken chunks marinated in spices and grilled over charcoal in a tandoor.",
-              "es": "Trozos de pollo sin hueso marinados en especias y asados al carbón en un tandoor.",
-              "zh-CN": "无骨鸡肉块用香料腌制，在泥炉中炭火烤制。",
-              "vi": "Thịt gà không xương ướp gia vị nướng than hoa trong lò tandoor.",
-              "tl": "Walang butong manok na mininade sa pampalasa at inihaw sa tandoor."
-            },
-            "price": 17.99,
-            "dietaryTags": [],
-            "imageUrl": null,
-            "imageAlt": {
-              "en": "Chicken Tikka skewers",
-              "es": "Brochetas de Chicken Tikka",
-              "zh-CN": "烤鸡块",
-              "vi": "Gà nướng Tikka",
-              "tl": "Chicken Tikka"
-            }
-          },
-          {
-            "id": "lamb-chops",
-            "name": {
-              "en": "Lamb Chops",
-              "es": "Chuletas de cordero",
-              "zh-CN": "烤羊排",
-              "vi": "Sườn cừu nướng",
-              "tl": "Lamb Chops"
-            },
-            "description": {
-              "en": "Juicy, tender lamb chops marinated in exotic spices and charred in the clay oven.",
-              "es": "Chuletas de cordero jugosas y tiernas marinadas en especias exóticas y asadas en el horno de barro.",
-              "zh-CN": "鲜嫩多汁的羊排，用异国香料腌制并在泥炉中烤至焦香。",
-              "vi": "Sườn cừu mềm mọng nước ướp gia vị thơm và nướng trong lò đất.",
-              "tl": "Makatas at malambot na lamb chops na mininade sa mga espesyal na pampalasa."
-            },
-            "price": 26.99,
-            "dietaryTags": [],
-            "imageUrl": null,
-            "imageAlt": {
-              "en": "Grilled Lamb Chops",
-              "es": "Chuletas de cordero a la parrilla",
-              "zh-CN": "烤羊排",
-              "vi": "Sườn cừu nướng",
-              "tl": "Grilled Lamb Chops"
-            }
-          },
-          {
-            "id": "bihari-kebab",
-            "name": {
-              "en": "Bihari Kebab",
-              "es": "Kebab Bihari",
-              "zh-CN": "比哈尔牛肉串(Bihari Kebab)",
-              "vi": "Kebab bò Bihari",
-              "tl": "Bihari Kebab"
-            },
-            "description": {
-              "en": "Ultra-tender strips of beef marinated with raw papaya and a special blend of spices.",
-              "es": "Tiras de carne de res ultra tiernas marinadas con papaya cruda y una mezcla especial de especias.",
-              "zh-CN": "极嫩牛肉条，用生木瓜和特制香料混合腌制。",
-              "vi": "Thịt bò thái dải siêu mềm ướp đu đủ xanh và hỗn hợp gia vị đặc biệt.",
-              "tl": "Napakalambot na hiwa ng baka na mininade sa hilaw na papaya at espesyal na pampalasa."
-            },
-            "price": 18.99,
-            "dietaryTags": [],
-            "imageUrl": null,
-            "imageAlt": {
-              "en": "Bihari Kebab beef strips",
-              "es": "Tiras de carne Bihari Kebab",
-              "zh-CN": "比哈尔牛肉串",
-              "vi": "Kebab bò Bihari",
-              "tl": "Bihari Kebab"
-            }
-          }
-        ]
-      },
-      {
-        "id": "curries-and-gravies",
-        "name": {
-          "en": "Curries & Gravies",
-          "es": "Curries y Salsas",
-          "zh-CN": "咖喱与浓汁菜品",
-          "vi": "Món Cà ri & Sốt",
-          "tl": "Mga Curry at Sarsa"
-        },
-        "items": [
-          {
-            "id": "butter-chicken",
-            "name": {
-              "en": "Butter Chicken",
-              "es": "Pollo a la mantequilla",
-              "zh-CN": "黄油鸡",
-              "vi": "Gà sốt bơ (Butter Chicken)",
-              "tl": "Butter Chicken"
-            },
-            "description": {
-              "en": "Tender chicken pieces simmered in a rich, buttery, and creamy tomato-based sauce.",
-              "es": "Trozos de pollo tierno cocinados a fuego lento en una salsa rica, mantecosa y cremosa a base de tomate.",
-              "zh-CN": "鲜嫩鸡肉块慢炖于浓郁、奶油香浓的番茄酱汁中。",
-              "vi": "Thịt gà mềm hầm trong nước sốt cà chua béo ngậy vị bơ và kem.",
-              "tl": "Malambot na manok sa mayaman, masarsa, at creamy na sarsang kamatis."
-            },
-            "price": 17.99,
-            "dietaryTags": [],
-            "imageUrl": null,
-            "imageAlt": {
-              "en": "Butter Chicken in creamy sauce",
-              "es": "Pollo a la mantequilla en salsa cremosa",
-              "zh-CN": "黄油鸡",
-              "vi": "Gà sốt bơ",
-              "tl": "Butter Chicken"
-            }
-          },
-          {
-            "id": "chicken-tikka-masala",
-            "name": {
-              "en": "Chicken Tikka Masala",
-              "es": "Chicken Tikka Masala",
-              "zh-CN": "玛沙拉烤鸡块",
-              "vi": "Gà Tikka Masala",
-              "tl": "Chicken Tikka Masala"
-            },
-            "description": {
-              "en": "Roasted marinated chicken chunks in a spiced, flavorful curry sauce.",
-              "es": "Trozos de pollo marinado y asado en una salsa de curry especiada y sabrosa.",
-              "zh-CN": "烤腌制鸡块，浸入香料浓郁的咖喱酱汁中。",
-              "vi": "Thịt gà nướng ướp gia vị trong nước sốt cà ri đậm đà thơm ngon.",
-              "tl": "Inihaw na manok sa maanghang at maslasang curry sauce."
-            },
-            "price": 17.99,
-            "dietaryTags": [],
-            "imageUrl": null,
-            "imageAlt": {
-              "en": "Chicken Tikka Masala curry",
-              "es": "Curry Chicken Tikka Masala",
-              "zh-CN": "玛沙拉烤鸡块",
-              "vi": "Cà ri gà Tikka Masala",
-              "tl": "Chicken Tikka Masala"
-            }
-          },
-          {
-            "id": "palak-paneer",
-            "name": {
-              "en": "Palak Paneer",
-              "es": "Palak Paneer",
-              "zh-CN": "菠菜乳酪",
-              "vi": "Palak Paneer (Phô mai sốt cải bó xôi)",
-              "tl": "Palak Paneer"
-            },
-            "description": {
-              "en": "Indian cottage cheese cubes cooked in a smooth, spiced purée of fresh spinach.",
-              "es": "Cubos de requesón indio cocinados en un puré suave y especiado de espinacas frescas.",
-              "zh-CN": "印度白乳酪块与用香料调味的顺滑新鲜菠菜泥一起烹制。",
-              "vi": "Phô mai tươi Ấn Độ nấu trong sốt nhuyễn rau chân vịt tươi thơm ngon.",
-              "tl": "Indian cottage cheese sa malambot at pampalasang purong spinach."
-            },
-            "price": 15.99,
-            "dietaryTags": [
-              "vegetarian"
-            ],
-            "imageUrl": null,
-            "imageAlt": {
-              "en": "Palak Paneer spinach and cheese dish",
-              "es": "Plato de espinacas y queso Palak Paneer",
-              "zh-CN": "菠菜乳酪",
-              "vi": "Palak Paneer",
-              "tl": "Palak Paneer"
-            }
-          },
-          {
-            "id": "daal-tadka",
-            "name": {
-              "en": "Daal Tadka",
-              "es": "Daal Tadka",
-              "zh-CN": "黄豆汤(Daal Tadka)",
-              "vi": "Đậu lăng Daal Tadka",
-              "tl": "Daal Tadka"
-            },
-            "description": {
-              "en": "Yellow lentils cooked until smooth and tempered with ghee, garlic, cumin, and dried chilies.",
-              "es": "Lentejas amarillas cocidas hasta quedar suaves y templadas con ghee, ajo, comino y chiles secos.",
-              "zh-CN": "黄扁豆煮至软滑，用酥油、大蒜、孜然和干辣椒爆香浇盖。",
-              "vi": "Đậu lăng vàng nấu mềm nhuyễn và phi thơm với bơ ghee, tỏi, thìa là và ớt khô.",
-              "tl": "Dilaw na lentils na niluto at pinainit sa ghee, bawang, cumin, at tuyong sili."
+              "en": "Stir-fried noodles tossed with bell peppers, onions, soy sauce, and your choice of chicken or vegetables.",
+              "es": "Fideos salteados con pimientos, cebollas, salsa de soja y tu elección de pollo o verduras.",
+              "zh-CN": "面条与彩椒、洋葱、酱油及鸡肉或蔬菜大火翻炒。",
+              "vi": "Mì xào với ớt chuông, hành tây, xì dầu và tùy chọn thịt gà hoặc rau củ.",
+              "tl": "Iginisang noodles na may bell peppers, sibuyas, toyo, at manok o gulay."
             },
             "price": 13.99,
-            "dietaryTags": [
-              "vegetarian"
-            ],
+            "dietaryTags": [],
             "imageUrl": null,
             "imageAlt": {
-              "en": "Daal Tadka yellow lentils",
-              "es": "Lentejas amarillas Daal Tadka",
-              "zh-CN": "黄豆汤",
-              "vi": "Đậu lăng Daal Tadka",
-              "tl": "Daal Tadka lentils"
+              "en": "Indo-Chinese Hakka noodles",
+              "es": "Fideos Hakka indochinos",
+              "zh-CN": "客家炒面",
+              "vi": "Mì Hakka Indo-Trung",
+              "tl": "Hakka noodles"
+            }
+          },
+          {
+            "id": "chili-chicken",
+            "name": {
+              "en": "Chili Chicken (Dry or Gravy)",
+              "es": "Pollo al ají (Seco o en salsa)",
+              "zh-CN": "辣椒炒鸡 (干炒或汤汁)",
+              "vi": "Gà xào ớt Chili Chicken (Khô hoặc sốt)",
+              "tl": "Chili Chicken (Tuyong o may Sarsa)"
+            },
+            "description": {
+              "en": "Crispy chicken chunks tossed in a spicy, tangy Indo-Chinese chili sauce with bell peppers and onions.",
+              "es": "Trozos de pollo crujientes en una salsa de chile indochina picante y acidita con pimientos y cebollas.",
+              "zh-CN": "香脆鸡块与彩椒、洋葱在酸辣的中印风味辣椒酱中翻炒。",
+              "vi": "Gà chiên giòn xào trong sốt ớt cay ngọt kiểu Ấn-Trung với ớt chuông và hành tây.",
+              "tl": "Malutong na manok na hinaluan ng maanghang at maasim na Indo-Chinese chili sauce."
+            },
+            "price": 15.99,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Indo-Chinese chili chicken",
+              "es": "Pollo al ají indochino",
+              "zh-CN": "中印风味辣椒鸡",
+              "vi": "Gà xào ớt kiểu Indo-Trung",
+              "tl": "Chili chicken"
+            }
+          },
+          {
+            "id": "manchurian-chicken-or-veg",
+            "name": {
+              "en": "Manchurian (Chicken or Cauliflower)",
+              "es": "Manchurian (Pollo o Coliflor)",
+              "zh-CN": "满洲风味 (鸡肉或花菜)",
+              "vi": "Món Manchurian (Gà hoặc Súp lơ)",
+              "tl": "Manchurian (Manok o Cauliflower)"
+            },
+            "description": {
+              "en": "Deep-fried chicken or cauliflower balls cooked in a savory, garlicky, and slightly sweet Manchurian sauce.",
+              "es": "Bolitas fritas de pollo o coliflor cocinadas en una salsa Manchurian sabrosa, con ajo y un toque dulce.",
+              "zh-CN": "炸鸡球或炸菜花球在浓郁蒜香微甜的满洲酱汁中烹制。",
+              "vi": "Viên gà hoặc súp lơ chiên giòn nấu trong nước sốt Manchurian đậm đà vị tỏi và hơi ngọt.",
+              "tl": "Pinritong bola ng manok o cauliflower sa masarap at medyo matamis na Manchurian sauce."
+            },
+            "price": 14.99,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Manchurian dish with sauce",
+              "es": "Plato Manchurian con salsa",
+              "zh-CN": "满洲风味菜肴",
+              "vi": "Món Manchurian sốt đậm đà",
+              "tl": "Manchurian dish"
             }
           }
         ]
@@ -2471,7 +2330,7 @@ export const houstonMenus: RestaurantMenu[] = [
           "en": "Breads",
           "es": "Panes",
           "zh-CN": "饼类",
-          "vi": "Bánh mì Ấn Độ",
+          "vi": "Bánh mì & Naan",
           "tl": "Mga Tinapay"
         },
         "items": [
@@ -2479,16 +2338,16 @@ export const houstonMenus: RestaurantMenu[] = [
             "id": "plain-naan",
             "name": {
               "en": "Plain Naan",
-              "es": "Naan simple",
+              "es": "Naan sencillo",
               "zh-CN": "原味烤饼",
               "vi": "Bánh Naan truyền thống",
               "tl": "Plain Naan"
             },
             "description": {
-              "en": "Traditional leavened flatbread baked fresh in the tandoor oven.",
-              "es": "Pan plano tradicional leudado horneado fresco en el horno tandoor.",
-              "zh-CN": "传统发酵扁面饼，在泥炉中新鲜现烤。",
-              "vi": "Bánh mì dẹt lên men truyền thống nướng tươi trong lò tandoor.",
+              "en": "Traditional leavened flatbread baked in a tandoor oven.",
+              "es": "Pan plano tradicional leudado horneado en un horno tandoor.",
+              "zh-CN": "在泥炉中烤制的传统发酵扁面饼。",
+              "vi": "Bánh mì dẹt truyền thống nướng trong lò tandoor.",
               "tl": "Tradisyonal na tinapay na niluto sa tandoor oven."
             },
             "price": 2.99,
@@ -2497,11 +2356,11 @@ export const houstonMenus: RestaurantMenu[] = [
             ],
             "imageUrl": null,
             "imageAlt": {
-              "en": "Plain Naan flatbread",
-              "es": "Pan plano Naan simple",
-              "zh-CN": "原味烤饼",
-              "vi": "Bánh Naan truyền thống",
-              "tl": "Plain Naan"
+              "en": "Fresh tandoor baked plain naan",
+              "es": "Naan sencillo recién horneado",
+              "zh-CN": "新鲜烤制原味烤饼",
+              "vi": "Bánh naan nướng lò tandoor tươi",
+              "tl": "Plain naan"
             }
           },
           {
@@ -2510,15 +2369,15 @@ export const houstonMenus: RestaurantMenu[] = [
               "en": "Garlic Naan",
               "es": "Naan de ajo",
               "zh-CN": "蒜香烤饼",
-              "vi": "Bánh Naan bơ tỏi",
+              "vi": "Bánh Naan tỏi",
               "tl": "Garlic Naan"
             },
             "description": {
-              "en": "Soft flatbread topped with freshly minced garlic and cilantro, baked in the tandoor.",
-              "es": "Pan plano suave cubierto con ajo picado fresco y cilantro, horneado en el tandoor.",
-              "zh-CN": "松软面饼表面撒上新鲜碎大蒜和香菜，在泥炉中烘烤。",
-              "vi": "Bánh mì dẹt mềm phủ tỏi băm tươi và rau mùi, nướng trong lò tandoor.",
-              "tl": "Malambot na tinapay na nilagyan ng sariwang bawang at cilantro, inihaw sa tandoor."
+              "en": "Tandoori flatbread topped with minced garlic and fresh cilantro.",
+              "es": "Pan plano tandoori cubierto con ajo picado y cilantro fresco.",
+              "zh-CN": "涂有蒜末和新鲜香菜的泥炉烤饼。",
+              "vi": "Bánh naan phủ tỏi băm và ngò rí tươi.",
+              "tl": "Tandoori flatbread na may tinadtad na bawang at sariwang cilantro."
             },
             "price": 3.99,
             "dietaryTags": [
@@ -2526,40 +2385,40 @@ export const houstonMenus: RestaurantMenu[] = [
             ],
             "imageUrl": null,
             "imageAlt": {
-              "en": "Garlic Naan flatbread",
-              "es": "Pan plano Naan de ajo",
-              "zh-CN": "蒜香烤饼",
-              "vi": "Bánh Naan bơ tỏi",
-              "tl": "Garlic Naan"
+              "en": "Garlic naan with cilantro",
+              "es": "Naan de ajo con cilantro",
+              "zh-CN": "蒜香香菜烤饼",
+              "vi": "Bánh naan tỏi ngò rí",
+              "tl": "Garlic naan"
             }
           },
           {
-            "id": "butter-naan",
+            "id": "tandoori-roti",
             "name": {
-              "en": "Butter Naan",
-              "es": "Naan con mantequilla",
-              "zh-CN": "黄油烤饼",
-              "vi": "Bánh Naan quét bơ",
-              "tl": "Butter Naan"
+              "en": "Tandoori Roti",
+              "es": "Tandoori Roti",
+              "zh-CN": "全麦烤饼",
+              "vi": "Bánh mì nguyên cám Tandoori Roti",
+              "tl": "Tandoori Roti"
             },
             "description": {
-              "en": "Traditional tandoor-baked flatbread brushed generously with melted butter.",
-              "es": "Pan plano tradicional horneado en tandoor untado generosamente con mantequilla derretida.",
-              "zh-CN": "传统泥炉烘烤面饼，表面刷上厚厚融化黄油。",
-              "vi": "Bánh mì dẹt nướng lò tandoor phết bơ chảy thơm phức.",
-              "tl": "Tradisyonal na tinapay mula sa tandoor na pinahiran ng tinunaw na mantikilya."
+              "en": "Whole wheat flatbread baked in a tandoor clay oven.",
+              "es": "Pan plano de trigo integral horneado en un horno de barro tandoor.",
+              "zh-CN": "在泥炉中烤制的全麦扁面饼。",
+              "vi": "Bánh mì dẹt lúa mì nguyên cám nướng lò đất.",
+              "tl": "Buong wheat flatbread na niluto sa clay oven."
             },
-            "price": 3.49,
+            "price": 2.49,
             "dietaryTags": [
               "vegetarian"
             ],
             "imageUrl": null,
             "imageAlt": {
-              "en": "Butter Naan flatbread",
-              "es": "Pan plano Naan con mantequilla",
-              "zh-CN": "黄油烤饼",
-              "vi": "Bánh Naan quét bơ",
-              "tl": "Butter Naan"
+              "en": "Whole wheat tandoori roti",
+              "es": "Tandoori roti de trigo integral",
+              "zh-CN": "全麦泥炉烤饼",
+              "vi": "Bánh roti nguyên cám",
+              "tl": "Tandoori roti"
             }
           }
         ]
@@ -2577,18 +2436,18 @@ export const houstonMenus: RestaurantMenu[] = [
           {
             "id": "gulab-jamun",
             "name": {
-              "en": "Gulab Jamun",
-              "es": "Gulab Jamun",
-              "zh-CN": "玫瑰奶球(Gulab Jamun)",
-              "vi": "Bánh sữa ngọt Gulab Jamun",
-              "tl": "Gulab Jamun"
+              "en": "Gulab Jamun (2 pcs)",
+              "es": "Gulab Jamun (2 pzas)",
+              "zh-CN": "玫瑰奶球 (2个)",
+              "vi": "Bánh ngọt Gulab Jamun (2 cái)",
+              "tl": "Gulab Jamun (2 pcs)"
             },
             "description": {
-              "en": "Deep-fried milk solid dumplings soaked in a warm, fragrant cardamom and rose water syrup.",
-              "es": "Dumplings fritos de leche sólida sumergidos en un almíbar tibio y fragante de cardamomo y agua de rosas.",
-              "zh-CN": "炸奶固体丸子，浸泡在温热芬芳的小豆蔻和玫瑰水糖浆中。",
-              "vi": "Bánh sữa chiên ngâm trong nước đường ấm thơm hương hoa hồng và bạch đậu khấu.",
-              "tl": "Pinritong gatas na dumplings na binabad sa mainit at mabangong cardamom at rose water syrup."
+              "en": "Deep-fried milk solid dumplings soaked in a warm, rose-scented sugar syrup.",
+              "es": "Dumplings fritos de leche en polvo empapados en un jarabe de azúcar tibio con aroma a rosa.",
+              "zh-CN": "油炸奶球，浸泡在温热带有玫瑰香味的糖浆中。",
+              "vi": "Bánh sữa chiên ngâm trong nước đường ấm thơm hương hoa hồng.",
+              "tl": "Pinritong bola ng gatas na nakababad sa maligamgam na syrup na may amoy rosas."
             },
             "price": 4.99,
             "dietaryTags": [
@@ -2596,28 +2455,28 @@ export const houstonMenus: RestaurantMenu[] = [
             ],
             "imageUrl": null,
             "imageAlt": {
-              "en": "Gulab Jamun sweet syrup balls",
-              "es": "Bolas de dulce almíbar Gulab Jamun",
-              "zh-CN": "玫瑰奶球",
-              "vi": "Bánh sữa Gulab Jamun",
-              "tl": "Gulab Jamun sweet balls"
+              "en": "Sweet gulab jamun in syrup",
+              "es": "Gulab jamun dulce en almíbar",
+              "zh-CN": "玫瑰奶球糖水",
+              "vi": "Bánh gulab jamun ngọt ngào",
+              "tl": "Gulab jamun"
             }
           },
           {
             "id": "kheer",
             "name": {
-              "en": "Kheer",
-              "es": "Kheer",
-              "zh-CN": "印度米布丁(Kheer)",
-              "vi": "Chè sữa gạo Kheer",
-              "tl": "Kheer"
+              "en": "Kheer (Rice Pudding)",
+              "es": "Kheer (Arroz con leche)",
+              "zh-CN": "印度米布丁 Kheer",
+              "vi": "Chè gạo sữa Kheer",
+              "tl": "Kheer (Rice Pudding)"
             },
             "description": {
-              "en": "Traditional Indian rice pudding simmered with milk, sugar, cardamom, and garnished with nuts.",
-              "es": "Pudín de arroz tradicional indio cocinado a fuego lento con leche, azúcar, cardamomo y decorado con frutos secos.",
-              "zh-CN": "传统印度米布丁，用牛奶、糖、小豆蔻文火慢炖，配坚果碎。",
-              "vi": "Chè sữa gạo truyền thống Ấn Độ ninh với sữa, đường, bạch đậu khấu và rắc các loại hạt.",
-              "tl": "Tradisyonal na Indian rice pudding na niluto sa gatas, asukal, cardamom, at may sahog na mani."
+              "en": "Traditional South Asian rice pudding made with milk, sugar, cardamom, and topped with nuts.",
+              "es": "Pudín de arroz tradicional del sur de Asia hecho con leche, azúcar, cardamomo y cubierto con frutos secos.",
+              "zh-CN": "传统南亚米布丁，由牛奶、糖、小豆蔻制成，撒有坚果。",
+              "vi": "Món chè gạo sữa truyền thống Nam Á nấu từ sữa, đường, hạt bạch đậu khấu và rắc các loại hạt.",
+              "tl": "Tradisyonal na rice pudding na gawa sa gatas, asukal, cardamom, at may mga mani sa ibabaw."
             },
             "price": 4.99,
             "dietaryTags": [
@@ -2625,40 +2484,40 @@ export const houstonMenus: RestaurantMenu[] = [
             ],
             "imageUrl": null,
             "imageAlt": {
-              "en": "Kheer rice pudding",
-              "es": "Pudín de arroz Kheer",
-              "zh-CN": "印度米布丁",
-              "vi": "Chè sữa gạo Kheer",
+              "en": "Traditional kheer rice pudding",
+              "es": "Pudín de arroz tradicional kheer",
+              "zh-CN": "传统印度米布丁",
+              "vi": "Chè kheer truyền thống",
               "tl": "Kheer rice pudding"
             }
           },
           {
-            "id": "falooda",
+            "id": "rasmalai",
             "name": {
-              "en": "Falooda",
-              "es": "Falooda",
-              "zh-CN": "法鲁达冰饮(Falooda)",
-              "vi": "Thức uống Falooda",
-              "tl": "Falooda"
+              "en": "Rasmalai (2 pcs)",
+              "es": "Rasmalai (2 pzas)",
+              "zh-CN": "乳酪球甜品 Rasmalai (2个)",
+              "vi": "Bánh phô mai sữa Rasmalai (2 cái)",
+              "tl": "Rasmalai (2 pcs)"
             },
             "description": {
-              "en": "Rich and refreshing dessert drink made with rose syrup, vermicelli, sweet basil seeds, and ice cream.",
-              "es": "Bebida de postre rica y refrescante hecha con jarabe de rosas, fideos finos, semillas de albahaca dulce y helado.",
-              "zh-CN": "丰富清爽的甜点饮品，由玫瑰糖浆、细面条、甜罗勒籽和冰淇淋制成。",
-              "vi": "Thức uống tráng miệng thơm ngon sảng khoái với si-rô hoa hồng, bún tàu, hạt é và kem lạnh.",
-              "tl": "Mayaman at nakakapreskong inumin na may rose syrup, vermicelli, basil seeds, at ice cream."
+              "en": "Soft cheese patties immersed in chilled, sweetened, thickened milk flavored with cardamom and pistachios.",
+              "es": "Pastelitos de queso tierno sumergidos en leche espesa, endulzada y fría, aromatizada con cardamomo y pistachos.",
+              "zh-CN": "软乳酪饼浸泡在冰镇、加糖、加厚且带有小豆蔻和开心果风味的牛奶中。",
+              "vi": "Miếng phô mai mềm ngâm trong sữa đặc có đường ướp lạnh, thơm mùi bạch đậu khấu và hạt dẻ cười.",
+              "tl": "Malambot na cheese patties sa malamig, matamis, at pinalapot na gatas na may cardamom at pistachios."
             },
-            "price": 6.99,
+            "price": 5.99,
             "dietaryTags": [
               "vegetarian"
             ],
             "imageUrl": null,
             "imageAlt": {
-              "en": "Falooda dessert beverage",
-              "es": "Bebida de postre Falooda",
-              "zh-CN": "法鲁达冰饮",
-              "vi": "Thức uống Falooda",
-              "tl": "Falooda drink"
+              "en": "Rasmalai cheese dessert in milk",
+              "es": "Postre de queso rasmalai en leche",
+              "zh-CN": "Rasmalai乳酪甜品",
+              "vi": "Món tráng miệng rasmalai",
+              "tl": "Rasmalai dessert"
             }
           }
         ]
@@ -2678,74 +2537,45 @@ export const houstonMenus: RestaurantMenu[] = [
             "name": {
               "en": "Mango Lassi",
               "es": "Lassi de mango",
-              "zh-CN": "芒果拉昔酸奶饮",
-              "vi": "Sinh tố sữa chua xoài (Mango Lassi)",
+              "zh-CN": "芒果拉昔",
+              "vi": "Sữa chua uống xoài Mango Lassi",
               "tl": "Mango Lassi"
             },
             "description": {
-              "en": "Refreshing yogurt-based drink blended with sweet tropical mango pulp.",
-              "es": "Bebida refrescante a base de yogur mezclada con pulpa de mango tropical dulce.",
-              "zh-CN": "清爽的优格酸奶饮料，调入香甜的热带芒果果泥。",
-              "vi": "Thức uống sữa chua giải khát pha trộn với vị xoài nhiệt đới ngọt ngào.",
-              "tl": "Nakakapreskong inuming yogurt na may matamis na mangga."
+              "en": "Refreshing blended yogurt drink flavored with sweet mango pulp.",
+              "es": "Bebida de yogur batida refrescante aromatizada con pulpa de mango dulce.",
+              "zh-CN": "清爽的酸奶冰沙饮料，带有香甜芒果果泥风味。",
+              "vi": "Thức uống sữa chua lắc thơm ngon hương vị xoài ngọt.",
+              "tl": "Naka-refresh na inuming yogurt na may lasa ng matamis na mangga."
             },
-            "price": 4.99,
+            "price": 4.49,
             "dietaryTags": [
               "vegetarian"
             ],
             "imageUrl": null,
             "imageAlt": {
-              "en": "Mango Lassi yogurt drink",
-              "es": "Bebida de yogur Mango Lassi",
-              "zh-CN": "芒果拉昔酸奶饮",
-              "vi": "Sinh tố xoài Lassi",
-              "tl": "Mango Lassi drink"
+              "en": "Refreshing mango lassi",
+              "es": "Lassi de mango refrescante",
+              "zh-CN": "清爽芒果拉昔",
+              "vi": "Mango lassi mát lạnh",
+              "tl": "Mango lassi"
             }
           },
           {
-            "id": "sweet-lassi",
+            "id": "pakistani-chai",
             "name": {
-              "en": "Sweet Lassi",
-              "es": "Lassi dulce",
-              "zh-CN": "甜酸奶拉昔",
-              "vi": "Sữa chua đánh ngọt",
-              "tl": "Sweet Lassi"
-            },
-            "description": {
-              "en": "Traditional sweet, cooling yogurt drink.",
-              "es": "Bebida tradicional de yogur dulce y refrescante.",
-              "zh-CN": "传统香甜清凉的优格酸奶饮。",
-              "vi": "Thức uống sữa chua ngọt mát truyền thống.",
-              "tl": "Tradisyonal at matamis na inuming yogurt."
-            },
-            "price": 3.99,
-            "dietaryTags": [
-              "vegetarian"
-            ],
-            "imageUrl": null,
-            "imageAlt": {
-              "en": "Sweet Lassi yogurt drink",
-              "es": "Bebida de yogur Lassi dulce",
-              "zh-CN": "甜酸奶拉昔",
-              "vi": "Sữa chua ngọt Lassi",
-              "tl": "Sweet Lassi drink"
-            }
-          },
-          {
-            "id": "pakistani-tea",
-            "name": {
-              "en": "Pakistani Tea (Chai)",
-              "es": "Té pakistaní (Chai)",
-              "zh-CN": "巴基斯坦奶茶(Chai)",
+              "en": "Pakistani Chai (Tea)",
+              "es": "Chai pakistaní (Té)",
+              "zh-CN": "巴基斯坦奶茶",
               "vi": "Trà sữa Pakistan (Chai)",
-              "tl": "Pakistani Tea (Chai)"
+              "tl": "Pakistani Chai (Tsaaa)"
             },
             "description": {
-              "en": "Strong black tea brewed with milk and aromatic spices.",
-              "es": "Té negro fuerte infusionado con leche y especias aromáticas.",
-              "zh-CN": "浓郁红茶与牛奶及芳香香料一起煮制。",
-              "vi": "Trà đen đậm đà pha với sữa và các loại gia vị thơm.",
-              "tl": "Matapang na tsaa na may gatas at mababangong pampalasa."
+              "en": "Strong spiced milk tea brewed with traditional loose tea leaves and cardamom.",
+              "es": "Té con leche especiado fuerte preparado con hojas de té sueltas tradicionales y cardamomo.",
+              "zh-CN": "用传统茶叶和小豆蔻冲泡的浓郁香料奶茶。",
+              "vi": "Trà sữa đậm đà nấu cùng lá trà truyền thống và hạt bạch đậu khấu.",
+              "tl": "Malakas at maanghang na milk tea na gawa sa tradisyonal na dahon ng tsaa at cardamom."
             },
             "price": 2.99,
             "dietaryTags": [
@@ -2753,11 +2583,591 @@ export const houstonMenus: RestaurantMenu[] = [
             ],
             "imageUrl": null,
             "imageAlt": {
-              "en": "Pakistani Chai tea",
-              "es": "Té Chai pakistaní",
-              "zh-CN": "巴基斯坦奶茶",
-              "vi": "Trà sữa Chai",
-              "tl": "Pakistani Chai tea"
+              "en": "Hot Pakistani spiced chai",
+              "es": "Chai especiado pakistaní caliente",
+              "zh-CN": "热巴基斯坦奶茶",
+              "vi": "Trà sữa Pakistan nóng",
+              "tl": "Mainit na Pakistani chai"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "the-breakfast-klub-travis",
+    "name": "The Breakfast Klub",
+    "city": "Houston",
+    "state": "TX",
+    "neighborhood": "Midtown",
+    "zip": "77002",
+    "address": "3711 Travis St, Houston, TX 77002",
+    "phone": "(713) 528-8561",
+    "openingHours": {
+      "mon": {
+        "open": "07:00",
+        "close": "14:00"
+      },
+      "tue": {
+        "open": "07:00",
+        "close": "14:00"
+      },
+      "wed": {
+        "open": "07:00",
+        "close": "14:00"
+      },
+      "thu": {
+        "open": "07:00",
+        "close": "14:00"
+      },
+      "fri": {
+        "open": "07:00",
+        "close": "14:00"
+      },
+      "sat": {
+        "open": "07:00",
+        "close": "14:00"
+      },
+      "sun": {
+        "open": "08:00",
+        "close": "14:00"
+      }
+    },
+    "lastVerified": "2027-01-01",
+    "sourceUrl": "https://thebreakfastklub.com",
+    "isPlaceholder": false,
+    "categories": [
+      {
+        "id": "famous-wings-and-waffles",
+        "name": {
+          "en": "Famous Wings & Waffles",
+          "es": "Alitas y Gofres Famosos",
+          "zh-CN": "招牌鸡翅华夫饼",
+          "vi": "Cánh gà và Waffle nổi tiếng",
+          "tl": "Sikat na Wings at Waffles"
+        },
+        "items": [
+          {
+            "id": "wings-and-waffle",
+            "name": {
+              "en": "Wings & Waffle",
+              "es": "Alitas y Gofre",
+              "zh-CN": "鸡翅华夫饼",
+              "vi": "Cánh gà và Bánh Waffle",
+              "tl": "Wings at Waffle"
+            },
+            "description": {
+              "en": "One delicious homemade waffle paired with six wings, served with syrup and butter.",
+              "es": "Un delicioso gofre casero acompañado de seis alitas, servido con jarabe y mantequilla.",
+              "zh-CN": "一个自制华夫饼配六个鸡翅，附带糖浆和黄油。",
+              "vi": "Một chiếc bánh waffle nhà làm ăn kèm sáu cánh gà, phục vụ kèm si-rô và bơ.",
+              "tl": "Isang masarap na gawang-bahay na waffle na may kasamang anim na wings, kasama ang syrup at butter."
+            },
+            "price": 16.5,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Wings and waffle combo",
+              "es": "Combinación de alitas y gofre",
+              "zh-CN": "鸡翅华夫饼套餐",
+              "vi": "Combo cánh gà và waffle",
+              "tl": "Combo ng wings at waffle"
+            }
+          },
+          {
+            "id": "catfish-and-waffle",
+            "name": {
+              "en": "Catfish & Waffle",
+              "es": "Pescado Bagre y Gofre",
+              "zh-CN": "鲶鱼华夫饼",
+              "vi": "Cá da trơn và Waffle",
+              "tl": "Catfish at Waffle"
+            },
+            "description": {
+              "en": "Crispy fried catfish served with a golden homemade waffle.",
+              "es": "Pescado bagre frito crujiente servido con un gofre casero dorado.",
+              "zh-CN": "香酥炸鲶鱼配金黄自制华夫饼。",
+              "vi": "Cá da trơn chiên giòn phục vụ kèm bánh waffle vàng ruộm.",
+              "tl": "Malutong na pinritong catfish na may gintong gawang-bahay na waffle."
+            },
+            "price": 17.5,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Catfish and waffle combo",
+              "es": "Combinación de bagre y gofre",
+              "zh-CN": "鲶鱼华夫饼套餐",
+              "vi": "Combo cá da trơn và waffle",
+              "tl": "Combo ng catfish at waffle"
+            }
+          }
+        ]
+      },
+      {
+        "id": "breakfast-specials",
+        "name": {
+          "en": "Breakfast Specials",
+          "es": "Especiales de Desayuno",
+          "zh-CN": "早餐特色",
+          "vi": "Món đặc biệt buổi sáng",
+          "tl": "Mga Espesyal sa Almusal"
+        },
+        "items": [
+          {
+            "id": "katfish-kasserole",
+            "name": {
+              "en": "Katfish Kasserole",
+              "es": "Caserola de Bagre",
+              "zh-CN": "鲶鱼砂锅",
+              "vi": "Cá da trơn đút lò",
+              "tl": "Katfish Kasserole"
+            },
+            "description": {
+              "en": "Fried catfish fillet served over a bed of grits with cheese and eggs.",
+              "es": "Filete de bagre frito servido sobre una cama de gachas de maíz (grits) con queso y huevos.",
+              "zh-CN": "炸鲶鱼片铺在玉米粥上，配奶酪和鸡蛋。",
+              "vi": "Phi lê cá da trơn chiên giòn đặt trên lớp cháo bắp (grits) kèm phô mai và trứng.",
+              "tl": "Pinritong catfish fillet sa ibabaw ng grits na may keso at itlog."
+            },
+            "price": 15.5,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Katfish kasserole with grits and cheese",
+              "es": "Caserola de bagre con grits y queso",
+              "zh-CN": "鲶鱼砂锅配玉米粥和奶酪",
+              "vi": "Cá da trơn ăn kèm cháo bắp và phô mai",
+              "tl": "Katfish kasserole na may grits at keso"
+            }
+          },
+          {
+            "id": "the-bodacious",
+            "name": {
+              "en": "The Bodacious",
+              "es": "El Bodacious",
+              "zh-CN": "豪华早餐大餐",
+              "vi": "Suất Bodacious",
+              "tl": "The Bodacious"
+            },
+            "description": {
+              "en": "Two eggs, choice of bacon, sausage, or ham, plus grits and a biscuit or toast.",
+              "es": "Dos huevos, opción de tocino, salchicha o jamón, además de grits y un bizcocho o tostada.",
+              "zh-CN": "两个鸡蛋，可选培根、香肠或火腿，配玉米粥以及饼干或吐司。",
+              "vi": "Hai quả trứng, tùy chọn thịt xông khói, xúc xích hoặc giăm bông, kèm cháo bắp và bánh quy hoặc bánh mì nướng.",
+              "tl": "Dalawang itlog, pagpipilian ng bacon, sausage, o ham, kasama ang grits at biscuit o toast."
+            },
+            "price": 12.5,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "The Bodacious breakfast plate",
+              "es": "Plato de desayuno Bodacious",
+              "zh-CN": "豪华早餐盘",
+              "vi": "Đĩa ăn sáng Bodacious",
+              "tl": "Plato ng almusal na Bodacious"
+            }
+          },
+          {
+            "id": "grits-and-eggs",
+            "name": {
+              "en": "Grits and Eggs",
+              "es": "Grits y Huevos",
+              "zh-CN": "玉米粥配鸡蛋",
+              "vi": "Cháo bắp và Trứng",
+              "tl": "Grits at Itlog"
+            },
+            "description": {
+              "en": "Classic southern style grits served with two eggs cooked to order.",
+              "es": "Grits clásicos al estilo sureño servidos con dos huevos cocinados al gusto.",
+              "zh-CN": "经典南方风味玉米粥，配两个自选做法的鸡蛋。",
+              "vi": "Món cháo bắp kiểu miền Nam kinh điển phục vụ kèm hai quả trứng chế biến theo yêu cầu.",
+              "tl": "Klasikong southern-style grits na may dalawang itlog."
+            },
+            "price": 8.5,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Grits and eggs",
+              "es": "Grits y huevos",
+              "zh-CN": "玉米粥配鸡蛋",
+              "vi": "Cháo bắp và trứng",
+              "tl": "Grits at itlog"
+            }
+          },
+          {
+            "id": "french-toast-special",
+            "name": {
+              "en": "French Toast Special",
+              "es": "Especial de Tostadas Francesas",
+              "zh-CN": "法式吐司特色",
+              "vi": "Món bánh mì nướng Pháp đặc biệt",
+              "tl": "Espesyal na French Toast"
+            },
+            "description": {
+              "en": "Thick slices of bread dipped in batter, grilled golden brown, served with eggs and meat.",
+              "es": "Rebanadas gruesas de pan sumergidas en mezcla, doradas a la parrilla, servidas con huevos y carne.",
+              "zh-CN": "厚切面包片沾蛋液煎至金黄，配鸡蛋和肉类。",
+              "vi": "Bánh mì dày nhúng trứng nướng vàng ruộm, phục vụ kèm trứng và thịt.",
+              "tl": "Makapal na hiwa ng tinapay na may itlog, inihaw hanggang maging ginintuan, kasama ang itlog at karne."
+            },
+            "price": 13.5,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "French toast breakfast platter",
+              "es": "Plato de desayuno de tostadas francesas",
+              "zh-CN": "法式吐司早餐拼盘",
+              "vi": "Mâm ăn sáng bánh mì nướng Pháp",
+              "tl": "Plato ng almusal na French toast"
+            }
+          }
+        ]
+      },
+      {
+        "id": "lunch-favorites",
+        "name": {
+          "en": "Lunch Favorites",
+          "es": "Favoritos de Almuerzo",
+          "zh-CN": "午餐精选",
+          "vi": "Món trưa yêu thích",
+          "tl": "Mga Paborito sa Pananghalian"
+        },
+        "items": [
+          {
+            "id": "oxtails-and-grits",
+            "name": {
+              "en": "Oxtails & Grits",
+              "es": "Rabo de Toro y Grits",
+              "zh-CN": "牛尾配玉米粥",
+              "vi": "Đuôi bò và Cháo bắp",
+              "tl": "Oxtails at Grits"
+            },
+            "description": {
+              "en": "Slow-cooked, tender oxtails served in a savory gravy over a bed of hot grits.",
+              "es": "Rabos de toro tiernos cocinados a fuego lento servidos en una salsa sabrosa sobre una cama de grits calientes.",
+              "zh-CN": "慢炖软烂牛尾，配浓郁肉汁和热腾腾的玉米粥。",
+              "vi": "Đuôi bò hầm mềm trong nước sốt đậm đà đặt trên lớp cháo bắp nóng hổi.",
+              "tl": "Malambot na oxtails na niluto nang mabagal na may masarap na gravy sa ibabaw ng mainit na grits."
+            },
+            "price": 19.5,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Tender oxtails served over grits",
+              "es": "Rabos de toro tiernos servidos sobre grits",
+              "zh-CN": "玉米粥配牛尾",
+              "vi": "Đuôi bò ăn kèm cháo bắp",
+              "tl": "Oxtails sa ibabaw ng grits"
+            }
+          },
+          {
+            "id": "dirty-rice-and-pork-chop",
+            "name": {
+              "en": "Dirty Rice & Pork Chop",
+              "es": "Arroz Sucio y Chuleta de Puerco",
+              "zh-CN": "杂碎饭配猪排",
+              "vi": "Cơm trộn lòng heo và Sườn heo",
+              "tl": "Dirty Rice at Pork Chop"
+            },
+            "description": {
+              "en": "Seasoned dirty rice served with a juicy, seasoned fried pork chop.",
+              "es": "Arroz sazonado (dirty rice) servido con una jugosa chuleta de cerdo frita sazonada.",
+              "zh-CN": "特色调味杂碎饭，配多汁美味的炸猪排。",
+              "vi": "Cơm trộn tẩm gia vị phục vụ kèm sườn heo chiên giòn đậm đà.",
+              "tl": "May lasang dirty rice na may kasamang masustansiya at makatas na pinritong pork chop."
+            },
+            "price": 15,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Dirty rice and pork chop meal",
+              "es": "Comida de arroz sucio y chuleta de puerco",
+              "zh-CN": "杂碎饭配猪排餐",
+              "vi": "Phần ăn cơm trộn và sườn heo",
+              "tl": "Pagkaing dirty rice at pork chop"
+            }
+          },
+          {
+            "id": "shrimp-and-grits",
+            "name": {
+              "en": "Shrimp & Grits",
+              "es": "Camarones y Grits",
+              "zh-CN": "鲜虾配玉米粥",
+              "vi": "Tôm và Cháo bắp",
+              "tl": "Shrimp at Grits"
+            },
+            "description": {
+              "en": "Sautéed shrimp seasoned to perfection, served over creamy southern grits.",
+              "es": "Camarones salteados sazonados a la perfección, servidos sobre grits sureños cremosos.",
+              "zh-CN": "完美调味的炒虾，铺在奶油南方玉米粥上。",
+              "vi": "Tôm xào tẩm gia vị hoàn hảo, đặt trên lớp cháo bắp béo ngậy kiểu miền Nam.",
+              "tl": "Ginisang hipon na may tamang timpla, sa ibabaw ng creamy southern grits."
+            },
+            "price": 16.5,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Shrimp and creamy grits",
+              "es": "Camarones y grits cremosos",
+              "zh-CN": "鲜虾配奶油玉米粥",
+              "vi": "Tôm và cháo bắp béo ngậy",
+              "tl": "Hipon at creamy grits"
+            }
+          }
+        ]
+      },
+      {
+        "id": "sides",
+        "name": {
+          "en": "Sides",
+          "es": "Acompañamientos",
+          "zh-CN": "配菜",
+          "vi": "Món ăn kèm",
+          "tl": "Mga Paboritong Gilid (Sides)"
+        },
+        "items": [
+          {
+            "id": "side-grits",
+            "name": {
+              "en": "Grits",
+              "es": "Grits",
+              "zh-CN": "玉米粥",
+              "vi": "Cháo bắp",
+              "tl": "Grits"
+            },
+            "description": {
+              "en": "Warm, creamy southern-style corn grits.",
+              "es": "Gachas de maíz cálidas y cremosas al estilo sureño.",
+              "zh-CN": "温暖绵密的南方风味玉米粥。",
+              "vi": "Cháo bắp ấm, béo ngậy kiểu miền Nam.",
+              "tl": "Mainit at creamy southern-style corn grits."
+            },
+            "price": 3.5,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Bowl of southern grits",
+              "es": "Tazón de grits sureños",
+              "zh-CN": "一碗南方玉米粥",
+              "vi": "Tô cháo bắp miền Nam",
+              "tl": "Isang mangkok ng southern grits"
+            }
+          },
+          {
+            "id": "side-bacon",
+            "name": {
+              "en": "Bacon",
+              "es": "Tocino",
+              "zh-CN": "培根",
+              "vi": "Thịt xông khói",
+              "tl": "Bacon"
+            },
+            "description": {
+              "en": "Crispy strips of smoked bacon.",
+              "es": "Tiras crujientes de tocino ahumado.",
+              "zh-CN": "香脆烟熏培根片。",
+              "vi": "Những dải thịt xông khói giòn rụm.",
+              "tl": "Malutong na hiwa ng smoked bacon."
+            },
+            "price": 4,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Crispy bacon strips",
+              "es": "Tiras de tocino crujientes",
+              "zh-CN": "香脆培根",
+              "vi": "Thịt xông khói giòn",
+              "tl": "Malutong na bacon"
+            }
+          },
+          {
+            "id": "side-eggs",
+            "name": {
+              "en": "Eggs (2)",
+              "es": "Huevos (2)",
+              "zh-CN": "鸡蛋 (2个)",
+              "vi": "Trứng (2 quả)",
+              "tl": "Itlog (2)"
+            },
+            "description": {
+              "en": "Two eggs prepared to your liking.",
+              "es": "Dos huevos preparados a tu gusto.",
+              "zh-CN": "按您的喜好制作的两个鸡蛋。",
+              "vi": "Hai quả trứng chế biến theo sở thích của bạn.",
+              "tl": "Dalawang itlog ayon sa iyong gusto."
+            },
+            "price": 3,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Two fresh eggs",
+              "es": "Dos huevos frescos",
+              "zh-CN": "两个新鲜鸡蛋",
+              "vi": "Hai quả trứng tươi",
+              "tl": "Dalawang sariwang itlog"
+            }
+          },
+          {
+            "id": "side-home-fries",
+            "name": {
+              "en": "Home Fries",
+              "es": "Papas Caseras",
+              "zh-CN": "家常薯块",
+              "vi": "Khoai tây chiên kiểu nhà làm",
+              "tl": "Home Fries"
+            },
+            "description": {
+              "en": "Diced potatoes seasoned and pan-fried until golden.",
+              "es": "Papas en cubos sazonadas y fritas en sartén hasta que estén doradas.",
+              "zh-CN": "切丁土豆加调料煎至金黄。",
+              "vi": "Khoai tây thái hạt lựu tẩm gia vị chiên vàng.",
+              "tl": "Hiniwang patatas na may pampalasa at pinirito hanggang maging ginintuan."
+            },
+            "price": 3.5,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Pan-fried home fries",
+              "es": "Papas caseras fritas en sartén",
+              "zh-CN": "煎薯块",
+              "vi": "Khoai tây chiên",
+              "tl": "Pinritong home fries"
+            }
+          },
+          {
+            "id": "side-biscuit",
+            "name": {
+              "en": "Homemade Biscuit",
+              "es": "Galleta Casera",
+              "zh-CN": "自制饼干面包",
+              "vi": "Bánh quy bơ nhà làm",
+              "tl": "Gawang-bahay na Biscuit"
+            },
+            "description": {
+              "en": "Flaky, buttery southern biscuit freshly baked.",
+              "es": "Galleta sureña hojaldrada y mantecosa recién horneada.",
+              "zh-CN": "酥脆香浓的新鲜烘焙南方风味饼干。",
+              "vi": "Bánh quy bơ xốp thơm mới nướng kiểu miền Nam.",
+              "tl": "Malutong at may mantikilya na southern biscuit na bagong luto."
+            },
+            "price": 2.5,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Fresh buttery biscuit",
+              "es": "Galleta de mantequilla fresca",
+              "zh-CN": "新鲜黄油饼干",
+              "vi": "Bánh quy bơ tươi",
+              "tl": "Sariwang buttery biscuit"
+            }
+          }
+        ]
+      },
+      {
+        "id": "beverages",
+        "name": {
+          "en": "Beverages",
+          "es": "Bebidas",
+          "zh-CN": "饮料",
+          "vi": "Đồ uống",
+          "tl": "Mga Inumin"
+        },
+        "items": [
+          {
+            "id": "fresh-brewed-iced-tea",
+            "name": {
+              "en": "Fresh Brewed Iced Tea",
+              "es": "Té Helado Recién Preparado",
+              "zh-CN": "鲜酿冰茶",
+              "vi": "Trà đá pha mới",
+              "tl": "Bagong timplang Iced Tea"
+            },
+            "description": {
+              "en": "Classic southern sweet or unsweetened iced tea brewed fresh daily.",
+              "es": "Clásico té helado sureño dulce o sin azúcar preparado fresco todos los días.",
+              "zh-CN": "经典南方甜冰茶或无糖冰茶，每日新鲜冲泡。",
+              "vi": "Trà đá miền Nam kinh điển có đường hoặc không đường pha mới mỗi ngày.",
+              "tl": "Klasikong southern sweet o unsweetened iced tea na bagong timpla araw-araw."
+            },
+            "price": 3,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Glass of fresh iced tea",
+              "es": "Vaso de té helado fresco",
+              "zh-CN": "一杯鲜酿冰茶",
+              "vi": "Ly trà đá tươi",
+              "tl": "Baso ng sariwang iced tea"
+            }
+          },
+          {
+            "id": "orange-juice",
+            "name": {
+              "en": "Fresh Orange Juice",
+              "es": "Jugo de Naranja Fresco",
+              "zh-CN": "鲜榨橙汁",
+              "vi": "Nước cam vắt tươi",
+              "tl": "Sariwang Katas ng Orange"
+            },
+            "description": {
+              "en": "100% pure squeezed orange juice.",
+              "es": "Jugo de naranja 100% puro exprimido.",
+              "zh-CN": "100%纯鲜榨橙汁。",
+              "vi": "Nước cam vắt nguyên chất 100%.",
+              "tl": "100% purong katas ng orange."
+            },
+            "price": 4.5,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Glass of fresh orange juice",
+              "es": "Vaso de jugo de naranja fresco",
+              "zh-CN": "一杯鲜榨橙汁",
+              "vi": "Ly nước cam tươi",
+              "tl": "Baso ng sariwang orange juice"
+            }
+          },
+          {
+            "id": "coffee",
+            "name": {
+              "en": "Hot Coffee",
+              "es": "Café Caliente",
+              "zh-CN": "热咖啡",
+              "vi": "Cà phê nóng",
+              "tl": "Mainit na Kape"
+            },
+            "description": {
+              "en": "Rich, freshly brewed house blend coffee.",
+              "es": "Café de la casa rico y recién preparado.",
+              "zh-CN": "香浓新鲜冲泡的招牌拼配咖啡。",
+              "vi": "Cà phê pha mới đậm đà của quán.",
+              "tl": "Mayaman at bagong timplang kape."
+            },
+            "price": 2.75,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": {
+              "en": "Cup of hot coffee",
+              "es": "Taza de café caliente",
+              "zh-CN": "一杯热咖啡",
+              "vi": "Tách cà phê nóng",
+              "tl": "Tasa ng mainit na kape"
             }
           }
         ]
