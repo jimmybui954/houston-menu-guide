@@ -8452,5 +8452,8709 @@ export const houstonMenus: RestaurantMenu[] = [
         ]
       }
     ]
+  },
+  {
+    "id": "nobu-houston-houston",
+    "name": "Nobu Houston",
+    "city": "Houston",
+    "state": "TX",
+    "neighborhood": "Galleria / Uptown",
+    "zip": "77056",
+    "address": "5115 Westheimer Rd",
+    "phone": "(832) 987-2599",
+    "openingHours": {
+      "mon": {
+        "open": "17:00",
+        "close": "22:00"
+      },
+      "tue": {
+        "open": "17:00",
+        "close": "22:00"
+      },
+      "wed": {
+        "open": "17:00",
+        "close": "22:00"
+      },
+      "thu": {
+        "open": "17:00",
+        "close": "22:00"
+      },
+      "fri": {
+        "open": "17:00",
+        "close": "23:00"
+      },
+      "sat": {
+        "open": "17:00",
+        "close": "23:00"
+      },
+      "sun": {
+        "open": "17:00",
+        "close": "21:30"
+      }
+    },
+    "lastVerified": "2027-01-01",
+    "sourceUrl": "https://www.noburestaurants.com/houston/",
+    "isPlaceholder": false,
+    "categories": [
+      {
+        "id": "cold-dishes-1",
+        "name": {
+          "en": "Cold Dishes",
+          "es": "Platos Fríos",
+          "zh-CN": "冷盘",
+          "vi": "Món Lạnh",
+          "tl": "Malamig na Pagkain"
+        },
+        "items": [
+          {
+            "id": "yellowtail-sashimi-with-jalape-o-1",
+            "name": {
+              "en": "Yellowtail Sashimi with Jalapeño",
+              "es": "Sashimi de Medregal con Jalapeño",
+              "zh-CN": "油甘鱼刺身配墨西哥辣椒",
+              "vi": "Sashimi Cá Vàng với Ớt Jalapeño",
+              "tl": "Yellowtail Sashimi na may Jalapeño"
+            },
+            "description": {
+              "en": "Thinly sliced yellowtail with yuzu soy sauce and sliced jalapeño peppers.",
+              "es": "Medregal en rodajas finas con salsa de soya y yuzu, y chiles jalapeños en rodajas.",
+              "zh-CN": "切片油甘鱼配柚子酱油和切片墨西哥辣椒。",
+              "vi": "Cá vàng thái mỏng với nước tương yuzu và ớt jalapeño thái lát.",
+              "tl": "Manipis na hiwa ng yellowtail na may yuzu soy sauce at hiniwang jalapeño peppers."
+            },
+            "price": 28,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "tiradito-2",
+            "name": {
+              "en": "Tiradito",
+              "es": "Tiradito",
+              "zh-CN": "秘鲁生鱼片",
+              "vi": "Tiradito",
+              "tl": "Tiradito"
+            },
+            "description": {
+              "en": "Nobu style Peruvian raw fish dish with chili, cilantro, and yuzu lemon.",
+              "es": "Pescado crudo peruano estilo Nobu con chile, cilantro y limón yuzu.",
+              "zh-CN": "Nobu风格秘鲁生鱼片，配辣椒、香菜和柚子柠檬。",
+              "vi": "Món cá sống phong cách Peru kiểu Nobu với ớt, rau mùi và chanh yuzu.",
+              "tl": "Estilong Nobu na hilaw na isdang Peruvian na may sili, cilantro, at yuzu lemon."
+            },
+            "price": 26,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "new-style-sashimi-3",
+            "name": {
+              "en": "New Style Sashimi",
+              "es": "Sashimi al Estilo Nuevo",
+              "zh-CN": "新式生鱼片",
+              "vi": "Sashimi Kiểu Mới",
+              "tl": "Bagong Estilong Sashimi"
+            },
+            "description": {
+              "en": "Choice of salmon, white fish, or scallop lightly seared with hot sesame and olive oils.",
+              "es": "Elección de salmón, pescado blanco o callo de hacha ligeramente sellado con aceites calientes de sésamo y oliva.",
+              "zh-CN": "可选三文鱼、白鱼或扇贝，用热芝麻油和橄榄油轻煎。",
+              "vi": "Tùy chọn cá hồi, cá trắng hoặc sò điệp áp chảo nhẹ với dầu mè và dầu ô liu nóng.",
+              "tl": "Pagpipilian ng salmon, puting isda, o scallop na bahagyang sinunog sa mainit na sesame at olive oils."
+            },
+            "price": 29,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "oysters-with-nobu-sauces-4",
+            "name": {
+              "en": "Oysters with Nobu Sauces",
+              "es": "Ostras con Salsas Nobu",
+              "zh-CN": "生蚝配Nobu酱汁",
+              "vi": "Hàu với Xốt Nobu",
+              "tl": "Mga Talaba na may Nobu Sauces"
+            },
+            "description": {
+              "en": "Fresh oysters served with three signature Nobu dressings.",
+              "es": "Ostras frescas servidas con tres aderezos exclusivos de Nobu.",
+              "zh-CN": "新鲜生蚝搭配三种招牌Nobu酱汁。",
+              "vi": "Hàu tươi phục vụ với ba loại nước sốt đặc trưng của Nobu.",
+              "tl": "Sariwang talaba na inihain na may tatlong signature Nobu dressings."
+            },
+            "price": 24,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "tuna-tataki-with-ponzu-5",
+            "name": {
+              "en": "Tuna Tataki with Ponzu",
+              "es": "Atún Tataki con Ponzu",
+              "zh-CN": "金枪鱼 Tataki 配柑橘酱",
+              "vi": "Cá Ngừ Tataki với Xốt Ponzu",
+              "tl": "Tuna Tataki na may Ponzu"
+            },
+            "description": {
+              "en": "Seared rare bigeye tuna served with grated daikon and ponzu sauce.",
+              "es": "Atún ojo grande sellado poco hecho servido con rábano daikon rallado y salsa ponzu.",
+              "zh-CN": "微煎大眼金枪鱼，配萝卜泥和柑橘酱油。",
+              "vi": "Cá ngừ đại dương áp chảo chín tái ăn kèm củ cải trắng mài và xốt ponzu.",
+              "tl": "Sinunog na rare bigeye tuna na inihain na may gingad na daikon at ponzu sauce."
+            },
+            "price": 27,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "hot-dishes-2",
+        "name": {
+          "en": "Hot Dishes",
+          "es": "Platos Calientes",
+          "zh-CN": "热菜",
+          "vi": "Món Nóng",
+          "tl": "Mainit na Pagkain"
+        },
+        "items": [
+          {
+            "id": "black-cod-with-miso-1",
+            "name": {
+              "en": "Black Cod with Miso",
+              "es": "Bacalao Negro con Miso",
+              "zh-CN": "味噌黑鳕鱼",
+              "vi": "Cá Tuyết Đen với Miso",
+              "tl": "Black Cod na may Miso"
+            },
+            "description": {
+              "en": "Signature sweet miso marinated black cod broiled to perfection.",
+              "es": "Bacalao negro marinado en miso dulce exclusivo, asado a la perfección.",
+              "zh-CN": "招牌甜味噌腌制黑鳕鱼，烤至完美。",
+              "vi": "Cá tuyết đen ướp sốt miso ngọt đặc trưng nướng chín hoàn hảo.",
+              "tl": "Signature sweet miso marinated black cod na inihaw sa perpektong paraan."
+            },
+            "price": 42,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "rock-shrimp-tempura-with-creamy-spicy-sauce-2",
+            "name": {
+              "en": "Rock Shrimp Tempura with Creamy Spicy Sauce",
+              "es": "Tempura de Camarón Roca con Salsa Picante Cremosa",
+              "zh-CN": "岩石虾天妇罗配奶油辣酱",
+              "vi": "Tôm Chiên Tempura với Xốt Cay Béo",
+              "tl": "Rock Shrimp Tempura na may Creamy Spicy Sauce"
+            },
+            "description": {
+              "en": "Crispy rock shrimp tossed in creamy spicy sauce with a hint of chives.",
+              "es": "Camarones roca crujientes mezclados en salsa picante cremosa con un toque de cebollino.",
+              "zh-CN": "酥脆岩石虾裹上奶油辣酱，带有淡淡的细香葱味。",
+              "vi": "Tôm giòn trộn với xốt cay béo ngậy kèm chút hành lá.",
+              "tl": "Malutong na rock shrimp na hinaluan ng creamy spicy sauce na may pahiwatig ng chives."
+            },
+            "price": 32,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "squid-pasta-with-light-garlic-sauce-3",
+            "name": {
+              "en": "Squid Pasta with Light Garlic Sauce",
+              "es": "Pasta de Calamar con Salsa Ligera de Ajo",
+              "zh-CN": "鱿鱼面配清淡大蒜酱",
+              "vi": "Mì Ống Mực với Xốt Tỏi Nhẹ",
+              "tl": "Squid Pasta na may Light Garlic Sauce"
+            },
+            "description": {
+              "en": "Sliced squid tossed with garlic, light soy sauce, and seasonal vegetables over fine noodles.",
+              "es": "Calamar en rodajas mezclado con ajo, salsa de soya ligera y verduras de temporada sobre fideos finos.",
+              "zh-CN": "切片鱿鱼与大蒜、清淡酱油和时令蔬菜一起翻炒，搭配细面条。",
+              "vi": "Mực thái lát trộn với tỏi, nước tương nhạt và rau theo mùa trên mì sợi nhỏ.",
+              "tl": "Hiniwang pusit na hinaluan ng bawang, light soy sauce, at mga gulay sa ibabaw ng pinong noodles."
+            },
+            "price": 28,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "chilean-sea-bass-with-spicy-miso-4",
+            "name": {
+              "en": "Chilean Sea Bass with Spicy Miso",
+              "es": "Robalo Chileno con Miso Picante",
+              "zh-CN": "智利海鲈鱼配辣味噌",
+              "vi": "Cá Vược Chi-lê với Miso Cay",
+              "tl": "Chilean Sea Bass na may Spicy Miso"
+            },
+            "description": {
+              "en": "Oven roasted Chilean sea bass glazed with a robust spicy miso sauce.",
+              "es": "Robalo chileno asado al horno glaseado con una salsa de miso picante y robusta.",
+              "zh-CN": "烤智利海鲈鱼，刷上浓郁的辣味噌酱。",
+              "vi": "Cá vược Chi-lê nướng lò phủ xốt miso cay đậm đà.",
+              "tl": "Oven roasted Chilean sea bass na nilagyan ng malakas na spicy miso sauce."
+            },
+            "price": 48,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "japanese-wagyu-beef-ribeye-5",
+            "name": {
+              "en": "Japanese Wagyu Beef Ribeye",
+              "es": "Ribeye de Res Wagyu Japonesa",
+              "zh-CN": "日本和牛肋眼",
+              "vi": "Thịt Bò Wagyu Nhật Bản Phần Ribeye",
+              "tl": "Japanese Wagyu Beef Ribeye"
+            },
+            "description": {
+              "en": "A5 graded Japanese Wagyu beef grilled on a hot stone with dipping sauces.",
+              "es": "Res Wagyu japonesa grado A5 asada a la parrilla sobre piedra caliente con salsas para dippear.",
+              "zh-CN": "A5级日本和牛在热石上烤制，配蘸酱。",
+              "vi": "Thịt bò Wagyu Nhật Bản hạng A5 nướng trên đá nóng với các loại xốt chấm.",
+              "tl": "A5 graded Japanese Wagyu beef na inihaw sa mainit na bato na may dipping sauces."
+            },
+            "price": 145,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "sushi-sashimi-by-the-piece-3",
+        "name": {
+          "en": "Sushi & Sashimi (By the Piece)",
+          "es": "Sushi y Sashimi (Por Pieza)",
+          "zh-CN": "寿司与刺身（按块）",
+          "vi": "Sushi & Sashimi (Tính Theo Miếng)",
+          "tl": "Sushi at Sashimi (Bawat Piraso)"
+        },
+        "items": [
+          {
+            "id": "toro-fatty-tuna-1",
+            "name": {
+              "en": "Toro (Fatty Tuna)",
+              "es": "Toro (Atún Graso)",
+              "zh-CN": "大拖罗（肥金枪鱼）",
+              "vi": "Toro (Cá Ngừ Béo)",
+              "tl": "Toro (Matabang Tuna)"
+            },
+            "description": {
+              "en": "Rich, melt-in-your-mouth fatty tuna nigiri or sashimi.",
+              "es": "Nigiri o sashimi de atún graso rico que se deshace en la boca.",
+              "zh-CN": "口感丰富的入口即化肥金枪鱼寿司或刺身。",
+              "vi": "Nigiri hoặc sashimi cá ngừ béo ngậy, tan trong miệng.",
+              "tl": "Mayaman, natutunaw sa bibig na matabang tuna nigiri o sashimi."
+            },
+            "price": 18,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "maguro-lean-tuna-2",
+            "name": {
+              "en": "Maguro (Lean Tuna)",
+              "es": "Maguro (Atún Magro)",
+              "zh-CN": "红金枪鱼",
+              "vi": "Maguro (Cá Ngừ)",
+              "tl": "Maguro (Tuna)"
+            },
+            "description": {
+              "en": "Fresh premium lean tuna nigiri or sashimi.",
+              "es": "Nigiri o sashimi de atún magro prémium fresco.",
+              "zh-CN": "新鲜优质红金枪鱼寿司或刺身。",
+              "vi": "Nigiri hoặc sashimi cá ngừ tươi cao cấp.",
+              "tl": "Sariwang premium lean tuna nigiri o sashimi."
+            },
+            "price": 12,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "salmon-3",
+            "name": {
+              "en": "Salmon",
+              "es": "Salmón",
+              "zh-CN": "三文鱼",
+              "vi": "Cá Hồi",
+              "tl": "Salmon"
+            },
+            "description": {
+              "en": "Fresh Atlantic salmon nigiri or sashimi.",
+              "es": "Nigiri o sashimi de salmón del Atlántico fresco.",
+              "zh-CN": "新鲜大西洋三文鱼寿司或刺身。",
+              "vi": "Nigiri hoặc sashimi cá hồi Đại Tây Dương tươi.",
+              "tl": "Sariwang Atlantic salmon nigiri o sashimi."
+            },
+            "price": 11,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "yellowtail-4",
+            "name": {
+              "en": "Yellowtail",
+              "es": "Medregal",
+              "zh-CN": "油甘鱼",
+              "vi": "Cá Vàng",
+              "tl": "Yellowtail"
+            },
+            "description": {
+              "en": "Fresh yellowtail Hamachi nigiri or sashimi.",
+              "es": "Nigiri o sashimi de medregal Hamachi fresco.",
+              "zh-CN": "新鲜油甘鱼Hamachi寿司或刺身。",
+              "vi": "Nigiri hoặc sashimi cá vàng Hamachi tươi.",
+              "tl": "Sariwang yellowtail Hamachi nigiri o sashimi."
+            },
+            "price": 12,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "unagi-freshwater-eel-5",
+            "name": {
+              "en": "Unagi (Freshwater Eel)",
+              "es": "Unagi (Anguila de Agua Dulce)",
+              "zh-CN": "鳗鱼",
+              "vi": "Unagi (Lươn Nước Ngọt)",
+              "tl": "Unagi (Freshwater Eel)"
+            },
+            "description": {
+              "en": "Grilled freshwater eel with sweet unagi glaze.",
+              "es": "Anguila de agua dulce a la parrilla con glaseado dulce de unagi.",
+              "zh-CN": "烤淡水鳗鱼配甜酱油。",
+              "vi": "Lươn nước ngọt nướng với xốt unagi ngọt.",
+              "tl": "Inihaw na freshwater eel na may matamis na unagi glaze."
+            },
+            "price": 13,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "vegetables-sides-4",
+        "name": {
+          "en": "Vegetables & Sides",
+          "es": "Verduras y Acompañamientos",
+          "zh-CN": "蔬菜与配菜",
+          "vi": "Rau & Món Phụ",
+          "tl": "Mga Gulay at Sidings"
+        },
+        "items": [
+          {
+            "id": "shishito-peppers-1",
+            "name": {
+              "en": "Shishito Peppers",
+              "es": "Chiles Shishito",
+              "zh-CN": "虎皮青椒",
+              "vi": "Ớt Shishito",
+              "tl": "Shishito Peppers"
+            },
+            "description": {
+              "en": "Blistered Japanese shishito peppers with sea salt and bonito flakes.",
+              "es": "Chiles shishito japoneses ampollados con sal marina y hojuelas de bonito.",
+              "zh-CN": "起泡的日本狮子唐辣椒配海盐和木鱼花。",
+              "vi": "Ớt shishito Nhật Bản phồng rộp với muối biển và vảy cá bào.",
+              "tl": "Blistered Japanese shishito peppers na may sea salt at bonito flakes."
+            },
+            "price": 15,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "asparagus-with-spicy-garlic-sauce-2",
+            "name": {
+              "en": "Asparagus with Spicy Garlic Sauce",
+              "es": "Espárragos con Salsa Picante de Ajo",
+              "zh-CN": "芦笋配辣蒜酱",
+              "vi": "Măng Tây với Xốt Tỏi Cay",
+              "tl": "Asparagus na may Spicy Garlic Sauce"
+            },
+            "description": {
+              "en": "Fresh grilled asparagus spears tossed in a robust spicy garlic sauce.",
+              "es": "Brotes de espárragos frescos a la parrilla mezclados en una salsa picante de ajo robusta.",
+              "zh-CN": "新鲜烤芦笋尖，拌入浓郁的辣大蒜酱。",
+              "vi": "Măng tây tươi nướng trộn trong xốt tỏi cay đậm đà.",
+              "tl": "Sariwang inihaw na asparagus spears na hinaluan ng malakas na spicy garlic sauce."
+            },
+            "price": 16,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "spinach-salad-with-dry-miso-3",
+            "name": {
+              "en": "Spinach Salad with Dry Miso",
+              "es": "Ensalada de Espinacas con Miso Seco",
+              "zh-CN": "菠菜沙拉配干味噌",
+              "vi": "Xà Lách Rau Bina với Miso Khô",
+              "tl": "Spinach Salad na may Dry Miso"
+            },
+            "description": {
+              "en": "Baby spinach with truffle oil, dry miso, parmesan cheese, and yuzu dressing.",
+              "es": "Espinacas baby con aceite de trufa, miso seco, queso parmesano y aderezo de yuzu.",
+              "zh-CN": "小菠菜配松露油、干味噌、帕玛森芝士和柚子酱汁。",
+              "vi": "Rau bina non với dầu nấm truffle, miso khô, phô mai parmesan và xốt yuzu.",
+              "tl": "Baby spinach na may truffle oil, dry miso, parmesan cheese, at yuzu dressing."
+            },
+            "price": 19,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "mushroom-tobanyaki-4",
+            "name": {
+              "en": "Mushroom Tobanyaki",
+              "es": "Tobanyaki de Hongos",
+              "zh-CN": "什锦菌菇陶板烧",
+              "vi": "Nấm Tobanyaki",
+              "tl": "Mushroom Tobanyaki"
+            },
+            "description": {
+              "en": "Assorted wild mushrooms roasted in a ceramic skillet with garlic soy sauce.",
+              "es": "Hongos silvestres surtidos asados en una sartén de cerámica con salsa de soya y ajo.",
+              "zh-CN": "各种野生菌菇在陶瓷平底锅中用大蒜酱油烤制。",
+              "vi": "Nấm hoang dã các loại nướng trong chảo gốm với xốt tỏi.",
+              "tl": "Iba't ibang wild mushrooms na inihaw sa ceramic skillet na may garlic soy sauce."
+            },
+            "price": 20,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "steamed-edamame-5",
+            "name": {
+              "en": "Steamed Edamame",
+              "es": "Edamame al Vapor",
+              "zh-CN": "蒸毛豆",
+              "vi": "Đậu Edamame Hấp",
+              "tl": "Steamed Edamame"
+            },
+            "description": {
+              "en": "Steamed young soybeans sprinkled with sea salt.",
+              "es": "Sojas jóvenes al vapor espolvoreadas con sal marina.",
+              "zh-CN": "蒸嫩毛豆，撒上海盐。",
+              "vi": "Đậu nành non hấp rắc muối biển.",
+              "tl": "Steamed young soybeans na sinabuyan ng sea salt."
+            },
+            "price": 9,
+            "dietaryTags": [
+              "vegetarian",
+              "vegan",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "catch-houston-houston",
+    "name": "Catch Houston",
+    "city": "Houston",
+    "state": "TX",
+    "neighborhood": "Galleria / Uptown",
+    "zip": "77056",
+    "address": "5015 Westheimer Rd",
+    "phone": "(713) 343-5970",
+    "openingHours": {
+      "mon": {
+        "open": "17:00",
+        "close": "00:00"
+      },
+      "tue": {
+        "open": "17:00",
+        "close": "00:00"
+      },
+      "wed": {
+        "open": "17:00",
+        "close": "00:00"
+      },
+      "thu": {
+        "open": "17:00",
+        "close": "00:00"
+      },
+      "fri": {
+        "open": "17:00",
+        "close": "01:00"
+      },
+      "sat": {
+        "open": "17:00",
+        "close": "01:00"
+      },
+      "sun": {
+        "open": "17:00",
+        "close": "00:00"
+      }
+    },
+    "lastVerified": "2027-01-01",
+    "sourceUrl": "https://catchrestaurants.com/location/catch-houston/",
+    "isPlaceholder": false,
+    "categories": [
+      {
+        "id": "cold-bar-sushi-1",
+        "name": {
+          "en": "Cold Bar & Sushi",
+          "es": "Barra Fría y Sushi",
+          "zh-CN": "冷吧与寿司",
+          "vi": "Quầy Lạnh & Sushi",
+          "tl": "Cold Bar & Sushi"
+        },
+        "items": [
+          {
+            "id": "crispy-rice-1",
+            "name": {
+              "en": "Crispy Rice",
+              "es": "Arroz Crujiente",
+              "zh-CN": "脆皮饭",
+              "vi": "Cơm Giòn",
+              "tl": "Malutong na Kanin"
+            },
+            "description": {
+              "en": "Spicy tuna, truffle, soy glaze",
+              "es": "Atún picante, trufa, glaseado de soya",
+              "zh-CN": "香辣金枪鱼，松露，酱油釉",
+              "vi": "Cá ngừ cay, nấm truffle, sốt đậu nành",
+              "tl": "Maanghang na tuna, truffle, soy glaze"
+            },
+            "price": 26,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "catch-roll-2",
+            "name": {
+              "en": "Catch Roll",
+              "es": "Rolllo Catch",
+              "zh-CN": "Catch 卷",
+              "vi": "Cuộn Catch",
+              "tl": "Catch Roll"
+            },
+            "description": {
+              "en": "Crab, salmon, miso-honey",
+              "es": "Cangrejo, salmón, miso-miel",
+              "zh-CN": "蟹肉，三文鱼，味噌蜂蜜",
+              "vi": "Cua, cá hồi, miso-mật ong",
+              "tl": "Alimango, salmon, miso-honey"
+            },
+            "price": 24,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "truked-king-salmon-tartare-3",
+            "name": {
+              "en": "Truked King Salmon Tartare",
+              "es": "Tartar de Salmón Rey",
+              "zh-CN": "帝王三文鱼鞑靼",
+              "vi": "Tartar Cá Hồi Vua",
+              "tl": "King Salmon Tartare"
+            },
+            "description": {
+              "en": "Avocado, taro chips, sweet ponzu",
+              "es": "Aguacate, chips de taro, ponzu dulce",
+              "zh-CN": "牛油果，芋头片，甜ポン酢",
+              "vi": "Bơ, khoai môn chiên, sốt ponzu ngọt",
+              "tl": "Abukado, taro chips, sweet ponzu"
+            },
+            "price": 28,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "hamachi-crudo-4",
+            "name": {
+              "en": "Hamachi Crudo",
+              "es": "Crudo de Hamachi",
+              "zh-CN": "油甘鱼刺身",
+              "vi": "Hamachi Crudo",
+              "tl": "Hamachi Crudo"
+            },
+            "description": {
+              "en": "Yuzu soy, garlic oil, black truffle",
+              "es": "Soya de yuzu, aceite de ajo, trufa negra",
+              "zh-CN": "柚子酱油，蒜油，黑松露",
+              "vi": "Sốt yuzu đậu nành, dầu tỏi, nấm truffle đen",
+              "tl": "Yuzu soy, langis ng bawang, itim na truffle"
+            },
+            "price": 27,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "lobster-roll-5",
+            "name": {
+              "en": "Lobster Roll",
+              "es": "Rollo de Langosta",
+              "zh-CN": "龙虾卷",
+              "vi": "Cuộn Tôm Hùm",
+              "tl": "Lobster Roll"
+            },
+            "description": {
+              "en": "Spicy lobster, cucumber, caviar",
+              "es": "Langosta picante, pepino, caviar",
+              "zh-CN": "香辣龙虾，黄瓜，鱼子酱",
+              "vi": "Tôm hùm cay, dưa chuột, trứng cá muối",
+              "tl": "Maanghang na lobster, pipino, caviar"
+            },
+            "price": 32,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "appetizers-entrees-2",
+        "name": {
+          "en": "Appetizers & Entrees",
+          "es": "Entradas y Platos Principales",
+          "zh-CN": "开胃菜与主菜",
+          "vi": "Khai Vị & Món Chính",
+          "tl": "Pampagana at Pangunahing Pinggan"
+        },
+        "items": [
+          {
+            "id": "wagyu-beef-carpaccio-1",
+            "name": {
+              "en": "Wagyu Beef Carpaccio",
+              "es": "Carpaccio de Res Wagyu",
+              "zh-CN": "和牛生肉片",
+              "vi": "Bò Wagyu Carpaccio",
+              "tl": "Wagyu Beef Carpaccio"
+            },
+            "description": {
+              "en": "Caper emulsion, compressed mushroom, sunchoke",
+              "es": "Emulsión de alcaparras, hongo comprimido, alcachofa de Jerusalén",
+              "zh-CN": "酸豆乳化液，压缩蘑菇，洋姜",
+              "vi": "Sốt nụ bạch hoa, nấm nén, củ Atiso Jerusalem",
+              "tl": "Caper emulsion, compressed mushroom, sunchoke"
+            },
+            "price": 29,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "miso-black-cod-2",
+            "name": {
+              "en": "Miso Black Cod",
+              "es": "Bacalao Negro al Miso",
+              "zh-CN": "味噌黑鳕鱼",
+              "vi": "Cá Tuyết Đen Miso",
+              "tl": "Miso Black Cod"
+            },
+            "description": {
+              "en": "Hajikami, sweet miso glaze",
+              "es": "Hajikami, glaseado de miso dulce",
+              "zh-CN": "姜芽，甜味噌釉",
+              "vi": "Gừng non, sốt miso ngọt",
+              "tl": "Hajikami, sweet miso glaze"
+            },
+            "price": 48,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "a5-japanese-wagyu-3",
+            "name": {
+              "en": "A5 Japanese Wagyu",
+              "es": "Wagyu Japonés A5",
+              "zh-CN": "A5日本和牛",
+              "vi": "Bò Wagyu Nhật A5",
+              "tl": "A5 Japanese Wagyu"
+            },
+            "description": {
+              "en": "Ishiyaki hot stone, yuzu kosho",
+              "es": "Piedra caliente Ishiyaki, yuzu kosho",
+              "zh-CN": "石烧热石，柚子胡椒",
+              "vi": "Đá nóng Ishiyaki, sốt yuzu kosho",
+              "tl": "Ishiyaki hot stone, yuzu kosho"
+            },
+            "price": 125,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "whole-crispy-snapper-4",
+            "name": {
+              "en": "Whole Crispy Snapper",
+              "es": "Pargo Crujiente Entero",
+              "zh-CN": "全条香脆红鲷鱼",
+              "vi": "Cá Hồng Chiên Giòn Nguyên Con",
+              "tl": "Buong Malutong na Snapper"
+            },
+            "description": {
+              "en": "Sweet chili glaze, scallion, cilantro",
+              "es": "Glaseado de chile dulce, cebollino, cilantro",
+              "zh-CN": "甜辣酱，小葱，香菜",
+              "vi": "Sốt ớt ngọt, hành lá, rau mùi",
+              "tl": "Sweet chili glaze, scallion, cilantro"
+            },
+            "price": 68,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "filet-mignon-5",
+            "name": {
+              "en": "Filet Mignon",
+              "es": "Filete Mignon",
+              "zh-CN": "菲力牛排",
+              "vi": "Bò Filet Mignon",
+              "tl": "Filet Mignon"
+            },
+            "description": {
+              "en": "8oz, truffle butter, red wine jus",
+              "es": "8 oz, mantequilla de trufa, jugo de vino tinto",
+              "zh-CN": "8盎司，松露黄油，红酒汁",
+              "vi": "8oz, bơ truffle, sốt rượu vang đỏ",
+              "tl": "8oz, truffle butter, red wine jus"
+            },
+            "price": 58,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "chilean-sea-bass-6",
+            "name": {
+              "en": "Chilean Sea Bass",
+              "es": "Lubina Chilena",
+              "zh-CN": "智利海鲈鱼",
+              "vi": "Cá Vược Chile",
+              "tl": "Chilean Sea Bass"
+            },
+            "description": {
+              "en": "Wok-fried, mushroom dashi, maitake",
+              "es": "Salteado al wok, dashi de champiñón, maitake",
+              "zh-CN": "炒锅快炒，蘑菇高汤，舞茸",
+              "vi": "Xào wok, nước dùng nấm dashi, nấm maitake",
+              "tl": "Wok-fried, mushroom dashi, maitake"
+            },
+            "price": 54,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "jump-lump-crab-cake-7",
+            "name": {
+              "en": "Jump Lump Crab Cake",
+              "es": "Pastel de Cangrejo",
+              "zh-CN": "大块蟹饼",
+              "vi": "Bánh Cua",
+              "tl": "Crab Cake"
+            },
+            "description": {
+              "en": "Mustard aioli, micro greens",
+              "es": "Aioli de mostaza, microgreens",
+              "zh-CN": "芥末蛋黄酱，微型蔬菜",
+              "vi": "Sốt aioli mù tạt, rau mầm",
+              "tl": "Mustard aioli, micro greens"
+            },
+            "price": 28,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "tuna-tartare-8",
+            "name": {
+              "en": "Tuna Tartare",
+              "es": "Tartar de Atún",
+              "zh-CN": "金枪鱼鞑靼",
+              "vi": "Tartar Cá Ngừ",
+              "tl": "Tuna Tartare"
+            },
+            "description": {
+              "en": "Caviar, quail egg, taro chips",
+              "es": "Caviar, huevo de codorniz, chips de taro",
+              "zh-CN": "鱼子酱，鹌鹑蛋，芋头片",
+              "vi": "Trứng cá muối, trứng cút, khoai môn chiên",
+              "tl": "Caviar, itlog ng pugo, taro chips"
+            },
+            "price": 30,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "lobster-mac-cheese-9",
+            "name": {
+              "en": "Lobster Mac & Cheese",
+              "es": "Macarrones con Queso y Langosta",
+              "zh-CN": "龙虾芝士通心粉",
+              "vi": "Mì Mac & Cheese Tôm Hùm",
+              "tl": "Lobster Mac & Cheese"
+            },
+            "description": {
+              "en": "Cavatappi pasta, white cheddar, butter poached lobster",
+              "es": "Pasta cavatappi, cheddar blanco, langosta escalfada en mantequilla",
+              "zh-CN": "螺丝粉，白切达干酪，黄油水煮龙虾",
+              "vi": "Mì cavatappi, phô mai cheddar trắng, tôm hùm luộc bơ",
+              "tl": "Cavatappi pasta, white cheddar, butter poached lobster"
+            },
+            "price": 34,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "crispy-brussels-sprouts-10",
+            "name": {
+              "en": "Crispy Brussels Sprouts",
+              "es": "Coles de Bruselas Crujientes",
+              "zh-CN": "香脆抱子甘蓝",
+              "vi": "Cải Brussels Chiên Giòn",
+              "tl": "Crispy Brussels Sprouts"
+            },
+            "description": {
+              "en": "Chinese sausage, chili-lime caramel",
+              "es": "Salchicha china, caramelo de chile y lima",
+              "zh-CN": "中式香肠，辣椒青柠焦糖",
+              "vi": "Lạp xưởng Trung Quốc, caramel ớt chanh",
+              "tl": "Chinese sausage, chili-lime caramel"
+            },
+            "price": 18,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "truffle-fries-11",
+            "name": {
+              "en": "Truffle Fries",
+              "es": "Papas Fritas con Trufa",
+              "zh-CN": "松露薯条",
+              "vi": "Khoai Tây Chiên Truffle",
+              "tl": "Truffle Fries"
+            },
+            "description": {
+              "en": "Parmesan, herbs, black truffle aioli",
+              "es": "Parmesano, hierbas, aioli de trufa negra",
+              "zh-CN": "帕玛森干酪，香草，黑松露蛋黄酱",
+              "vi": "Phô mai parmesan, thảo mộc, sốt aioli nấm truffle đen",
+              "tl": "Parmesan, herbs, black truffle aioli"
+            },
+            "price": 16,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "spicy-rigatoni-12",
+            "name": {
+              "en": "Spicy Rigatoni",
+              "es": "Rigatoni Picante",
+              "zh-CN": "香辣通心粉",
+              "vi": "Mì Rigatoni Cay",
+              "tl": "Spicy Rigatoni"
+            },
+            "description": {
+              "en": "Calabrian chili, vodka sauce, parmesan",
+              "es": "Chile de Calabria, salsa de vodka, parmesano",
+              "zh-CN": "卡拉布里亚辣椒，伏特加酱，帕玛森干酪",
+              "vi": "Ớt Calabria, sốt vodka, phô mai parmesan",
+              "tl": "Calabrian chili, vodka sauce, parmesan"
+            },
+            "price": 32,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "roasted-cauliflower-13",
+            "name": {
+              "en": "Roasted Cauliflower",
+              "es": "Coliflor Asada",
+              "zh-CN": "烤花椰菜",
+              "vi": "Súp Lơ Nướng",
+              "tl": "Inihaw na Cauliflower"
+            },
+            "description": {
+              "en": "Tahini, pomegranate, pine nuts",
+              "es": "Tahini, granada, piñones",
+              "zh-CN": "芝麻酱，石榴，松子",
+              "vi": "Sốt tahini, hạt lựu, hạt thông",
+              "tl": "Tahini, granada, pine nuts"
+            },
+            "price": 19,
+            "dietaryTags": [
+              "vegetarian",
+              "vegan",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "grilled-asparagus-14",
+            "name": {
+              "en": "Grilled Asparagus",
+              "es": "Espárragos a la Parrilla",
+              "zh-CN": "烤芦笋",
+              "vi": "Măng Tây Nướng",
+              "tl": "Inihaw na Asparagus"
+            },
+            "description": {
+              "en": "Lemon, olive oil, sea salt",
+              "es": "Limón, aceite de oliva, sal marina",
+              "zh-CN": "柠檬，橄榄油，海盐",
+              "vi": "Chanh, dầu ô liu, muối biển",
+              "tl": "Lemon, olive oil, sea salt"
+            },
+            "price": 16,
+            "dietaryTags": [
+              "vegetarian",
+              "vegan",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "mushroom-rice-15",
+            "name": {
+              "en": "Mushroom Rice",
+              "es": "Arroz con Hongos",
+              "zh-CN": "蘑菇饭",
+              "vi": "Cơm Nấm",
+              "tl": "Mushroom Rice"
+            },
+            "description": {
+              "en": "Wild mushrooms, crispy shallots, scallions",
+              "es": "Hongos silvestres, chalotes crujientes, cebollinos",
+              "zh-CN": "野生蘑菇，香脆红葱头，小葱",
+              "vi": "Nấm hoang dã, hành phi giòn, hành lá",
+              "tl": "Wild mushrooms, malutong na shallots, scallions"
+            },
+            "price": 18,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "the-capital-grille-houston",
+    "name": "The Capital Grille",
+    "city": "Houston",
+    "state": "TX",
+    "neighborhood": "Galleria / Uptown",
+    "zip": "77056",
+    "address": "5365 Westheimer Rd",
+    "phone": "(713) 623-4602",
+    "openingHours": {
+      "mon": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "tue": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "wed": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "thu": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "fri": {
+        "open": "11:00",
+        "close": "23:00"
+      },
+      "sat": {
+        "open": "11:00",
+        "close": "23:00"
+      },
+      "sun": {
+        "open": "11:00",
+        "close": "21:00"
+      }
+    },
+    "lastVerified": "2027-01-01",
+    "sourceUrl": "https://www.thecapitalgrille.com/locations/tx/houston/houston/5365-westheimer-rd",
+    "isPlaceholder": false,
+    "categories": [
+      {
+        "id": "appetizers-1",
+        "name": {
+          "en": "Appetizers",
+          "es": "Entradas",
+          "zh-CN": "开胃菜",
+          "vi": "Khai vị",
+          "tl": "Pampagana"
+        },
+        "items": [
+          {
+            "id": "prosciutto-wrapped-mozzarella-1",
+            "name": {
+              "en": "Prosciutto Wrapped Mozzarella",
+              "es": "Mozzarella envuelta en jamón serrano",
+              "zh-CN": "意式火腿卷马苏里拉奶酪",
+              "vi": "Phô mai Mozzarella cuốn thịt xông khói Prosciutto",
+              "tl": "Prosciutto na Binalot sa Mozzarella"
+            },
+            "description": {
+              "en": "Vine-ripened tomatoes, 15-year aged balsamic.",
+              "es": "Tomates madurados en vid, balsámico añejado de 15 años.",
+              "zh-CN": "藤熟番茄，15年陈年黑醋。",
+              "vi": "Cà chua chín cây, giấm balsamic ủ 15 năm.",
+              "tl": "Mga kamatis na hinog sa puno, 15-taong gulang na balsamic."
+            },
+            "price": 20,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "stuffed-mushrooms-2",
+            "name": {
+              "en": "Stuffed Mushrooms",
+              "es": "Champiñones rellenos",
+              "zh-CN": "酿蘑菇",
+              "vi": "Nấm nhồi",
+              "tl": "Pinalamanan na Kabute"
+            },
+            "description": {
+              "en": "With crab meat.",
+              "es": "Con carne de cangrejo.",
+              "zh-CN": "配蟹肉。",
+              "vi": "Với thịt cua.",
+              "tl": "May karne ng alimango."
+            },
+            "price": 23,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "pan-fried-calamari-3",
+            "name": {
+              "en": "Pan-Fried Calamari",
+              "es": "Calamares fritos",
+              "zh-CN": "香煎鱿鱼",
+              "vi": "Mực chiên giòn",
+              "tl": "Pinirito na Pusit"
+            },
+            "description": {
+              "en": "With hot cherry peppers.",
+              "es": "Con chiles picantes de cereza.",
+              "zh-CN": "配辣樱桃椒。",
+              "vi": "Với ớt anh đào cay.",
+              "tl": "May maanghang na cherry peppers."
+            },
+            "price": 24,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "jumbo-lump-crab-cake-4",
+            "name": {
+              "en": "Jumbo Lump Crab Cake",
+              "es": "Pastel de cangrejo jumbo",
+              "zh-CN": "大块蟹饼",
+              "vi": "Bánh cua cục lớn",
+              "tl": "Malaking Crab Cake"
+            },
+            "description": {
+              "en": "With citrus-mustard sauce.",
+              "es": "Con salsa de cítricos y mostaza.",
+              "zh-CN": "配柑橘芥末酱。",
+              "vi": "Với sốt cam quýt-mù tạt.",
+              "tl": "May sarsa na sitrus-mustasa."
+            },
+            "price": 26,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "grand-plateau-for-two-5",
+            "name": {
+              "en": "Grand Plateau (For Two)",
+              "es": "Gran meseta (Para dos)",
+              "zh-CN": "豪华海鲜拼盘（两人份）",
+              "vi": "Khay hải sản lớn (Cho hai người)",
+              "tl": "Grand Plateau (Para sa Dalawa)"
+            },
+            "description": {
+              "en": "Maine lobster, jumbo lump crab, shrimp, and oysters.",
+              "es": "Langosta de Maine, cangrejo jumbo, camarones y ostras.",
+              "zh-CN": "缅因龙虾、大块蟹肉、鲜虾和生蚝。",
+              "vi": "Tôm hùm Maine, cua cục lớn, tôm, và hàu.",
+              "tl": "Maine lobster, malaking alimango, hipon, at talaba."
+            },
+            "price": 125,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "sliced-filet-mignon-with-mushrooms-6",
+            "name": {
+              "en": "Sliced Filet Mignon with Mushrooms",
+              "es": "Filete Mignon en rodajas con champiñones",
+              "zh-CN": "菲力牛排片配蘑菇",
+              "vi": "Thịt thăn bò cắt lát với nấm",
+              "tl": "Hiniwang Filet Mignon na may mga Kabute"
+            },
+            "description": {
+              "en": "Dry-aged steak slices with wild mushrooms.",
+              "es": "Rodajas de bistec curado en seco con champiñones silvestres.",
+              "zh-CN": "干式熟成牛排片配野生蘑菇。",
+              "vi": "Thịt bò khô với nấm dại.",
+              "tl": "Dry-aged steak slices na may wild mushrooms."
+            },
+            "price": 26,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "soups-salads-2",
+        "name": {
+          "en": "Soups & Salads",
+          "es": "Sopas y Ensaladas",
+          "zh-CN": "汤与沙拉",
+          "vi": "Súp & Salad",
+          "tl": "Mga Sabaw at Ensalada"
+        },
+        "items": [
+          {
+            "id": "classic-caesar-salad-1",
+            "name": {
+              "en": "Classic Caesar Salad",
+              "es": "Ensalada César clásica",
+              "zh-CN": "经典凯撒沙拉",
+              "vi": "Salad Caesar cổ điển",
+              "tl": "Klasikong Caesar Salad"
+            },
+            "description": {
+              "en": "Crisp romaine, shaved parmesan, garlic croutons.",
+              "es": "Lechuga romana crujiente, parmesano rallado, picatostes de ajo.",
+              "zh-CN": "爽脆长叶莴苣，帕玛森干酪碎，大蒜面包丁。",
+              "vi": "Xà lách romaine giòn, phô mai parmesan bào, bánh mì nướng tỏi.",
+              "tl": "Malutong na romaine, gadgad na parmesan, garlic croutons."
+            },
+            "price": 16,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "field-greens-salad-2",
+            "name": {
+              "en": "Field Greens Salad",
+              "es": "Ensalada de hojas verdes",
+              "zh-CN": "田园蔬菜沙拉",
+              "vi": "Salad rau xanh",
+              "tl": "Ensalada ng mga Berdeng Dahon"
+            },
+            "description": {
+              "en": "Cucumbers, tomatoes, house vinaigrette.",
+              "es": "Pepinos, tomates, vinagreta de la casa.",
+              "zh-CN": "黄瓜，番茄，秘制油醋汁。",
+              "vi": "Dưa chuột, cà chua, sốt giấm nhà làm.",
+              "tl": "Mga pipino, kamatis, house vinaigrette."
+            },
+            "price": 15,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "bacon-and-blue-cheese-wedge-3",
+            "name": {
+              "en": "Bacon and Blue Cheese Wedge",
+              "es": "Cuña de tocino y queso azul",
+              "zh-CN": "培根蓝奶酪生菜块",
+              "vi": "Rau xà lách wedges thịt xông khói và phô mai xanh",
+              "tl": "Bacon at Blue Cheese Wedge"
+            },
+            "description": {
+              "en": "Smoky bacon, tomatoes, creamy blue cheese dressing.",
+              "es": "Tocino ahumado, tomates, aderezo cremoso de queso azul.",
+              "zh-CN": "烟熏培根，番茄，奶油蓝奶酪酱。",
+              "vi": "Thịt xông khói hun khói, cà chua, sốt phô mai xanh béo ngậy.",
+              "tl": "Mausok na bacon, mga kamatis, creamy blue cheese dressing."
+            },
+            "price": 17,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "lobster-bisque-4",
+            "name": {
+              "en": "Lobster Bisque",
+              "es": "Bisque de langosta",
+              "zh-CN": "龙虾浓汤",
+              "vi": "Súp kem tôm hùm",
+              "tl": "Lobster Bisque"
+            },
+            "description": {
+              "en": "Rich lobster broth with a touch of sherry.",
+              "es": "Rico caldo de langosta con un toque de jerez.",
+              "zh-CN": "浓郁龙虾高汤，带有一丝雪利酒香。",
+              "vi": "Nước dùng tôm hùm đậm đà với một chút rượu sherry.",
+              "tl": "Mayamang sabaw ng lobster na may kaunting sherry."
+            },
+            "price": 18,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "steaks-chops-3",
+        "name": {
+          "en": "Steaks & Chops",
+          "es": "Carnes y Chuletas",
+          "zh-CN": "牛排与排类",
+          "vi": "Bít tết & Sườn",
+          "tl": "Mga Steak at Torta"
+        },
+        "items": [
+          {
+            "id": "dry-aged-bone-in-new-york-strip-1",
+            "name": {
+              "en": "Dry Aged Bone-In New York Strip",
+              "es": "Nueva York con hueso envejecida en seco",
+              "zh-CN": "干式熟成带骨纽约客牛排",
+              "vi": "Thịt thăn ngoại có xương khô",
+              "tl": "Dry Aged Bone-In New York Strip"
+            },
+            "description": {
+              "en": "18 oz dry-aged for rich flavor.",
+              "es": "18 oz añejado en seco para un sabor intenso.",
+              "zh-CN": "18盎司干式熟成，风味浓郁。",
+              "vi": "18 oz ủ khô cho hương vị đậm đà.",
+              "tl": "18 oz dry-aged para sa masaganang lasa."
+            },
+            "price": 68,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "filet-mignon-2",
+            "name": {
+              "en": "Filet Mignon",
+              "es": "Filete Mignon",
+              "zh-CN": "菲力牛排",
+              "vi": "Thịt thăn nội",
+              "tl": "Filet Mignon"
+            },
+            "description": {
+              "en": "10 oz center cut, incredibly tender.",
+              "es": "Corte central de 10 oz, increíblemente tierno.",
+              "zh-CN": "10盎司中心切片，极其鲜嫩。",
+              "vi": "10 oz cắt ở giữa, cực kỳ mềm.",
+              "tl": "10 oz center cut, napakalambot."
+            },
+            "price": 62,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "dry-aged-delmonico-3",
+            "name": {
+              "en": "Dry Aged Delmonico",
+              "es": "Delmonico envejecido en seco",
+              "zh-CN": "干式熟成德尔莫尼科牛排",
+              "vi": "Bít tết Delmonico ủ khô",
+              "tl": "Dry Aged Delmonico"
+            },
+            "description": {
+              "en": "14 oz ribeye, exceptionally well-marbled.",
+              "es": "Ribeye de 14 oz, excepcionalmente veteado.",
+              "zh-CN": "14盎司肋眼，大理石纹理极佳。",
+              "vi": "14 oz thăn lưng, vân mỡ cực kỳ tuyệt vời.",
+              "tl": "14 oz ribeye, napakaganda ng pagka-marbled."
+            },
+            "price": 69,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "bone-in-ribeye-4",
+            "name": {
+              "en": "Bone-In Ribeye",
+              "es": "Ribeye con hueso",
+              "zh-CN": "带骨肋眼牛排",
+              "vi": "Thăn lưng có xương",
+              "tl": "Bone-In Ribeye"
+            },
+            "description": {
+              "en": "22 oz deeply flavorful.",
+              "es": "22 oz profundamente sabroso.",
+              "zh-CN": "22盎司，风味醇厚。",
+              "vi": "22 oz đậm đà hương vị.",
+              "tl": "22 oz malinamnam."
+            },
+            "price": 75,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "porterhouse-for-two-5",
+            "name": {
+              "en": "Porterhouse for Two",
+              "es": "Porterhouse para dos",
+              "zh-CN": "双人红厚壳牛排",
+              "vi": "Bít tết Porterhouse cho hai người",
+              "tl": "Porterhouse para sa Dalawa"
+            },
+            "description": {
+              "en": "40 oz dry-aged, sliced for sharing.",
+              "es": "40 oz envejecido en seco, cortado para compartir.",
+              "zh-CN": "40盎司干式熟成，分切共享。",
+              "vi": "40 oz ủ khô, cắt lát để chia sẻ.",
+              "tl": "40 oz dry-aged, hiniwa para ibahagi."
+            },
+            "price": 138,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "double-r-ranch-ribeye-6",
+            "name": {
+              "en": "Double R Ranch Ribeye",
+              "es": "Ribeye Double R Ranch",
+              "zh-CN": "Double R 牧场肋眼牛排",
+              "vi": "Thăn lưng bò Double R Ranch",
+              "tl": "Double R Ranch Ribeye"
+            },
+            "description": {
+              "en": "16 oz grain-fed prime beef.",
+              "es": "Res de primera criada con grano de 16 oz.",
+              "zh-CN": "16盎司谷饲特级牛肉。",
+              "vi": "16 oz thịt bò thượng hạng nuôi bằng ngũ cốc.",
+              "tl": "16 oz grain-fed prime beef."
+            },
+            "price": 72,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "seafood-specialties-4",
+        "name": {
+          "en": "Seafood & Specialties",
+          "es": "Mariscos y Especialidades",
+          "zh-CN": "海鲜与特色菜",
+          "vi": "Hải sản & Món đặc biệt",
+          "tl": "Mga Seafood at Espesyalidad"
+        },
+        "items": [
+          {
+            "id": "seared-chilean-sea-bass-1",
+            "name": {
+              "en": "Seared Chilean Sea Bass",
+              "es": "Lubina chilena sellada",
+              "zh-CN": "香煎智利海鲈鱼",
+              "vi": "Cá mú Chile áp chảo",
+              "tl": "Seared Chilean Sea Bass"
+            },
+            "description": {
+              "en": "With mushroom broth and basil oil.",
+              "es": "Con caldo de champiñones y aceite de albahaca.",
+              "zh-CN": "配蘑菇高汤和罗勒油。",
+              "vi": "Với nước dùng nấm và dầu húng quế.",
+              "tl": "May sabaw ng kabute at langis ng basil."
+            },
+            "price": 58,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "pan-seared-salmon-2",
+            "name": {
+              "en": "Pan-Seared Salmon",
+              "es": "Salmón sellado a la sartén",
+              "zh-CN": "香煎三文鱼",
+              "vi": "Cá hồi áp chảo",
+              "tl": "Pan-Seared Salmon"
+            },
+            "description": {
+              "en": "With citrus-peanut glaze.",
+              "es": "Con glaseado de cítricos y cacahuete.",
+              "zh-CN": "配柑橘花生酱汁。",
+              "vi": "Với sốt cam quýt-đậu phộng.",
+              "tl": "May sarsa na sitrus-mani."
+            },
+            "price": 49,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "north-atlantic-swordfish-3",
+            "name": {
+              "en": "North Atlantic Swordfish",
+              "es": "Pez espada del Atlántico Norte",
+              "zh-CN": "北大西洋剑鱼",
+              "vi": "Cá kiếm Bắc Đại Tây Dương",
+              "tl": "North Atlantic Swordfish"
+            },
+            "description": {
+              "en": "With lemon-herb butter.",
+              "es": "Con mantequilla de limón y hierbas.",
+              "zh-CN": "配柠檬香草黄油。",
+              "vi": "Với bơ chanh thảo mộc.",
+              "tl": "May mantikilya na lemon-herb."
+            },
+            "price": 52,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "lobster-tail-4",
+            "name": {
+              "en": "Lobster Tail",
+              "es": "Cola de langosta",
+              "zh-CN": "龙虾尾",
+              "vi": "Đuôi tôm hùm",
+              "tl": "Lobster Tail"
+            },
+            "description": {
+              "en": "Single cold-water tail, broiled.",
+              "es": "Cola única de agua fría, asada.",
+              "zh-CN": "单只冷水龙虾尾，烤制。",
+              "vi": "Một đuôi tôm hùm nước lạnh đơn, nướng.",
+              "tl": "Isang malamig na tubig na lobster tail, inihaw."
+            },
+            "price": 45,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "accompaniments-5",
+        "name": {
+          "en": "Accompaniments",
+          "es": "Acompañamientos",
+          "zh-CN": "配菜",
+          "vi": "Món ăn kèm",
+          "tl": "Mga Palamuti"
+        },
+        "items": [
+          {
+            "id": "sam-s-potatoes-1",
+            "name": {
+              "en": "Sam's Potatoes",
+              "es": "Papas de Sam",
+              "zh-CN": "萨姆土豆",
+              "vi": "Khoai tây kiểu Sam",
+              "tl": "Mga Patatas ni Sam"
+            },
+            "description": {
+              "en": "Scalloped potatoes with onions and bacon.",
+              "es": "Papas gratinadas con cebolla y tocino.",
+              "zh-CN": "烤土豆片配洋葱和培根。",
+              "vi": "Khoai tây đút lò với hành tây và thịt xông khói.",
+              "tl": "Scalloped potatoes na may mga sibuyas at bacon."
+            },
+            "price": 16,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "truffled-mac-n-cheese-2",
+            "name": {
+              "en": "Truffled Mac 'n' Cheese",
+              "es": "Macarrones con queso y trufa",
+              "zh-CN": "松露通心粉配奶酪",
+              "vi": "Mì ống phô mai nấm truffle",
+              "tl": "Truffled Mac 'n' Cheese"
+            },
+            "description": {
+              "en": "Cavatappi pasta, a blend of cheeses, truffle essence.",
+              "es": "Pasta cavatappi, mezcla de quesos, esencia de trufa.",
+              "zh-CN": "螺丝通心粉，混合奶酪，黑松露精华。",
+              "vi": "Mì ống cavatappi, hỗn hợp phô mai, hương vị truffle.",
+              "tl": "Cavatappi pasta, halo-halong keso, truffle essence."
+            },
+            "price": 18,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "jumbo-asparagus-3",
+            "name": {
+              "en": "Jumbo Asparagus",
+              "es": "Espárragos jumbo",
+              "zh-CN": "大芦笋",
+              "vi": "Măng tây lớn",
+              "tl": "Jumbo Asparagus"
+            },
+            "description": {
+              "en": "Steamed with hollandaise sauce.",
+              "es": "Al vapor con salsa holandesa.",
+              "zh-CN": "清蒸配荷兰酱。",
+              "vi": "Hấp với sốt hollandaise.",
+              "tl": "Pinasingawan na may hollandaise sauce."
+            },
+            "price": 16,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "saut-ed-wild-mushrooms-4",
+            "name": {
+              "en": "Sautéed Wild Mushrooms",
+              "es": "Champiñones silvestres salteados",
+              "zh-CN": "炒野生蘑菇",
+              "vi": "Nấm dại xào",
+              "tl": "Sautéed Wild Mushrooms"
+            },
+            "description": {
+              "en": "With garlic and herbs.",
+              "es": "Con ajo y hierbas.",
+              "zh-CN": "配大蒜和香草。",
+              "vi": "Với tỏi và thảo mộc.",
+              "tl": "May bawang at mga herbs."
+            },
+            "price": 17,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "creamed-spinach-5",
+            "name": {
+              "en": "Creamed Spinach",
+              "es": "Espinacas a la crema",
+              "zh-CN": "奶油菠菜",
+              "vi": "Rau chân vịt sốt kem",
+              "tl": "Creamed Spinach"
+            },
+            "description": {
+              "en": "Rich cream sauce, parmesan.",
+              "es": "Salsa de crema rica, parmesano.",
+              "zh-CN": "浓郁奶油酱，帕玛森干酪。",
+              "vi": "Sốt kem đậm đà, phô mai parmesan.",
+              "tl": "Mayamang cream sauce, parmesan."
+            },
+            "price": 15,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fig-olive-houston",
+    "name": "Fig & Olive",
+    "city": "Houston",
+    "state": "TX",
+    "neighborhood": "Galleria / Uptown",
+    "zip": "77056",
+    "address": "5115 Westheimer Rd",
+    "phone": "(713) 366-3195",
+    "openingHours": {
+      "mon": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "tue": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "wed": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "thu": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "fri": {
+        "open": "11:00",
+        "close": "23:00"
+      },
+      "sat": {
+        "open": "11:00",
+        "close": "23:00"
+      },
+      "sun": {
+        "open": "11:00",
+        "close": "21:00"
+      }
+    },
+    "lastVerified": "2027-01-01",
+    "sourceUrl": "https://figandolive.com/",
+    "isPlaceholder": false,
+    "categories": [
+      {
+        "id": "crostini-1",
+        "name": {
+          "en": "Crostini",
+          "es": "Crostini",
+          "zh-CN": "烤面包片",
+          "vi": "Bánh mì nướng",
+          "tl": "Crostini"
+        },
+        "items": [
+          {
+            "id": "burrata-1",
+            "name": {
+              "en": "Burrata",
+              "es": "Burrata",
+              "zh-CN": "布拉塔奶酪",
+              "vi": "Phô mai Burrata",
+              "tl": "Burrata"
+            },
+            "description": {
+              "en": "Blistered tomato, pesto, balsamic glaze on grilled ciabatta.",
+              "es": "Tomate cherry, pesto, glaseado balsámico sobre chapata a la parrilla.",
+              "zh-CN": "烤番茄，青酱，香脂醋釉，配烤恰巴达面包。",
+              "vi": "Cà chua nướng, sốt pesto, giấm balsamic trên bánh mì ciabatta nướng.",
+              "tl": "Inihaw na kamatis, pesto, balsamic glaze sa inihaw na ciabatta."
+            },
+            "price": 28,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "manchego-2",
+            "name": {
+              "en": "Manchego",
+              "es": "Manchego",
+              "zh-CN": "曼切戈奶酪",
+              "vi": "Phô mai Manchego",
+              "tl": "Manchego"
+            },
+            "description": {
+              "en": "Fig jam, Marcona almond, honey.",
+              "es": "Mermelada de higo, almendra Marcona, miel.",
+              "zh-CN": "无花果酱，马尔科纳杏仁，蜂蜜。",
+              "vi": "Mứt sung, hạnh nhân Marcona, mật ong.",
+              "tl": "Jam ng igos, almendras ng Marcona, honey."
+            },
+            "price": 26,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "smoked-salmon-3",
+            "name": {
+              "en": "Smoked Salmon",
+              "es": "Salmón Ahumado",
+              "zh-CN": "熏三文鱼",
+              "vi": "Cá hồi xông khói",
+              "tl": "Smoked Salmon"
+            },
+            "description": {
+              "en": "Crème fraîche, capers, dill, pink peppercorn.",
+              "es": "Crème fraîche, alcaparras, eneldo, pimienta rosa.",
+              "zh-CN": "法式酸奶油，酸豆，莳萝，粉红胡椒。",
+              "vi": "Kem chua crème fraîche, nụ bạch hoa, thì lá, tiêu hồng.",
+              "tl": "Crème fraîche, capers, dill, pink peppercorn."
+            },
+            "price": 28,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "prosciutto-4",
+            "name": {
+              "en": "Prosciutto",
+              "es": "Jamón Serrano",
+              "zh-CN": "意式生火腿",
+              "vi": "Thịt nguội Prosciutto",
+              "tl": "Prosciutto"
+            },
+            "description": {
+              "en": "Ricotta, fig, walnut, honey.",
+              "es": "Ricotta, higo, nuez, miel.",
+              "zh-CN": "里科塔奶酪，无花果，核桃，蜂蜜。",
+              "vi": "Phô mai ricotta, quả sung, óc chó, mật ong.",
+              "tl": "Ricotta, igos, walnut, honey."
+            },
+            "price": 28,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "appetizers-2",
+        "name": {
+          "en": "Appetizers",
+          "es": "Entradas",
+          "zh-CN": "开胃菜",
+          "vi": "Khai vị",
+          "tl": "Pampagana"
+        },
+        "items": [
+          {
+            "id": "truffle-mushroom-flatbread-1",
+            "name": {
+              "en": "Truffle & Mushroom Flatbread",
+              "es": "Pan Plano de Trufa y Champiñones",
+              "zh-CN": "松露蘑菇薄饼",
+              "vi": "Bánh dẹt nấm và nấm cục",
+              "tl": "Truffle & Mushroom Flatbread"
+            },
+            "description": {
+              "en": "Fontina, Taleggio, wild mushroom, crispy rosemary, truffle oil.",
+              "es": "Fontina, Taleggio, setas silvestres, romero crujiente, aceite de trufa.",
+              "zh-CN": "丰蒂纳奶酪，塔莱焦奶酪，野生蘑菇，脆迷迭香，松露油。",
+              "vi": "Phô mai Fontina, Taleggio, nấm dại, hương thảo giòn, dầu nấm cục.",
+              "tl": "Fontina, Taleggio, ligaw na kabute, malutong na rosemary, truffle oil."
+            },
+            "price": 26,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "octopus-a-la-plancha-2",
+            "name": {
+              "en": "Octopus a la Plancha",
+              "es": "Pulpo a la Plancha",
+              "zh-CN": "铁板章鱼",
+              "vi": "Bạch tuộc áp chảo",
+              "tl": "Octopus a la Plancha"
+            },
+            "description": {
+              "en": "Smoked paprika, chorizo, fingerling potato, romesco.",
+              "es": "Pimentón ahumado, chorizo, patata cambray, romesco.",
+              "zh-CN": "烟熏红椒粉，西班牙香肠，指形小马铃薯，罗梅斯科酱。",
+              "vi": "Ớt bột xông khói, xúc xích chorizo, khoai tây ngón tay, sốt romesco.",
+              "tl": "Smoked paprika, chorizo, fingerling potato, romesco."
+            },
+            "price": 29,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "yellowfin-tuna-crudo-3",
+            "name": {
+              "en": "Yellowfin Tuna Crudo",
+              "es": "Crudo de Atún Aleta Amarilla",
+              "zh-CN": "黄鳍金枪鱼刺身",
+              "vi": "Cá ngừ vây vàng sống",
+              "tl": "Yellowfin Tuna Crudo"
+            },
+            "description": {
+              "en": "Avocado, caper berry, pickled shallot, lemon oil.",
+              "es": "Aguacate, alcaparrón, chalota en escabeche, aceite de limón.",
+              "zh-CN": "牛油果，酸豆果，腌小红葱，柠檬油。",
+              "vi": "Bơ, nụ bạch hoa ngâm, hành tím ngâm chua, dầu chanh.",
+              "tl": "Avocado, caper berry, pickled shallot, lemon oil."
+            },
+            "price": 28,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "burrata-di-bufala-4",
+            "name": {
+              "en": "Burrata di Bufala",
+              "es": "Burrata de Búfala",
+              "zh-CN": "水牛布拉塔奶酪",
+              "vi": "Phô mai Burrata trâu",
+              "tl": "Burrata di Bufala"
+            },
+            "description": {
+              "en": "Roasted red pepper, heirloom tomato, basil oil, grilled sourdough.",
+              "es": "Pimiento rojo asado, tomate heirloom, aceite de albahaca, masa madre a la parrilla.",
+              "zh-CN": "烤红椒，传家宝番茄，罗勒油，烤酸面包。",
+              "vi": "Ớt đỏ nướng, cà chua di sản, dầu húng quế, bánh mì chua nướng.",
+              "tl": "Inihaw na pulang sili, heirloom tomato, basil oil, inihaw na sourdough."
+            },
+            "price": 27,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "jumbo-lump-crab-cake-5",
+            "name": {
+              "en": "Jumbo Lump Crab Cake",
+              "es": "Pastel de Cangrejo",
+              "zh-CN": "特大蟹饼",
+              "vi": "Bánh cua jumbo",
+              "tl": "Jumbo Lump Crab Cake"
+            },
+            "description": {
+              "en": "Meyer lemon emulsion, fennel salad, frisée.",
+              "es": "Emulsión de limón Meyer, ensalada de hinojo, frisée.",
+              "zh-CN": "迈耶柠檬乳化汁，茴香沙拉，苦苣。",
+              "vi": "Sốt chanh Meyer, salad thì là tây, rau diếp xoăn.",
+              "tl": "Meyer lemon emulsion, fennel salad, frisée."
+            },
+            "price": 31,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "salads-3",
+        "name": {
+          "en": "Salads",
+          "es": "Ensaladas",
+          "zh-CN": "沙拉",
+          "vi": "Salad",
+          "tl": "Mga Salad"
+        },
+        "items": [
+          {
+            "id": "fig-olive-salad-1",
+            "name": {
+              "en": "Fig & Olive Salad",
+              "es": "Ensalada Fig & Olive",
+              "zh-CN": "无花果橄榄沙拉",
+              "vi": "Salad Fig & Olive",
+              "tl": "Fig & Olive Salad"
+            },
+            "description": {
+              "en": "Mission fig, gorgonzola dolce, apple, walnut, arugula, shallot dressing.",
+              "es": "Higo Mission, gorgonzola dolce, manzana, nuez, rúcula, aderezo de chalota.",
+              "zh-CN": "米讯无花果，戈贡佐拉多尔切奶酪，苹果，核桃，芝麻菜，红葱头酱汁。",
+              "vi": "Quả sung Mission, phô mai gorgonzola dolce, táo, óc chó, rau arugula, sốt hành tím.",
+              "tl": "Mission fig, gorgonzola dolce, mansanas, walnut, arugula, shallot dressing."
+            },
+            "price": 24,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "classic-caesar-salad-2",
+            "name": {
+              "en": "Classic Caesar Salad",
+              "es": "Ensalada César Clásica",
+              "zh-CN": "经典凯撒沙拉",
+              "vi": "Salad Caesar cổ điển",
+              "tl": "Classic Caesar Salad"
+            },
+            "description": {
+              "en": "Romaine, garlic crouton, parmesan, creamy caesar dressing.",
+              "es": "Lechuga romana, picatostes de ajo, parmesano, aderezo césar cremoso.",
+              "zh-CN": "罗马生菜，大蒜面包丁，帕玛森奶酪，奶油凯撒酱。",
+              "vi": "Rau xà lách romaine, bánh mì nướng tỏi, phô mai parmesan, sốt caesar kem.",
+              "tl": "Romaine, garlic crouton, parmesan, creamy caesar dressing."
+            },
+            "price": 22,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "kale-quinoa-salad-3",
+            "name": {
+              "en": "Kale & Quinoa Salad",
+              "es": "Ensalada de Col Rizada y Quinua",
+              "zh-CN": "羽衣甘蓝藜麦沙拉",
+              "vi": "Salad cải xoăn và diêm mạch",
+              "tl": "Kale & Quinoa Salad"
+            },
+            "description": {
+              "en": "Butternut squash, cranberry, pumpkin seed, lemon dressing.",
+              "es": "Calabaza butternut, arándano rojo, semilla de calabaza, aderezo de limón.",
+              "zh-CN": "冬南瓜，蔓越莓，南瓜子，柠檬酱汁。",
+              "vi": "Bí hồ lô, nam việt quất, hạt bí ngô, sốt chanh.",
+              "tl": "Butternut squash, cranberry, pumpkin seed, lemon dressing."
+            },
+            "price": 23,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free",
+              "vegan"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "entr-es-4",
+        "name": {
+          "en": "Entrées",
+          "es": "Platos Principales",
+          "zh-CN": "主菜",
+          "vi": "Món chính",
+          "tl": "Pangunahing Pinggan"
+        },
+        "items": [
+          {
+            "id": "rigatoni-1",
+            "name": {
+              "en": "Rigatoni",
+              "es": "Rigatoni",
+              "zh-CN": "粗通心粉",
+              "vi": "Mì ống Rigatoni",
+              "tl": "Rigatoni"
+            },
+            "description": {
+              "en": "Housemade ragu, veal, pork, beef, parmesan, rosemary.",
+              "es": "Ragu casero, ternera, cerdo, res, parmesano, romero.",
+              "zh-CN": "自制肉酱，小牛肉，猪肉，牛肉，帕玛森奶酪，迷迭香。",
+              "vi": "Sốt thịt băm tự làm, thịt bê, thịt heo, thịt bò, phô mai parmesan, hương thảo.",
+              "tl": "Housemade ragu, veal, pork, beef, parmesan, rosemary."
+            },
+            "price": 32,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "chilean-sea-bass-2",
+            "name": {
+              "en": "Chilean Sea Bass",
+              "es": "Lubina Chilena",
+              "zh-CN": "智利海鲈鱼",
+              "vi": "Cá vược Chilê",
+              "tl": "Chilean Sea Bass"
+            },
+            "description": {
+              "en": "Sunchoke purée, baby leek, crispy sunchoke, bouillabaisse broth.",
+              "es": "Puré de tupinambo, puerro tierno, tupinambo crujiente, caldo bullabesa.",
+              "zh-CN": "洋姜泥，嫩大葱，香脆洋姜，马赛鱼汤。",
+              "vi": "Khoai tây củ lùn nghiền, tỏi tây non, củ lùn giòn, nước dùng bouillabaisse.",
+              "tl": "Sunchoke purée, baby leek, crispy sunchoke, bouillabaisse broth."
+            },
+            "price": 52,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "pidapallooza-rosemary-lamb-chops-3",
+            "name": {
+              "en": "Pidapallooza Rosemary Lamb Chops",
+              "es": "Chuletas de Cordero al Romero",
+              "zh-CN": "迷迭香羊排",
+              "vi": "Sườn cừu hương thảo",
+              "tl": "Rosemary Lamb Chops"
+            },
+            "description": {
+              "en": "Polenta, cipollini onion, olive tapenade, lamb jus.",
+              "es": "Polenta, cebolla cipollini, tapenade de aceitunas, jugo de cordero.",
+              "zh-CN": "玉米糊，小洋葱，橄榄酱，羊肉原汁。",
+              "vi": "Bột ngô polenta, hành cipollini, sốt ô liu, nước cốt cừu.",
+              "tl": "Polenta, cipollini onion, olive tapenade, lamb jus."
+            },
+            "price": 54,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "free-range-chicken-4",
+            "name": {
+              "en": "Free-Range Chicken",
+              "es": "Pollo de Corral",
+              "zh-CN": "走地鸡",
+              "vi": "Gà thả vườn",
+              "tl": "Free-Range Chicken"
+            },
+            "description": {
+              "en": "Herbes de Provence, fingerling potato, garlic confit, natural jus.",
+              "es": "Hierbas de Provenza, patata cambray, confit de ajo, jugo natural.",
+              "zh-CN": "普罗旺斯香草，指形小马铃薯，油封大蒜，天然肉汁。",
+              "vi": "Thảo mộc Provence, khoai tây ngón tay, tỏi confit, nước cốt tự nhiên.",
+              "tl": "Herbes de Provence, fingerling potato, garlic confit, natural jus."
+            },
+            "price": 38,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "pan-seared-salmon-5",
+            "name": {
+              "en": "Pan-Seared Salmon",
+              "es": "Salmón a la Plancha",
+              "zh-CN": "煎三文鱼",
+              "vi": "Cá hồi áp chảo",
+              "tl": "Pan-Seared Salmon"
+            },
+            "description": {
+              "en": "Farro, butternut squash, swiss chard, pomegranate emulsion.",
+              "es": "Farro, calabaza butternut, acelga suiza, emulsión de granada.",
+              "zh-CN": "法罗小麦，冬南瓜，瑞士甜菜，石榴乳化汁。",
+              "vi": "Lúa mì farro, bí hồ lô, cải Thụy Sĩ, sốt lựu.",
+              "tl": "Farro, butternut squash, swiss chard, pomegranate emulsion."
+            },
+            "price": 39,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "prime-strip-steak-6",
+            "name": {
+              "en": "Prime Strip Steak",
+              "es": "Bife de Chorizo Prime",
+              "zh-CN": "特级西冷牛排",
+              "vi": "Bít tết thăn lưng thượng hạng",
+              "tl": "Prime Strip Steak"
+            },
+            "description": {
+              "en": "Truffle herb butter, crispy potato wedges, watercress.",
+              "es": "Mantequilla de hierbas y trufa, cuñas de patata crujientes, berro.",
+              "zh-CN": "松露香草黄油，香脆土豆块，西洋菜。",
+              "vi": "Bơ thảo mộc nấm cục, khoai tây múi cau giòn, cải xoong.",
+              "tl": "Truffle herb butter, malutong na potato wedges, watercress."
+            },
+            "price": 58,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "desserts-5",
+        "name": {
+          "en": "Desserts",
+          "es": "Postres",
+          "zh-CN": "甜点",
+          "vi": "Tráng miệng",
+          "tl": "Mga Dessert"
+        },
+        "items": [
+          {
+            "id": "warm-chocolate-cake-1",
+            "name": {
+              "en": "Warm Chocolate Cake",
+              "es": "Pastel de Chocolate Tibio",
+              "zh-CN": "温巧克力蛋糕",
+              "vi": "Bánh sô cô la ấm",
+              "tl": "Warm Chocolate Cake"
+            },
+            "description": {
+              "en": "Molten center, olive oil gelato, pistachio.",
+              "es": "Centro fundido, helado de aceite de oliva, pistacho.",
+              "zh-CN": "熔岩流心，橄榄油冰淇淋，开心果。",
+              "vi": "Nhân tan chảy, kem dầu ô liu, hạt dẻ cười.",
+              "tl": "Molten center, olive oil gelato, pistachio."
+            },
+            "price": 16,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "olive-oil-cake-2",
+            "name": {
+              "en": "Olive Oil Cake",
+              "es": "Pastel de Aceite de Oliva",
+              "zh-CN": "橄榄油蛋糕",
+              "vi": "Bánh dầu ô liu",
+              "tl": "Olive Oil Cake"
+            },
+            "description": {
+              "en": "Citrus marmalade, mascarpone mousse, candied orange.",
+              "es": "Mermelada de cítricos, mousse de mascarpone, naranja confitada.",
+              "zh-CN": "柑橘果酱，马斯卡彭慕斯，糖渍橙皮。",
+              "vi": "Mứt cam chanh, mousse mascarpone, cam kẹo.",
+              "tl": "Citrus marmalade, mascarpone mousse, candied orange."
+            },
+            "price": 15,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "seasonal-sorbet-trio-3",
+            "name": {
+              "en": "Seasonal Sorbet Trio",
+              "es": "Trío de Sorbetes de Temporada",
+              "zh-CN": "季节雪芭三重奏",
+              "vi": "Bộ ba kem trái cây theo mùa",
+              "tl": "Seasonal Sorbet Trio"
+            },
+            "description": {
+              "en": "Chef's selection of seasonal fruit sorbets with fresh berries.",
+              "es": "Selección de sorbetes de fruta de temporada del chef con bayas frescas.",
+              "zh-CN": "主厨精选时令水果雪芭配新鲜浆果。",
+              "vi": "Kem trái cây theo mùa lựa chọn của đầu bếp kèm quả mọng tươi.",
+              "tl": "Piling sorbet ng chef na may mga sariwang berries."
+            },
+            "price": 14,
+            "dietaryTags": [
+              "vegetarian",
+              "vegan",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "white-elephant-houston",
+    "name": "White Elephant",
+    "city": "Houston",
+    "state": "TX",
+    "neighborhood": "Galleria / Uptown",
+    "zip": "77056",
+    "address": "5015 Westheimer Rd",
+    "phone": "(713) 622-9998",
+    "openingHours": {
+      "mon": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "tue": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "wed": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "thu": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "fri": {
+        "open": "11:00",
+        "close": "23:00"
+      },
+      "sat": {
+        "open": "11:00",
+        "close": "23:00"
+      },
+      "sun": {
+        "open": "11:00",
+        "close": "21:30"
+      }
+    },
+    "lastVerified": "2027-01-01",
+    "sourceUrl": "https://www.whiteelephanthouston.com",
+    "isPlaceholder": false,
+    "categories": [
+      {
+        "id": "appetizers-1",
+        "name": {
+          "en": "Appetizers",
+          "es": "Entradas",
+          "zh-CN": "开胃菜",
+          "vi": "Khai vị",
+          "tl": "Pampagana"
+        },
+        "items": [
+          {
+            "id": "chicken-satay-1",
+            "name": {
+              "en": "Chicken Satay",
+              "es": "Satay de Pollo",
+              "zh-CN": "鸡肉沙爹",
+              "vi": "Gà Satay",
+              "tl": "Chicken Satay"
+            },
+            "description": {
+              "en": "Grilled marinated chicken skewers served with peanut sauce and cucumber relish.",
+              "es": "Brochetas de pollo marinadas y asadas servidas con salsa de cacahuate y aderezo de pepino.",
+              "zh-CN": "烤腌鸡肉串，配花生酱和黄瓜沙拉。",
+              "vi": "Xiên gà ướp nướng ăn kèm sốt đậu phộng và dưa leo ngâm.",
+              "tl": "Inihaw na marinadong chicken skewers na inihain na may peanut sauce at cucumber relish."
+            },
+            "price": 10.95,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "crispy-spring-rolls-2",
+            "name": {
+              "en": "Crispy Spring Rolls",
+              "es": "Rollitos Primavera Crujientes",
+              "zh-CN": "香酥春卷",
+              "vi": "Chả Giò Giòn",
+              "tl": "Crispy Spring Rolls"
+            },
+            "description": {
+              "en": "Golden fried rolls stuffed with mixed vegetables and glass noodles, served with sweet chili sauce.",
+              "es": "Rollitos fritos dorados rellenos de verduras mixtas y fideos de celofán, servidos con salsa dulce de chile.",
+              "zh-CN": "金黄炸春卷，填满混合蔬菜和粉丝，配甜辣酱。",
+              "vi": "Chả giò chiên giòn nhân rau củ thập cẩm và miến, ăn kèm sốt ớt ngọt.",
+              "tl": "Gintong pritong rolls na pinalamanan ng halong gulay at glass noodles, inihain na may sweet chili sauce."
+            },
+            "price": 8.95,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "thai-dumplings-3",
+            "name": {
+              "en": "Thai Dumplings",
+              "es": "Empanadas Tailandesas",
+              "zh-CN": "泰式蒸饺",
+              "vi": "Há Cảo Thái",
+              "tl": "Thai Dumplings"
+            },
+            "description": {
+              "en": "Steamed dumplings filled with minced pork and shrimp, served with sweet soy sauce.",
+              "es": "Empanadas al vapor rellenas de cerdo picado y camarón, servidas con salsa de soya dulce.",
+              "zh-CN": "蒸饺填满猪肉碎和虾，配甜酱油。",
+              "vi": "Há cảo hấp nhân thịt heo băm và tôm, ăn kèm nước tương ngọt.",
+              "tl": "Steamed dumplings na puno ng giniling na baboy at hipon, inihain na may sweet soy sauce."
+            },
+            "price": 9.95,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "curry-puffs-4",
+            "name": {
+              "en": "Curry Puffs",
+              "es": "Empanadas de Curry",
+              "zh-CN": "咖喱角",
+              "vi": "Bánh Xếp Cà Ri",
+              "tl": "Curry Puffs"
+            },
+            "description": {
+              "en": "Puff pastry stuffed with chicken, potatoes, and onions spiced with yellow curry.",
+              "es": "Hojaldre relleno de pollo, papas y cebollas condimentado con curry amarillo.",
+              "zh-CN": "酥皮包着鸡肉、土豆和洋葱，用黄咖喱调味。",
+              "vi": "Bánh phồng nướng nhân thịt gà, khoai tây và hành tây tẩm gia vị cà ri vàng.",
+              "tl": "Puff pastry na pinalamanan ng manok, patatas, at sibuyas na may lasang yellow curry."
+            },
+            "price": 9.95,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "golden-calamari-5",
+            "name": {
+              "en": "Golden Calamari",
+              "es": "Calamares Dorados",
+              "zh-CN": "黄金鱿鱼",
+              "vi": "Mực Chiên Giòn",
+              "tl": "Golden Calamari"
+            },
+            "description": {
+              "en": "Lightly battered and fried squid rings served with sweet and sour chili sauce.",
+              "es": "Aros de calamar ligeramente rebozados y fritos servidos con salsa de chile agridulce.",
+              "zh-CN": "轻裹面糊炸鱿鱼圈，配酸甜辣酱。",
+              "vi": "Mực khoanh tẩm bột nhẹ chiên giòn ăn kèm sốt ớt chua ngọt.",
+              "tl": "Banayad na binaril at piniritong pusit rings na inihain na may sweet and sour chili sauce."
+            },
+            "price": 12.95,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "soups-2",
+        "name": {
+          "en": "Soups",
+          "es": "Sopas",
+          "zh-CN": "汤类",
+          "vi": "Súp",
+          "tl": "Mga Sabaw"
+        },
+        "items": [
+          {
+            "id": "tom-kha-kai-1",
+            "name": {
+              "en": "Tom Kha Kai",
+              "es": "Tom Kha Kai",
+              "zh-CN": "椰汁鸡汤",
+              "vi": "Súp Tom Kha Gà",
+              "tl": "Tom Kha Kai"
+            },
+            "description": {
+              "en": "Coconut milk soup with chicken, galangal, lemongrass, mushrooms, and kaffir lime leaves.",
+              "es": "Sopa de leche de coco con pollo, galanga, limoncillo, champiñones y hojas de lima kaffir.",
+              "zh-CN": "椰奶鸡肉汤，加高良姜、香茅、蘑菇和青柠叶。",
+              "vi": "Súp nước cốt dừa với thịt gà, riềng, sả, nấm và lá chanh kaffir.",
+              "tl": "Coconut milk soup na may manok, galangal, lemongrass, mushroom, at kaffir lime leaves."
+            },
+            "price": 7.95,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "tom-yum-goong-2",
+            "name": {
+              "en": "Tom Yum Goong",
+              "es": "Tom Yum Goong",
+              "zh-CN": "冬阴功汤（虾）",
+              "vi": "Súp Tom Yum Tôm",
+              "tl": "Tom Yum Goong"
+            },
+            "description": {
+              "en": "Hot and sour soup with shrimp, lemongrass, galangal, mushrooms, and Thai chili paste.",
+              "es": "Sopa picante y ácida con camarones, limoncillo, galanga, champiñones y pasta de chile tailandés.",
+              "zh-CN": "酸辣汤加虾、香茅、高良姜、蘑菇和泰式辣椒酱。",
+              "vi": "Súp chua cay với tôm, sả, riềng, nấm và sốt ớt Thái.",
+              "tl": "Maanghang at maasim na sabaw na may hipon, lemongrass, galangal, mushroom, at Thai chili paste."
+            },
+            "price": 8.95,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "salads-3",
+        "name": {
+          "en": "Salads",
+          "es": "Ensaladas",
+          "zh-CN": "沙拉",
+          "vi": "Món Gỏi",
+          "tl": "Mga Salad"
+        },
+        "items": [
+          {
+            "id": "papaya-salad-som-tum-1",
+            "name": {
+              "en": "Papaya Salad (Som Tum)",
+              "es": "Ensalada de Papaya (Som Tum)",
+              "zh-CN": "青木瓜沙拉 (Som Tum)",
+              "vi": "Gỏi Đu Đủ (Som Tum)",
+              "tl": "Papaya Salad (Som Tum)"
+            },
+            "description": {
+              "en": "Shredded green papaya with tomatoes, green beans, peanuts, and spicy lime dressing.",
+              "es": "Papaya verde rallada con tomates, judías verdes, cacahuates y aderezo picante de lima.",
+              "zh-CN": "青木瓜丝配西红柿、四季豆、花生和辣青柠酱汁。",
+              "vi": "Đu đủ xanh bào sợi với cà chua, đậu đũa, đậu phộng và sốt chanh ớt.",
+              "tl": "Ginadgad na berdeng papaya na may kamatis, green beans, mani, at maanghang na lime dressing."
+            },
+            "price": 11.95,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "beef-salad-yum-nua-2",
+            "name": {
+              "en": "Beef Salad (Yum Nua)",
+              "es": "Ensalada de Res (Yum Nua)",
+              "zh-CN": "泰式牛肉沙拉 (Yum Nua)",
+              "vi": "Gỏi Bò (Yum Nua)",
+              "tl": "Beef Salad (Yum Nua)"
+            },
+            "description": {
+              "en": "Grilled sliced beef tossed with cucumbers, onions, tomatoes, chili, and lime juice.",
+              "es": "Carne de res asada en rodajas mezclada con pepinos, cebollas, tomates, chile y jugo de lima.",
+              "zh-CN": "烤牛肉片拌黄瓜、洋葱、西红柿、辣椒和青柠汁。",
+              "vi": "Thịt bò thái lát nướng trộn với dưa leo, hành tây, cà chua, ớt và nước cốt chanh.",
+              "tl": "Inihaw na hiniwang baka na hinaluan ng pipino, sibuyas, kamatis, sili, at juice ng dayap."
+            },
+            "price": 14.95,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "curries-4",
+        "name": {
+          "en": "Curries",
+          "es": "Curries",
+          "zh-CN": "咖喱类",
+          "vi": "Cà Ri",
+          "tl": "Mga Curry"
+        },
+        "items": [
+          {
+            "id": "green-curry-1",
+            "name": {
+              "en": "Green Curry",
+              "es": "Curry Verde",
+              "zh-CN": "绿咖喱",
+              "vi": "Cà Ri Xanh",
+              "tl": "Green Curry"
+            },
+            "description": {
+              "en": "Green curry paste in coconut milk with bamboo shoots, bell peppers, Thai basil, and your choice of protein.",
+              "es": "Pasta de curry verde en leche de coco con brotes de bambú, pimientos, albahaca tailandesa y tu elección de proteína.",
+              "zh-CN": "绿咖喱酱加椰奶、竹笋、甜椒、泰国罗勒和您选择的蛋白质。",
+              "vi": "Sốt cà ri xanh trong nước cốt dừa với măng, ớt chuông, húng quế Thái và loại đạm tùy chọn.",
+              "tl": "Green curry paste sa coconut milk na may bamboo shoots, bell peppers, Thai basil, at iyong piniling protina."
+            },
+            "price": 15.95,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "red-curry-2",
+            "name": {
+              "en": "Red Curry",
+              "es": "Curry Rojo",
+              "zh-CN": "红咖喱",
+              "vi": "Cà Ri Đỏ",
+              "tl": "Red Curry"
+            },
+            "description": {
+              "en": "Red curry paste in coconut milk with bamboo shoots, bell peppers, Thai basil, and your choice of protein.",
+              "es": "Pasta de curry rojo en leche de coco con brotes de bambú, pimientos, albahaca tailandesa y tu elección de proteína.",
+              "zh-CN": "红咖喱酱加椰奶、竹笋、甜椒、泰国罗勒和您选择的蛋白质。",
+              "vi": "Sốt cà ri đỏ trong nước cốt dừa với măng, ớt chuông, húng quế Thái và loại đạm tùy chọn.",
+              "tl": "Red curry paste sa coconut milk na may bamboo shoots, bell peppers, Thai basil, at iyong piniling protina."
+            },
+            "price": 15.95,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "massaman-curry-3",
+            "name": {
+              "en": "Massaman Curry",
+              "es": "Curry Massaman",
+              "zh-CN": "马沙文咖喱",
+              "vi": "Cà Ri Massaman",
+              "tl": "Massaman Curry"
+            },
+            "description": {
+              "en": "Rich mild curry with potatoes, onions, peanuts, and tender chunks of beef.",
+              "es": "Curry suave y rico con papas, cebollas, cacahuates y tiernos trozos de res.",
+              "zh-CN": "浓郁温和的咖喱，加土豆、洋葱、花生和嫩牛肉块。",
+              "vi": "Cà ri đậm đà vừa phải với khoai tây, hành tây, đậu phộng và thịt bò mềm.",
+              "tl": "Mayaman at banayad na curry na may patatas, sibuyas, mani, at malambot na piraso ng baka."
+            },
+            "price": 16.95,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "panang-curry-4",
+            "name": {
+              "en": "Panang Curry",
+              "es": "Curry Panang",
+              "zh-CN": "帕能咖喱",
+              "vi": "Cà Ri Panang",
+              "tl": "Panang Curry"
+            },
+            "description": {
+              "en": "Thick and aromatic sweet curry with bell peppers and kaffir lime leaves.",
+              "es": "Curry dulce, espeso y aromático con pimientos y hojas de lima kaffir.",
+              "zh-CN": "浓郁芳香的甜咖喱，加甜椒和青柠叶。",
+              "vi": "Cà ri ngọt sệt và thơm với ớt chuông và lá chanh kaffir.",
+              "tl": "Makapal at mabangong matamis na curry na may bell peppers at kaffir lime leaves."
+            },
+            "price": 15.95,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "noodles-rice-5",
+        "name": {
+          "en": "Noodles & Rice",
+          "es": "Fideos y Arroz",
+          "zh-CN": "面条与米饭",
+          "vi": "Mì & Cơm",
+          "tl": "Mga Pansit at Kanin"
+        },
+        "items": [
+          {
+            "id": "pad-thai-1",
+            "name": {
+              "en": "Pad Thai",
+              "es": "Pad Thai",
+              "zh-CN": "泰式炒河粉",
+              "vi": "Pad Thai",
+              "tl": "Pad Thai"
+            },
+            "description": {
+              "en": "Classic stir-fried thin rice noodles with eggs, bean sprouts, green onions, and crushed peanuts.",
+              "es": "Clásicos fideos de arroz finos salteados con huevos, brotes de soya, cebollas verdes y cacahuates machacados.",
+              "zh-CN": "经典炒细河粉，加鸡蛋、豆芽、青葱和碎花生。",
+              "vi": "Mì gạo xào truyền thống với trứng, giá đỗ, hành lá và đậu phộng giã nhỏ.",
+              "tl": "Klasikong pritong manipis na rice noodles na may itlog, tauge, berdeng sibuyas, at durog na mani."
+            },
+            "price": 14.95,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "pad-see-ew-2",
+            "name": {
+              "en": "Pad See Ew",
+              "es": "Pad See Ew",
+              "zh-CN": "泰式炒宽粉",
+              "vi": "Pad See Ew",
+              "tl": "Pad See Ew"
+            },
+            "description": {
+              "en": "Wide rice noodles stir-fried with Chinese broccoli, eggs, and sweet black soy sauce.",
+              "es": "Fideos de arroz anchos salteados con brócoli chino, huevos y salsa de soya negra dulce.",
+              "zh-CN": "宽河粉炒中国芥蓝、鸡蛋和甜黑酱油。",
+              "vi": "Mì gạo bản lớn xào với cải rổ Trung Hoa, trứng và nước tương đen ngọt.",
+              "tl": "Malalapad na rice noodles na pinirito na may Chinese broccoli, itlog, at sweet black soy sauce."
+            },
+            "price": 14.95,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "drunken-noodles-pad-kee-mao-3",
+            "name": {
+              "en": "Drunken Noodles (Pad Kee Mao)",
+              "es": "Fideos Borrachos (Pad Kee Mao)",
+              "zh-CN": "醉面 (Pad Kee Mao)",
+              "vi": "Mì Xào Cay (Pad Kee Mao)",
+              "tl": "Drunken Noodles (Pad Kee Mao)"
+            },
+            "description": {
+              "en": "Spicy stir-fried flat rice noodles with chili, garlic, bell peppers, tomatoes, and basil.",
+              "es": "Fideos planos de arroz salteados picantes con chile, ajo, pimientos, tomates y albahaca.",
+              "zh-CN": "香辣炒扁河粉，加辣椒、大蒜、甜椒、西红柿和罗勒。",
+              "vi": "Mì gạo dẹt xào cay với ớt, tỏi, ớt chuông, cà chua và húng quế.",
+              "tl": "Maanghang na pritong flat rice noodles na may sili, bawang, bell peppers, kamatis, at basil."
+            },
+            "price": 14.95,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "thai-fried-rice-4",
+            "name": {
+              "en": "Thai Fried Rice",
+              "es": "Arroz Frito Tailandés",
+              "zh-CN": "泰式炒饭",
+              "vi": "Cơm Chiên Thái",
+              "tl": "Thai Fried Rice"
+            },
+            "description": {
+              "en": "Jasmine rice stir-fried with eggs, onions, tomatoes, and Chinese broccoli.",
+              "es": "Arroz jazmín salteado con huevos, cebollas, tomates y brócoli chino.",
+              "zh-CN": "茉莉香米炒鸡蛋、洋葱、西红柿和中国芥蓝。",
+              "vi": "Cơm nhài chiên với trứng, hành tây, cà chua và cải rổ Trung Hoa.",
+              "tl": "Jasmine rice na pinirito na may itlog, sibuyas, kamatis, at Chinese broccoli."
+            },
+            "price": 13.95,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "chef-s-specials-6",
+        "name": {
+          "en": "Chef's Specials",
+          "es": "Especialidades del Chef",
+          "zh-CN": "主厨推荐",
+          "vi": "Món Đặc Biệt Của Bếp Trưởng",
+          "tl": "Mga Espesyal ng Chef"
+        },
+        "items": [
+          {
+            "id": "pad-prik-khing-1",
+            "name": {
+              "en": "Pad Prik Khing",
+              "es": "Pad Prik Khing",
+              "zh-CN": "干炒红咖喱豆角",
+              "vi": "Pad Prik Khing",
+              "tl": "Pad Prik Khing"
+            },
+            "description": {
+              "en": "Crispy protein stir-fried in a spicy red curry paste with green beans and kaffir lime leaves.",
+              "es": "Proteína crujiente salteada en pasta de curry rojo picante con judías verdes y hojas de lima kaffir.",
+              "zh-CN": "香脆蛋白质用辣红咖喱酱翻炒，配四季豆和青柠叶。",
+              "vi": "Thịt chiên giòn xào với sốt cà ri đỏ cay, đậu đũa và lá chanh kaffir.",
+              "tl": "Malutong na protina na pinirito sa maanghang na red curry paste na may green beans at kaffir lime leaves."
+            },
+            "price": 16.95,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "cashew-nut-chicken-2",
+            "name": {
+              "en": "Cashew Nut Chicken",
+              "es": "Pollo con Anacardos",
+              "zh-CN": "腰果鸡丁",
+              "vi": "Gà Xào Hạt Điều",
+              "tl": "Cashew Nut Chicken"
+            },
+            "description": {
+              "en": "Sautéed chicken with cashew nuts, onions, bell peppers, carrots, and sweet chili paste.",
+              "es": "Pollo salteado con anacardos, cebollas, pimientos, zanahorias y pasta de chile dulce.",
+              "zh-CN": "炒鸡肉配腰果、洋葱、甜椒、胡萝卜和甜辣椒酱。",
+              "vi": "Thịt gà xào hạt điều, hành tây, ớt chuông, cà rốt và sốt ớt ngọt.",
+              "tl": "Ginisang manok na may cashew nuts, sibuyas, bell peppers, carrots, at sweet chili paste."
+            },
+            "price": 15.95,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "basil-duck-3",
+            "name": {
+              "en": "Basil Duck",
+              "es": "Pato a la Albahaca",
+              "zh-CN": "罗勒鸭",
+              "vi": "Vịt Xào Húng Quế",
+              "tl": "Basil Duck"
+            },
+            "description": {
+              "en": "Crispy roasted duck slices stir-fried with bell peppers, onions, garlic, and crispy basil leaves.",
+              "es": "Rodajas de pato asado crujiente salteadas con pimientos, cebollas, ajo y hojas de albahaca crujientes.",
+              "zh-CN": "香酥烤鸭片炒甜椒、洋葱、大蒜和酥脆罗勒叶。",
+              "vi": "Thịt vịt quay giòn xào với ớt chuông, hành tây, tỏi và lá húng quế giòn.",
+              "tl": "Malutong na hiniwang inihaw na bibe na pinirito na may bell peppers, sibuyas, bawang, at malutong na basil leaves."
+            },
+            "price": 22.95,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "garlic-pepper-pork-4",
+            "name": {
+              "en": "Garlic Pepper Pork",
+              "es": "Cerdo al Ajo y Pimienta",
+              "zh-CN": "蒜香胡椒猪肉",
+              "vi": "Thịt Heo Xào Tỏi Tiêu",
+              "tl": "Garlic Pepper Pork"
+            },
+            "description": {
+              "en": "Marinated tender pork stir-fried with garlic, black pepper, and cilantro, served with steamed broccoli.",
+              "es": "Cerdo tierno marinado salteado con ajo, pimienta negra y cilantro, servido con brócoli al vapor.",
+              "zh-CN": "腌制嫩猪肉炒大蒜、黑胡椒和香菜，配蒸西兰花。",
+              "vi": "Thịt heo mềm ướp xào tỏi, tiêu đen và ngò rí, ăn kèm bông cải xanh hấp.",
+              "tl": "Minarinated na malambot na baboy na pinirito na may bawang, itim na paminta, at cilantro, inihain na may steamed broccoli."
+            },
+            "price": 15.95,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "del-frisco-s-double-eagle-steakhouse-houston",
+    "name": "Del Frisco's Double Eagle Steakhouse",
+    "city": "Houston",
+    "state": "TX",
+    "neighborhood": "Galleria / Uptown",
+    "zip": "77056",
+    "address": "5061 Westheimer Rd",
+    "phone": "(713) 355-2600",
+    "openingHours": {
+      "mon": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "tue": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "wed": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "thu": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "fri": {
+        "open": "11:00",
+        "close": "23:00"
+      },
+      "sat": {
+        "open": "16:00",
+        "close": "23:00"
+      },
+      "sun": {
+        "open": "15:00",
+        "close": "21:00"
+      }
+    },
+    "lastVerified": "2027-01-01",
+    "sourceUrl": "https://www.delfriscos.com/locations/houston-texas/",
+    "isPlaceholder": false,
+    "categories": [
+      {
+        "id": "appetizers-1",
+        "name": {
+          "en": "Appetizers",
+          "es": "Entradas",
+          "zh-CN": "开胃菜",
+          "vi": "Khai vị",
+          "tl": "Pampagana"
+        },
+        "items": [
+          {
+            "id": "colossal-crab-cake-1",
+            "name": {
+              "en": "Colossal Crab Cake",
+              "es": "Pastel de Jaiba Colosal",
+              "zh-CN": "巨型蟹饼",
+              "vi": "Bánh cua lớn",
+              "tl": "Malaking Keyk na Alimango"
+            },
+            "description": {
+              "en": "Cajun lobster sauce",
+              "es": "Salsa de langosta cajún",
+              "zh-CN": "卡津龙虾酱",
+              "vi": "Xốt tôm hùm kiểu Cajun",
+              "tl": "Sarsa ng ulang na may istilong Cajun"
+            },
+            "price": 28,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "thick-cut-applewood-smoked-bacon-2",
+            "name": {
+              "en": "Thick-Cut Applewood Smoked Bacon",
+              "es": "Tocino Ahumado de Madera de Manzano Cortado Grueso",
+              "zh-CN": "厚切苹果木熏培根",
+              "vi": "Thịt xông khói cắt dày gỗ táo",
+              "tl": "Makapal na Bacon na Inusukan sa Kahoy ng Mansanas"
+            },
+            "description": {
+              "en": "Spicy Dr Pepper glaze, creamy-style-peppercorn gravy",
+              "es": "Glaseado picante de Dr Pepper, salsa cremosa de pimienta",
+              "zh-CN": "香辣胡椒博士可乐釉，奶油黑胡椒汁",
+              "vi": "Xốt cay Dr Pepper, xốt tiêu kem",
+              "tl": "Maanghang na glaze ng Dr Pepper, creamy peppercorn gravy"
+            },
+            "price": 23,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "ahi-tuna-tartare-3",
+            "name": {
+              "en": "Ahi Tuna Tartare",
+              "es": "Tartar de Atún Ahi",
+              "zh-CN": "黄鳍金枪鱼塔塔",
+              "vi": "Gỏi cá ngừ đại dương",
+              "tl": "Tartare ng Ahi Tuna"
+            },
+            "description": {
+              "en": "Avocado, Sriracha aioli, crispy wontons",
+              "es": "Aguacate, alioli de Sriracha, wontons crujientes",
+              "zh-CN": "牛油果，是拉差蛋黄酱，脆云吞",
+              "vi": "Bơ, xốt mayonnaise Sriracha, hoành thánh giòn",
+              "tl": "Abokado, sriracha aioli, malutong na wontons"
+            },
+            "price": 26,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "jumbo-shrimp-cocktail-4",
+            "name": {
+              "en": "Jumbo Shrimp Cocktail",
+              "es": "Cóctel de Camarones Gigantes",
+              "zh-CN": "大虾鸡尾酒",
+              "vi": "Tôm luộc cocktail",
+              "tl": "Cocktail na Hipon"
+            },
+            "description": {
+              "en": "House-made cocktail sauce, atomic horseradish",
+              "es": "Salsa de cóctel de la casa, rábano picante atómico",
+              "zh-CN": "自制鸡尾酒酱，极辣山葵",
+              "vi": "Xốt cocktail nhà làm, cải ngựa cay nồng",
+              "tl": "Gawang-bahay na cocktail sauce, atomic horseradish"
+            },
+            "price": 27,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "chilled-seafood-tower-5",
+            "name": {
+              "en": "Chilled Seafood Tower",
+              "es": "Torre de Mariscos Fríos",
+              "zh-CN": "冰镇海鲜塔",
+              "vi": "Tháp hải sản lạnh",
+              "tl": "Malamig na Tore ng Seafood"
+            },
+            "description": {
+              "en": "Maine lobster, king crab, jumbo shrimp, oysters, colossal crab meat",
+              "es": "Langosta de Maine, centolla, camarones gigantes, ostras, carne de jaiba colosal",
+              "zh-CN": "缅因龙虾，帝王蟹，大虾，生蚝，巨型蟹肉",
+              "vi": "Tôm hùm Maine, cua hoàng đế, tôm lớn, hàu, thịt cua lớn",
+              "tl": "Maine lobster, king crab, hipon, talaba, alimango"
+            },
+            "price": 145,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "steaks-chops-2",
+        "name": {
+          "en": "Steaks & Chops",
+          "es": "Carnes y Chuletas",
+          "zh-CN": "牛排与排骨",
+          "vi": "Bít tết & Sườn",
+          "tl": "Mga Steaks at Chops"
+        },
+        "items": [
+          {
+            "id": "prime-filet-mignon-8-oz-1",
+            "name": {
+              "en": "Prime Filet Mignon, 8 oz",
+              "es": "Filete Mignon Prime, 8 oz",
+              "zh-CN": "优质菲力牛排 8盎司",
+              "vi": "Thịt thăn nội bò Prime 8 oz",
+              "tl": "Prime Filet Mignon, 8 oz"
+            },
+            "description": {
+              "en": "Tender and lean center-cut",
+              "es": "Corte central tierno y magro",
+              "zh-CN": "鲜嫩精瘦的中心切块",
+              "vi": "Phần cắt trung tâm mềm và nạc",
+              "tl": "Malambot at payat na center-cut"
+            },
+            "price": 59,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "prime-filet-mignon-12-oz-2",
+            "name": {
+              "en": "Prime Filet Mignon, 12 oz",
+              "es": "Filete Mignon Prime, 12 oz",
+              "zh-CN": "优质菲力牛排 12盎司",
+              "vi": "Thịt thăn nội bò Prime 12 oz",
+              "tl": "Prime Filet Mignon, 12 oz"
+            },
+            "description": {
+              "en": "Tender and lean center-cut",
+              "es": "Corte central tierno y magro",
+              "zh-CN": "鲜嫩精瘦的中心切块",
+              "vi": "Phần cắt trung tâm mềm và nạc",
+              "tl": "Malambot at payat na center-cut"
+            },
+            "price": 69,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "prime-ribeye-16-oz-3",
+            "name": {
+              "en": "Prime Ribeye, 16 oz",
+              "es": "Ribeye Prime, 16 oz",
+              "zh-CN": "优质肋眼牛排 16盎司",
+              "vi": "Bít tết sườn bò Prime 16 oz",
+              "tl": "Prime Ribeye, 16 oz"
+            },
+            "description": {
+              "en": "Rich, flavorful, heavy marbling",
+              "es": "Rico, sabroso, con abundante marmoleo",
+              "zh-CN": "浓郁，美味，大理石纹理丰富",
+              "vi": "Đậm đà, thơm ngon, nhiều vân mỡ",
+              "tl": "Mayaman, masarap, maraming taba"
+            },
+            "price": 74,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "prime-bone-in-ribeye-22-oz-4",
+            "name": {
+              "en": "Prime Bone-In Ribeye, 22 oz",
+              "es": "Ribeye Prime con Hueso, 22 oz",
+              "zh-CN": "优质带骨肋眼牛排 22盎司",
+              "vi": "Bít tết sườn bò có xương Prime 22 oz",
+              "tl": "Prime Bone-In Ribeye, 22 oz"
+            },
+            "description": {
+              "en": "Extraordinary flavor from the bone",
+              "es": "Sabor extraordinario aportado por el hueso",
+              "zh-CN": "骨头带来的非凡风味",
+              "vi": "Hương vị đặc biệt từ xương",
+              "tl": "Pambihirang lasa mula sa buto"
+            },
+            "price": 89,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "prime-new-york-strip-16-oz-5",
+            "name": {
+              "en": "Prime New York Strip, 16 oz",
+              "es": "New York Strip Prime, 16 oz",
+              "zh-CN": "优质纽约客牛排 16盎司",
+              "vi": "Bít tết New York Prime 16 oz",
+              "tl": "Prime New York Strip, 16 oz"
+            },
+            "description": {
+              "en": "Classic, robust beef flavor",
+              "es": "Sabor a carne clásico y robusto",
+              "zh-CN": "经典浓郁的牛肉风味",
+              "vi": "Hương vị thịt bò cổ điển, đậm đà",
+              "tl": "Klasiko at malinamnam na lasa ng karne"
+            },
+            "price": 76,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "prime-porterhouse-32-oz-6",
+            "name": {
+              "en": "Prime Porterhouse, 32 oz",
+              "es": "Porterhouse Prime, 32 oz",
+              "zh-CN": "优质红屋牛排 32盎司",
+              "vi": "Bít tết Porterhouse Prime 32 oz",
+              "tl": "Prime Porterhouse, 32 oz"
+            },
+            "description": {
+              "en": "The best of both worlds: filet and strip",
+              "es": "Lo mejor de ambos mundos: filete y strip",
+              "zh-CN": "兼得菲力和纽约客的双重美味",
+              "vi": "Sự kết hợp hoàn hảo giữa thăn nội và thăn ngoại",
+              "tl": "Ang pinakamahusay sa parehong mundo: filet at strip"
+            },
+            "price": 135,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "tomahawk-ribeye-32-oz-7",
+            "name": {
+              "en": "Tomahawk Ribeye, 32 oz",
+              "es": "Tomahawk Ribeye, 32 oz",
+              "zh-CN": "战斧肋眼牛排 32盎司",
+              "vi": "Bít tết Tomahawk 32 oz",
+              "tl": "Tomahawk Ribeye, 32 oz"
+            },
+            "description": {
+              "en": "A dramatic long-bone ribeye",
+              "es": "Un impresionante ribeye con hueso largo",
+              "zh-CN": "极具视觉冲击的长骨肋眼牛排",
+              "vi": "Miếng bít tết sườn cọng dài ấn tượng",
+              "tl": "Isang dramatikong long-bone ribeye"
+            },
+            "price": 155,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "double-eagle-delmonico-8",
+            "name": {
+              "en": "Double Eagle Delmonico",
+              "es": "Double Eagle Delmonico",
+              "zh-CN": "双鹰达尔莫尼科牛排",
+              "vi": "Bít tết Double Eagle Delmonico",
+              "tl": "Double Eagle Delmonico"
+            },
+            "description": {
+              "en": "Spiced-rubbed, cascading with maitre d' butter",
+              "es": "Frotado con especias, bañado en mantequilla de maitre d'",
+              "zh-CN": "香料腌制，浇筑主厨黄油",
+              "vi": "Ướp gia vị, phủ bơ trứ danh",
+              "tl": "May pampasarap na pampalasa, binuhusan ng maitre d' butter"
+            },
+            "price": 82,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "entr-es-seafood-3",
+        "name": {
+          "en": "Entrées & Seafood",
+          "es": "Platos Principales y Mariscos",
+          "zh-CN": "主菜与海鲜",
+          "vi": "Món chính & Hải sản",
+          "tl": "Mga Pangunahing Ulam at Seafood"
+        },
+        "items": [
+          {
+            "id": "pan-roasted-chilean-sea-bass-1",
+            "name": {
+              "en": "Pan-Roasted Chilean Sea Bass",
+              "es": "Lubina Chilena Rostizada a la Sartén",
+              "zh-CN": "煎智利海鲈鱼",
+              "vi": "Cá tuyết Chile áp chảo",
+              "tl": "Pan-Roasted Chilean Sea Bass"
+            },
+            "description": {
+              "en": "Sweet ginger-soy glaze, wild mushrooms, asparagus",
+              "es": "Glaseado dulce de jengibre y soja, hongos silvestres, espárragos",
+              "zh-CN": "甜姜酱油釉，野生菌，芦笋",
+              "vi": "Xốt gừng đậu nành ngọt, nấm hoang dã, măng tây",
+              "tl": "Matamis na ginger-soy glaze, wild mushrooms, asparagus"
+            },
+            "price": 62,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "king-salmon-2",
+            "name": {
+              "en": "King Salmon",
+              "es": "Salmón Real",
+              "zh-CN": "帝王三文鱼",
+              "vi": "Cá hồi King",
+              "tl": "King Salmon"
+            },
+            "description": {
+              "en": "Tomato-olive relish, balsamic glaze",
+              "es": "Aderezo de tomate y aceituna, glaseado balsámico",
+              "zh-CN": "番茄橄榄碎，黑醋汁",
+              "vi": "Sốt cà chua ô liu, giấm balsamic",
+              "tl": "Tomato-olive relish, balsamic glaze"
+            },
+            "price": 52,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "maine-lobster-tail-3",
+            "name": {
+              "en": "Maine Lobster Tail",
+              "es": "Cola de Langosta de Maine",
+              "zh-CN": "缅因龙虾尾",
+              "vi": "Đuôi tôm hùm Maine",
+              "tl": "Maine Lobster Tail"
+            },
+            "description": {
+              "en": "Drawn butter, lemon",
+              "es": "Mantequilla clarificada, limón",
+              "zh-CN": "澄清黄油，柠檬",
+              "vi": "Bơ đun chảy, chanh",
+              "tl": "Drawn butter, lemon"
+            },
+            "price": 75,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "roasted-prime-rib-4",
+            "name": {
+              "en": "Roasted Prime Rib",
+              "es": "Costillar de Res Asado",
+              "zh-CN": "烤优质牛排",
+              "vi": "Thịt bò nướng lò",
+              "tl": "Roasted Prime Rib"
+            },
+            "description": {
+              "en": "Slow-roasted with au jus and creamy horseradish",
+              "es": "Asado a fuego lento con au jus y rábano picante cremoso",
+              "zh-CN": "慢烤配原汁和奶油辣根",
+              "vi": "Nướng chậm kèm nước sốt thịt bò và cải ngựa kem",
+              "tl": "Mabagal na niluto na may au jus at creamy horseradish"
+            },
+            "price": 68,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "sides-4",
+        "name": {
+          "en": "Sides",
+          "es": "Acompañamientos",
+          "zh-CN": "配菜",
+          "vi": "Món phụ",
+          "tl": "Mga Palamuti"
+        },
+        "items": [
+          {
+            "id": "del-frisco-s-potatoes-1",
+            "name": {
+              "en": "Del Frisco's Potatoes",
+              "es": "Papas Del Frisco's",
+              "zh-CN": "德尔弗里斯科土豆",
+              "vi": "Khoai tây Del Frisco's",
+              "tl": "Mga Patatas ng Del Frisco's"
+            },
+            "description": {
+              "en": "Jalapeño-cheddar mac and cheese, hash brown style",
+              "es": "Mac and cheese con jalapeño y cheddar, estilo hash brown",
+              "zh-CN": "墨西哥辣椒切达干酪通心粉，薯饼风格",
+              "vi": "Mì ống phô mai jalapeño-cheddar, kiểu bánh khoai tây bào",
+              "tl": "Jalapeño-cheddar mac and cheese, istilong hash brown"
+            },
+            "price": 20,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "ch-teau-potatoes-2",
+            "name": {
+              "en": "Château Potatoes",
+              "es": "Papas Château",
+              "zh-CN": "城堡土豆",
+              "vi": "Khoai tây Château",
+              "tl": "Château Potatoes"
+            },
+            "description": {
+              "en": "Crispy golden exterior, tender inside",
+              "es": "Exterior dorado y crujiente, tierno por dentro",
+              "zh-CN": "外酥里嫩的金黄色土豆",
+              "vi": "Vỏ ngoài giòn vàng, bên trong mềm",
+              "tl": "Malutong sa labas, malambot sa loob"
+            },
+            "price": 17,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "lobster-mac-and-cheese-3",
+            "name": {
+              "en": "Lobster Mac and Cheese",
+              "es": "Mac and Cheese con Langosta",
+              "zh-CN": "龙虾芝士通心粉",
+              "vi": "Mì ống phô mai tôm hùm",
+              "tl": "Lobster Mac and Cheese"
+            },
+            "description": {
+              "en": "Rich cheddar sauce, tender lobster meat, truffle crumb",
+              "es": "Salsa de cheddar rica, tierna carne de langosta, migas de trufa",
+              "zh-CN": "浓郁切达干酪酱，嫩滑龙虾肉，松露碎",
+              "vi": "Xốt phô mai cheddar đậm đà, thịt tôm hùm mềm, vụn nấm truffle",
+              "tl": "Mayamang cheddar sauce, malambot na lobster, truffle crumb"
+            },
+            "price": 32,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "steamed-asparagus-4",
+            "name": {
+              "en": "Steamed Asparagus",
+              "es": "Espárragos al Vapor",
+              "zh-CN": "清蒸芦笋",
+              "vi": "Măng tây hấp",
+              "tl": "Steamed Asparagus"
+            },
+            "description": {
+              "en": "Hollandaise sauce",
+              "es": "Salsa holandesa",
+              "zh-CN": "荷兰酱",
+              "vi": "Xốt trứng đánh bơ",
+              "tl": "Hollandaise sauce"
+            },
+            "price": 18,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "creamed-spinach-5",
+            "name": {
+              "en": "Creamed Spinach",
+              "es": "Espinacas a la Crema",
+              "zh-CN": "奶油菠菜",
+              "vi": "Rau chân vịt sốt kem",
+              "tl": "Creamed Spinach"
+            },
+            "description": {
+              "en": "Rich cream sauce, parmesan cheese",
+              "es": "Salsa de crema rica, queso parmesano",
+              "zh-CN": "浓郁奶油酱，帕玛森干酪",
+              "vi": "Xốt kem đậm đà, phô mai parmesan",
+              "tl": "Mayamang cream sauce, kesong parmesan"
+            },
+            "price": 17,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "truffle-parmesan-fries-6",
+            "name": {
+              "en": "Truffle Parmesan Fries",
+              "es": "Papas Fritas con Trufa y Parmesano",
+              "zh-CN": "松露帕玛森薯条",
+              "vi": "Khoai tây chiên phô mai parmesan nấm truffle",
+              "tl": "Truffle Parmesan Fries"
+            },
+            "description": {
+              "en": "Truffle oil, grated parmesan, parsley",
+              "es": "Aceite de trufa, parmesano rallado, perejil",
+              "zh-CN": "松露油，帕玛森干酪碎，欧芹",
+              "vi": "Dầu truffle, phô mai parmesan bào, rau mùi tây",
+              "tl": "Truffle oil, ginikdik na parmesan, parsley"
+            },
+            "price": 18,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mastro-s-steakhouse-houston",
+    "name": "Mastro's Steakhouse",
+    "city": "Houston",
+    "state": "TX",
+    "neighborhood": "Galleria / Uptown",
+    "zip": "77056",
+    "address": "1651 Post Oak Blvd",
+    "phone": "(713) 993-2500",
+    "openingHours": {
+      "mon": {
+        "open": "17:00",
+        "close": "22:00"
+      },
+      "tue": {
+        "open": "17:00",
+        "close": "22:00"
+      },
+      "wed": {
+        "open": "17:00",
+        "close": "22:00"
+      },
+      "thu": {
+        "open": "17:00",
+        "close": "22:00"
+      },
+      "fri": {
+        "open": "17:00",
+        "close": "23:00"
+      },
+      "sat": {
+        "open": "17:00",
+        "close": "23:00"
+      },
+      "sun": {
+        "open": "17:00",
+        "close": "22:00"
+      }
+    },
+    "lastVerified": "2027-01-01",
+    "sourceUrl": "https://www.mastrosrestaurants.com/locations/tx/houston/",
+    "isPlaceholder": false,
+    "categories": [
+      {
+        "id": "appetizers-1",
+        "name": {
+          "en": "Appetizers",
+          "es": "Entradas",
+          "zh-CN": "开胃菜",
+          "vi": "Khai vị",
+          "tl": "Pampagana"
+        },
+        "items": [
+          {
+            "id": "jumbo-shrimp-cocktail-1",
+            "name": {
+              "en": "Jumbo Shrimp Cocktail",
+              "es": "Cóctel de Camarones Gigantes",
+              "zh-CN": "巨型虾鸡尾酒",
+              "vi": "Cocktail Tôm Lớn",
+              "tl": "Jumbo Shrimp Cocktail"
+            },
+            "description": {
+              "en": "Served with house-made cocktail sauce.",
+              "es": "Servido con salsa de cóctel casera.",
+              "zh-CN": "配自制鸡尾酒酱。",
+              "vi": "Phục vụ với sốt cocktail nhà làm.",
+              "tl": "Inihain kasama ang gawang-bahay na cocktail sauce."
+            },
+            "price": 32,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "sliced-tomatoes-onions-2",
+            "name": {
+              "en": "Sliced Tomatoes & Onions",
+              "es": "Tomates y Cebollas en Rodajas",
+              "zh-CN": "切片番茄和洋葱",
+              "vi": "Cà chua và hành tây cắt lát",
+              "tl": "Hiwa-hiwang Kamatis at Sibuyas"
+            },
+            "description": {
+              "en": "Fresh tomatoes and sweet onions with dressing.",
+              "es": "Tomates frescos y cebollas dulces con aderezo.",
+              "zh-CN": "新鲜西红柿和甜洋葱配酱汁。",
+              "vi": "Cà chua tươi và hành tây ngọt với nước sốt.",
+              "tl": "Sariwang kamatis at matamis na sibuyas na may dressing."
+            },
+            "price": 19,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "fresh-oysters-on-the-half-shell-3",
+            "name": {
+              "en": "Fresh Oysters on the Half Shell",
+              "es": "Ostras Frescas en su Concha",
+              "zh-CN": "鲜半壳生蚝",
+              "vi": "Hàu tươi nửa vỏ",
+              "tl": "Sariwang Talaba sa Kalahating Shell"
+            },
+            "description": {
+              "en": "Half dozen fresh oysters served with mignonette.",
+              "es": "Media docena de ostras frescas servidas con mignonette.",
+              "zh-CN": "半打新鲜生蚝配酸葱酱。",
+              "vi": "Nửa tá hàu tươi phục vụ với sốt mignonette.",
+              "tl": "Kalahating dosenang sariwang talaba na inihain na may mignonette."
+            },
+            "price": 28,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "caviar-service-4",
+            "name": {
+              "en": "Caviar Service",
+              "es": "Servicio de Caviar",
+              "zh-CN": "鱼子酱服务",
+              "vi": "Phục vụ trứng cá muối",
+              "tl": "Serbisyo ng Caviar"
+            },
+            "description": {
+              "en": "Imperial Osetra caviar served with traditional accompaniments.",
+              "es": "Caviar Imperial Osetra servido con acompañamientos tradicionales.",
+              "zh-CN": "皇家奥斯采拉鱼子酱配传统辅料。",
+              "vi": "Trứng cá muối Imperial Osetra phục vụ kèm các món truyền thống.",
+              "tl": "Imperial Osetra caviar na inihain na may tradisyonal na kasamang pagkain."
+            },
+            "price": 250,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "crab-cake-5",
+            "name": {
+              "en": "Crab Cake",
+              "es": "Pastel de Cangrejo",
+              "zh-CN": "蟹饼",
+              "vi": "Bánh cua",
+              "tl": "Crab Cake"
+            },
+            "description": {
+              "en": "Jumbo lump crab cake with warm butter.",
+              "es": "Pastel de cangrejo grumoso gigante con mantequilla tibia.",
+              "zh-CN": "巨型大块蟹饼配热黄油。",
+              "vi": "Bánh cua cục lớn với bơ ấm.",
+              "tl": "Jumbo lump crab cake na may mainit na mantikilya."
+            },
+            "price": 31,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "salads-2",
+        "name": {
+          "en": "Salads",
+          "es": "Ensaladas",
+          "zh-CN": "沙拉",
+          "vi": "Salad",
+          "tl": "Mga Salad"
+        },
+        "items": [
+          {
+            "id": "caesar-salad-1",
+            "name": {
+              "en": "Caesar Salad",
+              "es": "Ensalada César",
+              "zh-CN": "凯撒沙拉",
+              "vi": "Salad Caesar",
+              "tl": "Caesar Salad"
+            },
+            "description": {
+              "en": "Crisp romaine, parmesan cheese, garlic croutons.",
+              "es": "Lechuga romana crujiente, queso parmesano, picatostes de ajo.",
+              "zh-CN": "脆生菜，帕玛森芝士，蒜香面包丁。",
+              "vi": "Xà lách romaine giòn, phô mai parmesan, bánh mì nướng tỏi.",
+              "tl": "Malutong na romaine, kesong parmesan, garlic croutons."
+            },
+            "price": 20,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "mastro-s-house-salad-2",
+            "name": {
+              "en": "Mastro's House Salad",
+              "es": "Ensalada de la Casa Mastro's",
+              "zh-CN": "Mastro's招牌沙拉",
+              "vi": "Salad đặc biệt Mastro's",
+              "tl": "Mastro's House Salad"
+            },
+            "description": {
+              "en": "Mixed greens, tomatoes, gorgonzola cheese, walnuts.",
+              "es": "Verduras mixtas, tomates, queso gorgonzola, nueces.",
+              "zh-CN": "混合生菜，番茄，戈贡佐拉干酪，核桃。",
+              "vi": "Rau trộn, cà chua, phô mai gorgonzola, quả óc chó.",
+              "tl": "Pinaghalong gulay, kamatis, kesong gorgonzola, walnuts."
+            },
+            "price": 21,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "iceberg-wedge-salad-3",
+            "name": {
+              "en": "Iceberg Wedge Salad",
+              "es": "Ensalada Wedge de Lechuga Iceberg",
+              "zh-CN": "冰山生菜角沙拉",
+              "vi": "Salad xà lách iceberg",
+              "tl": "Iceberg Wedge Salad"
+            },
+            "description": {
+              "en": "Iceberg lettuce, bacon, bleu cheese dressing.",
+              "es": "Lechuga iceberg, tocino, aderezo de queso azul.",
+              "zh-CN": "冰山生菜，培根，蓝奶酪酱。",
+              "vi": "Xà lách iceberg, thịt xông khói, sốt phô mai xanh.",
+              "tl": "Iceberg lettuce, bacon, bleu cheese dressing."
+            },
+            "price": 22,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "steaks-chops-3",
+        "name": {
+          "en": "Steaks & Chops",
+          "es": "Carnes y Chuletas",
+          "zh-CN": "牛排与排骨",
+          "vi": "Bít tết & Sườn",
+          "tl": "Mga Steak at Chop"
+        },
+        "items": [
+          {
+            "id": "bone-in-ribeye-1",
+            "name": {
+              "en": "Bone-In Ribeye",
+              "es": "Chuletón con Hueso",
+              "zh-CN": "带骨肋眼牛排",
+              "vi": "Sườn bò có xương",
+              "tl": "Bone-In Ribeye"
+            },
+            "description": {
+              "en": "18 oz USDA Prime bone-in ribeye, broiled to perfection.",
+              "es": "18 oz de chuletón USDA Prime con hueso, asado a la perfección.",
+              "zh-CN": "18盎司USDA特级带骨肋眼，完美烤制。",
+              "vi": "18 oz sườn bò USDA Prime có xương, nướng hoàn hảo.",
+              "tl": "18 oz USDA Prime bone-in ribeye, inihaw nang perpekto."
+            },
+            "price": 79,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "new-york-strip-2",
+            "name": {
+              "en": "New York Strip",
+              "es": "Filete New York",
+              "zh-CN": "纽约客牛排",
+              "vi": "Thịt thăn New York",
+              "tl": "New York Strip"
+            },
+            "description": {
+              "en": "16 oz USDA Prime New York strip steak.",
+              "es": "16 oz de filete New York USDA Prime.",
+              "zh-CN": "16盎司USDA特级纽约客牛排。",
+              "vi": "16 oz thịt thăn New York USDA Prime.",
+              "tl": "16 oz USDA Prime New York strip steak."
+            },
+            "price": 76,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "filet-mignon-3",
+            "name": {
+              "en": "Filet Mignon",
+              "es": "Filete Mignon",
+              "zh-CN": "菲力牛排",
+              "vi": "Thịt thăn nội",
+              "tl": "Filet Mignon"
+            },
+            "description": {
+              "en": "8 oz tender center-cut filet mignon.",
+              "es": "8 oz de tierno filete mignon de corte central.",
+              "zh-CN": "8盎司鲜嫩中心切菲力牛排。",
+              "vi": "8 oz thịt thăn nội cắt giữa mềm.",
+              "tl": "8 oz malambot na center-cut filet mignon."
+            },
+            "price": 68,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "porterhouse-for-two-4",
+            "name": {
+              "en": "Porterhouse for Two",
+              "es": "Porterhouse para Dos",
+              "zh-CN": "双人红房牛排",
+              "vi": "Bít tết Porterhouse cho hai người",
+              "tl": "Porterhouse para sa Dalawa"
+            },
+            "description": {
+              "en": "32 oz USDA Prime porterhouse steak.",
+              "es": "32 oz de filete porterhouse USDA Prime.",
+              "zh-CN": "32盎司USDA特级红房牛排。",
+              "vi": "32 oz bít tết porterhouse USDA Prime.",
+              "tl": "32 oz USDA Prime porterhouse steak."
+            },
+            "price": 155,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "double-cut-lamb-chops-5",
+            "name": {
+              "en": "Double Cut Lamb Chops",
+              "es": "Chuletas de Cordero de Doble Corte",
+              "zh-CN": "双切羊排",
+              "vi": "Sườn cừu cắt đôi",
+              "tl": "Double Cut Lamb Chops"
+            },
+            "description": {
+              "en": "Juicy and tender double cut domestic lamb chops.",
+              "es": "Jugosas y tiernas chuletas de cordero nacional de doble corte.",
+              "zh-CN": "多汁鲜嫩的国产双切羊排。",
+              "vi": "Sườn cừu nội địa cắt đôi mọng nước và mềm.",
+              "tl": "Makatas at malambot na double cut domestic lamb chops."
+            },
+            "price": 84,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "seafood-4",
+        "name": {
+          "en": "Seafood",
+          "es": "Mariscos",
+          "zh-CN": "海鲜",
+          "vi": "Hải sản",
+          "tl": "Mga Seafood"
+        },
+        "items": [
+          {
+            "id": "chilean-sea-bass-1",
+            "name": {
+              "en": "Chilean Sea Bass",
+              "es": "Lubina Chilena",
+              "zh-CN": "智利海鲈鱼",
+              "vi": "Cá vược Chile",
+              "tl": "Chilean Sea Bass"
+            },
+            "description": {
+              "en": "Pan-roasted Chilean sea bass with ginger glaze.",
+              "es": "Lubina chilena asada a la sartén con glaseado de jengibre.",
+              "zh-CN": "香煎智利海鲈鱼配生姜糖衣。",
+              "vi": "Cá vược Chile áp chảo với sốt gừng.",
+              "tl": "Pan-roasted Chilean sea bass na may ginger glaze."
+            },
+            "price": 62,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "twin-cold-water-lobster-tails-2",
+            "name": {
+              "en": "Twin Cold Water Lobster Tails",
+              "es": "Colas de Langosta de Agua Fría",
+              "zh-CN": "双冷水龙虾尾",
+              "vi": "Đuôi tôm hùm nước lạnh đôi",
+              "tl": "Twin Cold Water Lobster Tails"
+            },
+            "description": {
+              "en": "Broiled cold water lobster tails served with drawn butter.",
+              "es": "Colas de langosta de agua fría asadas servidas con mantequilla derretida.",
+              "zh-CN": "烤冷水龙虾尾配融化黄油。",
+              "vi": "Đuôi tôm hùm nước lạnh nướng phục vụ với bơ đun chảy.",
+              "tl": "Inihaw na cold water lobster tails na inihain na may tinunaw na mantikilya."
+            },
+            "price": 85,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "fresh-atlantic-salmon-3",
+            "name": {
+              "en": "Fresh Atlantic Salmon",
+              "es": "Salmón Atlántico Fresco",
+              "zh-CN": "新鲜大西洋三文鱼",
+              "vi": "Cá hồi Đại Tây Dương tươi",
+              "tl": "Sariwang Atlantic Salmon"
+            },
+            "description": {
+              "en": "Pan-seared Atlantic salmon with chef's seasoning.",
+              "es": "Salmón atlántico sellado a la sartén con sazón del chef.",
+              "zh-CN": "香煎大西洋三文鱼配主厨调料。",
+              "vi": "Cá hồi Đại Tây Dương áp chảo với gia vị của đầu bếp.",
+              "tl": "Pan-seared Atlantic salmon na may timpla ng chef."
+            },
+            "price": 52,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "sides-5",
+        "name": {
+          "en": "Sides",
+          "es": "Acompañamientos",
+          "zh-CN": "配菜",
+          "vi": "Món ăn kèm",
+          "tl": "Mga Tagiliran"
+        },
+        "items": [
+          {
+            "id": "mashed-potatoes-1",
+            "name": {
+              "en": "Mashed Potatoes",
+              "es": "Puré de Patatas",
+              "zh-CN": "土豆泥",
+              "vi": "Khoai tây nghiền",
+              "tl": "Mashed Potatoes"
+            },
+            "description": {
+              "en": "Creamy house-made mashed potatoes.",
+              "es": "Puré de patatas cremoso casero.",
+              "zh-CN": "奶油自制土豆泥。",
+              "vi": "Khoai tây nghiền kem nhà làm.",
+              "tl": "Creamy gawang-bahay na mashed potatoes."
+            },
+            "price": 17,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "creamed-spinach-2",
+            "name": {
+              "en": "Creamed Spinach",
+              "es": "Espinacas a la Crema",
+              "zh-CN": "奶油菠菜",
+              "vi": "Rau bina sốt kem",
+              "tl": "Creamed Spinach"
+            },
+            "description": {
+              "en": "Rich creamed spinach with garlic and parmesan.",
+              "es": "Espinacas a la crema ricas con ajo y parmesano.",
+              "zh-CN": "浓郁奶油菠菜配大蒜和帕玛森芝士。",
+              "vi": "Rau bina sốt kem đậm đà với tỏi và parmesan.",
+              "tl": "Mayaman na creamed spinach na may bawang at parmesan."
+            },
+            "price": 18,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "lobster-mashed-potatoes-3",
+            "name": {
+              "en": "Lobster Mashed Potatoes",
+              "es": "Puré de Patatas con Langosta",
+              "zh-CN": "龙虾土豆泥",
+              "vi": "Khoai tây nghiền tôm hùm",
+              "tl": "Lobster Mashed Potatoes"
+            },
+            "description": {
+              "en": "Signature mashed potatoes loaded with fresh lobster meat.",
+              "es": "Puré de patatas emblemático cargado de carne fresca de langosta.",
+              "zh-CN": "招牌土豆泥加入新鲜龙虾肉。",
+              "vi": "Khoai tây nghiền đặc trưng tràn ngập thịt tôm hùm tươi.",
+              "tl": "Signature mashed potatoes na puno ng sariwang lobster meat."
+            },
+            "price": 32,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "grilled-asparagus-4",
+            "name": {
+              "en": "Grilled Asparagus",
+              "es": "Espárragos a la Parrilla",
+              "zh-CN": "烤芦笋",
+              "vi": "Măng tây nướng",
+              "tl": "Inihaw na Asparagus"
+            },
+            "description": {
+              "en": "Fresh asparagus grilled with olive oil and sea salt.",
+              "es": "Espárragos frescos a la parrilla con aceite de oliva y sal marina.",
+              "zh-CN": "新鲜芦笋配橄榄油和海盐烤制。",
+              "vi": "Măng tây tươi nướng với dầu ô liu và muối biển.",
+              "tl": "Sariwang asparagus na inihaw sa mantika ng olibo at asin sa dagat."
+            },
+            "price": 19,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "macaroni-cheese-5",
+            "name": {
+              "en": "Macaroni & Cheese",
+              "es": "Macarrones con Queso",
+              "zh-CN": "芝士通心粉",
+              "vi": "Mì ống phô mai",
+              "tl": "Macaroni & Cheese"
+            },
+            "description": {
+              "en": "Four-cheese blend baked macaroni.",
+              "es": "Macarrones horneados con mezcla de cuatro quesos.",
+              "zh-CN": "四重芝士烤通心粉。",
+              "vi": "Mì ống nướng phô mai hỗn hợp bốn loại.",
+              "tl": "Apat na kesong pinaghalo na inihurnong macaroni."
+            },
+            "price": 19,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "the-post-oak-hotel-cellars-houston",
+    "name": "The Post Oak Hotel Cellars",
+    "city": "Houston",
+    "state": "TX",
+    "neighborhood": "Galleria / Uptown",
+    "zip": "77056",
+    "address": "1600 W Loop S",
+    "phone": "(713) 422-9660",
+    "openingHours": {
+      "mon": null,
+      "tue": {
+        "open": "12:00",
+        "close": "20:00"
+      },
+      "wed": {
+        "open": "12:00",
+        "close": "20:00"
+      },
+      "thu": {
+        "open": "12:00",
+        "close": "20:00"
+      },
+      "fri": {
+        "open": "12:00",
+        "close": "21:00"
+      },
+      "sat": {
+        "open": "12:00",
+        "close": "21:00"
+      },
+      "sun": null
+    },
+    "lastVerified": "2027-01-01",
+    "sourceUrl": "https://www.thepostoakhotel.com/dining/the-cellars",
+    "isPlaceholder": false,
+    "categories": [
+      {
+        "id": "champagne-sparkling-1",
+        "name": {
+          "en": "Champagne & Sparkling",
+          "es": "Champán y Espumosos",
+          "zh-CN": "香槟与起泡酒",
+          "vi": "Champagne & Rượu sủi tăm",
+          "tl": "Champagne at Sparkling"
+        },
+        "items": [
+          {
+            "id": "dom-p-rignon-brut-1",
+            "name": {
+              "en": "Dom Pérignon Brut",
+              "es": "Dom Pérignon Brut",
+              "zh-CN": "唐培里侬香槟王干型",
+              "vi": "Dom Pérignon Brut",
+              "tl": "Dom Pérignon Brut"
+            },
+            "description": {
+              "en": "Vintage Champagne with notes of brioche, citrus, and mineral finish.",
+              "es": "Champán añejo con notas de brioche, cítricos y final mineral.",
+              "zh-CN": "年份香槟，带有奶油面包、柑橘和矿物风味的回味。",
+              "vi": "Champagne niên vụ với hương bánh mì brioche, cam chanh và hậu vị khoáng chất.",
+              "tl": "Vintage Champagne na may mga nota ng brioche, citrus, at mineral finish."
+            },
+            "price": 450,
+            "dietaryTags": [
+              "gluten-free",
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "krug-grande-cuv-e-2",
+            "name": {
+              "en": "Krug Grande Cuvée",
+              "es": "Krug Grande Cuvée",
+              "zh-CN": "库克陈酿香槟",
+              "vi": "Krug Grande Cuvée",
+              "tl": "Krug Grande Cuvée"
+            },
+            "description": {
+              "en": "Complex blend offering aromas of toasted bread, hazelnuts, and honey.",
+              "es": "Mezcla compleja que ofrece aromas de pan tostado, avellanas y miel.",
+              "zh-CN": "复杂的调配酒，散发出烤面包、榛子和蜂蜜的香气。",
+              "vi": "Hợp chất phức hợp mang hương thơm của bánh mì nướng, hạt phỉ và mật ong.",
+              "tl": "Komplikadong timpla na nag-aalok ng mga aroma ng toasted bread, hazelnuts, at honey."
+            },
+            "price": 550,
+            "dietaryTags": [
+              "gluten-free",
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "armand-de-brignac-gold-3",
+            "name": {
+              "en": "Armand de Brignac Gold",
+              "es": "Armand de Brignac Gold",
+              "zh-CN": "黑桃A黄金香槟",
+              "vi": "Armand de Brignac Gold",
+              "tl": "Armand de Brignac Gold"
+            },
+            "description": {
+              "en": "Opulent and creamy with bright fruit character and a long, silky finish.",
+              "es": "Opulento y cremoso con carácter frutal brillante y un final largo y sedoso.",
+              "zh-CN": "奢华而奶油般顺滑，具有明亮的果香和持久、丝滑的回味。",
+              "vi": "Sang trọng và mềm mượt với hương trái cây tươi sáng và hậu vị dài, mượt mà.",
+              "tl": "Marangya at creamy na may maliwanag na prutas na katangian at mahaba, makinis na tapos."
+            },
+            "price": 850,
+            "dietaryTags": [
+              "gluten-free",
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "ruinart-blanc-de-blancs-4",
+            "name": {
+              "en": "Ruinart Blanc de Blancs",
+              "es": "Ruinart Blanc de Blancs",
+              "zh-CN": "瑞纳白中白香槟",
+              "vi": "Ruinart Blanc de Blancs",
+              "tl": "Ruinart Blanc de Blancs"
+            },
+            "description": {
+              "en": "100% Chardonnay featuring intense aromas of white peach and fresh ginger.",
+              "es": "100% Chardonnay con intensos aromas de melocotón blanco y jengibre fresco.",
+              "zh-CN": "100%霞多丽，带有浓郁的白桃和新鲜生姜香气。",
+              "vi": "100% Chardonnay với hương thơm đậm đà của đào trắng và gừng tươi.",
+              "tl": "100% Chardonnay na nagtatampok ng matinding aroma ng puting peach at sariwang luya."
+            },
+            "price": 220,
+            "dietaryTags": [
+              "gluten-free",
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "perrier-jou-t-belle-epoque-5",
+            "name": {
+              "en": "Perrier-Jouët Belle Epoque",
+              "es": "Perrier-Jouët Belle Epoque",
+              "zh-CN": "美丽时光香槟",
+              "vi": "Perrier-Jouët Belle Epoque",
+              "tl": "Perrier-Jouët Belle Epoque"
+            },
+            "description": {
+              "en": "Floral and elegant with notes of white flowers, pear, and grapefruit.",
+              "es": "Floral y elegante con notas de flores blancas, pera y pomelo.",
+              "zh-CN": "花香优雅，带有白花、梨和葡萄柚的香气。",
+              "vi": "Hương hoa và thanh lịch với các nốt hoa trắng, lê và bưởi.",
+              "tl": "Floral at elegante na may mga nota ng puting bulaklak, peras, at grapefruit."
+            },
+            "price": 490,
+            "dietaryTags": [
+              "gluten-free",
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "white-wines-2",
+        "name": {
+          "en": "White Wines",
+          "es": "Vinos Blancos",
+          "zh-CN": "白葡萄酒",
+          "vi": "Rượu vang trắng",
+          "tl": "Puting Alak"
+        },
+        "items": [
+          {
+            "id": "louis-latour-corton-charlemagne-1",
+            "name": {
+              "en": "Louis Latour Corton-Charlemagne",
+              "es": "Louis Latour Corton-Charlemagne",
+              "zh-CN": "路易亚都科尔顿查理曼",
+              "vi": "Louis Latour Corton-Charlemagne",
+              "tl": "Louis Latour Corton-Charlemagne"
+            },
+            "description": {
+              "en": "Grand Cru Burgundy with aromas of green almond, honey, and wet stone.",
+              "es": "Borgoña Grand Cru con aromas de almendra verde, miel y piedra mojada.",
+              "zh-CN": "特级勃艮第白葡萄酒，带有青杏仁、蜂蜜和湿石头香气。",
+              "vi": "Vang Burgundy Grand Cru với hương hạnh nhân xanh, mật ong và đá ẩm.",
+              "tl": "Grand Cru Burgundy na may mga aroma ng berdeng almond, pulot, at basang bato."
+            },
+            "price": 650,
+            "dietaryTags": [
+              "gluten-free",
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "kistler-vineyards-les-noisetiers-chardonnay-2",
+            "name": {
+              "en": "Kistler Vineyards Les Noisetiers Chardonnay",
+              "es": "Kistler Vineyards Les Noisetiers Chardonnay",
+              "zh-CN": "基斯特勒榛子园霞多丽",
+              "vi": "Kistler Vineyards Les Noisetiers Chardonnay",
+              "tl": "Kistler Vineyards Les Noisetiers Chardonnay"
+            },
+            "description": {
+              "en": "Russian River Valley white featuring stone fruit, toasted nuts, and vibrant acidity.",
+              "es": "Blanco del Valle del Río Ruso con fruta de hueso, frutos secos tostados y acidez vibrante.",
+              "zh-CN": "俄罗斯河谷白葡萄酒，具有核果、烤坚果和活泼的酸度。",
+              "vi": "Vang trắng thung lũng Russian River với trái cây hạch, hạt nướng và độ chua tươi tắn.",
+              "tl": "Russian River Valley white na nagtatampok ng stone fruit, toasted nuts, at masiglang asido."
+            },
+            "price": 185,
+            "dietaryTags": [
+              "gluten-free",
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "cakebread-cellars-sauvignon-blanc-3",
+            "name": {
+              "en": "Cakebread Cellars Sauvignon Blanc",
+              "es": "Cakebread Cellars Sauvignon Blanc",
+              "zh-CN": "蛋糕面包酒庄长相思",
+              "vi": "Cakebread Cellars Sauvignon Blanc",
+              "tl": "Cakebread Cellars Sauvignon Blanc"
+            },
+            "description": {
+              "en": "Napa Valley white boasting bright citrus, lemongrass, and crisp minerality.",
+              "es": "Blanco del Valle de Napa con cítricos brillantes, limoncillo y mineralidad crujiente.",
+              "zh-CN": "纳帕谷白葡萄酒，拥有明亮的柑橘、柠檬草和清爽的矿物质感。",
+              "vi": "Vang trắng thung lũng Napa tự hào với cam chanh tươi, sả và vị khoáng giòn.",
+              "tl": "Napa Valley white na ipinagmamalaki ang maliwanag na citrus, lemongrass, at malutong na minerality."
+            },
+            "price": 95,
+            "dietaryTags": [
+              "gluten-free",
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "domaine-vacheron-sancerre-blanc-4",
+            "name": {
+              "en": "Domaine Vacheron Sancerre Blanc",
+              "es": "Domaine Vacheron Sancerre Blanc",
+              "zh-CN": "瓦舍隆酒庄桑塞尔白",
+              "vi": "Domaine Vacheron Sancerre Blanc",
+              "tl": "Domaine Vacheron Sancerre Blanc"
+            },
+            "description": {
+              "en": "Biodynamic Loire Valley Sauvignon Blanc with chalky minerality and citrus zest.",
+              "es": "Sauvignon Blanc biodinámico del Valle del Loira con mineralidad calcárea y ralladura de cítricos.",
+              "zh-CN": "生物动力卢瓦尔河谷长相思，具有白垩矿物质感和柑橘皮香气。",
+              "vi": "Vang Sauvignon Blanc thung lũng Loire sinh học động với vị khoáng phấn và vỏ cam chanh.",
+              "tl": "Biodynamic Loire Valley Sauvignon Blanc na may chalky minerality at citrus zest."
+            },
+            "price": 125,
+            "dietaryTags": [
+              "gluten-free",
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "dr-loosen-wehlener-sonnenuhr-riesling-sp-tlese-5",
+            "name": {
+              "en": "Dr. Loosen Wehlener Sonnenuhr Riesling Spätlese",
+              "es": "Dr. Loosen Wehlener Sonnenuhr Riesling Spätlese",
+              "zh-CN": "路森博士韦勒日晷雷司令晚收",
+              "vi": "Dr. Loosen Wehlener Sonnenuhr Riesling Spätlese",
+              "tl": "Dr. Loosen Wehlener Sonnenuhr Riesling Spätlese"
+            },
+            "description": {
+              "en": "Off-dry German Riesling with intense peach, slate minerality, and perfect balance.",
+              "es": "Riesling alemán semiseco con melocotón intenso, mineralidad de pizarra y perfecto equilibrio.",
+              "zh-CN": "半干德国雷司令，浓郁的桃子味、板岩矿物质感和完美的平衡度。",
+              "vi": "Vang Riesling Đức bán khô với hương đào đậm, vị khoáng phiến thạch và độ cân bằng hoàn hảo.",
+              "tl": "Off-dry German Riesling na may matinding peach, slate minerality, at perpektong balanse."
+            },
+            "price": 110,
+            "dietaryTags": [
+              "gluten-free",
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "red-wines-3",
+        "name": {
+          "en": "Red Wines",
+          "es": "Vinos Tintos",
+          "zh-CN": "红葡萄酒",
+          "vi": "Rượu vang đỏ",
+          "tl": "Pulang Alak"
+        },
+        "items": [
+          {
+            "id": "ch-teau-margaux-premier-grand-cru-class-1",
+            "name": {
+              "en": "Château Margaux Premier Grand Cru Classé",
+              "es": "Château Margaux Premier Grand Cru Classé",
+              "zh-CN": "玛歌酒庄列级庄首级",
+              "vi": "Château Margaux Premier Grand Cru Classé",
+              "tl": "Château Margaux Premier Grand Cru Classé"
+            },
+            "description": {
+              "en": "Legendary Bordeaux red featuring notes of violet, black currant, and cedar.",
+              "es": "Legendario tinto de Burdeos con notas de violeta, casis y cedro.",
+              "zh-CN": "传奇波尔多红葡萄酒，带有紫罗兰、黑加仑和雪松的香气。",
+              "vi": "Vang đỏ Bordeaux huyền thoại với các nốt hoa violet, lý chua đen và gỗ tuyết tùng.",
+              "tl": "Alamat na Bordeaux red na may mga nota ng violet, black currant, at cedar."
+            },
+            "price": 1800,
+            "dietaryTags": [
+              "gluten-free",
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "opus-one-red-blend-2",
+            "name": {
+              "en": "Opus One Red Blend",
+              "es": "Opus One Red Blend",
+              "zh-CN": "作品一号红葡萄酒",
+              "vi": "Opus One Red Blend",
+              "tl": "Opus One Red Blend"
+            },
+            "description": {
+              "en": "Napa Valley icon offering blackberry, cassis, espresso, and velvety tannins.",
+              "es": "Icono del Valle de Napa que ofrece mora, casis, espresso y taninos aterciopelados.",
+              "zh-CN": "纳帕谷标志性红酒，提供黑莓、黑加仑、浓缩咖啡和丝绒般的单宁。",
+              "vi": "Biểu tượng thung lũng Napa mang hương mâm xôi đen, lý chua đen, espresso và tannin mượt như nhung.",
+              "tl": "Napa Valley icon na nag-aalok ng blackberry, cassis, espresso, at makinis na tannins."
+            },
+            "price": 720,
+            "dietaryTags": [
+              "gluten-free",
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "caymus-vineyards-special-selection-cabernet-sauvignon-3",
+            "name": {
+              "en": "Caymus Vineyards Special Selection Cabernet Sauvignon",
+              "es": "Caymus Vineyards Special Selection Cabernet Sauvignon",
+              "zh-CN": "凯穆斯酒庄特选赤霞珠",
+              "vi": "Caymus Vineyards Special Selection Cabernet Sauvignon",
+              "tl": "Caymus Vineyards Special Selection Cabernet Sauvignon"
+            },
+            "description": {
+              "en": "Rich and luscious Napa Cabernet with dark fruit, vanilla, and cocoa flavors.",
+              "es": "Cabernet de Napa rico y suntuoso con sabores de frutos negros, vainilla y cacao.",
+              "zh-CN": "浓郁诱人的纳帕赤霞珠，带有深色水果、香草和可可的风味。",
+              "vi": "Vang Cabernet Napa đậm đà, quyến rũ với hương trái cây sẫm, vani và ca cao.",
+              "tl": "Mayaman at masarap na Napa Cabernet na may madilim na prutas, banilya, at mga lasa ng kakaw."
+            },
+            "price": 390,
+            "dietaryTags": [
+              "gluten-free",
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "domaine-de-la-roman-e-conti-chezeaux-grand-cru-4",
+            "name": {
+              "en": "Domaine de la Romanée-Conti Échezeaux Grand Cru",
+              "es": "Domaine de la Romanée-Conti Échezeaux Grand Cru",
+              "zh-CN": "罗曼尼康帝伊瑟索特级园",
+              "vi": "Domaine de la Romanée-Conti Échezeaux Grand Cru",
+              "tl": "Domaine de la Romanée-Conti Échezeaux Grand Cru"
+            },
+            "description": {
+              "en": "Exquisite Burgundy Pinot Noir with aromas of wild strawberry, spice, and earth.",
+              "es": "Exquisito Pinot Noir de Borgoña con aromas de fresa silvestre, especias y tierra.",
+              "zh-CN": "精致的勃艮第黑皮诺，带有野草莓、香料和泥土的香气。",
+              "vi": "Vang Pinot Noir Burgundy tinh tế với hương dâu tây dại, gia vị và đất.",
+              "tl": "Napakagandang Burgundy Pinot Noir na may mga aroma ng ligaw na strawberry, pampalasa, at lupa."
+            },
+            "price": 3500,
+            "dietaryTags": [
+              "gluten-free",
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "tenuta-san-guido-sassicaia-5",
+            "name": {
+              "en": "Tenuta San Guido Sassicaia",
+              "es": "Tenuta San Guido Sassicaia",
+              "zh-CN": "圣圭托酒庄西施佳雅",
+              "vi": "Tenuta San Guido Sassicaia",
+              "tl": "Tenuta San Guido Sassicaia"
+            },
+            "description": {
+              "en": "Benchmark Super Tuscan with notes of dark berries, herbs, and Mediterranean brush.",
+              "es": "Super Toscano de referencia con notas de bayas oscuras, hierbas y matorral mediterráneo.",
+              "zh-CN": "标杆级超级托斯卡纳，带有深色浆果、草本和地中海灌木丛的香气。",
+              "vi": "Vang Super Tuscan chuẩn mực với các nốt quả mọng sẫm, thảo mộc và cây bụi Địa Trung Hải.",
+              "tl": "Benchmark Super Tuscan na may mga nota ng madilim na berries, damo, at Mediterranean brush."
+            },
+            "price": 480,
+            "dietaryTags": [
+              "gluten-free",
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "antinori-tignanello-6",
+            "name": {
+              "en": "Antinori Tignanello",
+              "es": "Antinori Tignanello",
+              "zh-CN": "安东尼世家天娜",
+              "vi": "Antinori Tignanello",
+              "tl": "Antinori Tignanello"
+            },
+            "description": {
+              "en": "Iconic Tuscan red blending Sangiovese, Cabernet Sauvignon, and Cabernet Franc.",
+              "es": "Icónico tinto toscano que mezcla Sangiovese, Cabernet Sauvignon y Cabernet Franc.",
+              "zh-CN": "标志性的托斯卡纳红葡萄酒，由桑娇维赛、赤霞珠和品丽珠调配而成。",
+              "vi": "Vang đỏ Tuscan biểu tượng pha trộn từ Sangiovese, Cabernet Sauvignon và Cabernet Franc.",
+              "tl": "Iconic Tuscan red na pinaghahalo ang Sangiovese, Cabernet Sauvignon, at Cabernet Franc."
+            },
+            "price": 240,
+            "dietaryTags": [
+              "gluten-free",
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "dessert-fortified-4",
+        "name": {
+          "en": "Dessert & Fortified",
+          "es": "Postres y Licorosos",
+          "zh-CN": "甜酒与加强酒",
+          "vi": "Rượu tráng miệng & Rượu mạnh pha",
+          "tl": "Pang-dessert at Fortified"
+        },
+        "items": [
+          {
+            "id": "ch-teau-d-yquem-sauternes-1",
+            "name": {
+              "en": "Château d'Yquem Sauternes",
+              "es": "Château d'Yquem Sauternes",
+              "zh-CN": "滴金酒庄苏玳甜白",
+              "vi": "Château d'Yquem Sauternes",
+              "tl": "Château d'Yquem Sauternes"
+            },
+            "description": {
+              "en": "Legendary sweet wine with notes of apricot, honey, saffron, and citrus peel.",
+              "es": "Legendario vino dulce con notas de albaricoque, miel, azafrán y piel de cítricos.",
+              "zh-CN": "传奇甜白葡萄酒，带有杏子、蜂蜜、藏红花和柑橘皮的香气。",
+              "vi": "Vang ngọt huyền thoại với hương mơ, mật ong, nghệ tây và vỏ cam chanh.",
+              "tl": "Alamat na matamis na alak na may mga nota ng apricot, pulot, saffron, at balat ng citrus."
+            },
+            "price": 950,
+            "dietaryTags": [
+              "gluten-free",
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "taylor-fladgate-40-year-old-tawny-port-2",
+            "name": {
+              "en": "Taylor Fladgate 40 Year Old Tawny Port",
+              "es": "Taylor Fladgate 40 Year Old Tawny Port",
+              "zh-CN": "泰斗40年茶色波特酒",
+              "vi": "Taylor Fladgate 40 Year Old Tawny Port",
+              "tl": "Taylor Fladgate 40 Year Old Tawny Port"
+            },
+            "description": {
+              "en": "Complex fortified wine with aromas of fig, walnut, butterscotch, and fine oak.",
+              "es": "Complejo vino generoso con aromas de higo, nuez, caramelo de mantequilla y roble fino.",
+              "zh-CN": "复杂的加强酒，带有无花果、核桃、奶油糖果和优质橡木的香气。",
+              "vi": "Rượu mạnh pha phức hợp với hương quả vả, quả óc chó, kẹo bơ cứng và gỗ sồi mịn.",
+              "tl": "Komplikadong fortified wine na may mga aroma ng igos, walnut, butterscotch, at pinong oak."
+            },
+            "price": 280,
+            "dietaryTags": [
+              "gluten-free",
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "royal-tokaji-6-puttonyos-asz-3",
+            "name": {
+              "en": "Royal Tokaji 6 Puttonyos Aszú",
+              "es": "Royal Tokaji 6 Puttonyos Aszú",
+              "zh-CN": "皇家托卡伊6篓阿苏甜白",
+              "vi": "Royal Tokaji 6 Puttonyos Aszú",
+              "tl": "Royal Tokaji 6 Puttonyos Aszú"
+            },
+            "description": {
+              "en": "Hungarian masterpiece featuring luscious dried fruits, honey, and vibrant acidity.",
+              "es": "Obra maestra húngara con frutos secos suculentos, miel y acidez vibrante.",
+              "zh-CN": "匈牙利杰作，具有甘美的果脯、蜂蜜和充满活力的酸度。",
+              "vi": "Kiệt tác Hungary với trái cây khô mọng nước, mật ong và độ chua tươi tắn.",
+              "tl": "Hungarian masterpiece na nagtatampok ng masasarap na tuyong prutas, pulot, at masiglang asido."
+            },
+            "price": 220,
+            "dietaryTags": [
+              "gluten-free",
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "dow-s-1994-vintage-port-4",
+            "name": {
+              "en": "Dow's 1994 Vintage Port",
+              "es": "Dow's 1994 Vintage Port",
+              "zh-CN": "道氏1994年份波特酒",
+              "vi": "Dow's 1994 Vintage Port",
+              "tl": "Dow's 1994 Vintage Port"
+            },
+            "description": {
+              "en": "Rich and structured vintage port with dark plum, pepper, and violet nuances.",
+              "es": "Oporto añejo rico y estructurado con matices de ciruela negra, pimienta y violeta.",
+              "zh-CN": "浓郁且结构分明的年份波特酒，带有黑李子、胡椒和紫罗兰的细微差别。",
+              "vi": "Rượu port niên vụ đậm đà và có cấu trúc với sắc thái mận đen, tiêu và violet.",
+              "tl": "Mayaman at structured na vintage port na may dark plum, paminta, at mga nuance ng violet."
+            },
+            "price": 310,
+            "dietaryTags": [
+              "gluten-free",
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bloom-bee-houston",
+    "name": "Bloom & Bee",
+    "city": "Houston",
+    "state": "TX",
+    "neighborhood": "Galleria / Uptown",
+    "zip": "77056",
+    "address": "1600 W Loop S",
+    "phone": "(346) 227-5139",
+    "openingHours": {
+      "mon": {
+        "open": "06:30",
+        "close": "22:00"
+      },
+      "tue": {
+        "open": "06:30",
+        "close": "22:00"
+      },
+      "wed": {
+        "open": "06:30",
+        "close": "22:00"
+      },
+      "thu": {
+        "open": "06:30",
+        "close": "22:00"
+      },
+      "fri": {
+        "open": "06:30",
+        "close": "23:00"
+      },
+      "sat": {
+        "open": "06:30",
+        "close": "23:00"
+      },
+      "sun": {
+        "open": "06:30",
+        "close": "22:00"
+      }
+    },
+    "lastVerified": "2027-01-01",
+    "sourceUrl": "https://www.hilton.com/en/hotels/houisch-the-post-oak-hotel/dining/bloom-and-bee/",
+    "isPlaceholder": false,
+    "categories": [
+      {
+        "id": "breakfast-morning-1",
+        "name": {
+          "en": "Breakfast & Morning",
+          "es": "Desayuno y Mañana",
+          "zh-CN": "早餐与早晨",
+          "vi": "Bữa sáng & Buổi sáng",
+          "tl": "Almusal at Umaga"
+        },
+        "items": [
+          {
+            "id": "two-eggs-any-style-1",
+            "name": {
+              "en": "Two Eggs Any Style",
+              "es": "Dos Huevos al Gusto",
+              "zh-CN": "自选做法的双蛋",
+              "vi": "Hai Quả Trứng Tùy Chọn",
+              "tl": "Dalawang Itlog Anumang Estilo"
+            },
+            "description": {
+              "en": "Served with potatoes, choice of toast, and breakfast meat.",
+              "es": "Servido con papas, elección de pan tostado y carne de desayuno.",
+              "zh-CN": "配土豆、自选吐司和早餐肉。",
+              "vi": "Phục vụ kèm khoai tây, bánh mì nướng tùy chọn và thịt ăn sáng.",
+              "tl": "Hinahain kasama ang patatas, pagpipilian ng tinapay na toasted, at karne sa almusal."
+            },
+            "price": 24,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "avocado-toast-2",
+            "name": {
+              "en": "Avocado Toast",
+              "es": "Tostada de Aguacate",
+              "zh-CN": "牛油果吐司",
+              "vi": "Bánh Mì Nướng Bơ",
+              "tl": "Avocado Toast"
+            },
+            "description": {
+              "en": "Smashed avocado, cherry tomatoes, pickled red onion, poached egg.",
+              "es": "Aguacate machacado, tomates cherry, cebolla roja encurtida, huevo pochado.",
+              "zh-CN": "捣碎牛油果、圣女果、腌红洋葱、水波蛋。",
+              "vi": "Bơ nghiền, cà chua bi, hành đỏ ngâm chua, trứng chần.",
+              "tl": "Dinurog na abukado, cherry tomatoes, adobo na pulang sibuyas, poached egg."
+            },
+            "price": 22,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "buttermilk-pancakes-3",
+            "name": {
+              "en": "Buttermilk Pancakes",
+              "es": "Pancakes de Suero de Leche",
+              "zh-CN": "酪乳煎饼",
+              "vi": "Bánh Kếp Bơ Sữa",
+              "tl": "Buttermilk Pancakes"
+            },
+            "description": {
+              "en": "Served with fresh berries, maple syrup, and whipped butter.",
+              "es": "Servido con bayas frescas, jarabe de arce y mantequilla batida.",
+              "zh-CN": "配新鲜浆果、枫糖浆和打发黄油。",
+              "vi": "Phục vụ kèm quả mọng tươi, si-rô phong và bơ đánh bông.",
+              "tl": "Hinahain kasama ang mga sariwang berry, maple syrup, at pinalapot na mantikilya."
+            },
+            "price": 20,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "greek-yogurt-parfait-4",
+            "name": {
+              "en": "Greek Yogurt Parfait",
+              "es": "Parfait de Yogur Griego",
+              "zh-CN": "希腊酸奶芭菲",
+              "vi": "Sữa Chua Hy Lạp Parfait",
+              "tl": "Greek Yogurt Parfait"
+            },
+            "description": {
+              "en": "House granola, mixed berries, local honey.",
+              "es": "Granola casera, frutos rojos mixtos, miel local.",
+              "zh-CN": "自制格兰诺拉麦片、混合浆果、本地蜂蜜。",
+              "vi": "Ngũ cốc granola nhà làm, trái cây mọng hỗn hợp, mật ong địa phương.",
+              "tl": "Gawang-bahay na granola, halo-halong berry, lokal na pulot."
+            },
+            "price": 16,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "steel-cut-oatmeal-5",
+            "name": {
+              "en": "Steel Cut Oatmeal",
+              "es": "Avena Cortada al Acero",
+              "zh-CN": "钢切燕麦粥",
+              "vi": "Yến Mạch Cắt Thép",
+              "tl": "Steel Cut Oatmeal"
+            },
+            "description": {
+              "en": "Brown sugar, golden raisins, toasted pecans, fresh berries.",
+              "es": "Azúcar morena, pasas doradas, nueces tostadas, bayas frescas.",
+              "zh-CN": "红糖、金葡萄干、烤山核桃、新鲜浆果。",
+              "vi": "Đường nâu, nho khô vàng, hồ đào rang, quả mọng tươi.",
+              "tl": "Kayumangging asukal, ginintuang pasas, toasted pecans, mga sariwang berry."
+            },
+            "price": 15,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "appetizers-starters-2",
+        "name": {
+          "en": "Appetizers & Starters",
+          "es": "Entradas y Aperitivos",
+          "zh-CN": "开胃菜与头盘",
+          "vi": "Khai Vị & Món Mở Đầu",
+          "tl": "Pampagana at Mga Panimula"
+        },
+        "items": [
+          {
+            "id": "truffle-fries-1",
+            "name": {
+              "en": "Truffle Fries",
+              "es": "Papas Fritas con Trufa",
+              "zh-CN": "松露薯条",
+              "vi": "Khoai Tây Chiên Vị Nấm Truffle",
+              "tl": "Truffle Fries"
+            },
+            "description": {
+              "en": "Parmesan cheese, herbs, truffle aioli.",
+              "es": "Queso parmesano, hierbas, alioli de trufa.",
+              "zh-CN": "帕玛森干酪、香草、松露蒜泥蛋黄酱。",
+              "vi": "Phô mai parmesan, thảo mộc, sốt aioli truffle.",
+              "tl": "Kesong parmesan, mga damo, truffle aioli."
+            },
+            "price": 18,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "jumbo-lump-crab-cake-2",
+            "name": {
+              "en": "Jumbo Lump Crab Cake",
+              "es": "Pastel de Cangrejo Jumbo",
+              "zh-CN": "巨型蟹饼",
+              "vi": "Bánh Cua Thịt Lớn",
+              "tl": "Jumbo Lump Crab Cake"
+            },
+            "description": {
+              "en": "Remoulade, micro greens, lemon.",
+              "es": "Remoulade, microgreens, limón.",
+              "zh-CN": "雷莫戴尔酱、微型蔬菜、柠檬。",
+              "vi": "Sốt remoulade, rau mầm nhỏ, chanh.",
+              "tl": "Remoulade, micro greens, lemon."
+            },
+            "price": 28,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "charcuterie-board-3",
+            "name": {
+              "en": "Charcuterie Board",
+              "es": "Tabla de Embutidos",
+              "zh-CN": "冷切肉拼盘",
+              "vi": "Mâm Thịt Nguội",
+              "tl": "Charcuterie Board"
+            },
+            "description": {
+              "en": "Selection of artisanal cheeses, cured meats, accompaniments.",
+              "es": "Selección de quesos artesanales, carnes curadas, acompañamientos.",
+              "zh-CN": "精选手工奶酪、腌肉、配菜。",
+              "vi": "Tuyển tập phô mai thủ công, thịt muối, các món ăn kèm.",
+              "tl": "Pagpipilian ng mga kesong artisanal, cured meats, mga kasama."
+            },
+            "price": 34,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "burrata-salad-4",
+            "name": {
+              "en": "Burrata Salad",
+              "es": "Ensalada de Burrata",
+              "zh-CN": "布拉塔奶酪沙拉",
+              "vi": "Salad Burrata",
+              "tl": "Burrata Salad"
+            },
+            "description": {
+              "en": "Heirloom tomatoes, basil pesto, balsamic reduction, grilled bread.",
+              "es": "Tomates heirloom, pesto de albahaca, reducción de balsámico, pan tostado.",
+              "zh-CN": "传家宝番茄、罗勒青酱、意大利黑醋汁、烤面包。",
+              "vi": "Cà chua gia truyền, sốt pesto húng quế, giấm balsamic cô đặc, bánh mì nướng.",
+              "tl": "Heirloom tomatoes, basil pesto, balsamic reduction, inihaw na tinapay."
+            },
+            "price": 22,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "soup-of-the-day-5",
+            "name": {
+              "en": "Soup of the Day",
+              "es": "Sopa del Día",
+              "zh-CN": "今日例汤",
+              "vi": "Súp Trong Ngày",
+              "tl": "Sabaw ng Araw"
+            },
+            "description": {
+              "en": "Chef's daily seasonal soup creation.",
+              "es": "Creación de sopa de temporada del chef.",
+              "zh-CN": "主厨每日精选时令汤品。",
+              "vi": "Món súp theo mùa hàng ngày của bếp trưởng.",
+              "tl": "Pang-araw-araw na sopas ng chef na ayon sa panahon."
+            },
+            "price": 14,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "mains-entrees-3",
+        "name": {
+          "en": "Mains & Entrees",
+          "es": "Platos Principales",
+          "zh-CN": "主菜",
+          "vi": "Món Chính",
+          "tl": "Mga Pangunahing Pinggan"
+        },
+        "items": [
+          {
+            "id": "bloom-bee-burger-1",
+            "name": {
+              "en": "Bloom & Bee Burger",
+              "es": "Hamburguesa Bloom & Bee",
+              "zh-CN": "Bloom & Bee 汉堡",
+              "vi": "Burger Bloom & Bee",
+              "tl": "Bloom & Bee Burger"
+            },
+            "description": {
+              "en": "Prime beef, white cheddar, bacon, lettuce, tomato, special sauce, fries.",
+              "es": "Carne prime, cheddar blanco, tocino, lechuga, tomate, salsa especial, papas fritas.",
+              "zh-CN": "特级牛肉、白切达干酪、培根、生菜、西红柿、特制酱汁、薯条。",
+              "vi": "Thịt bò thượng hạng, phô mai cheddar trắng, thịt xông khói, xà lách, cà chua, sốt đặc biệt, khoai tây chiên.",
+              "tl": "Prime beef, white cheddar, bacon, lettuce, tomato, espesyal na sawsawan, fries."
+            },
+            "price": 27,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "grilled-salmon-2",
+            "name": {
+              "en": "Grilled Salmon",
+              "es": "Salmón a la Parrilla",
+              "zh-CN": "烤三文鱼",
+              "vi": "Cá Hồi Nướng",
+              "tl": "Inihaw na Salmon"
+            },
+            "description": {
+              "en": "Quinoa salad, asparagus, lemon herb emulsion.",
+              "es": "Ensalada de quinua, espárragos, emulsión de hierbas y limón.",
+              "zh-CN": "藜麦沙拉、芦笋、柠檬香草乳化汁。",
+              "vi": "Salad diêm mạch, măng tây, sốt nhũ tương chanh thảo mộc.",
+              "tl": "Quinoa salad, asparagus, lemon herb emulsion."
+            },
+            "price": 36,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "pan-seared-chicken-breast-3",
+            "name": {
+              "en": "Pan-Seared Chicken Breast",
+              "es": "Pechuga de Pollo Sellada a la Sartén",
+              "zh-CN": "煎鸡胸肉",
+              "vi": "Ức Gà Áp Chảo",
+              "tl": "Pan-Seared Chicken Breast"
+            },
+            "description": {
+              "en": "Wild mushrooms, baby spinach, natural jus.",
+              "es": "Hongos silvestres, espinacas tiernas, jugo natural.",
+              "zh-CN": "野生蘑菇、小菠菜、天然肉汁。",
+              "vi": "Nấm dại, rau chân vịt non, nước dùng tự nhiên.",
+              "tl": "Wild mushrooms, baby spinach, natural jus."
+            },
+            "price": 32,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "filet-mignon-4",
+            "name": {
+              "en": "Filet Mignon",
+              "es": "Filete Mignon",
+              "zh-CN": "菲力牛排",
+              "vi": "Bít Tết Filet Mignon",
+              "tl": "Filet Mignon"
+            },
+            "description": {
+              "en": "8oz prime cut, garlic mashed potatoes, broccolini, red wine reduction.",
+              "es": "Corte prime de 8 oz, puré de papas con ajo, brócolini, reducción de vino tinto.",
+              "zh-CN": "8盎司优质牛排、大蒜土豆泥、小西兰花、红酒汁。",
+              "vi": "Cắt thượng hạng 8oz, khoai tây nghiền tỏi, bông cải xanh mini, sốt rượu vang đỏ.",
+              "tl": "8oz prime cut, garlic mashed potatoes, broccolini, red wine reduction."
+            },
+            "price": 54,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "vegetable-risotto-5",
+            "name": {
+              "en": "Vegetable Risotto",
+              "es": "Risotto de Verduras",
+              "zh-CN": "蔬菜烩饭",
+              "vi": "Cơm Risotto Rau Củ",
+              "tl": "Vegetable Risotto"
+            },
+            "description": {
+              "en": "Arborio rice, seasonal vegetables, parmesan, herbs.",
+              "es": "Arroz arborio, verduras de temporada, parmesano, hierbas.",
+              "zh-CN": "意大利 arborio 米、时令蔬菜、帕玛森干酪、香草。",
+              "vi": "Gạo arborio, rau củ theo mùa, phô mai parmesan, thảo mộc.",
+              "tl": "Arborio rice, mga gulay sa panahon, parmesan, mga damo."
+            },
+            "price": 26,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "desserts-4",
+        "name": {
+          "en": "Desserts",
+          "es": "Postres",
+          "zh-CN": "甜点",
+          "vi": "Tráng Miệng",
+          "tl": "Mga Dessert"
+        },
+        "items": [
+          {
+            "id": "honey-bee-panna-cotta-1",
+            "name": {
+              "en": "Honey Bee Panna Cotta",
+              "es": "Panna Cotta de Miel",
+              "zh-CN": "蜂蜜意式奶冻",
+              "vi": "Panna Cotta Mật Ong",
+              "tl": "Honey Bee Panna Cotta"
+            },
+            "description": {
+              "en": "Lavender honey, fresh berries, honeycomb brittle.",
+              "es": "Miel de lavanda, bayas frescas, crujiente de panal.",
+              "zh-CN": "薰衣草蜂蜜、新鲜浆果、蜂巢脆饼。",
+              "vi": "Mật ong hoa oải hương, quả mọng tươi, kẹo ong giòn.",
+              "tl": "Lavender honey, mga sariwang berry, honeycomb brittle."
+            },
+            "price": 15,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "chocolate-lava-cake-2",
+            "name": {
+              "en": "Chocolate Lava Cake",
+              "es": "Pastel de Chocolate Lava",
+              "zh-CN": "熔岩巧克力蛋糕",
+              "vi": "Bánh Socola Chảy",
+              "tl": "Chocolate Lava Cake"
+            },
+            "description": {
+              "en": "Warm molten center, vanilla bean ice cream, raspberry coulis.",
+              "es": "Centro fundido tibio, helado de vainilla en grano, coulis de frambuesa.",
+              "zh-CN": "温热流心、香草豆冰淇淋、树莓果酱。",
+              "vi": "Nhân tan chảy ấm, kem hạt vani, sốt mâm xôi.",
+              "tl": "Mainit na natutunaw na gitna, vanilla bean ice cream, raspberry coulis."
+            },
+            "price": 16,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "new-york-cheesecake-3",
+            "name": {
+              "en": "New York Cheesecake",
+              "es": "Pay de Queso Estilo Nueva York",
+              "zh-CN": "纽约芝士蛋糕",
+              "vi": "Bánh Phô Mai Kiểu New York",
+              "tl": "New York Cheesecake"
+            },
+            "description": {
+              "en": "Graham cracker crust, strawberry compote, whipped cream.",
+              "es": "Costra de galleta graham, compota de fresa, crema batida.",
+              "zh-CN": "全麦饼干底、草莓果酱、鲜奶油。",
+              "vi": "Đế bánh quy graham, mứt dâu tây, kem tươi.",
+              "tl": "Graham cracker crust, strawberry compote, whipped cream."
+            },
+            "price": 14,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "seasonal-fruit-tart-4",
+            "name": {
+              "en": "Seasonal Fruit Tart",
+              "es": "Tarta de Frutas de Temporada",
+              "zh-CN": "时令水果塔",
+              "vi": "Bánh Tart Trái Cây Theo Mùa",
+              "tl": "Seasonal Fruit Tart"
+            },
+            "description": {
+              "en": "Pastry cream, butter crust, glazed fresh seasonal fruits.",
+              "es": "Crema pastelera, costra de mantequilla, frutas frescas de temporada glaseadas.",
+              "zh-CN": "蛋奶酥皮、牛油酥皮、糖霜新鲜时令水果。",
+              "vi": "Kem trứng, đế bơ, trái cây tươi theo mùa phủ bóng.",
+              "tl": "Pastry cream, mantikilya crust, glazes na sariwang prutas sa panahon."
+            },
+            "price": 14,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "artisanal-sorbet-trio-5",
+            "name": {
+              "en": "Artisanal Sorbet Trio",
+              "es": "Trío de Sorbetes Artesanales",
+              "zh-CN": "手工雪酪三重奏",
+              "vi": "Kem Trái Cây Thủ Công Ba Vị",
+              "tl": "Artisanal Sorbet Trio"
+            },
+            "description": {
+              "en": "Chef's selection of refreshing house-made fruit sorbets.",
+              "es": "Selección del chef de sorbetes de frutas caseros y refrescantes.",
+              "zh-CN": "主厨精选清爽自制水果雪酪。",
+              "vi": "Lựa chọn của bếp trưởng gồm các loại kem trái cây nhà làm tươi mát.",
+              "tl": "Pinili ng chef na nakakapreskong gawang-bahay na fruit sorbets."
+            },
+            "price": 13,
+            "dietaryTags": [
+              "vegan",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hearsay-galleria-houston",
+    "name": "Hearsay Galleria",
+    "city": "Houston",
+    "state": "TX",
+    "neighborhood": "Galleria / Uptown",
+    "zip": "77056",
+    "address": "5015 Westheimer Rd",
+    "phone": "(346) 327-7583",
+    "openingHours": {
+      "mon": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "tue": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "wed": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "thu": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "fri": {
+        "open": "11:00",
+        "close": "23:00"
+      },
+      "sat": {
+        "open": "10:00",
+        "close": "23:00"
+      },
+      "sun": {
+        "open": "10:00",
+        "close": "22:00"
+      }
+    },
+    "lastVerified": "2027-01-01",
+    "sourceUrl": "https://www.hearsaytr.com/",
+    "isPlaceholder": false,
+    "categories": [
+      {
+        "id": "appetizers-1",
+        "name": {
+          "en": "Appetizers",
+          "es": "Entradas",
+          "zh-CN": "开胃菜",
+          "vi": "Khai vị",
+          "tl": "Pampagana"
+        },
+        "items": [
+          {
+            "id": "truffle-fries-1",
+            "name": {
+              "en": "Truffle Fries",
+              "es": "Papas Fritas con Trufa",
+              "zh-CN": "松露薯条",
+              "vi": "Khoai Tây Chiên Dầu Truffle",
+              "tl": "Truffle Fries"
+            },
+            "description": {
+              "en": "Parmesan, herbs, truffle oil, garlic aioli.",
+              "es": "Parmesano, hierbas, aceite de trufa, alioli de ajo.",
+              "zh-CN": "帕玛森干酪、香草、松露油、蒜香蛋黄酱。",
+              "vi": "Phô mai Parmesan, rau thơm, dầu truffle, sốt aioli tỏi.",
+              "tl": "Parmesan, mga halamang-gamot, truffle oil, garlic aioli."
+            },
+            "price": 14,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "crab-cakes-2",
+            "name": {
+              "en": "Crab Cakes",
+              "es": "Pastelillos de Cangrejo",
+              "zh-CN": "蟹饼",
+              "vi": "Bánh Cua",
+              "tl": "Crab Cakes"
+            },
+            "description": {
+              "en": "Lump crab, remoulade, microgreens.",
+              "es": "Cangrejo en trozos, salsa remoulade, microgreens.",
+              "zh-CN": "大块蟹肉、塔塔酱、微型蔬菜。",
+              "vi": "Thịt cua cục, sốt remoulade, rau mầm.",
+              "tl": "Lump crab, remoulade, microgreens."
+            },
+            "price": 21,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "brussel-sprouts-3",
+            "name": {
+              "en": "Brussel Sprouts",
+              "es": "Coles de Bruselas",
+              "zh-CN": "抱子甘蓝",
+              "vi": "Cải Brussels",
+              "tl": "Brussel Sprouts"
+            },
+            "description": {
+              "en": "Bacon jam, balsamic glaze, parmesan.",
+              "es": "Mermelada de tocino, glaseado balsámico, parmesano.",
+              "zh-CN": "培根酱、香醋糖衣、帕玛森干酪。",
+              "vi": "Mứt thịt xông khói, sốt giấm balsamic, phô mai parmesan.",
+              "tl": "Bacon jam, balsamic glaze, parmesan."
+            },
+            "price": 15,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "calamari-4",
+            "name": {
+              "en": "Calamari",
+              "es": "Calamares",
+              "zh-CN": "鱿鱼",
+              "vi": "Mực chiên",
+              "tl": "Calamari"
+            },
+            "description": {
+              "en": "Lightly fried, sweet chili glaze, scallions.",
+              "es": "Ligeramente frito, glaseado de chile dulce, cebollines.",
+              "zh-CN": "轻炸、甜辣酱、葱花。",
+              "vi": "Chiên giòn nhẹ, sốt ớt ngọt, hành lá.",
+              "tl": "Lightly fried, sweet chili glaze, scallions."
+            },
+            "price": 18,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "spinach-artichoke-dip-5",
+            "name": {
+              "en": "Spinach Artichoke Dip",
+              "es": "Dip de Espinacas y Alcachofas",
+              "zh-CN": "菠菜洋蓟蘸酱",
+              "vi": "Sốt Cải Bó Xôi Atisô",
+              "tl": "Spinach Artichoke Dip"
+            },
+            "description": {
+              "en": "Creamy cheeses, warm tortilla chips, salsa.",
+              "es": "Quesos cremosos, totopos calientes, salsa.",
+              "zh-CN": "奶油奶酪、热玉米片、莎莎酱。",
+              "vi": "Phô mai kem, bánh kẹp ngô giòn, sốt salsa.",
+              "tl": "Creamy cheeses, warm tortilla chips, salsa."
+            },
+            "price": 16,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "salads-2",
+        "name": {
+          "en": "Salads",
+          "es": "Ensaladas",
+          "zh-CN": "沙拉",
+          "vi": "Món Salad",
+          "tl": "Mga Salad"
+        },
+        "items": [
+          {
+            "id": "caesar-salad-1",
+            "name": {
+              "en": "Caesar Salad",
+              "es": "Ensalada César",
+              "zh-CN": "凯撒沙拉",
+              "vi": "Salad Caesar",
+              "tl": "Caesar Salad"
+            },
+            "description": {
+              "en": "Romaine, parmesan, croutons, classic Caesar dressing.",
+              "es": "Lechuga romana, parmesano, picatostes, aderezo César clásico.",
+              "zh-CN": "长叶莴苣、帕玛森干酪、面包丁、经典凯撒酱。",
+              "vi": "Rau xà lách romaine, phô mai parmesan, bánh mì nướng giòn, sốt Caesar cổ điển.",
+              "tl": "Romaine, parmesan, croutons, classic Caesar dressing."
+            },
+            "price": 13,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "beet-salad-2",
+            "name": {
+              "en": "Beet Salad",
+              "es": "Ensalada de Remolacha",
+              "zh-CN": "甜菜根沙拉",
+              "vi": "Salad Củ Dền",
+              "tl": "Beet Salad"
+            },
+            "description": {
+              "en": "Roasted beets, mixed greens, goat cheese, candied pecans, vinaigrette.",
+              "es": "Remolachas asadas, hojas verdes mixtas, queso de cabra, pacanas endulzadas, vinagreta.",
+              "zh-CN": "烤甜菜根、混合蔬菜、山羊奶酪、糖霜山核桃、油醋汁。",
+              "vi": "Củ dền nướng, rau xanh trộn, phô mai dê, hạt hồ đào ngào đường, sốt giấm.",
+              "tl": "Roasted beets, mixed greens, goat cheese, candied pecans, vinaigrette."
+            },
+            "price": 15,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "house-green-salad-3",
+            "name": {
+              "en": "House Green Salad",
+              "es": "Ensalada Verde de la Casa",
+              "zh-CN": "招牌绿色沙拉",
+              "vi": "Salad Xanh Truyền Thống",
+              "tl": "House Green Salad"
+            },
+            "description": {
+              "en": "Mixed greens, cherry tomatoes, cucumbers, carrots, house dressing.",
+              "es": "Hojas verdes mixtas, tomates cherry, pepinos, zanahorias, aderezo de la casa.",
+              "zh-CN": "混合蔬菜、圣女果、黄瓜、胡萝卜、自制沙拉酱。",
+              "vi": "Rau xanh trộn, cà chua bi, dưa chuột, cà rốt, sốt trộn của quán.",
+              "tl": "Mixed greens, cherry tomatoes, cucumbers, carrots, house dressing."
+            },
+            "price": 11,
+            "dietaryTags": [
+              "vegetarian",
+              "vegan",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "entrees-3",
+        "name": {
+          "en": "Entrees",
+          "es": "Platos Principales",
+          "zh-CN": "主菜",
+          "vi": "Món Chính",
+          "tl": "Mga Pangunahing Ulam"
+        },
+        "items": [
+          {
+            "id": "hearsay-burger-1",
+            "name": {
+              "en": "Hearsay Burger",
+              "es": "Hamburguesa Hearsay",
+              "zh-CN": "Hearsay 汉堡",
+              "vi": "Burger Hearsay",
+              "tl": "Hearsay Burger"
+            },
+            "description": {
+              "en": "Prime beef patty, bacon jam, white cheddar, lettuce, tomato, brioche bun, fries.",
+              "es": "Carne de res prime, mermelada de tocino, cheddar blanco, lechuga, tomate, pan brioche, papas fritas.",
+              "zh-CN": "优质牛肉饼、培根酱、白切达干酪、生菜、西红柿、奶油蛋卷面包、薯条。",
+              "vi": "Thịt bò thượng hạng, mứt thịt xông khói, phô mai cheddar trắng, xà lách, cà chua, bánh mì brioche, khoai tây chiên.",
+              "tl": "Prime beef patty, bacon jam, white cheddar, lettuce, tomato, brioche bun, fries."
+            },
+            "price": 20,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "filet-mignon-2",
+            "name": {
+              "en": "Filet Mignon",
+              "es": "Filete Mignon",
+              "zh-CN": "菲力牛排",
+              "vi": "Bò Filet Mignon",
+              "tl": "Filet Mignon"
+            },
+            "description": {
+              "en": "8 oz center-cut tenderloin, garlic mashed potatoes, seasonal vegetables, red wine reduction.",
+              "es": "Filete de 8 oz, puré de papas con ajo, verduras de temporada, reducción de vino tinto.",
+              "zh-CN": "8盎司中心切块里脊、大蒜土豆泥、时令蔬菜、红酒浓缩汁。",
+              "vi": "Thịt thăn bò 8 oz, khoai tây nghiền tỏi, rau củ theo mùa, sốt vang đỏ.",
+              "tl": "8 oz center-cut tenderloin, garlic mashed potatoes, seasonal vegetables, red wine reduction."
+            },
+            "price": 48,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "pan-seared-salmon-3",
+            "name": {
+              "en": "Pan-Seared Salmon",
+              "es": "Salmón a la Plancha",
+              "zh-CN": "煎三文鱼",
+              "vi": "Cá Hồi Áp Chảo",
+              "tl": "Pan-Seared Salmon"
+            },
+            "description": {
+              "en": "Atlantic salmon, lemon butter sauce, asparagus, wild rice.",
+              "es": "Salmón del Atlántico, salsa de mantequilla y limón, espárragos, arroz silvestre.",
+              "zh-CN": "大西洋三文鱼、柠檬黄油酱、芦笋、野米。",
+              "vi": "Cá hồi Đại Tây Dương, sốt bơ chanh, măng tây, cơm hoang dã.",
+              "tl": "Atlantic salmon, lemon butter sauce, asparagus, wild rice."
+            },
+            "price": 32,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "chicken-parmesan-4",
+            "name": {
+              "en": "Chicken Parmesan",
+              "es": "Pollo a la Parmesana",
+              "zh-CN": "帕玛森鸡排",
+              "vi": "Gà Phô Mai Parmesan",
+              "tl": "Chicken Parmesan"
+            },
+            "description": {
+              "en": "Crispy chicken breast, marinara, mozzarella, parmesan, linguine pasta.",
+              "es": "Pechuga de pollo crujiente, marinara, mozzarella, parmesano, pasta linguine.",
+              "zh-CN": "脆皮鸡胸肉、玛丽娜拉酱、马苏里拉奶酪、帕玛森干酪、扁面条。",
+              "vi": "Ức gà chiên giòn, sốt marinara, phô mai mozzarella, parmesan, mì linguine.",
+              "tl": "Crispy chicken breast, marinara, mozzarella, parmesan, linguine pasta."
+            },
+            "price": 26,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "short-ribs-5",
+            "name": {
+              "en": "Short Ribs",
+              "es": "Costillas Cortas",
+              "zh-CN": "牛小排",
+              "vi": "Sườn bò ngắn",
+              "tl": "Short Ribs"
+            },
+            "description": {
+              "en": "Braised beef short ribs, creamy polenta, roasted carrots, natural jus.",
+              "es": "Costillas de res braseadas, polenta cremosa, zanahorias asadas, jugo natural.",
+              "zh-CN": "红烧牛小排、奶油玉米糕、烤胡萝卜、天然肉汁。",
+              "vi": "Sườn bò om, cháo polenta kem, cà rốt nướng, nước dùng tự nhiên.",
+              "tl": "Braised beef short ribs, creamy polenta, roasted carrots, natural jus."
+            },
+            "price": 36,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "shrimp-and-grits-6",
+            "name": {
+              "en": "Shrimp and Grits",
+              "es": "Camarones con Grits",
+              "zh-CN": "鲜虾玉米粥",
+              "vi": "Tôm và Cháo Ngô Grits",
+              "tl": "Shrimp and Grits"
+            },
+            "description": {
+              "en": "Sautéed shrimp, stone-ground grits, chorizo, cajun cream sauce.",
+              "es": "Camarones salteados, grits de molino de piedra, chorizo, salsa de crema cajún.",
+              "zh-CN": "炒虾、石磨玉米粥、香肠、卡真奶油酱。",
+              "vi": "Tôm xào, cháo ngô xay đá, xúc xích chorizo, sốt kem cajun.",
+              "tl": "Sautéed shrimp, stone-ground grits, chorizo, cajun cream sauce."
+            },
+            "price": 28,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "truffle-mushroom-pasta-7",
+            "name": {
+              "en": "Truffle Mushroom Pasta",
+              "es": "Pasta con Hongos y Trufa",
+              "zh-CN": "松露蘑菇意面",
+              "vi": "Mì Ống Nấm Sốt Truffle",
+              "tl": "Truffle Mushroom Pasta"
+            },
+            "description": {
+              "en": "Wild mushrooms, fettuccine, truffle cream sauce, parmesan.",
+              "es": "Hongos silvestres, fettuccine, salsa de crema de trufa, parmesano.",
+              "zh-CN": "野生蘑菇、宽面、松露奶油酱、帕玛森干酪。",
+              "vi": "Nấm dại, mì fettuccine, sốt kem truffle, phô mai parmesan.",
+              "tl": "Wild mushrooms, fettuccine, truffle cream sauce, parmesan."
+            },
+            "price": 24,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "desserts-4",
+        "name": {
+          "en": "Desserts",
+          "es": "Postres",
+          "zh-CN": "甜点",
+          "vi": "Món Tráng Miệng",
+          "tl": "Mga Dessert"
+        },
+        "items": [
+          {
+            "id": "chocolate-lava-cake-1",
+            "name": {
+              "en": "Chocolate Lava Cake",
+              "es": "Pastel de Chocolate Lava",
+              "zh-CN": "熔岩巧克力蛋糕",
+              "vi": "Bánh Lava Socola",
+              "tl": "Chocolate Lava Cake"
+            },
+            "description": {
+              "en": "Warm chocolate cake with a molten center, vanilla bean ice cream.",
+              "es": "Pastel de chocolate tibio con centro fundido, helado de vainilla.",
+              "zh-CN": "温热熔心巧克力蛋糕、香草豆冰淇淋。",
+              "vi": "Bánh socola ấm với nhân tan chảy, kem vani.",
+              "tl": "Warm chocolate cake with a molten center, vanilla bean ice cream."
+            },
+            "price": 12,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "new-york-cheesecake-2",
+            "name": {
+              "en": "New York Cheesecake",
+              "es": "Cheesecake estilo Nueva York",
+              "zh-CN": "纽约芝士蛋糕",
+              "vi": "Bánh Phô Mai Kiểu New York",
+              "tl": "New York Cheesecake"
+            },
+            "description": {
+              "en": "Classic creamy cheesecake, berry compote, whipped cream.",
+              "es": "Cheesecake clásico cremoso, compota de bayas, crema batida.",
+              "zh-CN": "经典浓郁芝士蛋糕、浆果果酱、鲜奶油。",
+              "vi": "Bánh phô mai kem cổ điển, sốt mứt quả mọng, kem tươi.",
+              "tl": "Classic creamy cheesecake, berry compote, whipped cream."
+            },
+            "price": 11,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "cr-me-br-l-e-3",
+            "name": {
+              "en": "Crème Brûlée",
+              "es": "Crème Brûlée",
+              "zh-CN": "焦糖布蕾",
+              "vi": "Bánh Crème Brûlée",
+              "tl": "Creme Brulee"
+            },
+            "description": {
+              "en": "Rich vanilla custard with a crisp caramelized sugar crust.",
+              "es": "Rica crema de vainilla con una costra crujiente de azúcar caramelizado.",
+              "zh-CN": "浓郁香草蛋奶冻搭配脆焦糖外壳。",
+              "vi": "Bánh flan vani đậm đà với lớp đường caramel giòn bên trên.",
+              "tl": "Rich vanilla custard with a crisp caramelized sugar crust."
+            },
+            "price": 11,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "tiramisu-4",
+            "name": {
+              "en": "Tiramisu",
+              "es": "Tiramisú",
+              "zh-CN": "提拉米苏",
+              "vi": "Bánh Tiramisu",
+              "tl": "Tiramisu"
+            },
+            "description": {
+              "en": "Espresso-soaked ladyfingers, mascarpone cream, cocoa powder.",
+              "es": "Bizcochos empapados en espresso, crema de mascarpone, cacao en polvo.",
+              "zh-CN": "浸透浓缩咖啡的手指饼干、马斯卡彭奶油、可可粉。",
+              "vi": "Bánh banh-bi nhúng cà phê espresso, kem mascarpone, bột cacao.",
+              "tl": "Espresso-soaked ladyfingers, mascarpone cream, cocoa powder."
+            },
+            "price": 12,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "masraff-s-houston",
+    "name": "Masraff's",
+    "city": "Houston",
+    "state": "TX",
+    "neighborhood": "Galleria / Uptown",
+    "zip": "77056",
+    "address": "1025 Post Oak Blvd",
+    "phone": "(713) 355-1975",
+    "openingHours": {
+      "mon": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "tue": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "wed": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "thu": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "fri": {
+        "open": "11:00",
+        "close": "23:00"
+      },
+      "sat": {
+        "open": "17:00",
+        "close": "23:00"
+      },
+      "sun": null
+    },
+    "lastVerified": "2027-01-01",
+    "sourceUrl": "https://masraffs.com/",
+    "isPlaceholder": false,
+    "categories": [
+      {
+        "id": "appetizers-1",
+        "name": {
+          "en": "Appetizers",
+          "es": "Entradas",
+          "zh-CN": "开胃菜",
+          "vi": "Khai vị",
+          "tl": "Pampagana"
+        },
+        "items": [
+          {
+            "id": "jumbo-lump-crab-cake-1",
+            "name": {
+              "en": "Jumbo Lump Crab Cake",
+              "es": "Pastel de jaiba",
+              "zh-CN": "珍宝蟹饼",
+              "vi": "Bánh cua jumbo",
+              "tl": "Alimango Cake"
+            },
+            "description": {
+              "en": "Pan-seared jumbo lump crab cake served with remoulade sauce.",
+              "es": "Pastel de jaiba a la sartén servido con salsa remoulade.",
+              "zh-CN": "煎珍宝蟹饼配雷莫兰酱。",
+              "vi": "Bánh cua jumbo áp chảo ăn kèm sốt remoulade.",
+              "tl": "Pan-seared jumbo lump crab cake na inihain na may remoulade sauce."
+            },
+            "price": 26,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "escargot-2",
+            "name": {
+              "en": "Escargot",
+              "es": "Caracoles",
+              "zh-CN": "法式蜗牛",
+              "vi": "Ốc sên",
+              "tl": "Escargot"
+            },
+            "description": {
+              "en": "Traditional garlic herb butter and puff pastry.",
+              "es": "Mantequilla tradicional de hierbas y ajo con hojaldre.",
+              "zh-CN": "传统大蒜香草黄油配酥皮。",
+              "vi": "Bơ tỏi thảo mộc truyền thống và bánh ngàn lớp.",
+              "tl": "Tradisyonal na garlic herb butter at puff pastry."
+            },
+            "price": 20,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "oysters-on-the-half-shell-3",
+            "name": {
+              "en": "Oysters on the Half Shell",
+              "es": "Ostras en su concha",
+              "zh-CN": "半壳生蚝",
+              "vi": "Hàu nửa vỏ",
+              "tl": "Oysters sa Half Shell"
+            },
+            "description": {
+              "en": "Served with mignonette and cocktail sauce.",
+              "es": "Servido con salsa mignonette y cóctel.",
+              "zh-CN": "配红酒醋葱酱和鸡尾酒酱。",
+              "vi": "Phục vụ với sốt mignonette và sốt cocktail.",
+              "tl": "Inihain na may mignonette at cocktail sauce."
+            },
+            "price": 24,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "beef-carpaccio-4",
+            "name": {
+              "en": "Beef Carpaccio",
+              "es": "Carpaccio de res",
+              "zh-CN": "生牛肉片",
+              "vi": "Thịt bò Carpaccio",
+              "tl": "Beef Carpaccio"
+            },
+            "description": {
+              "en": "Thinly sliced raw beef, capers, arugula, parmesan, truffle oil.",
+              "es": "Carne cruda cortada en finas láminas, alcaparras, rúcula, parmesano, aceite de trufa.",
+              "zh-CN": "薄切生牛肉，酸豆，芝麻菜，帕玛森干酪，松露油。",
+              "vi": "Thịt bò thái mỏng, nụ bạch hoa, rau arugula, phô mai parmesan, dầu nấm cục.",
+              "tl": "Manipis na hiwa ng hilaw na baka, capers, arugula, parmesan, truffle oil."
+            },
+            "price": 22,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "salads-soups-2",
+        "name": {
+          "en": "Salads & Soups",
+          "es": "Ensaladas y Sopas",
+          "zh-CN": "沙拉和汤",
+          "vi": "Salad và Súp",
+          "tl": "Mga Salad at Sabaw"
+        },
+        "items": [
+          {
+            "id": "caesar-salad-1",
+            "name": {
+              "en": "Caesar Salad",
+              "es": "Ensalada César",
+              "zh-CN": "凯撒沙拉",
+              "vi": "Salad Caesar",
+              "tl": "Caesar Salad"
+            },
+            "description": {
+              "en": "Romaine hearts, garlic croutons, shaved parmesan, house Caesar dressing.",
+              "es": "Corazones de lechuga romana, picatostes de ajo, parmesano rallado, aderezo César de la casa.",
+              "zh-CN": "长叶莴苣心，大蒜面包丁，帕玛森干酪碎，自制凯撒酱。",
+              "vi": "Xà lách romaine, bánh mì nướng tỏi, phô mai parmesan bào, sốt caesar nhà làm.",
+              "tl": "Romaine hearts, garlic croutons, shaved parmesan, house Caesar dressing."
+            },
+            "price": 14,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "masraff-s-house-salad-2",
+            "name": {
+              "en": "Masraff's House Salad",
+              "es": "Ensalada de la casa Masraff's",
+              "zh-CN": "Masraff特色沙拉",
+              "vi": "Salad đặc biệt Masraff's",
+              "tl": "Masraff's House Salad"
+            },
+            "description": {
+              "en": "Mixed greens, cherry tomatoes, cucumbers, balsamic vinaigrette.",
+              "es": "Verduras mixtas, tomates cherry, pepinos, vinagreta balsámica.",
+              "zh-CN": "混合生菜，圣女果，黄瓜，香醋汁。",
+              "vi": "Rau trộn, cà chua bi, dưa chuột, sốt giấm balsamic.",
+              "tl": "Mixed greens, cherry tomatoes, cucumbers, balsamic vinaigrette."
+            },
+            "price": 12,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "lobster-bisque-3",
+            "name": {
+              "en": "Lobster Bisque",
+              "es": "Crema de langosta",
+              "zh-CN": "龙虾浓汤",
+              "vi": "Súp kem tôm hùm",
+              "tl": "Lobster Bisque"
+            },
+            "description": {
+              "en": "Rich and creamy lobster soup with a touch of sherry.",
+              "es": "Sopa de langosta rica y cremosa con un toque de jerez.",
+              "zh-CN": "浓郁的龙虾汤，带有一点雪莉酒香。",
+              "vi": "Súp tôm hùm béo ngậy với chút rượu sherry.",
+              "tl": "Mayaman at creamy na lobster soup na may konting sherry."
+            },
+            "price": 16,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "french-onion-soup-4",
+            "name": {
+              "en": "French Onion Soup",
+              "es": "Sopa de cebolla francesa",
+              "zh-CN": "法式洋葱汤",
+              "vi": "Súp hành tây kiểu Pháp",
+              "tl": "French Onion Soup"
+            },
+            "description": {
+              "en": "Caramelized onions, rich beef broth, gruyère cheese crust.",
+              "es": "Cebollas caramelizadas, caldo de res rico, costra de queso gruyère.",
+              "zh-CN": "焦糖洋葱，浓郁牛肉汤，格鲁耶尔干酪外皮。",
+              "vi": "Hành tây caramel, nước dùng bò đậm đà, lớp phô mai gruyère nướng.",
+              "tl": "Caramelized onions, mayamang beef broth, gruyère cheese crust."
+            },
+            "price": 15,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "entrees-3",
+        "name": {
+          "en": "Entrees",
+          "es": "Platos Principales",
+          "zh-CN": "主菜",
+          "vi": "Món Chính",
+          "tl": "Mga Pangunahing Ulam"
+        },
+        "items": [
+          {
+            "id": "filet-mignon-1",
+            "name": {
+              "en": "Filet Mignon",
+              "es": "Filete Mignon",
+              "zh-CN": "菲力牛排",
+              "vi": "Thịt thăn nội bò",
+              "tl": "Filet Mignon"
+            },
+            "description": {
+              "en": "8oz center-cut filet with truffle potato puree and red wine reduction.",
+              "es": "Filete de 8 oz con puré de papas a la trufa y reducción de vino tinto.",
+              "zh-CN": "8盎司中切菲力配松露土豆泥和红酒汁。",
+              "vi": "8oz thịt thăn bò cắt giữa với khoai tây nghiền nấm cục và sốt rượu vang đỏ.",
+              "tl": "8oz center-cut filet na may truffle potato puree at red wine reduction."
+            },
+            "price": 58,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "ribeye-steak-2",
+            "name": {
+              "en": "Ribeye Steak",
+              "es": "Bife de Chorizo / Ribeye",
+              "zh-CN": "肋眼牛排",
+              "vi": "Bít tết Ribeye",
+              "tl": "Ribeye Steak"
+            },
+            "description": {
+              "en": "16oz prime bone-in ribeye served with roasted garlic butter.",
+              "es": "Ribeye con hueso de 16 oz servido con mantequilla de ajo asado.",
+              "zh-CN": "16盎司优质带骨肋眼牛排配烤蒜黄油。",
+              "vi": "16oz sườn bò ribeye cao cấp phục vụ với bơ tỏi nướng.",
+              "tl": "16oz prime bone-in ribeye inihain na may roasted garlic butter."
+            },
+            "price": 68,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "pan-seared-chilean-sea-bass-3",
+            "name": {
+              "en": "Pan-Seared Chilean Sea Bass",
+              "es": "Lubina chilena a la sartén",
+              "zh-CN": "煎智利海鲈鱼",
+              "vi": "Cá mú Chile áp chảo",
+              "tl": "Pan-Seared Chilean Sea Bass"
+            },
+            "description": {
+              "en": "Served with saffron risotto and lemongrass ginger broth.",
+              "es": "Servido con risotto de azafrán y caldo de limoncillo y jengibre.",
+              "zh-CN": "配藏红花意式饭和香茅姜汤。",
+              "vi": "Phục vụ với cơm risotto nghệ tây và nước dùng gừng sả.",
+              "tl": "Inihain na may saffron risotto at lemongrass ginger broth."
+            },
+            "price": 52,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "colorado-rack-of-lamb-4",
+            "name": {
+              "en": "Colorado Rack of Lamb",
+              "es": "Costillar de cordero de Colorado",
+              "zh-CN": "科罗拉多羊排",
+              "vi": "Sườn cừu Colorado",
+              "tl": "Colorado Rack of Lamb"
+            },
+            "description": {
+              "en": "Herb-crusted rack of lamb with rosemary mint demi-glace.",
+              "es": "Costillar de cordero con costra de hierbas y demiglace de romero y menta.",
+              "zh-CN": "草本香脆羊排配迷迭香薄荷烧汁。",
+              "vi": "Sườn cừu phủ thảo mộc với sốt demi-glace hương thảo bạc hà.",
+              "tl": "Herb-crusted rack of lamb na may rosemary mint demi-glace."
+            },
+            "price": 62,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "duroc-pork-chop-5",
+            "name": {
+              "en": "Duroc Pork Chop",
+              "es": "Chuleta de cerdo Duroc",
+              "zh-CN": "杜洛克猪排",
+              "vi": "Sườn heo Duroc",
+              "tl": "Duroc Pork Chop"
+            },
+            "description": {
+              "en": "Thick-cut pork chop with apple chutney and sweet potato mash.",
+              "es": "Chuleta de cerdo de corte grueso con chutney de manzana y puré de camote.",
+              "zh-CN": "厚切猪排配苹果酸辣酱和红薯泥。",
+              "vi": "Sườn heo cắt dày với mứt táo và khoai lang nghiền.",
+              "tl": "Makapal na hiwa ng pork chop na may apple chutney at sweet potato mash."
+            },
+            "price": 44,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "roasted-organic-chicken-6",
+            "name": {
+              "en": "Roasted Organic Chicken",
+              "es": "Pollo orgánico asado",
+              "zh-CN": "烤有机鸡",
+              "vi": "Gà hữu cơ nướng",
+              "tl": "Roasted Organic Chicken"
+            },
+            "description": {
+              "en": "Free-range chicken breast, wild mushrooms, natural pan jus.",
+              "es": "Pechuga de pollo de libre pastoreo, hongos silvestres, jugo natural.",
+              "zh-CN": "散养鸡胸肉，野山菇，天然鸡汁。",
+              "vi": "Ức gà thả rông, nấm rừng, nước sốt gà tự nhiên.",
+              "tl": "Free-range chicken breast, wild mushrooms, natural pan jus."
+            },
+            "price": 38,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "sides-4",
+        "name": {
+          "en": "Sides",
+          "es": "Acompañamientos",
+          "zh-CN": "配菜",
+          "vi": "Món Ăn Kèm",
+          "tl": "Mga Palamuti"
+        },
+        "items": [
+          {
+            "id": "truffle-fries-1",
+            "name": {
+              "en": "Truffle Fries",
+              "es": "Papas fritas con trufa",
+              "zh-CN": "松露薯条",
+              "vi": "Khoai tây chiên nấm cục",
+              "tl": "Truffle Fries"
+            },
+            "description": {
+              "en": "Crispy fries tossed in truffle oil and parmesan cheese.",
+              "es": "Papas fritas crujientes con aceite de trufa y queso parmesano.",
+              "zh-CN": "香脆薯条拌松露油和帕玛森干酪。",
+              "vi": "Khoai tây chiên giòn xóc dầu nấm cục và phô mai parmesan.",
+              "tl": "Malutong na fries na may truffle oil at parmesan cheese."
+            },
+            "price": 12,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "asparagus-2",
+            "name": {
+              "en": "Asparagus",
+              "es": "Espárragos",
+              "zh-CN": "芦笋",
+              "vi": "Măng tây",
+              "tl": "Asparagus"
+            },
+            "description": {
+              "en": "Grilled jumbo asparagus with lemon and extra virgin olive oil.",
+              "es": "Espárragos gigantes a la parrilla con limón y aceite de oliva virgen extra.",
+              "zh-CN": "烤特大芦笋配柠檬和特级初榨橄榄油。",
+              "vi": "Măng tây nướng với chanh và dầu ô liu nguyên chất.",
+              "tl": "Inihaw na jumbo asparagus na may lemon at extra virgin olive oil."
+            },
+            "price": 14,
+            "dietaryTags": [
+              "vegetarian",
+              "vegan",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "lobster-mac-cheese-3",
+            "name": {
+              "en": "Lobster Mac & Cheese",
+              "es": "Macarrones con queso y langosta",
+              "zh-CN": "龙虾芝士通心粉",
+              "vi": "Mì ống phô mai tôm hùm",
+              "tl": "Lobster Mac & Cheese"
+            },
+            "description": {
+              "en": "Cavatappi pasta, rich cheddar sauce, butter-poached lobster.",
+              "es": "Pasta cavatappi, rica salsa de cheddar, langosta escalfada en mantequilla.",
+              "zh-CN": "螺丝通心粉，浓郁切达干酪酱，黄油水煮龙虾。",
+              "vi": "Mì ống cavatappi, sốt cheddar đậm đà, tôm hùmần bơ.",
+              "tl": "Cavatappi pasta, mayamang cheddar sauce, butter-poached lobster."
+            },
+            "price": 22,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "creamed-spinach-4",
+            "name": {
+              "en": "Creamed Spinach",
+              "es": "Espinacas a la crema",
+              "zh-CN": "奶油菠菜",
+              "vi": "Rau chân vịt sốt kem",
+              "tl": "Creamed Spinach"
+            },
+            "description": {
+              "en": "Fresh baby spinach, garlic cream sauce, parmesan crust.",
+              "es": "Espinacas frescas, salsa de crema de ajo, costra de parmesano.",
+              "zh-CN": "鲜嫩小菠菜，大蒜奶油酱，帕玛森干酪外皮。",
+              "vi": "Rau chân vịt non tươi, sốt kem tỏi, lớp phô mai parmesan.",
+              "tl": "Sariwang baby spinach, garlic cream sauce, parmesan crust."
+            },
+            "price": 12,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "desserts-5",
+        "name": {
+          "en": "Desserts",
+          "es": "Postres",
+          "zh-CN": "甜点",
+          "vi": "Món Tráng Miệng",
+          "tl": "Mga Dessert"
+        },
+        "items": [
+          {
+            "id": "cr-me-br-l-e-1",
+            "name": {
+              "en": "Crème Brûlée",
+              "es": "Crème Brûlée",
+              "zh-CN": "焦糖布蕾",
+              "vi": "Bánh trứng nướng kiểu Pháp",
+              "tl": "Crème Brûlée"
+            },
+            "description": {
+              "en": "Classic vanilla bean custard with caramelized sugar crust.",
+              "es": "Clásico flan de vainilla con costra de azúcar caramelizada.",
+              "zh-CN": "经典香草豆蛋奶冻配焦糖外皮。",
+              "vi": "Bánh flan vani cổ điển với lớp đường caramel.",
+              "tl": "Klasikong vanilla bean custard na may caramelized sugar crust."
+            },
+            "price": 14,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "chocolate-lava-cake-2",
+            "name": {
+              "en": "Chocolate Lava Cake",
+              "es": "Pastel de chocolate volcán",
+              "zh-CN": "熔岩巧克力蛋糕",
+              "vi": "Bánh chocolate dung nham",
+              "tl": "Chocolate Lava Cake"
+            },
+            "description": {
+              "en": "Warm chocolate cake with a molten center, served with vanilla ice cream.",
+              "es": "Pastel tibio de chocolate con centro fundido, servido con helado de vainilla.",
+              "zh-CN": "温热巧克力蛋糕配流心，附香草冰淇淋。",
+              "vi": "Bánh chocolate ấm với nhân chảy, ăn kèm kem vani.",
+              "tl": "Mainit na tsokolate cake na may natunaw na gitna, inihain na may vanilla ice cream."
+            },
+            "price": 15,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "new-york-cheesecake-3",
+            "name": {
+              "en": "New York Cheesecake",
+              "es": "Cheesecake estilo Nueva York",
+              "zh-CN": "纽约芝士蛋糕",
+              "vi": "Bánh phô mai kiểu New York",
+              "tl": "New York Cheesecake"
+            },
+            "description": {
+              "en": "Rich and creamy cheesecake with mixed berry compote.",
+              "es": "Pastel de queso rico y cremoso con compota de frutos rojos.",
+              "zh-CN": "浓郁绵密的芝士蛋糕配混合浆果酱。",
+              "vi": "Bánh phô mai béo ngậy với mứt quả mọng hỗn hợp.",
+              "tl": "Mayaman at creamy na cheesecake na may mixed berry compote."
+            },
+            "price": 13,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "tiramisu-4",
+            "name": {
+              "en": "Tiramisu",
+              "es": "Tiramisú",
+              "zh-CN": "提拉米苏",
+              "vi": "Bánh Tiramisu",
+              "tl": "Tiramisu"
+            },
+            "description": {
+              "en": "Ladyfingers soaked in espresso, mascarpone cream, cocoa powder.",
+              "es": "Bizcochos empapados en espresso, crema de mascarpone, cacao en polvo.",
+              "zh-CN": "浸透浓缩咖啡的手指饼干，马斯卡彭奶油，可可粉。",
+              "vi": "Bánh ladyfinger thấm cà phê espresso, kem mascarpone, bột cacao.",
+              "tl": "Ladyfingers na ibinabad sa espresso, mascarpone cream, cocoa powder."
+            },
+            "price": 14,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "la-table-houston",
+    "name": "La Table",
+    "city": "Houston",
+    "state": "TX",
+    "neighborhood": "Galleria / Uptown",
+    "zip": "77056",
+    "address": "1800 Post Oak Blvd",
+    "phone": "(713) 439-1000",
+    "openingHours": {
+      "mon": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "tue": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "wed": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "thu": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "fri": {
+        "open": "11:00",
+        "close": "23:00"
+      },
+      "sat": {
+        "open": "11:00",
+        "close": "23:00"
+      },
+      "sun": {
+        "open": "11:00",
+        "close": "22:00"
+      }
+    },
+    "lastVerified": "2027-01-01",
+    "sourceUrl": "https://www.latablehouston.com/",
+    "isPlaceholder": false,
+    "categories": [
+      {
+        "id": "starters-1",
+        "name": {
+          "en": "Starters",
+          "es": "Entradas",
+          "zh-CN": "头盘",
+          "vi": "Món khai vị",
+          "tl": "Mga Pampagana"
+        },
+        "items": [
+          {
+            "id": "french-onion-soup-1",
+            "name": {
+              "en": "French Onion Soup",
+              "es": "Sopa de Cebolla Francesa",
+              "zh-CN": "法式洋葱汤",
+              "vi": "Súp hành kiểu Pháp",
+              "tl": "French Onion Soup"
+            },
+            "description": {
+              "en": "Caramelized onions, beef broth, gruyère cheese, baguette.",
+              "es": "Cebollas caramelizadas, caldo de res, queso gruyère, baguette.",
+              "zh-CN": "焦糖洋葱，牛肉高汤，格鲁耶尔奶酪，法式长棍面包。",
+              "vi": "Hành tây caramel, nước dùng bò, phô mai gruyère, bánh mì baguette.",
+              "tl": "Caramelized onions, beef broth, gruyère cheese, baguette."
+            },
+            "price": 18,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "tuna-tartare-2",
+            "name": {
+              "en": "Tuna Tartare",
+              "es": "Tartar de Atún",
+              "zh-CN": "金枪鱼鞑靼",
+              "vi": "Tartare cá ngừ",
+              "tl": "Tuna Tartare"
+            },
+            "description": {
+              "en": "Yellowfin tuna, avocado, soy-ginger dressing, wonton crisps.",
+              "es": "Atún aleta amarilla, aguacate, aderezo de soya y jengibre, chips de wonton.",
+              "zh-CN": "黄鳍金枪鱼，牛油果，酱油生姜酱，馄饨脆片。",
+              "vi": "Cá ngừ vây vàng, bơ, sốt xì dầu gừng, bánh hoành thánh giòn.",
+              "tl": "Yellowfin tuna, avocado, soy-ginger dressing, wonton crisps."
+            },
+            "price": 24,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "escargots-3",
+            "name": {
+              "en": "Escargots",
+              "es": "Caracoles",
+              "zh-CN": "法式焗蜗牛",
+              "vi": "Ốc sên nướng bơ tỏi",
+              "tl": "Escargots"
+            },
+            "description": {
+              "en": "Burgundy snails, garlic herb butter, puff pastry.",
+              "es": "Caracoles de Borgoña, mantequilla de hierbas y ajo, hojaldre.",
+              "zh-CN": "勃艮第蜗牛，大蒜香草黄油，酥皮。",
+              "vi": "Ốc sên Burgundy, bơ tỏi thảo mộc, bánh ngàn lớp.",
+              "tl": "Burgundy snails, garlic herb butter, puff pastry."
+            },
+            "price": 22,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "beet-salad-4",
+            "name": {
+              "en": "Beet Salad",
+              "es": "Ensalada de Remolacha",
+              "zh-CN": "甜菜沙拉",
+              "vi": "Salad củ dền",
+              "tl": "Beet Salad"
+            },
+            "description": {
+              "en": "Roasted beets, goat cheese, pistachios, citrus vinaigrette.",
+              "es": "Remolachas asadas, queso de cabra, pistachos, vinagreta de cítricos.",
+              "zh-CN": "烤甜菜，山羊奶酪，开心果，柑橘油醋汁。",
+              "vi": "Củ dền nướng, phô mai dê, hạt dẻ cười, sốt chanh.",
+              "tl": "Roasted beets, goat cheese, pistachios, citrus vinaigrette."
+            },
+            "price": 17,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "caesar-salad-5",
+            "name": {
+              "en": "Caesar Salad",
+              "es": "Ensalada César",
+              "zh-CN": "凯撒沙拉",
+              "vi": "Salad Caesar",
+              "tl": "Caesar Salad"
+            },
+            "description": {
+              "en": "Romaine lettuce, parmesan, garlic croutons, house Caesar dressing.",
+              "es": "Lechuga romana, parmesano, picatostes de ajo, aderezo César de la casa.",
+              "zh-CN": "罗马生菜，帕马森干酪，大蒜面包丁，自制凯撒酱。",
+              "vi": "Xà lách Romaine, phô mai parmesan, bánh mì nướng tỏi, sốt Caesar nhà làm.",
+              "tl": "Romaine lettuce, parmesan, garlic croutons, house Caesar dressing."
+            },
+            "price": 16,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "steak-tartare-6",
+            "name": {
+              "en": "Steak Tartare",
+              "es": "Tartar de Ternera",
+              "zh-CN": "牛肉鞑靼",
+              "vi": "Tartare thịt bò",
+              "tl": "Steak Tartare"
+            },
+            "description": {
+              "en": "Hand-cut beef tenderloin, capers, shallots, egg yolk, crostini.",
+              "es": "Solomillo de res cortado a mano, alcaparras, chalotes, yema de huevo, crostini.",
+              "zh-CN": "手切牛里脊，酸豆，红葱头，蛋黄，意式烤面包片。",
+              "vi": "Thịt thăn bò cắt tay, nụ bạch hoa, hành hẹ, lòng đỏ trứng, bánh mì nướng.",
+              "tl": "Hand-cut beef tenderloin, capers, shallots, egg yolk, crostini."
+            },
+            "price": 25,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "entrees-2",
+        "name": {
+          "en": "Entrees",
+          "es": "Platos Principales",
+          "zh-CN": "主菜",
+          "vi": "Món chính",
+          "tl": "Mga Pangunahing Pinggan"
+        },
+        "items": [
+          {
+            "id": "steak-frites-1",
+            "name": {
+              "en": "Steak Frites",
+              "es": "Bistec con Patatas Fritas",
+              "zh-CN": "牛排配薯条",
+              "vi": "Bít tết khoai tây chiên",
+              "tl": "Steak Frites"
+            },
+            "description": {
+              "en": "Prime flat iron steak, french fries, herb butter or peppercorn sauce.",
+              "es": "Bistec de corte plano Prime, papas fritas, mantequilla de hierbas o salsa de pimienta.",
+              "zh-CN": "特级平铁牛排，法式薯条，香草黄油或黑椒汁。",
+              "vi": "Thịt thăn vai bò thượng hạng, khoai tây chiên, bơ thảo mộc hoặc sốt tiêu.",
+              "tl": "Prime flat iron steak, french fries, herb butter or peppercorn sauce."
+            },
+            "price": 38,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "branzino-2",
+            "name": {
+              "en": "Branzino",
+              "es": "Lubina",
+              "zh-CN": "地中海海鲈鱼",
+              "vi": "Cáclạo biển Địa Trung Hải",
+              "tl": "Branzino"
+            },
+            "description": {
+              "en": "Pan-seared Mediterranean sea bass, fennel purée, lemon-capers emulsion.",
+              "es": "Lubina mediterránea sellada a la sartén, puré de hinojo, emulsión de limón y alcaparras.",
+              "zh-CN": "煎地中海海鲈鱼，茴香泥，柠檬酸豆乳化汁。",
+              "vi": "Cá vược Địa Trung Hải áp chảo, sốt nhuyễn thì là, xốt chanh nụ bạch hoa.",
+              "tl": "Pan-seared Mediterranean sea bass, fennel purée, lemon-capers emulsion."
+            },
+            "price": 44,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "roasted-chicken-3",
+            "name": {
+              "en": "Roasted Chicken",
+              "es": "Pollo Asado",
+              "zh-CN": "烤鸡",
+              "vi": "Gà nướng",
+              "tl": "Roasted Chicken"
+            },
+            "description": {
+              "en": "Organic half chicken, potato mousseline, seasonal mushrooms, natural jus.",
+              "es": "Medio pollo orgánico, puré de papas mousseline, champiñones de temporada, jugo natural.",
+              "zh-CN": "有机半只鸡，土豆泥，时令蘑菇，天然鸡汁。",
+              "vi": "Nửa con gà hữu cơ, khoai tây nghiền mịn, nấm theo mùa, nước sốt tự nhiên.",
+              "tl": "Organic half chicken, potato mousseline, seasonal mushrooms, natural jus."
+            },
+            "price": 34,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "burger-la-table-4",
+            "name": {
+              "en": "Burger La Table",
+              "es": "Hamburguesa La Table",
+              "zh-CN": "La Table 招牌汉堡",
+              "vi": "Burger La Table",
+              "tl": "Burger La Table"
+            },
+            "description": {
+              "en": "Wagyu beef patty, raclette cheese, caramelized onions, brioche bun, fries.",
+              "es": "Carne de res Wagyu, queso raclette, cebollas caramelizadas, pan brioche, papas fritas.",
+              "zh-CN": "和牛汉堡肉饼，拉克莱特奶酪，焦糖洋葱，布里欧修面包，薯条。",
+              "vi": "Thịt bò Wagyu, phô mai raclette, hành tây caramel, bánh mì brioche, khoai tây chiên.",
+              "tl": "Wagyu beef patty, raclette cheese, caramelized onions, brioche bun, fries."
+            },
+            "price": 28,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "dover-sole-meuni-re-5",
+            "name": {
+              "en": "Dover Sole Meunière",
+              "es": "Lenguado de Dover Meunière",
+              "zh-CN": "多佛龙舌鱼",
+              "vi": "Cá bơn Dover sốt bơ chanh",
+              "tl": "Dover Sole Meunière"
+            },
+            "description": {
+              "en": "Pan-roasted whole Dover sole, brown butter, lemon, parsley, haricots verts.",
+              "es": "Lenguado de Dover entero asado a la sartén, mantequilla noisette, limón, perejil, judías verdes.",
+              "zh-CN": "煎整条多佛龙舌鱼，焦黄油，柠檬，欧芹，四季豆。",
+              "vi": "Cá bơn Dover nguyên con áp chảo, bơ nâu, chanh, rau mùi tây, đậu cô ve.",
+              "tl": "Pan-roasted whole Dover sole, brown butter, lemon, parsley, haricots verts."
+            },
+            "price": 68,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "filet-mignon-6",
+            "name": {
+              "en": "Filet Mignon",
+              "es": "Filete Mignon",
+              "zh-CN": "菲力牛排",
+              "vi": "Thịt thăn bò phi lê",
+              "tl": "Filet Mignon"
+            },
+            "description": {
+              "en": "8oz center-cut tenderloin, potato gratin, bordelaise sauce.",
+              "es": "Lomo de corte central de 8 oz, gratinado de papas, salsa bordalesa.",
+              "zh-CN": "8盎司中心切牛里脊，土豆焗烤，波尔多红酒汁。",
+              "vi": "Thịt thăn phi lê 8oz, khoai tây đút lò phủ phô mai, sốt bordelaise.",
+              "tl": "8oz center-cut tenderloin, potato gratin, bordelaise sauce."
+            },
+            "price": 56,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "duck-confit-7",
+            "name": {
+              "en": "Duck Confit",
+              "es": "Confit de Pato",
+              "zh-CN": "油封鸭",
+              "vi": "Vịt hầm dầu",
+              "tl": "Duck Confit"
+            },
+            "description": {
+              "en": "Crispy duck leg, lentils du Puy, braised baby carrots, orange reduction.",
+              "es": "Muslo de pato crujiente, lentejas du Puy, zanahorias baby braseadas, reducción de naranja.",
+              "zh-CN": "香酥鸭腿，普伊小扁豆，炖小胡萝卜，橙汁浓缩酱。",
+              "vi": "Đùi vịt giòn, đậu lăng du Puy, cà rốt non om, sốt cam cô đặc.",
+              "tl": "Crispy duck leg, lentils du Puy, braised baby carrots, orange reduction."
+            },
+            "price": 39,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "vegetable-risotto-8",
+            "name": {
+              "en": "Vegetable Risotto",
+              "es": "Risotto de Verduras",
+              "zh-CN": "蔬菜意式烩饭",
+              "vi": "Cơm Ý sốt kem rau củ",
+              "tl": "Vegetable Risotto"
+            },
+            "description": {
+              "en": "Carnaroli rice, seasonal vegetables, parmesan, vegetable broth.",
+              "es": "Arroz Carnaroli, verduras de temporada, parmesano, caldo de verduras.",
+              "zh-CN": "卡纳罗利大米，时令蔬菜，帕马森干酪，蔬菜高汤。",
+              "vi": "Gạo Carnaroli, rau củ theo mùa, phô mai parmesan, nước dùng rau củ.",
+              "tl": "Carnaroli rice, seasonal vegetables, parmesan, vegetable broth."
+            },
+            "price": 29,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "sides-3",
+        "name": {
+          "en": "Sides",
+          "es": "Acompañamientos",
+          "zh-CN": "配菜",
+          "vi": "Món ăn kèm",
+          "tl": "Mga Palamuti"
+        },
+        "items": [
+          {
+            "id": "pomme-frites-1",
+            "name": {
+              "en": "Pomme Frites",
+              "es": "Papas Fritas",
+              "zh-CN": "法式薯条",
+              "vi": "Khoai tây chiên",
+              "tl": "Pomme Frites"
+            },
+            "description": {
+              "en": "Crispy french fries, sea salt, fines herbes.",
+              "es": "Papas fritas crujientes, sal marina, finas hierbas.",
+              "zh-CN": "香脆法式薯条，海盐，细叶香草。",
+              "vi": "Khoai tây chiên giòn, muối biển, thảo mộc tinh tế.",
+              "tl": "Crispy french fries, sea salt, fines herbes."
+            },
+            "price": 10,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "potato-gratin-2",
+            "name": {
+              "en": "Potato Gratin",
+              "es": "Gratin de Papas",
+              "zh-CN": "奶油焗土豆",
+              "vi": "Khoai tây đút lò phô mai",
+              "tl": "Potato Gratin"
+            },
+            "description": {
+              "en": "Layered potatoes, cream, gruyère cheese, nutmeg.",
+              "es": "Papas en capas, crema, queso gruyère, nuez moscada.",
+              "zh-CN": "层叠土豆，奶油，格鲁耶尔奶酪，肉豆蔻。",
+              "vi": "Khoai tây cắt lát xếp lớp, kem tươi, phô mai gruyère, hạt nhục đậu khấu.",
+              "tl": "Layered potatoes, cream, gruyère cheese, nutmeg."
+            },
+            "price": 12,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "haricots-verts-3",
+            "name": {
+              "en": "Haricots Verts",
+              "es": "Judías Verdes",
+              "zh-CN": "细长四季豆",
+              "vi": "Đậu cô ve Pháp",
+              "tl": "Haricots Verts"
+            },
+            "description": {
+              "en": "Sautéed green beans, garlic, shallots, toasted almonds.",
+              "es": "Judías verdes salteadas, ajo, chalotes, almendras tostadas.",
+              "zh-CN": "炒四季豆，大蒜，红葱头，烤杏仁片。",
+              "vi": "Đậu cô ve xào, tỏi, hành hẹ, hạnh nhân nướng.",
+              "tl": "Sautéed green beans, garlic, shallots, toasted almonds."
+            },
+            "price": 11,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "truffle-mac-cheese-4",
+            "name": {
+              "en": "Truffle Mac & Cheese",
+              "es": "Macarrones con Queso y Trufa",
+              "zh-CN": "松露通心粉配奶酪",
+              "vi": "Mì ống phô mai nấm truffle",
+              "tl": "Truffle Mac & Cheese"
+            },
+            "description": {
+              "en": "Cavatappi pasta, white cheddar, black truffle paste, breadcrumbs.",
+              "es": "Pasta cavatappi, cheddar blanco, pasta de trufa negra, pan molido.",
+              "zh-CN": "螺旋形通心粉，白切达干酪，黑松露酱，面包屑。",
+              "vi": "Mì ống cavatappi, phô mai cheddar trắng, sốt nấm truffle đen, vụn bánh mì.",
+              "tl": "Cavatappi pasta, white cheddar, black truffle paste, breadcrumbs."
+            },
+            "price": 15,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "desserts-4",
+        "name": {
+          "en": "Desserts",
+          "es": "Postres",
+          "zh-CN": "甜点",
+          "vi": "Tráng miệng",
+          "tl": "Mga Dessert"
+        },
+        "items": [
+          {
+            "id": "profiteroles-1",
+            "name": {
+              "en": "Profiteroles",
+              "es": "Profiteroles",
+              "zh-CN": "奶油泡芙",
+              "vi": "Bánh su kem Profiteroles",
+              "tl": "Profiteroles"
+            },
+            "description": {
+              "en": "Choux pastry, vanilla ice cream, warm chocolate sauce.",
+              "es": "Masa choux, helado de vainilla, salsa de chocolate caliente.",
+              "zh-CN": "酥皮泡芙，香草冰淇淋，温热巧克力酱。",
+              "vi": "Bánh su kem, kem vani, sốt sô cô la ấm.",
+              "tl": "Choux pastry, vanilla ice cream, warm chocolate sauce."
+            },
+            "price": 14,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "cr-me-br-l-e-2",
+            "name": {
+              "en": "Crème Brûlée",
+              "es": "Crème Brûlée",
+              "zh-CN": "法式焦糖布丁",
+              "vi": "Bánh flan nướng Crème Brûlée",
+              "tl": "Crème Brûlée"
+            },
+            "description": {
+              "en": "Classic vanilla bean custard, caramelized sugar crust.",
+              "es": "Clásica crema de vainilla, costra de azúcar caramelizada.",
+              "zh-CN": "经典香草豆蛋奶冻，焦糖脆皮。",
+              "vi": "Bánh flan vani cổ điển, lớp đường caramel giòn.",
+              "tl": "Classic vanilla bean custard, caramelized sugar crust."
+            },
+            "price": 13,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "tarte-tatin-3",
+            "name": {
+              "en": "Tarte Tatin",
+              "es": "Tarta Tatin",
+              "zh-CN": "反转苹果塔",
+              "vi": "Bánh táo ngược Tarte Tatin",
+              "tl": "Tarte Tatin"
+            },
+            "description": {
+              "en": "Caramelized upside-down apple tart, puff pastry, crème fraîche.",
+              "es": "Tarta de manzana caramelizada al revés, hojaldre, crème fraîche.",
+              "zh-CN": "焦糖反转苹果塔，酥皮，法式酸奶油。",
+              "vi": "Bánh táo nướng ngược caramel, bánh ngàn lớp, kem chua.",
+              "tl": "Caramelized upside-down apple tart, puff pastry, crème fraîche."
+            },
+            "price": 15,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "chocolate-souffl-4",
+            "name": {
+              "en": "Chocolate Soufflé",
+              "es": "Suflé de Chocolate",
+              "zh-CN": "巧克力舒芙蕾",
+              "vi": "Bánh sô cô la nướng phồng Soufflé",
+              "tl": "Chocolate Soufflé"
+            },
+            "description": {
+              "en": "Warm dark chocolate soufflé, vanilla anglaise cream.",
+              "es": "Suflé tibio de chocolate oscuro, crema inglesa de vainilla.",
+              "zh-CN": "温热黑巧克力舒芙蕾，香草英式奶油酱。",
+              "vi": "Bánh sô cô la đen nướng phồng ấm, sốt kem anglaise vani.",
+              "tl": "Warm dark chocolate soufflé, vanilla anglaise cream."
+            },
+            "price": 16,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "caracol-houston",
+    "name": "Caracol",
+    "city": "Houston",
+    "state": "TX",
+    "neighborhood": "Galleria / Uptown",
+    "zip": "77056",
+    "address": "2200 Post Oak Blvd",
+    "phone": "(713) 622-9996",
+    "openingHours": {
+      "mon": {
+        "open": "11:30",
+        "close": "21:00"
+      },
+      "tue": {
+        "open": "11:30",
+        "close": "21:00"
+      },
+      "wed": {
+        "open": "11:30",
+        "close": "21:00"
+      },
+      "thu": {
+        "open": "11:30",
+        "close": "21:00"
+      },
+      "fri": {
+        "open": "11:30",
+        "close": "22:00"
+      },
+      "sat": {
+        "open": "10:00",
+        "close": "22:00"
+      },
+      "sun": {
+        "open": "10:00",
+        "close": "21:00"
+      }
+    },
+    "lastVerified": "2027-01-01",
+    "sourceUrl": "https://www.caracol.net/",
+    "isPlaceholder": false,
+    "categories": [
+      {
+        "id": "antojitos-1",
+        "name": {
+          "en": "Antojitos",
+          "es": "Antojitos",
+          "zh-CN": "墨西哥街头小吃",
+          "vi": "Món ăn vặt",
+          "tl": "Maliit na Pagkain"
+        },
+        "items": [
+          {
+            "id": "empanadas-de-camaron-1",
+            "name": {
+              "en": "Empanadas de Camaron",
+              "es": "Empanadas de Camarón",
+              "zh-CN": "虾馅饼",
+              "vi": "Bánh xếp nhân tôm",
+              "tl": "Empanadas na Hipon"
+            },
+            "description": {
+              "en": "Shrimp, poblano peppers, cheese, crema, salsa verde",
+              "es": "Camarón, chiles poblanos, queso, crema, salsa verde",
+              "zh-CN": "虾，波布拉诺辣椒，奶酪，酸奶油，青酱",
+              "vi": "Tôm, ớt poblano, phô mai, kem chua, sốt xanh",
+              "tl": "Hipon, sili ng poblano, keso, crema, berdeng sarsa"
+            },
+            "price": 16,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "taquitos-de-pescado-2",
+            "name": {
+              "en": "Taquitos de Pescado",
+              "es": "Taquitos de Pescado",
+              "zh-CN": "小鱼塔可",
+              "vi": "Bánh tráng cuốn cá nhỏ",
+              "tl": "Maliliit na Tacos ng Isda"
+            },
+            "description": {
+              "en": "Crispy fish tacos, cabbage, avocado mousse, chipotle mayonnaise",
+              "es": "Tacos dorados de pescado, col, mousse de aguacate, mayonesa de chipotle",
+              "zh-CN": "香脆鱼塔可，卷心菜，牛油果慕斯，奇波雷蛋黄酱",
+              "vi": "Bánh taco cá chiên giòn, bắp cải, sốt bơ bơ, sốt mayonnaise chipotle",
+              "tl": "Malutong na tacos ng isda, repolyyo, abukado mousse, chipotle mayonesa"
+            },
+            "price": 15,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "queso-fundido-3",
+            "name": {
+              "en": "Queso Fundido",
+              "es": "Queso Fundido",
+              "zh-CN": "熔岩奶酪",
+              "vi": "Phô mai đun chảy",
+              "tl": "Tunaw na Keso"
+            },
+            "description": {
+              "en": "Oaxaca and chihuahua cheese, chorizo, warm corn tortillas",
+              "es": "Queso Oaxaca y chihuahua, chorizo, tortillas de maíz calientes",
+              "zh-CN": "瓦哈卡和吉娃娃奶酪，墨西哥香肠，热玉米饼",
+              "vi": "Phô mai Oaxaca và chihuahua, xúc xích chorizo, bánh ngô nóng",
+              "tl": "Keso ng Oaxaca at chihuahua, chorizo, mainit na tortiyas ng mais"
+            },
+            "price": 16,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "sopecitos-4",
+            "name": {
+              "en": "Sopecitos",
+              "es": "Sopecitos",
+              "zh-CN": "索佩小饼",
+              "vi": "Bánh sopecitos",
+              "tl": "Sopecitos"
+            },
+            "description": {
+              "en": "Masa cakes, refried beans, beef short rib, cotija cheese, crema",
+              "es": "Tortitas de masa, frijoles refritos, costilla de res, queso cotija, crema",
+              "zh-CN": "玉米面饼，炸豆泥，牛小排，科蒂哈奶酪，酸奶油",
+              "vi": "Bánh bột ngô, đậu chiên nghiền, sườn bò ngắn, phô mai cotija, kem chua",
+              "tl": "Kakanin ng mais, pritong beans, baka short rib, keso ng cotija, crema"
+            },
+            "price": 17,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "ostiones-2",
+        "name": {
+          "en": "Ostiones",
+          "es": "Ostiones",
+          "zh-CN": "生蚝",
+          "vi": "Hàu",
+          "tl": "Oysters"
+        },
+        "items": [
+          {
+            "id": "ostiones-asados-1",
+            "name": {
+              "en": "Ostiones Asados",
+              "es": "Ostiones Asados",
+              "zh-CN": "烤生蚝",
+              "vi": "Hàu nướng",
+              "tl": "Inihaw na Oysters"
+            },
+            "description": {
+              "en": "Wood-fired oysters, chipotle butter, cotija cheese, cilantro",
+              "es": "Ostiones a la leña, mantequilla de chipotle, queso cotija, cilantro",
+              "zh-CN": "果木烤生蚝，奇波雷黄油，科蒂哈奶酪，香菜",
+              "vi": "Hàu nướng củi, bơ chipotle, phô mai cotija, rau mùi",
+              "tl": "Inihaw na oysters, chipotle mantikilya, keso ng cotija, cilantro"
+            },
+            "price": 24,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "oysters-on-the-half-shell-2",
+            "name": {
+              "en": "Oysters on the Half Shell",
+              "es": "Ostiones en su Concha",
+              "zh-CN": "半壳生蚝",
+              "vi": "Hàu sống nguyên vỏ",
+              "tl": "Mga Oysters sa Kalahating Shell"
+            },
+            "description": {
+              "en": "Fresh Gulf oysters, cocktail sauce, mignonette, lime",
+              "es": "Ostiones frescos del Golfo, salsa coctelera, mignonette, limón",
+              "zh-CN": "新鲜墨西哥湾生蚝，鸡尾酒酱，红葱头醋汁，青柠",
+              "vi": "Hàu Vịnh tươi, sốt cocktail, sốt hành tím giấm, chanh",
+              "tl": "Sariwang Gulf oysters, sarsa ng cocktail, mignonette, dayap"
+            },
+            "price": 22,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "platos-fuertes-3",
+        "name": {
+          "en": "Platos Fuertes",
+          "es": "Platos Fuertes",
+          "zh-CN": "主菜",
+          "vi": "Món chính",
+          "tl": "Pangunahing Pagkain"
+        },
+        "items": [
+          {
+            "id": "pescado-a-la-talla-1",
+            "name": {
+              "en": "Pescado a la Talla",
+              "es": "Pescado a la Talla",
+              "zh-CN": "塔亚风格烤鱼",
+              "vi": "Cá nướng kiểu Talla",
+              "tl": "Isda na ala Talla"
+            },
+            "description": {
+              "en": "Wood-grilled catch of the day, two adobos, pickled red onion, warm tortillas",
+              "es": "Pesca del día a la leña, dos adobos, cebolla morada encurtida, tortillas calientes",
+              "zh-CN": "果木烤当日鲜鱼，双重腌料，腌红洋葱，热玉米饼",
+              "vi": "Cá tươi trong ngày nướng củi, sốt adobo đôi, hành tây đỏ ngâm chua, bánh ngô nóng",
+              "tl": "Inihaw na isda ng araw, dalawang adobos, atsarang pulang sibuyas, mainit na tortiyas"
+            },
+            "price": 42,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "lech-n-al-horno-2",
+            "name": {
+              "en": "Lechón al Horno",
+              "es": "Lechón al Horno",
+              "zh-CN": "烤乳猪",
+              "vi": "Heo sữa quay",
+              "tl": "Inihaw na Sucks na Baboy"
+            },
+            "description": {
+              "en": "Suckling pig, black bean purée, plantains, habanero salsa",
+              "es": "Lechón, puré de frijol negro, plátanos machos, salsa de habanero",
+              "zh-CN": "乳猪，黑豆泥，大蕉，哈瓦那辣酱",
+              "vi": "Heo sữa, sốt đậu đen nhuyễn, chuối sáp, sốt ớt habanero",
+              "tl": "Inihaw na baboy, purong itim na beans, saging, habanero sarsa"
+            },
+            "price": 38,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "cordero-en-mole-3",
+            "name": {
+              "en": "Cordero en Mole",
+              "es": "Cordero en Mole",
+              "zh-CN": "羊肉配墨式酱",
+              "vi": "Thịt cừu sốt Mole",
+              "tl": "Tupa sa Mole"
+            },
+            "description": {
+              "en": "Braised lamb shank, mole negro, sesame seeds, corn tortillas",
+              "es": "Chamorro de cordero braseado, mole negro, ajonjolí, tortillas de maíz",
+              "zh-CN": "红烧羊肘，黑莫莱酱，芝麻，玉米饼",
+              "vi": "Thịt cừu hầm, sốt mole đen, mè, bánh ngô",
+              "tl": "Nilagang binti ng tupa, mole negro, linga, tortiyas ng mais"
+            },
+            "price": 39,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "camarones-a-la-diabla-4",
+            "name": {
+              "en": "Camarones a la Diabla",
+              "es": "Camarones a la Diabla",
+              "zh-CN": "魔鬼大虾",
+              "vi": "Tôm sốt cay Diabla",
+              "tl": "Hipon a la Diabla"
+            },
+            "description": {
+              "en": "Jumbo Gulf shrimp, spicy guajillo and arbol chile sauce, rice",
+              "es": "Camarones jumbo del Golfo, salsa picante de chile guajillo y de árbol, arroz",
+              "zh-CN": "墨西哥湾特大虾，香辣瓜希略和阿博尔辣椒酱，米饭",
+              "vi": "Tôm Vịnh cỡ lớn, sốt ớt guajillo và ớt arbol cay, cơm",
+              "tl": "Jumbo Gulf hipon, maanghang na guajillo at arbol sili sarsa, kanin"
+            },
+            "price": 34,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "costillas-de-res-5",
+            "name": {
+              "en": "Costillas de Res",
+              "es": "Costillas de Res",
+              "zh-CN": "红烧牛排骨",
+              "vi": "Sườn bò hầm",
+              "tl": "Mga Tagiliran ng Baka"
+            },
+            "description": {
+              "en": "Braised beef short ribs, pipian verde, charred vegetables, tortillas",
+              "es": "Costillas cortadas de res braseadas, pipián verde, verduras tatemadas, tortillas",
+              "zh-CN": "红烧牛小排，青南瓜籽酱，焦香蔬菜，玉米饼",
+              "vi": "Sườn bò ngắn hầm, sốt hạt bí xanh pipian, rau củ nướng xém, bánh ngô",
+              "tl": "Nilagang baka short ribs, pipian verde, inihaw na gulay, tortiyas"
+            },
+            "price": 40,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "pollo-en-mole-poblano-6",
+            "name": {
+              "en": "Pollo en Mole Poblano",
+              "es": "Pollo en Mole Poblano",
+              "zh-CN": "波布拉诺莫莱鸡",
+              "vi": "Gà sốt Mole Poblano",
+              "tl": "Manok sa Mole Poblano"
+            },
+            "description": {
+              "en": "Roasted chicken, traditional mole poblano, Mexican rice, sesame seeds",
+              "es": "Pollo asado, mole poblano tradicional, arroz mexicano, ajonjolí",
+              "zh-CN": "烤鸡，传统波布拉诺莫莱酱，墨西哥米饭，芝麻",
+              "vi": "Gà nướng, sốt mole poblano truyền thống, cơm kiểu Mexico, mè",
+              "tl": "Inihaw na manok, tradisyonal na mole poblano, kanin na Mehikano, linga"
+            },
+            "price": 29,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "postres-4",
+        "name": {
+          "en": "Postres",
+          "es": "Postres",
+          "zh-CN": "甜点",
+          "vi": "Món tráng miệng",
+          "tl": "Panghimagas"
+        },
+        "items": [
+          {
+            "id": "tres-leches-1",
+            "name": {
+              "en": "Tres Leches",
+              "es": "Tres Leches",
+              "zh-CN": "三奶蛋糕",
+              "vi": "Bánh ba loại sữa",
+              "tl": "Tres Leches"
+            },
+            "description": {
+              "en": "Sponge cake soaked in three milks, vanilla cream, seasonal fruit",
+              "es": "Bizcocho empapado en tres leches, crema de vainilla, fruta de temporada",
+              "zh-CN": "浸泡在三种牛奶中的海绵蛋糕，香草奶油，时令水果",
+              "vi": "Bánh bông lan ngâm trong ba loại sữa, kem vani, trái cây theo mùa",
+              "tl": "Sponge cake na ibinabad sa tatlong gatas, vanilla cream, prutas sa panahon"
+            },
+            "price": 12,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "flan-de-queso-2",
+            "name": {
+              "en": "Flan de Queso",
+              "es": "Flan de Queso",
+              "zh-CN": "奶酪焦糖布丁",
+              "vi": "Bánh flan phô mai",
+              "tl": "Flan ng Keso"
+            },
+            "description": {
+              "en": "Mexican cream cheese flan, caramel, cajeta, berries",
+              "es": "Flan de queso crema mexicano, caramelo, cajeta, frutos rojos",
+              "zh-CN": "墨西哥奶油奶酪布丁，焦糖，山羊奶焦糖酱，浆果",
+              "vi": "Bánh flan kem phô mai Mexico, caramel, sốt cajeta, quả mọng",
+              "tl": "Mehikanong cream cheese flan, karamelo, cajeta, mga berry"
+            },
+            "price": 11,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "churros-rellenos-3",
+            "name": {
+              "en": "Churros Rellenos",
+              "es": "Churros Rellenos",
+              "zh-CN": "夹心西班牙油条",
+              "vi": "Bánh churros nhân kem",
+              "tl": "Pinalamanan na Churros"
+            },
+            "description": {
+              "en": "Crispy churros, cajeta filling, chocolate dipping sauce, cinnamon sugar",
+              "es": "Churros crujientes, relleno de cajeta, salsa de chocolate para chopear, azúcar con canela",
+              "zh-CN": "香脆西班牙油条，山羊奶焦糖夹心，巧克力蘸酱，肉桂糖",
+              "vi": "Bánh churros giòn, nhân cajeta, sốt chocolate nhúng, đường quế",
+              "tl": "Malutong na churros, palamon na cajeta, tsokolate sawsawan, kanela asukal"
+            },
+            "price": 11,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "pastel-de-chocolate-4",
+            "name": {
+              "en": "Pastel de Chocolate",
+              "es": "Pastel de Chocolate",
+              "zh-CN": "墨西哥巧克力蛋糕",
+              "vi": "Bánh sô-cô-la",
+              "tl": "Tsokolateng Keyk"
+            },
+            "description": {
+              "en": "Oaxacan chocolate cake, spicy chocolate ganache, mezcal ice cream",
+              "es": "Pastel de chocolate oaxaqueño, ganache de chocolate picante, helado de mezcal",
+              "zh-CN": "瓦哈卡巧克力蛋糕，香辣巧克力甘纳许，梅斯卡尔冰淇淋",
+              "vi": "Bánh sô-cô-la Oaxaca, ganache sô-cô-la cay, kem mezcal",
+              "tl": "Oaxacan tsokolateng keyk, maanghang na tsokolateng ganache, mezcal na sorbetes"
+            },
+            "price": 13,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "bebidas-5",
+        "name": {
+          "en": "Bebidas",
+          "es": "Bebidas",
+          "zh-CN": "饮料",
+          "vi": "Đồ uống",
+          "tl": "Inumin"
+        },
+        "items": [
+          {
+            "id": "caracol-margarita-1",
+            "name": {
+              "en": "Caracol Margarita",
+              "es": "Margarita Caracol",
+              "zh-CN": "海螺玛格丽特",
+              "vi": "Cocktail Margarita Caracol",
+              "tl": "Caracol Margarita"
+            },
+            "description": {
+              "en": "Blanco tequila, orange liqueur, fresh lime, hibiscus salt rim",
+              "es": "Tequila blanco, licor de naranja, limón fresco, borde de sal de jamaica",
+              "zh-CN": "白龙舌兰酒，橙酒，鲜青柠汁，洛神花盐边",
+              "vi": "Rượu tequila blanco, rượu mùi cam, chanh tươi, viền muối hoa bụp giấm",
+              "tl": "Blanco tequila, orange liqueur, sariwang dayap, hibiscus asin sa gilid"
+            },
+            "price": 15,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "oaxaca-old-fashioned-2",
+            "name": {
+              "en": "Oaxaca Old Fashioned",
+              "es": "Oaxaca Old Fashioned",
+              "zh-CN": "瓦哈卡老式鸡尾酒",
+              "vi": "Cocktail Oaxaca Old Fashioned",
+              "tl": "Oaxaca Old Fashioned"
+            },
+            "description": {
+              "en": "Reposado tequila, mezcal, agave nectar, angostura and orange bitters",
+              "es": "Tequila reposado, mezcal, néctar de agave, amargos de angostura y naranja",
+              "zh-CN": " reposado龙舌兰酒，梅斯卡尔酒，龙舌兰蜜，安格斯图拉和橙味苦精",
+              "vi": "Rượu tequila reposado, rượu mezcal, mật cây thùa, rượu đắng angostura và cam",
+              "tl": "Reposado tequila, mezcal, agave nectar, angostura at orange bitters"
+            },
+            "price": 16,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "agua-fresca-del-d-a-3",
+            "name": {
+              "en": "Agua Fresca del Día",
+              "es": "Agua Fresca del Día",
+              "zh-CN": "鲜果饮",
+              "vi": "Nước trái cây tươi trong ngày",
+              "tl": "Sariwang Tubig ng Araw"
+            },
+            "description": {
+              "en": "Daily house-made fresh fruit water",
+              "es": "Agua fresca de fruta natural hecha en casa del día",
+              "zh-CN": "每日自制新鲜水果水",
+              "vi": "Nước trái cây tươi tự làm hàng ngày tại nhà hàng",
+              "tl": "Araw-araw na gawang-bahay na sariwang tubig ng prutas"
+            },
+            "price": 6,
+            "dietaryTags": [
+              "vegetarian",
+              "vegan",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "mexican-coke-4",
+            "name": {
+              "en": "Mexican Coke",
+              "es": "Coca-Cola Mexicana",
+              "zh-CN": "墨西哥可口可乐",
+              "vi": "Coca-Cola Mexico",
+              "tl": "Mehikanong Coke"
+            },
+            "description": {
+              "en": "Made with real cane sugar in glass bottle",
+              "es": "Elaborada con azúcar de caña real en botella de vidrio",
+              "zh-CN": "采用真甘蔗糖制成的玻璃瓶装可乐",
+              "vi": "Làm từ đường mía nguyên chất trong chai thủy tinh",
+              "tl": "Ginawa gamit ang totoong tubo na asukal sa basong bote"
+            },
+            "price": 5,
+            "dietaryTags": [
+              "vegetarian",
+              "vegan",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "peli-peli-houston",
+    "name": "Peli Peli",
+    "city": "Houston",
+    "state": "TX",
+    "neighborhood": "Galleria / Uptown",
+    "zip": "77056",
+    "address": "5085 Westheimer Rd",
+    "phone": "(713) 439-1235",
+    "openingHours": {
+      "mon": {
+        "open": "11:00",
+        "close": "21:00"
+      },
+      "tue": {
+        "open": "11:00",
+        "close": "21:00"
+      },
+      "wed": {
+        "open": "11:00",
+        "close": "21:00"
+      },
+      "thu": {
+        "open": "11:00",
+        "close": "21:00"
+      },
+      "fri": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "sat": {
+        "open": "11:00",
+        "close": "22:00"
+      },
+      "sun": {
+        "open": "11:00",
+        "close": "21:00"
+      }
+    },
+    "lastVerified": "2027-01-01",
+    "sourceUrl": "https://www.pelipeli.com",
+    "isPlaceholder": false,
+    "categories": [
+      {
+        "id": "appetizers-1",
+        "name": {
+          "en": "Appetizers",
+          "es": "Entradas",
+          "zh-CN": "开胃菜",
+          "vi": "Khai vị",
+          "tl": "Pampagana"
+        },
+        "items": [
+          {
+            "id": "bobotie-puff-pastry-1",
+            "name": {
+              "en": "Bobotie & Puff Pastry",
+              "es": "Bobotie y Hojaldre",
+              "zh-CN": "博博蒂牛肉酥",
+              "vi": "Bánh Bobotie và Bánh Ngàn Lớp",
+              "tl": "Bobotie at Puff Pastry"
+            },
+            "description": {
+              "en": "Traditional South African spiced ground beef baked with an egg-based topping, served in puff pastry.",
+              "es": "Carne picada especiada tradicional de Sudáfrica horneada con cobertura de huevo, servida en hojaldre.",
+              "zh-CN": "传统南非香料碎牛肉烤制，配鸡蛋顶层，装在酥皮中。",
+              "vi": "Thịt bò xay tẩm gia vị truyền thống Nam Phi nướng với lớp trên bằng trứng, phục vụ trong bánh ngàn lớp.",
+              "tl": "Tradisyonal na South African spiced ground beef na niluto na may egg-based topping, inihain sa puff pastry."
+            },
+            "price": 14.5,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "peli-peli-prawns-2",
+            "name": {
+              "en": "Peli Peli Prawns",
+              "es": "Langostinos Peli Peli",
+              "zh-CN": "佩利佩利大虾",
+              "vi": "Tôm Sú Peli Peli",
+              "tl": "Peli Peli Prawns"
+            },
+            "description": {
+              "en": "Jumbo prawns sautéed in our signature mild peli peli sauce.",
+              "es": "Langostinos jumbo salteados en nuestra salsa suave peli peli característicą.",
+              "zh-CN": "大虾用我们标志性的温和佩利佩利酱炒制。",
+              "vi": "Tôm sú lớn xào với sốt peli peli nhẹ đặc trưng của chúng tôi.",
+              "tl": "Jumbo prawns na ginisa sa aming signature mild peli peli sauce."
+            },
+            "price": 16,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "bacon-wrapped-stuffed-jalapenos-3",
+            "name": {
+              "en": "Bacon-Wrapped Stuffed Jalapenos",
+              "es": "Jalapeños Rellenos Envueltos en Tocino",
+              "zh-CN": "培根卷酿墨西哥辣椒",
+              "vi": "Ớt Jalapeno Nhồi Quấn Bacon",
+              "tl": "Bacon-Wrapped Stuffed Jalapenos"
+            },
+            "description": {
+              "en": "Jalapeños stuffed with cream cheese and sweet chili chicken, wrapped in bacon.",
+              "es": "Jalapeños rellenados con queso crema y pollo al chile dulce, envueltos en tocino.",
+              "zh-CN": "墨西哥辣椒酿奶油乳酪和甜辣鸡肉，外包培根。",
+              "vi": "Ớt Jalapeno nhồi phô mai kem và gà ớt ngọt, quấn thịt xông khói.",
+              "tl": "Jalapenos na pinalamanan ng cream cheese at sweet chili chicken, binalot sa bacon."
+            },
+            "price": 13.5,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "south-african-sosaties-4",
+            "name": {
+              "en": "South African Sosaties",
+              "es": "Sosaties Sudafricanos",
+              "zh-CN": "南非烤肉串",
+              "vi": "Xiên Thịt Nam Phi Sosaties",
+              "tl": "South African Sosaties"
+            },
+            "description": {
+              "en": "Curried chicken skewers marinated in apricot and sweet chili.",
+              "es": "Brochetas de pollo al curry marinadas en albaricoque y chile dulce.",
+              "zh-CN": "咖喱鸡肉串，用杏子和甜辣酱腌制。",
+              "vi": "Xiên gà cari ướp mơ và ớt ngọt.",
+              "tl": "Curried chicken skewers na mininate sa apricot at sweet chili."
+            },
+            "price": 12.5,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "entrees-2",
+        "name": {
+          "en": "Entrees",
+          "es": "Platos Principales",
+          "zh-CN": "主菜",
+          "vi": "Món Chính",
+          "tl": "Mga Pangunahing Pinggan"
+        },
+        "items": [
+          {
+            "id": "espetada-1",
+            "name": {
+              "en": "Espetada",
+              "es": "Espetada",
+              "zh-CN": "悬挂烤肉串",
+              "vi": "Thịt Xiên Treo Espetada",
+              "tl": "Espetada"
+            },
+            "description": {
+              "en": "Hanging skewer of seasoned tenderloin steak dripping with garlic herb butter.",
+              "es": "Brocheta colgante de lomo de res sazonado goteando mantequilla de hierbas y ajo.",
+              "zh-CN": "悬挂式调味牛里脊串，滴着蒜香草黄油。",
+              "vi": "Xiên thịt thăn bò tẩm gia vị treo nhỏ giọt với bơ tỏi thảo mộc.",
+              "tl": "Hanging skewer ng seasoned tenderloin steak na may kasamang garlic herb butter."
+            },
+            "price": 38,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "durban-chicken-curry-2",
+            "name": {
+              "en": "Durban Chicken Curry",
+              "es": "Curry de Pollo Durban",
+              "zh-CN": "德班咖喱鸡",
+              "vi": "Cà Ri Gà Durban",
+              "tl": "Durban Chicken Curry"
+            },
+            "description": {
+              "en": "Traditional South African Indian curry served with yellow rice and sambals.",
+              "es": "Curry indio tradicional sudafricano servido con arroz amarillo y sambals.",
+              "zh-CN": "传统南非印度咖喱，配黄饭和参巴酱。",
+              "vi": "Cà ri kiểu Ấn Độ truyền thống Nam Phi phục vụ với cơm vàng và sambals.",
+              "tl": "Tradisyonal na South African Indian curry na inihain na may yellow rice at sambals."
+            },
+            "price": 24,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "boerewors-platter-3",
+            "name": {
+              "en": "Boerewors Platter",
+              "es": "Plato de Boerewors",
+              "zh-CN": "波尔香肠拼盘",
+              "vi": "Đĩa Xúc Xích Boerewors",
+              "tl": "Boerewors Platter"
+            },
+            "description": {
+              "en": "Traditional South African spiral beef sausage served with chakalaka and pap.",
+              "es": "Salchicha de res en espiral tradicional sudafricana servida con chakalaka y pap.",
+              "zh-CN": "传统南非螺旋牛肉香肠，配查卡拉卡蔬菜和玉米粥。",
+              "vi": "Xúc xích bò xoắn truyền thống Nam Phi phục vụ với chakalaka và pap.",
+              "tl": "Tradisyonal na South African spiral beef sausage na inihain na may chakalaka at pap."
+            },
+            "price": 22,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "peli-peli-stuffed-chicken-4",
+            "name": {
+              "en": "Peli Peli Stuffed Chicken",
+              "es": "Pollo Relleno Peli Peli",
+              "zh-CN": "佩利佩利酿鸡胸",
+              "vi": "Gà Nhồi Peli Peli",
+              "tl": "Peli Peli Stuffed Chicken"
+            },
+            "description": {
+              "en": "Chicken breast stuffed with spinach, feta cheese, and peppadews, topped with peli peli cream sauce.",
+              "es": "Pechuga de pollo rellena de espinacas, queso feta y peppadews, cubierta con salsa de crema peli peli.",
+              "zh-CN": "鸡胸肉酿菠菜、羊乳酪和甜椒，淋上佩利佩利奶油酱。",
+              "vi": "Ức gà nhồi rau bina, phô mai feta và peppadews, phủ sốt kem peli peli.",
+              "tl": "Chicken breast na pinalamanan ng spinach, feta cheese, at peppadews, nilagyan ng peli peli cream sauce."
+            },
+            "price": 26,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "braai-lamb-chops-5",
+            "name": {
+              "en": "Braai Lamb Chops",
+              "es": "Chuletas de Cordero Braai",
+              "zh-CN": "巴伊烤羊排",
+              "vi": "Sườn Cừu Nướng Braai",
+              "tl": "Braai Lamb Chops"
+            },
+            "description": {
+              "en": "South African style grilled lamb chops marinated in traditional herbs and spices.",
+              "es": "Chuletas de cordero a la parrilla al estilo sudafricano marinadas en hierbas y especias tradicionales.",
+              "zh-CN": "南非风味烤羊排，用传统香草和香料腌制。",
+              "vi": "Sườn cừu nướng phong cách Nam Phi ướp các loại thảo mộc và gia vị truyền thống.",
+              "tl": "South African style grilled lamb chops na mininate sa traditional herbs at spices."
+            },
+            "price": 36,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "ostrich-filet-6",
+            "name": {
+              "en": "Ostrich Filet",
+              "es": "Filete de Avestruz",
+              "zh-CN": "鸵鸟肉排",
+              "vi": "Phi Lê Đà Điểu",
+              "tl": "Ostrich Filet"
+            },
+            "description": {
+              "en": "Lean ostrich tenderloin grilled to perfection, served with a berry reduction.",
+              "es": "Lomo tierno de avestruz magro asado a la perfección, servido con reducción de bayas.",
+              "zh-CN": "精瘦鸵鸟里脊烤至完美，配莓果浓缩汁。",
+              "vi": "Thịt thăn đà điểu nạc nướng hoàn hảo, phục vụ với sốt mọng.",
+              "tl": "Lean ostrich tenderloin na iniihaw nang perpekto, inihain na may berry reduction."
+            },
+            "price": 42,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "pan-seared-kingklip-7",
+            "name": {
+              "en": "Pan-Seared Kingklip",
+              "es": "Kingklip Sellado a la Sartén",
+              "zh-CN": "煎金克里普鱼",
+              "vi": "Cá Kingklip Áp Chảo",
+              "tl": "Pan-Seared Kingklip"
+            },
+            "description": {
+              "en": "Traditional South African deep-water white fish pan-seared with lemon butter sauce.",
+              "es": "Pescado blanco tradicional de aguas profundas de Sudáfrica sellado a la sartén con salsa de mantequilla y limón.",
+              "zh-CN": "传统南非深海白鱼煎至金黄，配柠檬黄油酱。",
+              "vi": "Cá trắng nước sâu truyền thống Nam Phi áp chảo với sốt bơ chanh.",
+              "tl": "Tradisyonal na South African deep-water white fish na pan-seared na may lemon butter sauce."
+            },
+            "price": 32,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "ribeye-steak-8",
+            "name": {
+              "en": "Ribeye Steak",
+              "es": "Bife de Chorizo / Ribeye",
+              "zh-CN": "肋眼牛排",
+              "vi": "Bít Tết Ribeye",
+              "tl": "Ribeye Steak"
+            },
+            "description": {
+              "en": "14oz Certified Angus Beef ribeye grilled over an open flame.",
+              "es": "Ribeye de res Certified Angus Beef de 14 oz a la parrilla a fuego abierto.",
+              "zh-CN": "14盎司认证安格斯牛肉肋眼，明火烤制。",
+              "vi": "Bít tết ribeye Thịt Bò Angus Chứng Nhận 14oz nướng trên lửa mở.",
+              "tl": "14oz Certified Angus Beef ribeye na iniihaw sa bukas na apoy."
+            },
+            "price": 44,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "desserts-3",
+        "name": {
+          "en": "Desserts",
+          "es": "Postres",
+          "zh-CN": "甜点",
+          "vi": "Tráng Miệng",
+          "tl": "Mga Dessert"
+        },
+        "items": [
+          {
+            "id": "malva-pudding-1",
+            "name": {
+              "en": "Malva Pudding",
+              "es": "Pudín Malva",
+              "zh-CN": "马尔瓦布丁",
+              "vi": "Bánh Pudding Malva",
+              "tl": "Malva Pudding"
+            },
+            "description": {
+              "en": "Sweet spongy apricot pudding served warm with vanilla bean custard.",
+              "es": "Dulce pudín esponjoso de albaricoque servido tibio con natilla de vainilla.",
+              "zh-CN": "甜美松软的杏酱布丁，温热上桌，配香草豆蛋奶酱。",
+              "vi": "Bánh pudding mơ xốp ngọt phục vụ ấm với kem vani.",
+              "tl": "Matamis at malambot na apricot pudding na inihain nang mainit na may vanilla bean custard."
+            },
+            "price": 9.5,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "milktart-2",
+            "name": {
+              "en": "Milktart",
+              "es": "Tarta de Leche",
+              "zh-CN": "南非牛奶挞",
+              "vi": "Bánh Tart Sữa",
+              "tl": "Milktart"
+            },
+            "description": {
+              "en": "Traditional South African sweet pastry crust filled with a creamy milk custard dusted with cinnamon.",
+              "es": "Costra de hojaldre dulce tradicional sudafricana rellena de una natilla de leche cremosa espolvoreada con canela.",
+              "zh-CN": "传统南非甜酥皮挞底，填满奶油牛奶蛋糊，撒上肉桂粉。",
+              "vi": "Vỏ bánh ngọt truyền thống Nam Phi nhân kem sữa rắc bột quế.",
+              "tl": "Tradisyonal na South African sweet pastry crust na puno ng creamy milk custard na may pulbos na cinnamon."
+            },
+            "price": 8.5,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "chocolate-volcano-3",
+            "name": {
+              "en": "Chocolate Volcano",
+              "es": "Volcán de Chocolate",
+              "zh-CN": "巧克力熔岩蛋糕",
+              "vi": "Bánh Núi Lửa Sô Cô La",
+              "tl": "Chocolate Volcano"
+            },
+            "description": {
+              "en": "Warm chocolate cake with a molten chocolate center, served with vanilla ice cream.",
+              "es": "Pastel de chocolate tibio con centro de chocolate fundido, servido con helado de vainilla.",
+              "zh-CN": "温热巧克力蛋糕配流心巧克力中心，附带香草冰淇淋。",
+              "vi": "Bánh sô cô la ấm với nhân sô cô la chảy, phục vụ kèm kem vani.",
+              "tl": "Mainit na chocolate cake na may natunaw na chocolate center, inihain na may vanilla ice cream."
+            },
+            "price": 10,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "koeksisters-4",
+            "name": {
+              "en": "Koeksisters",
+              "es": "Koeksisters",
+              "zh-CN": "南非蜜糖麻花",
+              "vi": "Bánh Koeksisters",
+              "tl": "Koeksisters"
+            },
+            "description": {
+              "en": "Traditional South African braided dough pastry infused with syrup and spices.",
+              "es": "Pastelería de masa trenzada tradicional sudafricana infusionada con almíbar y especias.",
+              "zh-CN": "传统南非辫子面团糕点，浸泡在糖浆和香料中。",
+              "vi": "Bánh bột nhào bện truyền thống Nam Phi ngấm si rô và gia vị.",
+              "tl": "Tradisyonal na South African braided dough pastry na may syrup at spices."
+            },
+            "price": 7.5,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "sides-4",
+        "name": {
+          "en": "Sides",
+          "es": "Acompañamientos",
+          "zh-CN": "配菜",
+          "vi": "Món Phụ",
+          "tl": "Mga Tagiliran"
+        },
+        "items": [
+          {
+            "id": "chakalaka-pap-1",
+            "name": {
+              "en": "Chakalaka & Pap",
+              "es": "Chakalaka y Pap",
+              "zh-CN": "查卡拉卡蔬菜配玉米粥",
+              "vi": "Chakalaka và Pap",
+              "tl": "Chakalaka at Pap"
+            },
+            "description": {
+              "en": "Traditional spiced vegetable relish served with white corn maize meal.",
+              "es": "Salsa de verduras especiada tradicional servida con harina de maíz blanco.",
+              "zh-CN": "传统香料蔬菜什锦酱，配白玉米粉粥。",
+              "vi": "Món rau củ trộn gia vị truyền thống phục vụ với bột ngô trắng.",
+              "tl": "Tradisyonal na spiced vegetable relish na inihain na may white corn maize meal."
+            },
+            "price": 6,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "sweet-potato-mash-2",
+            "name": {
+              "en": "Sweet Potato Mash",
+              "es": "Puré de Boniato",
+              "zh-CN": "红薯泥",
+              "vi": "Khoai Lang Nghiền",
+              "tl": "Sweet Potato Mash"
+            },
+            "description": {
+              "en": "Creamy whipped sweet potatoes with a hint of cinnamon and brown sugar.",
+              "es": "Camotes batidos cremosos con un toque de canela y azúcar morena.",
+              "zh-CN": "绵密打发红薯泥，带有一丝肉桂和红糖味。",
+              "vi": "Khoai lang đánh kem mịn với chút quế và đường nâu.",
+              "tl": "Creamy whipped sweet potatoes na may kaunting cinnamon at brown sugar."
+            },
+            "price": 6,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "peli-peli-fries-3",
+            "name": {
+              "en": "Peli Peli Fries",
+              "es": "Papas Fritas Peli Peli",
+              "zh-CN": "佩利佩利薯条",
+              "vi": "Khoai Tây Chiên Peli Peli",
+              "tl": "Peli Peli Fries"
+            },
+            "description": {
+              "en": "Crispy french fries tossed in our signature peli peli seasoning.",
+              "es": "Papas fritas crujientes sazonadas con nuestro condimento característico peli peli.",
+              "zh-CN": "香脆薯条，裹上我们标志性的佩利佩利调味料。",
+              "vi": "Khoai tây chiên giòn xóc với gia vị peli peli đặc trưng của chúng tôi.",
+              "tl": "Malutong na french fries na hinaluan ng aming signature peli peli seasoning."
+            },
+            "price": 5.5,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "garlic-bread-4",
+            "name": {
+              "en": "Garlic Bread",
+              "es": "Pan de Ajo",
+              "zh-CN": "大蒜面包",
+              "vi": "Bánh Mì Tơ",
+              "tl": "Garlic Bread"
+            },
+            "description": {
+              "en": "Freshly baked bread brushed with rich garlic and herb butter.",
+              "es": "Pan recién horneado untado con rica mantequilla de ajo y hierbas.",
+              "zh-CN": "新鲜出炉的面包，刷上浓郁的蒜香草黄油。",
+              "vi": "Bánh mì mới nướng phết bơ tỏi và thảo mộc đậm đà.",
+              "tl": "Sariwang lutong tinapay na pinahiran ng masaganang garlic at herb butter."
+            },
+            "price": 5,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "truluck-s-ocean-s-finest-seafood-and-crab-houston",
+    "name": "Truluck's Ocean's Finest Seafood and Crab",
+    "city": "Houston",
+    "state": "TX",
+    "neighborhood": "Galleria / Uptown",
+    "zip": "77056",
+    "address": "5350 Westheimer Rd",
+    "phone": "(713) 783-7270",
+    "openingHours": {
+      "mon": {
+        "open": "16:30",
+        "close": "21:00"
+      },
+      "tue": {
+        "open": "16:30",
+        "close": "21:00"
+      },
+      "wed": {
+        "open": "16:30",
+        "close": "21:00"
+      },
+      "thu": {
+        "open": "16:30",
+        "close": "21:00"
+      },
+      "fri": {
+        "open": "16:30",
+        "close": "22:00"
+      },
+      "sat": {
+        "open": "16:30",
+        "close": "22:00"
+      },
+      "sun": {
+        "open": "16:00",
+        "close": "21:00"
+      }
+    },
+    "lastVerified": "2027-01-01",
+    "sourceUrl": "https://trulucks.com/locations/houston-texas/",
+    "isPlaceholder": false,
+    "categories": [
+      {
+        "id": "first-course-1",
+        "name": {
+          "en": "First Course",
+          "es": "Primer Plato",
+          "zh-CN": "头盘",
+          "vi": "Món Khai Vị",
+          "tl": "Unang Kurso"
+        },
+        "items": [
+          {
+            "id": "prime-beef-meatballs-1",
+            "name": {
+              "en": "Prime Beef Meatballs",
+              "es": "Albóndigas de Res Prime",
+              "zh-CN": "优选牛肉丸",
+              "vi": "Thịt Viên Bò Thượng Hạng",
+              "tl": "Prime Beef Meatballs"
+            },
+            "description": {
+              "en": "Sherry-mushroom cream sauce",
+              "es": "Salsa de crema de jerez y champiñones",
+              "zh-CN": "雪莉酒蘑菇奶油酱",
+              "vi": "Sốt kem rượu sherry và nấm",
+              "tl": "Sherry-mushroom cream sauce"
+            },
+            "price": 24,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "jumbo-lump-crab-cake-2",
+            "name": {
+              "en": "Jumbo Lump Crab Cake",
+              "es": "Pastel de Jaiba Colosal",
+              "zh-CN": "巨型珍宝蟹饼",
+              "vi": "Bánh Cua Khổng Lồ",
+              "tl": "Jumbo Lump Crab Cake"
+            },
+            "description": {
+              "en": "Dilly mustard sauce, Cajun coleslaw",
+              "es": "Salsa de mostaza con eneldo, ensalada de repollo Cajun",
+              "zh-CN": "刁草芥末酱，卡津卷心菜沙拉",
+              "vi": "Sốt mù tạt thì là, salad bắp cải Cajun",
+              "tl": "Dilly mustard sauce, Cajun coleslaw"
+            },
+            "price": 31,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "prime-beef-tartare-3",
+            "name": {
+              "en": "Prime Beef Tartare",
+              "es": "Tartar de Res Prime",
+              "zh-CN": "优选牛肉塔塔",
+              "vi": "Bò Tartare Thượng Hạng",
+              "tl": "Prime Beef Tartare"
+            },
+            "description": {
+              "en": "Hand-chopped filet mignon, quail egg, capers, toasted brioche",
+              "es": "Filete mignon picado a mano, huevo de codorniz, alcaparras, brioche tostado",
+              "zh-CN": "手工切碎菲力牛排，鹌鹑蛋，酸豆，烤布里欧修面包",
+              "vi": "Thịt thăn bò băm thủ công, trứng cút, nụ bạch hoa, bánh brioche nướng",
+              "tl": "Hand-chopped filet mignon, quail egg, capers, toasted brioche"
+            },
+            "price": 29,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "oysters-on-the-half-shell-4",
+            "name": {
+              "en": "Oysters on the Half Shell",
+              "es": "Ostras en su Concha",
+              "zh-CN": "半壳生蚝",
+              "vi": "Hàu Sống Nửa Vỏ",
+              "tl": "Oysters on the Half Shell"
+            },
+            "description": {
+              "en": "Cocktail sauce, mignonette, fresh horseradish",
+              "es": "Salsa cóctel, mignonette, rábano picante fresco",
+              "zh-CN": "鸡尾酒酱，红葱头醋汁，新鲜辣根",
+              "vi": "Sốt cocktail, sốt mignonette, cải ngựa tươi",
+              "tl": "Cocktail sauce, mignonette, fresh horseradish"
+            },
+            "price": 26,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "ahi-tuna-tartare-5",
+            "name": {
+              "en": "Ahi Tuna Tartare",
+              "es": "Tartar de Atún Ahi",
+              "zh-CN": "阿希金枪鱼塔塔",
+              "vi": "Cá Ngừ Ahi Tartare",
+              "tl": "Ahi Tuna Tartare"
+            },
+            "description": {
+              "en": "Avocado, ginger, sesame, wonton crisps",
+              "es": "Aguacate, jengibre, sésamo, crujientes de wonton",
+              "zh-CN": "牛油果，生姜，芝麻，馄饨脆片",
+              "vi": "Bơ, gừng, mè, bánh hoành thánh chiên giòn",
+              "tl": "Avocado, ginger, sesame, wonton crisps"
+            },
+            "price": 28,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "steamed-prince-edward-island-mussels-6",
+            "name": {
+              "en": "Steamed Prince Edward Island Mussels",
+              "es": "Mejillones de la Isla del Príncipe Eduardo al Vapor",
+              "zh-CN": "蒸爱德华王子岛青口贝",
+              "vi": "Vẹm Đảo Prince Edward Hấp",
+              "tl": "Steamed Prince Edward Island Mussels"
+            },
+            "description": {
+              "en": "White wine, garlic, shallots, grilled bread",
+              "es": "Vino blanco, ajo, chalotes, pan a la parrilla",
+              "zh-CN": "白葡萄酒，大蒜，红葱头，烤面包",
+              "vi": "Vang trắng, tỏi, hành tím, bánh mì nướng",
+              "tl": "White wine, garlic, shallots, grilled bread"
+            },
+            "price": 23,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "soup-salads-2",
+        "name": {
+          "en": "Soup & Salads",
+          "es": "Sopa y Ensaladas",
+          "zh-CN": "汤与沙拉",
+          "vi": "Súp & Salad",
+          "tl": "Sabaw at Mga Salad"
+        },
+        "items": [
+          {
+            "id": "south-african-lobster-bisque-1",
+            "name": {
+              "en": "South African Lobster Bisque",
+              "es": "Bisque de Langosta de Sudáfrica",
+              "zh-CN": "南非龙虾浓汤",
+              "vi": "Súp Kem Tôm Hùm Nam Phi",
+              "tl": "South African Lobster Bisque"
+            },
+            "description": {
+              "en": "Rich lobster broth, cream, a splash of sherry",
+              "es": "Caldo rico de langosta, crema, un toque de jerez",
+              "zh-CN": "浓郁龙虾高汤，奶油，少许雪莉酒",
+              "vi": "Nước dùng tôm hùm đậm đà, kem, chút rượu sherry",
+              "tl": "Rich lobster broth, cream, a splash of sherry"
+            },
+            "price": 19,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "truluck-s-caesar-salad-2",
+            "name": {
+              "en": "Truluck's Caesar Salad",
+              "es": "Ensalada César Truluck's",
+              "zh-CN": "Truluck's凯撒沙拉",
+              "vi": "Salad Caesar Truluck's",
+              "tl": "Truluck's Caesar Salad"
+            },
+            "description": {
+              "en": "Romaine hearts, parmesan, garlic croutons, house dressing",
+              "es": "Corazones de lechuga romana, parmesano, picatostes de ajo, aderezo de la casa",
+              "zh-CN": "罗马生菜心，帕玛森芝士，大蒜面包丁，自制酱汁",
+              "vi": "Xà lách romaine, phô mai parmesan, bánh mì nướng tỏi, sốt đặc biệt",
+              "tl": "Romaine hearts, parmesan, garlic croutons, house dressing"
+            },
+            "price": 16,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "classic-wedge-salad-3",
+            "name": {
+              "en": "Classic Wedge Salad",
+              "es": "Ensalada Wedge Clásica",
+              "zh-CN": "经典冰山生菜沙拉",
+              "vi": "Salad Xà Lách Iceberg Cổ Điển",
+              "tl": "Classic Wedge Salad"
+            },
+            "description": {
+              "en": "Iceberg lettuce, bacon, tomatoes, blue cheese dressing",
+              "es": "Lechuga iceberg, tocino, tomates, aderezo de queso azul",
+              "zh-CN": "冰山生菜，培根，番茄，蓝纹奶酪酱",
+              "vi": "Xà lách iceberg, thịt xông khói, cà chua, sốt phô mai xanh",
+              "tl": "Iceberg lettuce, bacon, tomatoes, blue cheese dressing"
+            },
+            "price": 17,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "sonoma-greens-salad-4",
+            "name": {
+              "en": "Sonoma Greens Salad",
+              "es": "Ensalada Sonoma Greens",
+              "zh-CN": "索诺玛绿叶沙拉",
+              "vi": "Salad Rau Xanh Sonoma",
+              "tl": "Sonoma Greens Salad"
+            },
+            "description": {
+              "en": "Local greens, spicy pecans, goat cheese, apples, champagne vinaigrette",
+              "es": "Verdes locales, pacanas picantes, queso de cabra, manzanas, vinagreta de champaña",
+              "zh-CN": "本地绿叶菜，香辣山核桃，山羊奶酪，苹果，香槟油醋汁",
+              "vi": "Rau xanh địa phương, hồ đào cay, phô mai dê, táo, sốt giấm champagne",
+              "tl": "Local greens, spicy pecans, goat cheese, apples, champagne vinaigrette"
+            },
+            "price": 16,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "fresh-catch-seafood-3",
+        "name": {
+          "en": "Fresh Catch & Seafood",
+          "es": "Pesca Fresca y Mariscos",
+          "zh-CN": "鲜鱼与海鲜",
+          "vi": "Hải Sản Tươi Sống",
+          "tl": "Sariwang Huli at Seafood"
+        },
+        "items": [
+          {
+            "id": "miso-glazed-chilean-sea-bass-1",
+            "name": {
+              "en": "Miso-Glazed Chilean Sea Bass",
+              "es": "Lubina Chilena Glaseada con Miso",
+              "zh-CN": "味噌智利海鲈鱼",
+              "vi": "Cá Tuyển Chile Sốt Miso",
+              "tl": "Miso-Glazed Chilean Sea Bass"
+            },
+            "description": {
+              "en": "Emmer wheat, shiitake mushrooms, baby bok choy, broth",
+              "es": "Trigo emmer, champiñones shiitake, baby bok choy, caldo",
+              "zh-CN": "二粒小麦，香菇，小白菜，高汤",
+              "vi": "Lúa mì emmer, nấm hương, cải chip non, nước dùng",
+              "tl": "Emmer wheat, shiitake mushrooms, baby bok choy, broth"
+            },
+            "price": 62,
+            "dietaryTags": [],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "pan-seared-salmon-2",
+            "name": {
+              "en": "Pan-Seared Salmon",
+              "es": "Salmón Sellado a la Sartén",
+              "zh-CN": "煎三文鱼",
+              "vi": "Cá Hồi Áp Chảo",
+              "tl": "Pan-Seared Salmon"
+            },
+            "description": {
+              "en": "Sustainable salmon, seasonal preparation and accompaniment",
+              "es": "Salmón sostenible, preparación y acompañamiento de temporada",
+              "zh-CN": "可持续三文鱼，季节性烹制与配菜",
+              "vi": "Cá hồi bền vững, cách chế biến và món ăn kèm theo mùa",
+              "tl": "Sustainable salmon, seasonal preparation and accompaniment"
+            },
+            "price": 48,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "pan-seared-diver-scallops-3",
+            "name": {
+              "en": "Pan-Seared Diver Scallops",
+              "es": "Vieiras de Buceo Selladas",
+              "zh-CN": "煎潜水海扇贝",
+              "vi": "Sò Điệp Áp Chảo",
+              "tl": "Pan-Seared Diver Scallops"
+            },
+            "description": {
+              "en": "Creamy parmesan risotto, sweet corn, truffle reduction",
+              "es": "Risotto cremoso de parmesano, maíz dulce, reducción de trufa",
+              "zh-CN": "奶油帕玛森意饭，甜玉米，松露浓缩汁",
+              "vi": "Risotto phô mai parmesan kem, bắp ngọt, sốt truffle cô đặc",
+              "tl": "Creamy parmesan risotto, sweet corn, truffle reduction"
+            },
+            "price": 54,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "south-african-lobster-tail-4",
+            "name": {
+              "en": "South African Lobster Tail",
+              "es": "Cola de Langosta de Sudáfrica",
+              "zh-CN": "南非龙虾尾",
+              "vi": "Đuôi Tôm Hùm Nam Phi",
+              "tl": "South African Lobster Tail"
+            },
+            "description": {
+              "en": "Broiled, drawn butter, lemon",
+              "es": "Asado, mantequilla derretida, limón",
+              "zh-CN": "烤，溶化黄油，柠檬",
+              "vi": "Nướng lò, bơ tan chảy, chanh",
+              "tl": "Broiled, drawn butter, lemon"
+            },
+            "price": 85,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "jumbo-florida-stone-crab-claws-5",
+            "name": {
+              "en": "Jumbo Florida Stone Crab Claws",
+              "es": "Pinzas de Cangrejo Moro Gigantes de Florida",
+              "zh-CN": "佛罗里达巨型石蟹爪",
+              "vi": "Càng Cua Đá Florida Khổng Lồ",
+              "tl": "Jumbo Florida Stone Crab Claws"
+            },
+            "description": {
+              "en": "Pre-cracked, mustard sauce, iced",
+              "es": "Pre-agrietadas, salsa de mostaza, en hielo",
+              "zh-CN": "已敲开，芥末酱，冰镇",
+              "vi": "Đã đập vỏ sẵn, sốt mù tạt, ướp đá",
+              "tl": "Pre-cracked, mustard sauce, iced"
+            },
+            "price": null,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "steaks-chops-4",
+        "name": {
+          "en": "Steaks & Chops",
+          "es": "Carnes y Chuletas",
+          "zh-CN": "牛排与排类",
+          "vi": "Bít Tết & Sườn Cừu",
+          "tl": "Mga Steaks at Chops"
+        },
+        "items": [
+          {
+            "id": "prime-filet-mignon-8-oz-1",
+            "name": {
+              "en": "Prime Filet Mignon 8 oz",
+              "es": "Filet Mignon Prime 8 oz",
+              "zh-CN": "优选菲力牛排 8盎司",
+              "vi": "Thịt Thăn Bò Thượng Hạng 8 oz",
+              "tl": "Prime Filet Mignon 8 oz"
+            },
+            "description": {
+              "en": "Center-cut, incredibly tender, broiled to perfection",
+              "es": "Corte central, increíblemente tierno, asado a la perfección",
+              "zh-CN": "中心切块，极其鲜嫩，完美烤制",
+              "vi": "Cắt phần giữa, cực kỳ mềm, nướng hoàn hảo",
+              "tl": "Center-cut, incredibly tender, broiled to perfection"
+            },
+            "price": 58,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "prime-bone-in-ribeye-18-oz-2",
+            "name": {
+              "en": "Prime Bone-In Ribeye 18 oz",
+              "es": "Ribeye con Hueso Prime 18 oz",
+              "zh-CN": "优选带骨肋眼牛排 18盎司",
+              "vi": "Bít Tết Sườn Bò Thượng Hạng Có Xương 18 oz",
+              "tl": "Prime Bone-In Ribeye 18 oz"
+            },
+            "description": {
+              "en": "Rich, marbled, full-flavored",
+              "es": "Rico, marmoleado, lleno de sabor",
+              "zh-CN": "丰富油花，风味浓郁",
+              "vi": "Đậm đà, nhiều vân mỡ, hương vị đậm đà",
+              "tl": "Rich, marbled, full-flavored"
+            },
+            "price": 76,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "prime-new-york-strip-14-oz-3",
+            "name": {
+              "en": "Prime New York Strip 14 oz",
+              "es": "New York Strip Prime 14 oz",
+              "zh-CN": "优选纽约客牛排 14盎司",
+              "vi": "Bít Tết New York Strip Thượng Hạng 14 oz",
+              "tl": "Prime New York Strip 14 oz"
+            },
+            "description": {
+              "en": "Firm texture, rich beef flavor",
+              "es": "Textura firme, rico sabor a carne",
+              "zh-CN": "肉质紧实，浓郁牛肉风味",
+              "vi": "Kết cấu săn chắc, hương vị thịt bò đậm đà",
+              "tl": "Firm texture, rich beef flavor"
+            },
+            "price": 68,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "american-wagyu-filet-6-oz-4",
+            "name": {
+              "en": "American Wagyu Filet 6 oz",
+              "es": "Filete Wagyu Americano 6 oz",
+              "zh-CN": "美国和牛菲力 6盎司",
+              "vi": "Thịt Thăn Bò Wagyu Mỹ 6 oz",
+              "tl": "American Wagyu Filet 6 oz"
+            },
+            "description": {
+              "en": "Exceptional marbling and melt-in-your-mouth tenderness",
+              "es": "Marmoleado excepcional y ternura que se deshace en la boca",
+              "zh-CN": "卓越的油花分布，入口即化",
+              "vi": "Vân mỡ tuyệt hảo và mềm tan trong miệng",
+              "tl": "Exceptional marbling and melt-in-your-mouth tenderness"
+            },
+            "price": 89,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      },
+      {
+        "id": "accompaniments-5",
+        "name": {
+          "en": "Accompaniments",
+          "es": "Acompañamientos",
+          "zh-CN": "配菜",
+          "vi": "Món Ăn Kèm",
+          "tl": "Mga Pampasagana"
+        },
+        "items": [
+          {
+            "id": "creamed-spinach-1",
+            "name": {
+              "en": "Creamed Spinach",
+              "es": "Espinacas a la Crema",
+              "zh-CN": "奶油菠菜",
+              "vi": "Rau Bina Trộn Kem",
+              "tl": "Creamed Spinach"
+            },
+            "description": {
+              "en": "Béchamel, parmesan, garlic",
+              "es": "Bechamel, parmesano, ajo",
+              "zh-CN": "白酱，帕玛森芝士，大蒜",
+              "vi": "Sốt béchamel, phô mai parmesan, tỏi",
+              "tl": "Béchamel, parmesan, garlic"
+            },
+            "price": 15,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "au-gratin-potatoes-2",
+            "name": {
+              "en": "Au Gratin Potatoes",
+              "es": "Papas Gratinadas",
+              "zh-CN": "芝士焗土豆",
+              "vi": "Khoai Tây Phô Mai Đút Lò",
+              "tl": "Au Gratin Potatoes"
+            },
+            "description": {
+              "en": "Gruyere, cheddar, cream, crispy shallots",
+              "es": "Gruyère, cheddar, crema, chalotes crujientes",
+              "zh-CN": "格鲁耶尔芝士，切达芝士，奶油，香脆红葱头",
+              "vi": "Phô mai gruyere, cheddar, kem, hành tím chiên giòn",
+              "tl": "Gruyere, cheddar, cream, crispy shallots"
+            },
+            "price": 16,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "truffled-mac-cheese-3",
+            "name": {
+              "en": "Truffled Mac & Cheese",
+              "es": "Mac & Cheese con Trufa",
+              "zh-CN": "松露芝士通心粉",
+              "vi": "Mì Macaroni Phô Mai Truffle",
+              "tl": "Truffled Mac & Cheese"
+            },
+            "description": {
+              "en": "Cavatappi pasta, rich cheese sauce, black truffle",
+              "es": "Pasta cavatappi, salsa de queso rica, trufa negra",
+              "zh-CN": "螺旋通心粉，浓郁芝士酱，黑松露",
+              "vi": "Mì cavatappi, sốt phô mai đậm đà, nấm truffle đen",
+              "tl": "Cavatappi pasta, rich cheese sauce, black truffle"
+            },
+            "price": 18,
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "roasted-brussels-sprouts-4",
+            "name": {
+              "en": "Roasted Brussels Sprouts",
+              "es": "Coles de Bruselas Asadas",
+              "zh-CN": "烤抱子甘蓝",
+              "vi": "Bắp Cải Tí Hon Nướng",
+              "tl": "Roasted Brussels Sprouts"
+            },
+            "description": {
+              "en": "Bacon jam, aged parmesan",
+              "es": "Mermelada de tocino, parmesano añejo",
+              "zh-CN": "培根果酱，陈年帕玛森芝士",
+              "vi": "Mứt thịt xông khói, phô mai parmesan ủ lâu năm",
+              "tl": "Bacon jam, aged parmesan"
+            },
+            "price": 15,
+            "dietaryTags": [
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          },
+          {
+            "id": "jumbo-asparagus-5",
+            "name": {
+              "en": "Jumbo Asparagus",
+              "es": "Espárragos Gigantes",
+              "zh-CN": "巨型芦笋",
+              "vi": "Măng Tây Lớn",
+              "tl": "Jumbo Asparagus"
+            },
+            "description": {
+              "en": "Grilled or steamed, hollandaise or extra virgin olive oil",
+              "es": "A la parrilla o al vapor, holandesa o aceite de oliva virgen extra",
+              "zh-CN": "烤或蒸，荷兰酱或特级初榨橄榄油",
+              "vi": "Nướng hoặc hấp, sốt hollandaise hoặc dầu ô liu nguyên chất",
+              "tl": "Grilled or steamed, hollandaise or extra virgin olive oil"
+            },
+            "price": 15,
+            "dietaryTags": [
+              "vegetarian",
+              "gluten-free"
+            ],
+            "imageUrl": null,
+            "imageAlt": null
+          }
+        ]
+      }
+    ]
   }
 ];
