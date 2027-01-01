@@ -98,7 +98,7 @@ async function callGeminiWithRetry(prompt, enableSearch = true) {
 
         const data = await res.json();
 
-        if (!res.ok && useSearch && res.status !== 503 && res.status !== 429) {
+        if (!res.ok && useSearch && res.status !== 503) {
           lastError = data;
           continue;
         }
