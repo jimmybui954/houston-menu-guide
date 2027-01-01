@@ -231,13 +231,18 @@ function RestaurantDetailPage() {
 
 
 {item.name}
+
 {item.price}
+
 {item.category}
 {item.description && {item.description}}
 {item.dietary.length > 0 && (
 
 {item.dietary.map((tag: string, idx: number) => (
-<span key={${item.id}-tag-${idx}} className="rounded bg-slate-100 px-2 py-0.5 text-xs font-medium text-slate-700">
+<span
+key={${item.id}-tag-${idx}}
+className="rounded bg-slate-100 px-2 py-0.5 text-xs font-medium text-slate-700"
+>
 {tag}
 
 ))}
