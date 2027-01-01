@@ -1,47 +1,5 @@
 [
   {
-    "name": "Veracruz All Natural",
-    "city": "Austin",
-    "address": "1704 E Cesar Chavez St",
-    "cuisine": "Tacos"
-  },
-  {
-    "name": "Leroy and Lewis Barbecue",
-    "city": "Austin",
-    "address": "121 Elizabeth St",
-    "cuisine": "Barbecue"
-  },
-  {
-    "name": "InterStellar BBQ",
-    "city": "Austin",
-    "address": "12233 Ranch Rd 620 N",
-    "cuisine": "Barbecue"
-  },
-  {
-    "name": "Suerte",
-    "city": "Austin",
-    "address": "1800 E 6th St",
-    "cuisine": "Mexican"
-  },
-  {
-    "name": "Este",
-    "city": "Austin",
-    "address": "2113 E Yager Ln",
-    "cuisine": "Coastal Mexican"
-  },
-  {
-    "name": "Pondicheri",
-    "city": "Austin",
-    "address": "3801 N Capital of Texas Hwy",
-    "cuisine": "Indian"
-  },
-  {
-    "name": "Mattie's",
-    "city": "Austin",
-    "address": "811 W Live Oak St",
-    "cuisine": "Southern"
-  },
-  {
     "name": "Mongers Market + Kitchen",
     "city": "Austin",
     "address": "2401 Manor Rd",
