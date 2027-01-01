@@ -50,6 +50,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 function slugify(str) {
   return (
     String(str || "item")
+      .replace(/^\/?restaurants\//i, "")
       .toLowerCase()
       .replace(/[^a-z0-9]+/g, "-")
       .replace(/^-|-$/g, "") || "item"
@@ -275,7 +276,7 @@ async function scoutFullMenu(target) {
       '" at "' +
       locationText +
       '".',
-    "Extract as many real menu items and exact USD prices as available (at least 20 items across categories if available).",
+    "Extract as many real menu items and exact USD prices as available (at least 20 items across categories like Appetizers, Entrees, Drinks, and Desserts if available).",
     "Never invent prices—use null if a price is not listed.",
     'Use 24-hour "HH:MM" format for openingHours (or null if closed that day).',
     'Allowed dietaryTags values ONLY: "vegetarian", "vegan", "gluten-free", "halal".',
@@ -294,7 +295,7 @@ async function scoutFullMenu(target) {
     '  "openingHours": {',
     '    "mon": { "open": "11:00", "close": "22:00" },',
     '    "tue": { "open": "11:00", "close": "22:00" },',
-    '    "wed": { "open": "11:00", "close": "22:00" },',
+'    "wed": { "open": "11:00", "close": "22:00" },',
 '    "thu": { "open": "11:00", "close": "22:00" },',
 '    "fri": { "open": "11:00", "close": "23:00" },',
 '    "sat": { "open": "11:00", "close": "23:00" },',
@@ -311,6 +312,14 @@ async function scoutFullMenu(target) {
 '          "dietaryTags": ["gluten-free"]',
 "        }",
 "      ]",
+"    },",
+"    {",
+'      "name": { "en": "Entrees", "es": "Platos principales", "zh-CN": "主菜", "vi": "Món chính", "tl": "Pangunahing ulam" },',
+'      "items": []',
+"    },",
+"    {",
+'      "name": { "en": "Drinks", "es": "Bebidas", "zh-CN": "饮料", "vi": "Đồ uống", "tl": "Inumin" },',
+'      "items": []',
 "    }",
 "  ]",
 "}",
