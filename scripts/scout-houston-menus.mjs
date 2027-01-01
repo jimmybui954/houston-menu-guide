@@ -111,7 +111,7 @@ function toStrictRestaurantMenu(raw) {
                   return {
                     id: it.id
                       ? slugify(it.id)
-                      : `${slugify(itemNameEn)}-${iIdx + 1}`,
+                      : slugify(itemNameEn) + "-" + (iIdx + 1),
                     name: toLocalizedText(it.name),
                     description: toLocalizedText(it.description),
                     price:
@@ -132,7 +132,7 @@ function toStrictRestaurantMenu(raw) {
           return {
             id: cat?.id
               ? slugify(cat.id)
-              : `${slugify(catNameEn)}-${cIdx + 1}`,
+              : slugify(catNameEn) + "-" + (cIdx + 1),
             name: toLocalizedText(cat?.name || "Menu"),
             items,
           };
@@ -141,7 +141,7 @@ function toStrictRestaurantMenu(raw) {
     : [];
 
   return {
-    id: slugify(raw.id || `${raw.name}-${raw.city || "tx"}`),
+    id: slugify(raw.id || raw.name + "-" + (raw.city || "tx")),
     name: String(raw.name || "Unknown Restaurant").trim(),
     city: String(raw.city || "Houston").trim(),
     state: "TX",
@@ -164,7 +164,8 @@ async function callGemini(prompt, enableSearch = true) {
   let lastError = null;
   const host = ["generativelanguage", "googleapis", "com"].join(".");
   for (const model of MODELS) {
-    const endpoint = `https://${host}/v1beta/models/${model}:generateContent?key=${API_KEY}`;
+    const endpoint =
+      "https://" + host + "/v1beta/models/" + model + ":generateContent?key=" + API_KEY;
     for (let attempt = 1; attempt <= 3; attempt++) {
       try {
         const body = {
@@ -189,7 +190,7 @@ async function callGemini(prompt, enableSearch = true) {
           continue;
         }
         if (!res.ok) {
-          throw new Error(`HTTP ${res.status}: ${await res.text()}`);
+          throw new Error("HTTP " + res.status + ": " + (await res.text()));
         }
 
         const data = await res.json();
@@ -253,55 +254,63 @@ function isStale(lastVerified) {
 }
 
 async function discoverRestaurants(area) {
-  const prompt = `List 15 real, currently operating restaurants in ${area}.
-Return ONLY a JSON array of objects with exact keys:
-[{"name": "string", "city": "string", "neighborhood": "string", "zip": "string", "address": "string"}]`;
+  const prompt = [
+    "List 15 real, currently operating restaurants in " + area + ".",
+    "Return ONLY a JSON array of objects with exact keys:",
+    '[{"name": "string", "city": "string", "neighborhood": "string", "zip": "string", "address": "string"}]',
+  ].join("\n");
   const list = await callGemini(prompt, true);
   return Array.isArray(list) ? list : [];
 }
 
 async function scoutFullMenu(target) {
-  const prompt = `Find the official public menu, address, phone number, website URL, and opening hours for "${target.name}" at "${target.address || target.city + ", TX"}".
-Extract as many real menu items and exact USD prices as available (at least 20 items across categories if available).
-Never invent prices—use null if a price is not listed.
-Use 24-hour "HH:MM" format for openingHours (or null if closed that day).
-Allowed dietaryTags values ONLY: "vegetarian", "vegan", "gluten-free", "halal".
-Translate every category name, item name, and item description into English (en), Spanish (es), Simplified Chinese (zh-CN), Vietnamese (vi), and Tagalog (tl).
-
-Return ONLY a JSON object with this exact structure:
-{
-  "name": "${target.name}",
-  "city": "${target.city || "Houston"}",
-  "state": "TX",
-  "neighborhood": "${target.neighborhood || ""}",
-  "zip": "${target.zip || ""}",
-  "address": "${target.address || ""}",
-  "phone": "(XXX) XXX-XXXX",
-  "sourceUrl": "https://...",
-  "openingHours": {
-    "mon": { "open": "11:00", "close": "22:00" },
-    "tue": { "open": "11:00", "close": "22:00" },
-    "wed": { "open": "11:00", "close": "22:00" },
-    "thu": { "open": "11:00", "close": "22:00" },
-    "fri": { "open": "11:00", "close": "23:00" },
-    "sat": { "open": "11:00", "close": "23:00" },
-    "sun": null
-  },
-  "categories": [
-    {
-      "name": { "en": "Appetizers", "es": "Entradas", "zh-CN": "开胃菜", "vi": "Khai vị", "tl": "Pampagana" },
-      "items": [
-        {
-          "name": { "en": "...", "es": "...", "zh-CN": "...", "vi": "...", "tl": "..." },
-          "description": { "en": "...", "es": "...", "zh-CN": "...", "vi": "...", "tl": "..." },
-          "price": 12.99,
-          "dietaryTags": ["gluten-free"]
-        }
-      ]
-    }
-  ]
-}`;
-
+  const locationText = target.address || (target.city || "Houston") + ", TX";
+  const prompt = [
+    'Find the official public menu, address, phone number, website URL, and opening hours for "' +
+      target.name +
+      '" at "' +
+      locationText +
+      '".',
+    "Extract as many real menu items and exact USD prices as available (at least 20 items across categories if available).",
+    "Never invent prices—use null if a price is not listed.",
+    'Use 24-hour "HH:MM" format for openingHours (or null if closed that day).',
+    'Allowed dietaryTags values ONLY: "vegetarian", "vegan", "gluten-free", "halal".',
+    "Translate every category name, item name, and item description into English (en), Spanish (es), Simplified Chinese (zh-CN), Vietnamese (vi), and Tagalog (tl).",
+    "",
+    "Return ONLY a JSON object with this exact structure:",
+    "{",
+    '  "name": ' + JSON.stringify(target.name) + ",",
+    '  "city": ' + JSON.stringify(target.city || "Houston") + ",",
+    '  "state": "TX",',
+    '  "neighborhood": ' + JSON.stringify(target.neighborhood || "") + ",",
+    '  "zip": ' + JSON.stringify(target.zip || "") + ",",
+    '  "address": ' + JSON.stringify(target.address || "") + ",",
+    '  "phone": "(XXX) XXX-XXXX",',
+    '  "sourceUrl": "https://...",',
+    '  "openingHours": {',
+    '    "mon": { "open": "11:00", "close": "22:00" },',
+    '    "tue": { "open": "11:00", "close": "22:00" },',
+    '    "wed": { "open": "11:00", "close": "22:00" },',
+    '    "thu": { "open": "11:00", "close": "22:00" },',
+    '    "fri": { "open": "11:00", "close": "23:00" },',
+    '    "sat": { "open": "11:00", "close": "23:00" },',
+    '    "sun": null',
+    "  },",
+'  "categories": [',
+"    {",
+'      "name": { "en": "Appetizers", "es": "Entradas", "zh-CN": "开胃菜", "vi": "Khai vị", "tl": "Pampagana" },',
+'      "items": [',
+"        {",
+'          "name": { "en": "...", "es": "...", "zh-CN": "...", "vi": "...", "tl": "..." },',
+'          "description": { "en": "...", "es": "...", "zh-CN": "...", "vi": "...", "tl": "..." },',
+'          "price": 12.99,',
+'          "dietaryTags": ["gluten-free"]',
+"        }",
+"      ]",
+"    }",
+"  ]",
+"}",
+].join("\n");
 const raw = await callGemini(prompt, true);
 return toStrictRestaurantMenu({ ...target, ...raw });
 }
@@ -354,7 +363,9 @@ const lines = [
 "  categories: MenuCategory[];",
 "}",
 "",
-export const houstonMenus: RestaurantMenu[] = ${JSON.stringify(menus, null, 2)};,
+"export const houstonMenus: RestaurantMenu[] = " +
+JSON.stringify(menus, null, 2) +
+";",
 "",
 ];
 fs.mkdirSync(path.dirname(MENU_FILE), { recursive: true });
@@ -367,15 +378,15 @@ let queue = loadJson(QUEUE_FILE, []);
 const progress = loadJson(PROGRESS_FILE, { areaIndex: 0 });
 if (queue.length < BATCH_SIZE) {
 const area = TEXAS_AREAS[progress.areaIndex % TEXAS_AREAS.length];
-console.log(Discovering restaurants in: ${area});
+console.log("Discovering restaurants in: " + area);
 const discovered = await discoverRestaurants(area);
 const seenIds = new Set([
 ...menuMap.keys(),
-...queue.map((q) => slugify(${q.name}-${q.city || "tx"})),
+...queue.map((q) => slugify(q.name + "-" + (q.city || "tx"))),
 ]);
 for (const r of discovered) {
 if (!r?.name) continue;
-const id = slugify(${r.name}-${r.city || "tx"});
+const id = slugify(r.name + "-" + (r.city || "tx"));
 if (!seenIds.has(id)) {
 queue.push(r);
 seenIds.add(id);
@@ -395,23 +406,25 @@ for (const r of refreshTargets) {
 if (batch.length >= BATCH_SIZE) break;
 batch.push(r);
 }
-console.log(Scouting ${batch.length} restaurants this run...);
+console.log("Scouting " + batch.length + " restaurants this run...");
 for (const target of batch) {
 try {
 const fullMenu = await scoutFullMenu(target);
 if (countItems(fullMenu) > 0) {
 menuMap.set(fullMenu.id, fullMenu);
-console.log(Saved: ${fullMenu.name} (${countItems(fullMenu)} items));
+console.log(
+"Saved: " + fullMenu.name + " (" + countItems(fullMenu) + " items)"
+);
 }
 await sleep(1200);
 } catch (err) {
-console.error(Failed ${target.name}:, err.message);
+console.error("Failed " + target.name + ":", err.message);
 }
 }
 saveJson(QUEUE_FILE, queue);
 writeMenusFile(Array.from(menuMap.values()));
 console.log(
-Done. Total verified restaurants in houstonMenus.ts: ${menuMap.size}
+"Done. Total verified restaurants in houstonMenus.ts: " + menuMap.size
 );
 }
 main().catch((err) => {
