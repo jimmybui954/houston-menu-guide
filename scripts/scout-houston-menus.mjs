@@ -39,7 +39,7 @@ const TEXAS_AREAS = [
 const MODELS = [
   "gemini-3.5-flash-lite",
   "gemini-2.5-flash-lite",
-  "gemini-2.5-flash",
+  "gemini-3.5-flash",
 ];
 
 const VALID_TAGS = new Set(["vegetarian", "vegan", "gluten-free", "halal"]);
@@ -163,43 +163,47 @@ function toStrictRestaurantMenu(raw) {
 async function callGemini(prompt, enableSearch = true) {
   let lastError = null;
   const host = ["generativelanguage", "googleapis", "com"].join(".");
+  const searchModes = enableSearch ? [true, false] : [false];
+
   for (const model of MODELS) {
     const endpoint =
       "https://" + host + "/v1beta/models/" + model + ":generateContent?key=" + API_KEY;
-    for (let attempt = 1; attempt <= 3; attempt++) {
-      try {
-        const body = {
-          contents: [{ parts: [{ text: prompt }] }],
-          generationConfig: {
-            responseMimeType: "application/json",
-            maxOutputTokens: 65536,
-          },
-        };
-        if (enableSearch) {
-          body.tools = [{ googleSearch: {} }];
-        }
+    for (const useSearch of searchModes) {
+      for (let attempt = 1; attempt <= 3; attempt++) {
+        try {
+          const body = {
+            contents: [{ parts: [{ text: prompt }] }],
+            generationConfig: {
+              responseMimeType: "application/json",
+              maxOutputTokens: 65536,
+            },
+          };
+          if (useSearch) {
+            body.tools = [{ googleSearch: {} }];
+          }
 
-        const res = await fetch(endpoint, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(body),
-        });
+          const res = await fetch(endpoint, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(body),
+          });
 
-        if (res.status === 429 || res.status === 503) {
-          await sleep(2500 * attempt);
-          continue;
-        }
-        if (!res.ok) {
-          throw new Error("HTTP " + res.status + ": " + (await res.text()));
-        }
+          if (res.status === 429 || res.status === 503) {
+            await sleep(2500 * attempt);
+            continue;
+          }
+          if (!res.ok) {
+            throw new Error("HTTP " + res.status + ": " + (await res.text()));
+          }
 
-        const data = await res.json();
-        const text = data?.candidates?.[0]?.content?.parts?.[0]?.text;
-        if (!text) throw new Error("Empty model response");
-        return JSON.parse(text);
-      } catch (err) {
-        lastError = err;
-        await sleep(1500 * attempt);
+          const data = await res.json();
+          const text = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+          if (!text) throw new Error("Empty model response");
+          return JSON.parse(text);
+        } catch (err) {
+          lastError = err;
+          await sleep(1500 * attempt);
+        }
       }
     }
   }
@@ -291,11 +295,11 @@ async function scoutFullMenu(target) {
     '    "mon": { "open": "11:00", "close": "22:00" },',
     '    "tue": { "open": "11:00", "close": "22:00" },',
     '    "wed": { "open": "11:00", "close": "22:00" },',
-    '    "thu": { "open": "11:00", "close": "22:00" },',
-    '    "fri": { "open": "11:00", "close": "23:00" },',
-    '    "sat": { "open": "11:00", "close": "23:00" },',
-    '    "sun": null',
-    "  },",
+'    "thu": { "open": "11:00", "close": "22:00" },',
+'    "fri": { "open": "11:00", "close": "23:00" },',
+'    "sat": { "open": "11:00", "close": "23:00" },',
+'    "sun": null',
+"  },",
 '  "categories": [',
 "    {",
 '      "name": { "en": "Appetizers", "es": "Entradas", "zh-CN": "开胃菜", "vi": "Khai vị", "tl": "Pampagana" },',
