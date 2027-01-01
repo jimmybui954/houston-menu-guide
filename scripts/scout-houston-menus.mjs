@@ -141,7 +141,8 @@ async function callGeminiWithRetry(prompt, enableSearch = true) {
           if (!res.ok) throw new Error('HTTP ' + res.status + ': ' + (await res.text()).slice(0, 200));
 
           const data = await res.json();
-          const parts = data?.candidates?.?.content?.parts ||;
+          const firstCandidate = Array.isArray(data?.candidates) ? data.candidates.at(0) : null;
+          const parts = Array.isArray(firstCandidate?.content?.parts) ? firstCandidate.content.parts : new Array();
           const text = parts.map((p) => p.text || '').join('\n').trim();
           if (!text) throw new Error('Empty response from ' + model);
           return cleanJsonResponse(text);
@@ -156,28 +157,27 @@ async function callGeminiWithRetry(prompt, enableSearch = true) {
 }
 
 async function loadExistingMenus() {
-  if (!fs.existsSync(MENU_FILE)) return;
+  if (!fs.existsSync(MENU_FILE)) return new Array();
   try {
     const mod = await import(pathToFileURL(MENU_FILE).href + '?t=' + Date.now());
     if (Array.isArray(mod.houstonMenus)) return mod.houstonMenus;
   } catch {}
   const raw = fs.readFileSync(MENU_FILE, 'utf8');
   const match = raw.match(/export const houstonMenus[^=]*=\s*(\[[\s\S]*\]);?\s*$/);
-  if (match) {
+  if (match && match.at(1)) {
     try {
-      return JSON.parse(match);
+      return JSON.parse(match.at(1));
     } catch {}
   }
-  return;
+  return new Array();
 }
 
 function saveMenusLightweight(menus) {
   fs.mkdirSync(path.dirname(MENU_FILE), { recursive: true });
   fs.mkdirSync(PUBLIC_MENUS_DIR, { recursive: true });
 
-  // Write full menu JSON per restaurant into public/menus/<id>.json
   const summaries = menus.map((r) => {
-    const fullItems = Array.isArray(r.menu) ? r.menu :;
+    const fullItems = Array.isArray(r.menu) ? r.menu : new Array();
     if (fullItems.length > 0) {
       writeJsonSafe(path.join(PUBLIC_MENUS_DIR, r.id + '.json'), {
         id: r.id,
@@ -215,13 +215,12 @@ async function discoverRestaurantsInArea(area) {
     area +
     '. Return ONLY a JSON array: [{"name":"Name","city":"City","state":"TX","zip":"77036","address":"Street, City, TX ZIP","phone":"(713) 555-0199","cuisine":"Cuisine"}]';
   const result = await callGeminiWithRetry(prompt, true);
-  return Array.isArray(result) ? result :;
+  return Array.isArray(result) ? result : new Array();
 }
 
 async function scoutFullRestaurantMenu(candidate) {
   const locationLabel = [candidate.address, candidate.city, candidate.state, candidate.zip].filter(Boolean).join(', ');
 
-  // Pass 0: Restaurant metadata (address, phone, hours, cuisine)
   const metaPrompt =
     'Look up exact details for restaurant "' +
     candidate.name +
@@ -230,7 +229,6 @@ async function scoutFullRestaurantMenu(candidate) {
     '. Return ONLY JSON: {"name":"Exact Name","cuisine":"Cuisine","neighborhood":"Neighborhood","city":"City","state":"TX","zip":"77002","address":"Full Street, City, TX ZIP","phone":"(713) 555-0199","hours":"Hours"}';
   const meta = await callGeminiWithRetry(metaPrompt, true);
 
-  // Passes 1-4: Fetch every menu section exhaustively so 100+ item menus are captured completely
   const dishMap = new Map();
   for (const pass of MENU_PASSES) {
     const passPrompt =
@@ -244,7 +242,7 @@ async function scoutFullRestaurantMenu(candidate) {
       'Return ONLY a JSON array: [{"name":"Exact Dish Name","description":"Ingredients/prep","category":"' +
       pass.defaultCat +
       '","price":"$12.99","dietary":["Vegetarian","Gluten-Free"]}]\n' +
-      'Tag applicable diets from: Vegan, Vegetarian, Gluten-Free, Keto, Paleo, Dairy-Free, Halal (use if none).';
+      'Tag applicable diets from: Vegan, Vegetarian, Gluten-Free, Keto, Paleo, Dairy-Free, Halal (use empty array if none).';
 
     try {
       const items = await callGeminiWithRetry(passPrompt, true);
@@ -264,7 +262,7 @@ async function scoutFullRestaurantMenu(candidate) {
                   : String(item?.price || 'Market Price').trim(),
               dietary: Array.isArray(item?.dietary)
                 ? item.dietary.map((d) => String(d).trim()).filter(Boolean)
-                :,
+                : new Array(),
             });
           }
         }
@@ -307,10 +305,10 @@ return Date.now() - new Date(existing.lastUpdated).getTime() > REFRESH_DAYS * 24
 async function main() {
 const existingMenus = await loadExistingMenus();
 const menuMap = new Map(existingMenus.map((r) => [r.id, r]));
-let queue = readJsonSafe(QUEUE_FILE,);
+let queue = readJsonSafe(QUEUE_FILE, new Array());
 const progress = readJsonSafe(PROGRESS_FILE, { areaIndex: 0 });
 if (queue.length < BATCH_SIZE) {
-const area = TEXAS_AREAS[progress.areaIndex % TEXAS_AREAS.length];
+const area = TEXAS_AREAS.at(progress.areaIndex % TEXAS_AREAS.length);
 try {
 const discovered = await discoverRestaurantsInArea(area);
 for (const item of discovered) {
