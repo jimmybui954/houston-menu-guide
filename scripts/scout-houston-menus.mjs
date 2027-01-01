@@ -71,22 +71,21 @@ export default houstonMenus;
 // --- GEMINI API WITH 429 / 503 RETRY & FALLBACK ---
 async function callGeminiWithRetry(prompt, maxRetries = 4) {
   for (const model of MODELS) {
+    const endpoint = `https://googleapis.com{model}:generateContent?key=${API_KEY}`;
+
     for (let attempt = 1; attempt <= maxRetries; attempt++) {
       try {
-        const res = await fetch(
-          `https://googleapis.com{model}:generateContent?key=${API_KEY}`,
-          {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({
-              contents: [{ parts: [{ text: prompt }] }],
-              generationConfig: {
-                temperature: 0.2,
-                responseMimeType: "application/json",
-              },
-            }),
-          }
-        );
+        const res = await fetch(endpoint, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            contents: [{ parts: [{ text: prompt }] }],
+            generationConfig: {
+              temperature: 0.2,
+              responseMimeType: "application/json",
+            },
+          }),
+        });
 
         if (res.status === 429 || res.status === 503) {
           const waitMs = attempt * 6000;
@@ -219,7 +218,7 @@ async function main() {
   const dueForRefresh = existingMenus
     .filter((r) => !r.lastVerified || new Date(r.lastVerified).getTime() < weekCutoff)
     .sort((a, b) => {
-      if (!a.lastVerified) return -1; // Earliest test restaurants go first
+      if (!a.lastVerified) return -1;
       if (!b.lastVerified) return 1;
       return new Date(a.lastVerified) - new Date(b.lastVerified);
     });
@@ -284,9 +283,9 @@ async function main() {
         processedQueueKeys.add(`${(target.name || "").trim().toLowerCase()}|${(target.city || "").trim().toLowerCase()}`);
       }
 
-runItemsAdded += newlyAdded;
-console.log(
-  -> Saved ${merged.name}: ${merged.items.length} total items (+${newlyAdded} new items added).
+      runItemsAdded += newlyAdded;
+      console.log(
+-> Saved ${merged.name}: ${merged.items.length} total items (+${newlyAdded} new items added).
 );
 } catch (err) {
 console.error(  -> Failed to scout ${target.name}:, err.message);
@@ -304,7 +303,9 @@ progress.totalRuns = (progress.totalRuns || 0) + 1;
 progress.totalItemsAdded = (progress.totalItemsAdded || 0) + runItemsAdded;
 progress.lastRun = new Date().toISOString();
 writeJson(PROGRESS_FILE, progress);
-console.log(Done! Total restaurants in houstonMenus.ts: ${existingMenus.length}. Items added this run: ${runItemsAdded}.);
+console.log(
+Done! Total restaurants in houstonMenus.ts: ${existingMenus.length}. Items added this run: ${runItemsAdded}.
+);
 }
 main().catch((err) => {
 console.error("Fatal script error:", err);
