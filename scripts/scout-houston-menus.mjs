@@ -104,7 +104,15 @@ async function callGeminiWithRetry(prompt, enableSearch = true) {
         }
 
         const rawText = data?.candidates?.[0]?.content?.parts?.map(p => p.text || "").join("") || "";
-        const cleanedJson = rawText.replace(/^```(?:json)?\s*/i, "").replace(/\s*```$/i, "").trim();
+        const tick = String.fromCharCode(96);
+        const fence = tick + tick + tick;
+        let cleanedJson = rawText.trim();
+        if (cleanedJson.startsWith(fence)) {
+          cleanedJson = cleanedJson.slice(3).replace(/^json/i, "").trim();
+        }
+        if (cleanedJson.endsWith(fence)) {
+          cleanedJson = cleanedJson.slice(0, -3).trim();
+        }
 
         if (res.ok && cleanedJson) {
           console.log("Succeeded with " + model + " (attempt " + attempt + ", search=" + useSearch + ").");
@@ -240,11 +248,11 @@ async function run() {
       '- Include "imageUrl" ONLY if a verified dish photo URL exists on the restaurant\'s official site/ordering page (otherwise null) and descriptive "imageAlt" text.'
     ].join("\n");
 
-    const englishRaw = await callGeminiWithRetry(scoutPrompt, true);
-    const englishMenu = JSON.parse(englishRaw);
-    const extractedCount = countDishes(englishMenu);
-    console.log("Pass 1 extracted " + extractedCount + " dishes for " + targetRestaurant + ".");
-
+Use code with caution.
+const englishRaw = await callGeminiWithRetry(scoutPrompt, true);
+const englishMenu = JSON.parse(englishRaw);
+const extractedCount = countDishes(englishMenu);
+console.log("Pass 1 extracted " + extractedCount + " dishes for " + targetRestaurant + ".");
 const translatePrompt = [
 'Translate every category name, dish name, dish description, and "imageAlt" in this JSON object so each text field is an object with all 5 language keys: "en", "es", "zh-CN", "vi", and "tl".',
 "Keep ALL " + extractedCount + " dishes, IDs, prices, hours, URLs, and structure 100% intact—do NOT remove any items:",
@@ -260,23 +268,26 @@ totalAddedItems += countDishes(menuObj);
 await sleep(3000);
 }
 const currentTs = fs.readFileSync(MENU_FILE, "utf8");
-const declRegex = new RegExp("(?:export\s+)?const\s+" + exportName + "\b[^=]=\s\[");
-const declMatch = declRegex.exec(currentTs);
-if (!declMatch) {
-throw new Error("Could not find declaration for " + exportName + " in " + MENU_FILE + ".");
+const exportMarker = "export const " + exportName;
+const exportIdx = currentTs.indexOf(exportMarker);
+if (exportIdx === -1) {
+throw new Error("Could not find " + exportMarker + " in " + MENU_FILE + ".");
 }
-const openBracketIdx = declMatch.index + declMatch[0].length - 1;
+const eqIdx = currentTs.indexOf("=", exportIdx);
+const openBracketIdx = currentTs.indexOf("[", eqIdx);
+const backslash = String.fromCharCode(92);
+const backtick = String.fromCharCode(96);
 let depth = 0;
 let inStr = null;
 let closeBracketIdx = -1;
 for (let i = openBracketIdx; i < currentTs.length; i++) {
 const ch = currentTs[i];
 if (inStr) {
-if (ch === "\") { i++; continue; }
+if (ch === backslash) { i++; continue; }
 if (ch === inStr) inStr = null;
 continue;
 }
-if (ch === '"' || ch === "'" || ch === "`") {
+if (ch === '"' || ch === "'" || ch === backtick) {
 inStr = ch;
 } else if (ch === "[") {
 depth++;
@@ -300,9 +311,10 @@ console.log("Done! Saved " + nextBatch.length + " full Texas restaurants (" + to
 }
 run();
 
-### Run It Once Now to Verify
-1. Go to **Actions** -> **Auto Scout Houston Menus** -> **Run workflow** -> **Run workflow**.
-2. Once it turns green, wait ~60 seconds for Cloudflare Pages to rebuild and refresh your live `.pages.dev` website—both **Mala Sichuan Bistro** and **Pho Binh By Night** (with all 23 dishes translated into 5 languages) will appear live!
+### Quick Steps
+1. Click the **Copy** button at the bottom-right of the code block above.
+2. Open **`scripts/scout-houston-menus.mjs`** on GitHub -> click the **pencil icon** -> `Ctrl + A` -> `Ctrl + V` -> **Commit changes...** -> **Commit directly to the `main` branch**.
+3. Go to **Actions** -> **Auto Scout Houston Menus** -> **Run workflow** -> **Run workflow**.
 
 <FollowUp>
 Did the workflow finish with a **green checkmark** and display your new multi-dish menus on your live Cloudflare website?
