@@ -248,7 +248,6 @@ async function run() {
       '- Include "imageUrl" ONLY if a verified dish photo URL exists on the restaurant\'s official site/ordering page (otherwise null) and descriptive "imageAlt" text.'
     ].join("\n");
 
-Use code with caution.
 const englishRaw = await callGeminiWithRetry(scoutPrompt, true);
 const englishMenu = JSON.parse(englishRaw);
 const extractedCount = countDishes(englishMenu);
@@ -310,12 +309,3 @@ fs.writeFileSync(MENU_FILE, updatedTs);
 console.log("Done! Saved " + nextBatch.length + " full Texas restaurants (" + totalAddedItems + " total dishes). Directory total: " + combined.length + " restaurants.");
 }
 run();
-
-### Quick Steps
-1. Click the **Copy** button at the bottom-right of the code block above.
-2. Open **`scripts/scout-houston-menus.mjs`** on GitHub -> click the **pencil icon** -> `Ctrl + A` -> `Ctrl + V` -> **Commit changes...** -> **Commit directly to the `main` branch**.
-3. Go to **Actions** -> **Auto Scout Houston Menus** -> **Run workflow** -> **Run workflow**.
-
-<FollowUp>
-Did the workflow finish with a **green checkmark** and display your new multi-dish menus on your live Cloudflare website?
-</FollowUp>
