@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { createFileRoute, Link } from '@tanstack/react-router';
 import { houstonMenus } from '../data/houstonMenus';
 
@@ -86,11 +86,26 @@ function RestaurantDetailPage() {
     const list = Array.isArray(houstonMenus) ? houstonMenus : [];
     return list.find((r: any) => String(r?.id) === String(restaurantId) || String(r?.slug) === String(restaurantId));
   }, [restaurantId]);
+  const [remoteMenu, setRemoteMenu] = useState<any[] | null>(null);
+  const [visibleCount, setVisibleCount] = useState<number>(30);
+
+  useEffect(() => {
+    setRemoteMenu(null);
+    setVisibleCount(30);
+    if (!restaurantId) return;
+    fetch(`/menus/${encodeURIComponent(restaurantId)}.json`)
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (Array.isArray(data?.menu)) setRemoteMenu(data.menu);
+      })
+      .catch(() => {});
+  }, [restaurantId]);
 
   const menuItems = useMemo(() => {
     if (!restaurant) return [];
     let raw: any[] = [];
-    if (Array.isArray(restaurant.menu)) raw = restaurant.menu;
+    if (Array.isArray(remoteMenu)) raw = remoteMenu;
+    elde if (Array.isArray(restaurant.menu)) raw = restaurant.menu;
     else if (Array.isArray(restaurant.items)) raw = restaurant.items;
     else if (Array.isArray(restaurant.dishes)) raw = restaurant.dishes;
     else if (Array.isArray(restaurant.menuItems)) raw = restaurant.menuItems;
@@ -115,7 +130,7 @@ function RestaurantDetailPage() {
       price: typeof item?.price === 'number' ? `$${item.price.toFixed(2)}` : getText(item?.price, 'en') || 'Market Price',
       dietary: getDietaryTags(item),
     }));
-  }, [restaurant, restaurantId, language]);
+  }, [restaurant, restaurantId, language, remoteMenu]);
 
   const categories = useMemo(() => {
     const base = ['All', 'Appetizers', 'Entrees', 'Drinks'];
@@ -204,28 +219,40 @@ function RestaurantDetailPage() {
             <p className="text-base font-medium text-slate-700">No items listed under {selectedCategory} yet.</p>
           </div>
         ) : (
-          <div className="grid gap-4 sm:grid-cols-2">
-            {filteredItems.map((item) => (
-              <article key={item.id} className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
-                <div className="flex items-start justify-between gap-3">
-                  <h2 className="text-lg font-bold text-slate-900">{item.name}</h2>
-                  <span className="rounded-md bg-emerald-50 px-2.5 py-1 text-sm font-bold text-emerald-800">
-                    {item.price}
-                  </span>
-                </div>
-                <p className="mt-1 text-xs font-semibold uppercase text-slate-500">{item.category}</p>
-                {item.description && <p className="mt-2 text-sm text-slate-600">{item.description}</p>}
-                {item.dietary.length > 0 && (
-                  <div className="mt-3 flex flex-wrap gap-1.5">
-                    {item.dietary.map((tag: string, idx: number) => (
-                      <span
-                        key={`${item.id}-tag-${idx}`}
-                        className="rounded bg-slate-100 px-2 py-0.5 text-xs font-medium text-slate-700"
-                      >
-                        {tag}
-                      </span>
-                    ))}
+                   <>
+            <div className="grid gap-4 sm:grid-cols-2">
+              {filteredItems.slice(0, visibleCount).map((item) => (
+                <article key={item.id} className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+                  <div className="flex items-start justify-between gap-3">
+                    <h2 className="text-lg font-bold text-slate-900">{item.name}</h2>
+                    <span className="rounded-md bg-emerald-50 px-2.5 py-1 text-sm font-bold text-emerald-800">{item.price}</span>
                   </div>
+                  <p className="mt-1 text-xs font-semibold uppercase text-slate-500">{item.category}</p>
+                  {item.description && <p className="mt-2 text-sm text-slate-600">{item.description}</p>}
+                  {item.dietary.length > 0 && (
+                    <div className="mt-3 flex flex-wrap gap-1.5">
+                      {item.dietary.map((tag: string, idx: number) => (
+                        <span key={`${item.id}-tag-${idx}`} className="rounded bg-slate-100 px-2 py-0.5 text-xs font-medium text-slate-700">{tag}</span>
+                      ))}
+                    </div>
+                  )}
+                </article>
+              ))}
+            </div>
+
+            {filteredItems.length > visibleCount && (
+              <div className="mt-6 text-center">
+                <button
+                  type="button"
+                  onClick={() => setVisibleCount((prev) => prev + 30)}
+                  className="rounded-lg border border-slate-300 bg-white px-5 py-2.5 text-sm font-semibold text-slate-900 hover:bg-slate-50"
+                >
+                  Show More Dishes ({filteredItems.length - visibleCount} remaining)
+                </button>
+              </div>
+            )}
+          </>
+
                 )}
               </article>
             ))}
