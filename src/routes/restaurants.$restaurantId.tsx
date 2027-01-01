@@ -252,11 +252,6 @@ function RestaurantDetailPage() {
               </div>
             )}
           </>
-
-                )}
-              </article>
-            ))}
-          </div>
         )}
       </section>
 
