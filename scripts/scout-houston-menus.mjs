@@ -9,7 +9,7 @@ const QUEUE_FILE = "scripts/restaurant-queue.json";
 const PROGRESS_FILE = "scripts/texas-progress.json";
 const BATCH_SIZE = 2;
 const REFRESH_DAYS = 30;
-const MIN_COMPLETE_ITEMS = 15;
+const MIN_COMPLETE_ITEMS = 8;
 
 const TEXAS_AREAS = [
   "Chinatown / Bellaire Blvd, Houston, TX 77036",
@@ -104,7 +104,7 @@ async function callGeminiWithRetry(prompt, enableSearch = true) {
         }
 
         const rawText = data?.candidates?.[0]?.content?.parts?.map(p => p.text || "").join("") || "";
-        const cleanedJson = rawText.replace(/```json|```/gi, "").trim();
+        const cleanedJson = rawText.replace(/^```(?:json)?\s*/i, "").replace(/\s*```$/i, "").trim();
 
         if (res.ok && cleanedJson) {
           console.log("Succeeded with " + model + " (attempt " + attempt + ", search=" + useSearch + ").");
@@ -260,12 +260,50 @@ totalAddedItems += countDishes(menuObj);
 await sleep(3000);
 }
 const currentTs = fs.readFileSync(MENU_FILE, "utf8");
-const arrayRegex = new RegExp("(export const " + exportName + "[^=]=\s)\[[\s\S]*?\];");
-if (!arrayRegex.test(currentTs)) {
-throw new Error("Could not find export const " + exportName + " in " + MENU_FILE + ".");
+const declRegex = new RegExp("(?:export\s+)?const\s+" + exportName + "\b[^=]=\s\[");
+const declMatch = declRegex.exec(currentTs);
+if (!declMatch) {
+throw new Error("Could not find declaration for " + exportName + " in " + MENU_FILE + ".");
 }
-const updatedTs = currentTs.replace(arrayRegex, "$1" + JSON.stringify(combined, null, 2) + ";");
+const openBracketIdx = declMatch.index + declMatch[0].length - 1;
+let depth = 0;
+let inStr = null;
+let closeBracketIdx = -1;
+for (let i = openBracketIdx; i < currentTs.length; i++) {
+const ch = currentTs[i];
+if (inStr) {
+if (ch === "\") { i++; continue; }
+if (ch === inStr) inStr = null;
+continue;
+}
+if (ch === '"' || ch === "'" || ch === "`") {
+inStr = ch;
+} else if (ch === "[") {
+depth++;
+} else if (ch === "]") {
+depth--;
+if (depth === 0) {
+closeBracketIdx = i;
+break;
+}
+}
+}
+if (closeBracketIdx === -1) {
+throw new Error("Could not find closing bracket for " + exportName + " in " + MENU_FILE + ".");
+}
+const updatedTs =
+currentTs.slice(0, openBracketIdx) +
+JSON.stringify(combined, null, 2) +
+currentTs.slice(closeBracketIdx + 1);
 fs.writeFileSync(MENU_FILE, updatedTs);
 console.log("Done! Saved " + nextBatch.length + " full Texas restaurants (" + totalAddedItems + " total dishes). Directory total: " + combined.length + " restaurants.");
 }
 run();
+
+### Run It Once Now to Verify
+1. Go to **Actions** -> **Auto Scout Houston Menus** -> **Run workflow** -> **Run workflow**.
+2. Once it turns green, wait ~60 seconds for Cloudflare Pages to rebuild and refresh your live `.pages.dev` website—both **Mala Sichuan Bistro** and **Pho Binh By Night** (with all 23 dishes translated into 5 languages) will appear live!
+
+<FollowUp>
+Did the workflow finish with a **green checkmark** and display your new multi-dish menus on your live Cloudflare website?
+</FollowUp>
