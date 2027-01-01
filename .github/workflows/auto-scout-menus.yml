@@ -28,6 +28,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@https://github.com"
-          git add src/data/houstonMenus.ts scripts/restaurant-queue.json scripts/texas-progress.json
+          git add -A
           git diff --staged --quiet || git commit -m "chore: update Texas restaurant menus"
           git push
