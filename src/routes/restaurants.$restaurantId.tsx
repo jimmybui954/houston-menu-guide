@@ -305,18 +305,3 @@ function RestaurantPage() {
 
 );
 }
-
----
-
-### File 2: Keep `getRestaurantById` in `src/data/houstonMenus.ts` AND `scripts/scout-houston-menus.mjs`
-Because your original `houstonMenus.ts` exported `getRestaurantById` (and possibly other helpers used by your homepage or search), **make sure `writeMenusFile` in `scripts/scout-houston-menus.mjs` includes `getRestaurantById` at the bottom** so future workflow runs never delete that helper function again!
-
-In **`scripts/scout-houston-menus.mjs`**, inside `function writeMenusFile(menus)`, add this right after `"export const houstonMenus: RestaurantMenu[] = " + JSON.stringify(menus, null, 2) + ";",`:
-
-```javascript
-    "",
-    "export function getRestaurantById(id: string): RestaurantMenu | undefined {",
-    '  const cleanId = decodeURIComponent(id || "").replace(/^\\/?restaurants\\//i, "").trim();',
-    "  return houstonMenus.find((r) => r.id === cleanId || r.id === id);",
-    "}",
-    "",
