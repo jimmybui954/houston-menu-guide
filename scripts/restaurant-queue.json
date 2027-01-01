@@ -1,47 +1,5 @@
 [
   {
-    "name": "Easy Tiger",
-    "city": "Austin",
-    "address": "3504 Ranch Rd 2222",
-    "cuisine": "Bakery & Beer Garden"
-  },
-  {
-    "name": "Café No Sé",
-    "city": "Austin",
-    "address": "1603 S Congress Ave",
-    "cuisine": "Californian"
-  },
-  {
-    "name": "Honest Mary's",
-    "city": "Austin",
-    "address": "9828 Great Hills Trail",
-    "cuisine": "Healthy"
-  },
-  {
-    "name": "Dai Due",
-    "city": "Austin",
-    "address": "2406 Manor Rd",
-    "cuisine": "Butcher Shop & Restaurant"
-  },
-  {
-    "name": "Contigo",
-    "city": "Austin",
-    "address": "2027 Anchor Ln",
-    "cuisine": "Ranch House"
-  },
-  {
-    "name": "Licha's Cantina",
-    "city": "Austin",
-    "address": "1306 E 6th St",
-    "cuisine": "Mexican"
-  },
-  {
-    "name": "Gus's World Famous Fried Chicken",
-    "city": "Austin",
-    "address": "117 San Jacinto Blvd",
-    "cuisine": "Southern Fried Chicken"
-  },
-  {
     "name": "Ramen Tatsu-Ya",
     "city": "Austin",
     "address": "1600 E 6th St",
