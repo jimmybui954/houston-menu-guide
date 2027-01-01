@@ -23,6 +23,7 @@ function normalizeCategory(raw: string): string {
   if (s.includes('dessert') || s.includes('sweet')) return 'Desserts';
   return 'Entrees';
 }
+
 function formatFullAddress(restaurant: any): string {
   const street = getText(restaurant?.address || restaurant?.street || restaurant?.streetAddress, 'en').trim();
   const city = getText(restaurant?.city, 'en').trim();
@@ -30,12 +31,9 @@ function formatFullAddress(restaurant: any): string {
   const zip = getText(restaurant?.zip || restaurant?.zipCode || restaurant?.postalCode, 'en').trim();
 
   if (!street && !city && !state && !zip) return '';
-
-  const hasZipAlready = /\b\d{5}(?:-\d{4})?\b/.test(street);
-  if (hasZipAlready) return street;
+  if (/\b\d{5}(?:-\d{4})?\b/.test(street)) return street;
 
   const cityStateZip = [city, [state, zip].filter(Boolean).join(' ')].filter(Boolean).join(', ');
-
   if (!street) return cityStateZip;
   if (!cityStateZip) return street;
 
@@ -46,10 +44,9 @@ function formatFullAddress(restaurant: any): string {
 
   return `${street}, ${cityStateZip}`;
 }
+
 function getDietaryTags(item: any): string[] {
   const tags = new Set<string>();
-
-  // 1. Read explicit arrays (dietary, tags, allergens/labels)
   const rawList = [
     ...(Array.isArray(item?.dietary) ? item.dietary : []),
     ...(Array.isArray(item?.tags) ? item.tags : []),
@@ -60,7 +57,6 @@ function getDietaryTags(item: any): string[] {
     if (label) tags.add(label);
   });
 
-  // 2. Read explicit boolean flags if present
   if (item?.vegan || item?.isVegan) tags.add('Vegan');
   if (item?.vegetarian || item?.isVegetarian) tags.add('Vegetarian');
   if (item?.glutenFree || item?.isGlutenFree) tags.add('Gluten-Free');
@@ -69,7 +65,6 @@ function getDietaryTags(item: any): string[] {
   if (item?.dairyFree || item?.isDairyFree) tags.add('Dairy-Free');
   if (item?.halal || item?.isHalal) tags.add('Halal');
 
-  // 3. Auto-detect from English name + description if no explicit tags exist
   const text = `${getText(item?.name, 'en')} ${getText(item?.description, 'en')}`.toLowerCase();
   if (/\bvegan\b|\bplant[- ]based\b/.test(text)) tags.add('Vegan');
   if (/\bvegetarian\b|\bveggie\b/.test(text)) tags.add('Vegetarian');
@@ -79,9 +74,7 @@ function getDietaryTags(item: any): string[] {
   if (/\bdairy[- ]free\b/.test(text)) tags.add('Dairy-Free');
   if (/\bhalal\b/.test(text)) tags.add('Halal');
 
-  // Vegan dishes are also Vegetarian
   if (tags.has('Vegan')) tags.add('Vegetarian');
-
   return Array.from(tags);
 }
 
@@ -99,14 +92,11 @@ function RestaurantDetailPage() {
 
   const menuItems = useMemo(() => {
     if (!restaurant) return [];
-
-    // 1. Check common flat array property names
     let rawItems: any[] = [];
     if (Array.isArray(restaurant.menu)) rawItems = restaurant.menu;
     else if (Array.isArray(restaurant.items)) rawItems = restaurant.items;
     else if (Array.isArray(restaurant.dishes)) rawItems = restaurant.dishes;
     else if (Array.isArray(restaurant.menuItems)) rawItems = restaurant.menuItems;
-    // 2. Check nested category/section structures (e.g. categories: [{ name, items }])
     else if (Array.isArray(restaurant.categories)) {
       rawItems = restaurant.categories.flatMap((cat: any) => {
         const catName = getText(cat?.name || cat?.category || cat?.title, 'en') || 'Entrees';
@@ -117,19 +107,13 @@ function RestaurantDetailPage() {
           : Array.isArray(cat?.menuItems)
           ? cat.menuItems
           : [];
-        return nested.map((dish: any) => ({
-          ...dish,
-          category: dish?.category || catName,
-        }));
+        return nested.map((dish: any) => ({ ...dish, category: dish?.category || catName }));
       });
     } else if (Array.isArray(restaurant.sections)) {
       rawItems = restaurant.sections.flatMap((sec: any) => {
         const secName = getText(sec?.name || sec?.title, 'en') || 'Entrees';
         const nested = Array.isArray(sec?.items) ? sec.items : Array.isArray(sec?.dishes) ? sec.dishes : [];
-        return nested.map((dish: any) => ({
-          ...dish,
-          category: dish?.category || secName,
-        }));
+        return nested.map((dish: any) => ({ ...dish, category: dish?.category || secName }));
       });
     }
 
@@ -143,10 +127,6 @@ function RestaurantDetailPage() {
           ? `$${item.price.toFixed(2)}`
           : getText(item?.price, 'en') || 'Market Price',
       dietary: getDietaryTags(item),
-        ? item.dietary
-        : Array.isArray(item?.tags)
-        ? item.tags
-        : [],
     }));
   }, [restaurant, restaurantId, language]);
 
@@ -177,6 +157,8 @@ function RestaurantDetailPage() {
     );
   }
 
+  const fullAddress = formatFullAddress(restaurant);
+
   return (
     <main className="mx-auto max-w-5xl px-4 py-8">
       <nav aria-label="Breadcrumb" className="mb-6">
@@ -194,9 +176,9 @@ function RestaurantDetailPage() {
                 .filter(Boolean)
                 .join(' • ')}
             </p>
-            {formatFullAddress(restaurant) && (
+            {fullAddress && (
               <p className="mt-2 text-sm text-slate-600">
-                <span className="font-semibold text-slate-800">Address:</span> {formatFullAddress(restaurant)}
+                <span className="font-semibold text-slate-800">Address:</span> {fullAddress}
               </p>
             )}
             {restaurant.hours && <p className="mt-1 text-sm text-slate-600">Hours: {getText(restaurant.hours, 'en')}</p>}
@@ -243,52 +225,40 @@ function RestaurantDetailPage() {
           <div className="rounded-xl border border-dashed border-slate-300 bg-slate-50 p-8 text-center">
             <p className="text-base font-medium text-slate-700">No items listed under {selectedCategory} yet.</p>
           </div>
-        ) : (
-          <div className="grid gap-4 sm:grid-cols-2">
-            {filteredItems.map((item) => (
-              <article key={item.id} className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
-                <div className="flex items-start justify-between gap-3">
-                  <h2 className="text-lg font-bold text-slate-900">{item.name}</h2>
-                  <span className="rounded-md bg-emerald-50 px-2.5 py-1 text-sm font-bold text-emerald-800">{item.price}</span>
-                </div>
-                <p className="mt-1 text-xs font-semibold uppercase text-slate-500">{item.category}</p>
-                {item.description && <p className="mt-2 text-sm text-slate-600">{item.description}</p>}
-                {item.dietary.length > 0 && (
-                  <div className="mt-3 flex flex-wrap gap-1.5">
-                    {item.dietary.map((tag: string, idx: number) => (
-                      <span key={`${item.id}-tag-${idx}`} className="rounded bg-slate-100 px-2 py-0.5 text-xs text-slate-700">
-                        {tag}
-                      </span>
-                    ))}
-                  </div>
-                )}
-              </article>
-            ))}
-          </div>
-        )}
-      </section>
+) : (
 
-      {relatedRestaurants.length > 0 && (
-        <section aria-label="Explore More Menus" className="mt-12 border-t border-slate-200 pt-8">
-          <h2 className="mb-4 text-xl font-bold text-slate-900">Explore More Menus</h2>
-          <div className="grid gap-4 sm:grid-cols-2">
-            {relatedRestaurants.map((rel: any, idx: number) => {
-              const relId = String(rel?.id || rel?.slug || idx);
-              return (
-                <Link
-                  key={`rel-${relId}`}
-                  to="/restaurants/$restaurantId"
-                  params={{ restaurantId: relId }}
-                  className="rounded-xl border border-slate-200 bg-white p-4 hover:border-blue-600"
-                >
-                  <p className="font-bold text-slate-900">{getText(rel?.name, language) || 'Restaurant'}</p>
-                  <p className="text-sm text-slate-600">{getText(rel?.cuisine, language)}</p>
-                </Link>
-              );
-            })}
-          </div>
-        </section>
-      )}
-    </main>
-  );
+{filteredItems.map((item) => (
+
+
+{item.name}
+{item.price}
+{item.category}
+{item.description && {item.description}}
+{item.dietary.length > 0 && (
+
+{item.dietary.map((tag: string, idx: number) => (
+<span key={${item.id}-tag-${idx}} className="rounded bg-slate-100 px-2 py-0.5 text-xs font-medium text-slate-700">
+{tag}
+
+))}
+
+)}
+
+))}
+
+)}
+{relatedRestaurants.length > 0 && (
+Explore More Menus
+
+{relatedRestaurants.map((rel: any, idx: number) => {
+const relId = String(rel?.id || rel?.slug || idx);
+return (
+{getText(rel?.name, language) || 'Restaurant'}
+{getText(rel?.cuisine, language)}
+);
+})}
+
+)}
+
+);
 }
