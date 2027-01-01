@@ -1,446 +1,436 @@
-import fs from "node:fs";
-import path from "node:path";
+import fs from 'node:fs';
+import path from 'node:path';
+import { pathToFileURL } from 'node:url';
 
 const API_KEY = process.env.GEMINI_API_KEY;
 if (!API_KEY) {
-  console.error("Missing GEMINI_API_KEY environment variable.");
+  console.error('Missing GEMINI_API_KEY environment variable.');
   process.exit(1);
 }
 
-const MENU_FILE = path.resolve("src/data/houstonMenus.ts");
-const QUEUE_FILE = path.resolve("scripts/restaurant-queue.json");
-const PROGRESS_FILE = path.resolve("scripts/texas-progress.json");
+const MENU_FILE = path.resolve('src/data/houstonMenus.ts');
+const QUEUE_FILE = path.resolve('scripts/restaurant-queue.json');
+const PROGRESS_FILE = path.resolve('scripts/texas-progress.json');
 
 const BATCH_SIZE = 15;
 const REFRESH_DAYS = 30;
 const MIN_COMPLETE_ITEMS = 15;
 
-const TEXAS_AREAS = [
-  "Chinatown Bellaire Blvd Houston TX 77036",
-  "Montrose Houston TX 77006",
-  "The Heights Houston TX 77008",
-  "Midtown Houston TX 77002",
-  "Galleria Uptown Houston TX 77056",
-  "East Downtown EaDo Houston TX 77003",
-  "Museum District Rice Village Houston TX 77005",
-  "Spring Branch Long Point Houston TX 77055",
-  "Sharpstown Southwest Houston TX 77074",
-  "Memorial Energy Corridor Houston TX 77079",
-  "Katy TX 77494",
-  "Sugar Land TX 77479",
-  "Pearland TX 77584",
-  "The Woodlands TX 77380",
-  "Pasadena TX 77502",
-  "Austin Downtown South Congress TX 78704",
-  "Dallas Deep Ellum Uptown TX 75226",
-  "San Antonio River Walk Pearl TX 78215",
-];
-
 const MODELS = [
-  "gemini-3.5-flash-lite",
-  "gemini-2.5-flash-lite",
-  "gemini-3.5-flash",
+  'gemini-3.5-flash-lite',
+  'gemini-2.5-flash-lite',
+  'gemini-3.5-flash',
 ];
 
-const VALID_TAGS = new Set(["vegetarian", "vegan", "gluten-free", "halal"]);
-const DAY_KEYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"];
+const TEXAS_AREAS = [
+  'Chinatown Bellaire Blvd Houston TX 77036',
+  'Montrose Houston TX 77006',
+  'The Heights Houston TX 77008',
+  'Midtown Houston TX 77002',
+  'Galleria Uptown Houston TX 77056',
+  'East Downtown EaDo Houston TX 77003',
+  'Museum District Rice Village Houston TX 77005',
+  'Spring Branch Long Point Houston TX 77055',
+  'Sharpstown Southwest Houston TX 77074',
+  'Memorial Energy Corridor Houston TX 77079',
+  'Katy Asian Town Katy TX 77449',
+  'Sugar Land Town Square TX 77479',
+  'Pearland TX 77584',
+  'The Woodlands TX 77380',
+  'Clear Lake Webster TX 77598',
+  'Pasadena TX 77502',
+  'Downtown Austin TX 78701',
+  'South Congress Austin TX 78704',
+  'North Austin Domain TX 78758',
+  'Deep Ellum Dallas TX 75226',
+  'Uptown Dallas TX 75204',
+  'Carrollton Koreatown TX 75006',
+  'Plano Legacy West TX 75024',
+  'Arlington TX 76010',
+  'Fort Worth Stockyards TX 76164',
+  'San Antonio River Walk TX 78205',
+  'Pearl District San Antonio TX 78215',
+  'El Paso TX 79901',
+  'Corpus Christi TX 78401',
+  'McAllen TX 78501',
+  'Fredericksburg Hill Country TX 78624',
+  'New Braunfels TX 78130',
+];
 
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
-function slugify(str) {
-  return (
-    String(str || "item")
-      .replace(/^\/?restaurants\//i, "")
-      .toLowerCase()
-      .replace(/[^a-z0-9]+/g, "-")
-      .replace(/^-|-$/g, "") || "item"
-  );
+function slugify(text) {
+  return String(text || '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
 }
 
-function toLocalizedText(val) {
-  if (val && typeof val === "object" && "en" in val) {
-    const en = String(val.en || "");
-    return {
-      en,
-      es: String(val.es || en),
-      "zh-CN": String(val["zh-CN"] || en),
-      vi: String(val.vi || en),
-      tl: String(val.tl || en),
-    };
-  }
-  const text = String(val || "");
-  return { en: text, es: text, "zh-CN": text, vi: text, tl: text };
-}
-
-function normalizeHours(rawHours) {
-  if (!rawHours || typeof rawHours !== "object") return null;
-  const out = {};
-  let hasAny = false;
-  for (const day of DAY_KEYS) {
-    const entry = rawHours[day];
-    if (entry && typeof entry === "object" && entry.open && entry.close) {
-      out[day] = { open: String(entry.open), close: String(entry.close) };
-      hasAny = true;
-    } else {
-      out[day] = null;
+function readJsonSafe(filePath, fallback) {
+  try {
+    if (fs.existsSync(filePath)) {
+      return JSON.parse(fs.readFileSync(filePath, 'utf8'));
     }
+  } catch (err) {
+    console.warn('Could not parse ' + filePath + ', using fallback:', err.message);
   }
-  return hasAny ? out : null;
+  return fallback;
 }
 
-function toStrictRestaurantMenu(raw) {
-  const categories = Array.isArray(raw.categories)
-    ? raw.categories
-        .map((cat, cIdx) => {
-          const catNameEn =
-            typeof cat?.name === "object" ? cat.name.en : cat?.name;
-          const items = Array.isArray(cat?.items)
-            ? cat.items
-                .filter(
-                  (it) => it && (it.name?.en || typeof it.name === "string")
-                )
-                .map((it, iIdx) => {
-                  const itemNameEn =
-                    typeof it.name === "object" ? it.name.en : it.name;
-                  const rawTags = it.dietaryTags || it.dietary || [];
-                  const dietaryTags = Array.isArray(rawTags)
-                    ? rawTags
-                        .map((t) => String(t).toLowerCase().trim())
-                        .filter((t) => VALID_TAGS.has(t))
-                    : [];
-
-                  return {
-                    id: it.id
-                      ? slugify(it.id)
-                      : slugify(itemNameEn) + "-" + (iIdx + 1),
-                    name: toLocalizedText(it.name),
-                    description: toLocalizedText(it.description),
-                    price:
-                      typeof it.price === "number" && !Number.isNaN(it.price)
-                        ? it.price
-                        : null,
-                    dietaryTags,
-                    imageUrl:
-                      typeof it.imageUrl === "string" &&
-                      it.imageUrl.startsWith("http")
-                        ? it.imageUrl
-                        : null,
-                    imageAlt: it.imageAlt ? toLocalizedText(it.imageAlt) : null,
-                  };
-                })
-            : [];
-
-          return {
-            id: cat?.id
-              ? slugify(cat.id)
-              : slugify(catNameEn) + "-" + (cIdx + 1),
-            name: toLocalizedText(cat?.name || "Menu"),
-            items,
-          };
-        })
-        .filter((c) => c.items.length > 0)
-    : [];
-
-  return {
-    id: slugify(raw.id || raw.name + "-" + (raw.city || "tx")),
-    name: String(raw.name || "Unknown Restaurant").trim(),
-    city: String(raw.city || "Houston").trim(),
-    state: "TX",
-    neighborhood: String(raw.neighborhood || "").trim(),
-    zip: String(raw.zip || "").trim(),
-    address: String(raw.address || "").trim(),
-    phone: String(raw.phone || "").trim(),
-    openingHours: normalizeHours(raw.openingHours),
-    lastVerified: new Date().toISOString().slice(0, 10),
-    sourceUrl:
-      typeof raw.sourceUrl === "string" && raw.sourceUrl.startsWith("http")
-        ? raw.sourceUrl
-        : null,
-    isPlaceholder: false,
-    categories,
-  };
+function writeJsonSafe(filePath, data) {
+  fs.mkdirSync(path.dirname(filePath), { recursive: true });
+  fs.writeFileSync(filePath, JSON.stringify(data, null, 2) + '\n', 'utf8');
 }
 
-async function callGemini(prompt, enableSearch = true) {
+function cleanJsonResponse(rawText) {
+  let cleaned = String(rawText || '').trim();
+  if (cleaned.startsWith('```json')) {
+    cleaned = cleaned.slice(7);
+  } else if (cleaned.startsWith('```')) {
+    cleaned = cleaned.slice(3);
+  }
+  if (cleaned.endsWith('```')) {
+    cleaned = cleaned.slice(0, -3);
+  }
+  cleaned = cleaned.trim();
+
+  const firstBrace = cleaned.indexOf('{');
+  const firstBracket = cleaned.indexOf('[');
+  let start = -1;
+  if (firstBrace !== -1 && (firstBracket === -1 || firstBrace < firstBracket)) {
+    start = firstBrace;
+  } else if (firstBracket !== -1) {
+    start = firstBracket;
+  }
+  if (start > 0) {
+    cleaned = cleaned.slice(start);
+  }
+
+  const lastBrace = cleaned.lastIndexOf('}');
+  const lastBracket = cleaned.lastIndexOf(']');
+  const end = Math.max(lastBrace, lastBracket);
+  if (end !== -1 && end < cleaned.length - 1) {
+    cleaned = cleaned.slice(0, end + 1);
+  }
+
+  return JSON.parse(cleaned);
+}
+
+async function callGeminiWithRetry(prompt, enableSearch = true) {
+  const host = ['generativelanguage', 'googleapis', 'com'].join('.');
   let lastError = null;
-  const host = ["generativelanguage", "googleapis", "com"].join(".");
-  const searchModes = enableSearch ? [true, false] : [false];
 
   for (const model of MODELS) {
     const endpoint =
-      "https://" + host + "/v1beta/models/" + model + ":generateContent?key=" + API_KEY;
+      'https://' +
+      host +
+      '/v1beta/models/' +
+      model +
+      ':generateContent?key=' +
+      API_KEY;
+
+    const searchModes = enableSearch ? [true, false] : [false];
+
     for (const useSearch of searchModes) {
       for (let attempt = 1; attempt <= 3; attempt++) {
         try {
           const body = {
             contents: [{ parts: [{ text: prompt }] }],
             generationConfig: {
-              responseMimeType: "application/json",
+              temperature: 0.2,
               maxOutputTokens: 65536,
             },
           };
+
           if (useSearch) {
             body.tools = [{ googleSearch: {} }];
+          } else {
+            body.generationConfig.responseMimeType = 'application/json';
           }
 
           const res = await fetch(endpoint, {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify(body),
           });
 
           if (res.status === 429 || res.status === 503) {
-            await sleep(2500 * attempt);
+            const waitMs = attempt * 4000;
+            console.warn(
+              'Model ' + model + ' returned ' + res.status + ', retrying in ' + waitMs + 'ms...'
+            );
+            await sleep(waitMs);
             continue;
           }
+
           if (!res.ok) {
-            throw new Error("HTTP " + res.status + ": " + (await res.text()));
+            const errBody = await res.text();
+            throw new Error('HTTP ' + res.status + ': ' + errBody.slice(0, 300));
           }
 
           const data = await res.json();
-          const text = data?.candidates?.[0]?.content?.parts?.[0]?.text;
-          if (!text) throw new Error("Empty model response");
-          return JSON.parse(text);
+          const parts = data?.candidates?.[0]?.content?.parts || [];
+          const text = parts.map((p) => p.text || '').join('\n').trim();
+          if (!text) {
+            throw new Error('Empty response text from ' + model);
+          }
+
+          return cleanJsonResponse(text);
         } catch (err) {
           lastError = err;
-          await sleep(1500 * attempt);
+          console.warn(
+            'Attempt ' + attempt + ' failed (' + model + ', search=' + useSearch + '): ' + err.message
+          );
+          await sleep(1500);
         }
       }
     }
   }
-  throw lastError || new Error("All Gemini models failed");
+
+  throw lastError || new Error('All Gemini models failed.');
 }
 
-function loadJson(filePath, fallback) {
-  try {
-    if (fs.existsSync(filePath)) {
-      return JSON.parse(fs.readFileSync(filePath, "utf8"));
-    }
-  } catch {}
-  return fallback;
-}
-
-function saveJson(filePath, data) {
-  fs.mkdirSync(path.dirname(filePath), { recursive: true });
-  fs.writeFileSync(filePath, JSON.stringify(data, null, 2) + "\n", "utf8");
-}
-
-function loadExistingMenus() {
-  if (!fs.existsSync(MENU_FILE)) return [];
-  const raw = fs.readFileSync(MENU_FILE, "utf8");
-  const marker = "export const houstonMenus: RestaurantMenu[] =";
-  const idx = raw.indexOf(marker);
-  if (idx === -1) return [];
-  const jsonPart = raw
-    .slice(idx + marker.length)
-    .trim()
-    .replace(/;\s*$/, "");
-  try {
-    const parsed = JSON.parse(jsonPart);
-    return Array.isArray(parsed)
-      ? parsed.filter((m) => m && !m.isPlaceholder).map(toStrictRestaurantMenu)
-      : [];
-  } catch {
+async function loadExistingMenus() {
+  if (!fs.existsSync(MENU_FILE)) {
     return [];
   }
+  try {
+    const mod = await import(pathToFileURL(MENU_FILE).href + '?t=' + Date.now());
+    if (Array.isArray(mod.houstonMenus)) return mod.houstonMenus;
+    if (Array.isArray(mod.default)) return mod.default;
+  } catch (err) {
+    console.warn('Direct import failed, parsing TS array text:', err.message);
+  }
+
+  const raw = fs.readFileSync(MENU_FILE, 'utf8');
+  const match = raw.match(/export const houstonMenus[^=]*=\s*(\[[\s\S]*\]);?\s*$/);
+  if (match) {
+    try {
+      return JSON.parse(match[1]);
+    } catch {
+      return [];
+    }
+  }
+  return [];
 }
 
-function countItems(menu) {
-  return (menu.categories || []).reduce(
-    (sum, c) => sum + (c.items?.length || 0),
-    0
-  );
+function saveMenusToTs(menus) {
+  fs.mkdirSync(path.dirname(MENU_FILE), { recursive: true });
+  const header =
+    '// Auto-generated by scripts/scout-houston-menus.mjs\n' +
+    '// Do not edit manually unless resetting data\n\n' +
+    'export interface MenuItem {\n' +
+    '  id: string;\n' +
+    '  name: string;\n' +
+    '  description: string;\n' +
+    '  category: string;\n' +
+    '  price: string;\n' +
+    '  dietary: string[];\n' +
+    '}\n\n' +
+    'export interface RestaurantMenu {\n' +
+    '  id: string;\n' +
+    '  name: string;\n' +
+    '  cuisine: string;\n' +
+    '  neighborhood: string;\n' +
+    '  city: string;\n' +
+    '  state: string;\n' +
+    '  zip: string;\n' +
+    '  address: string;\n' +
+    '  phone: string;\n' +
+    '  hours: string;\n' +
+    '  lastUpdated: string;\n' +
+    '  menu: MenuItem[];\n' +
+    '}\n\n';
+
+  const body = 'export const houstonMenus: RestaurantMenu[] = ' + JSON.stringify(menus, null, 2) + ';\n';
+  fs.writeFileSync(MENU_FILE, header + body, 'utf8');
 }
 
-function isStale(lastVerified) {
-  if (!lastVerified) return true;
-  const diffMs = Date.now() - new Date(lastVerified).getTime();
-  return diffMs > REFRESH_DAYS * 24 * 60 * 60 * 1000;
+async function discoverRestaurantsInArea(area) {
+  const prompt =
+    'Find 12 popular, real, currently open restaurants in ' +
+    area +
+    '.\n' +
+    'Return ONLY a valid JSON array of objects with this exact structure:\n' +
+    '[\n' +
+    '  {\n' +
+    '    "name": "Exact Restaurant Name",\n' +
+    '    "city": "City Name",\n' +
+    '    "state": "TX",\n' +
+    '    "zip": "77036",\n' +
+    '    "address": "1234 Main St, Houston, TX 77036",\n' +
+    '    "phone": "(713) 555-0199",\n' +
+    '    "cuisine": "Cuisine Type"\n' +
+    '  }\n' +
+    ']\n' +
+    'Do not include markdown formatting or extra commentary. Only real restaurants.';
+
+  const result = await callGeminiWithRetry(prompt, true);
+  return Array.isArray(result) ? result : [];
 }
 
-async function discoverRestaurants(area) {
-  const prompt = [
-    "List 15 real, currently operating restaurants in " + area + ".",
-    "Return ONLY a JSON array of objects with exact keys:",
-    '[{"name": "string", "city": "string", "neighborhood": "string", "zip": "string", "address": "string"}]',
-  ].join("\n");
-  const list = await callGemini(prompt, true);
-  return Array.isArray(list) ? list : [];
-}
+async function scoutFullRestaurantMenu(candidate) {
+  const locationLabel = [candidate.address, candidate.city, candidate.state, candidate.zip]
+    .filter(Boolean)
+    .join(', ');
 
-async function scoutFullMenu(target) {
-  const locationText = target.address || (target.city || "Houston") + ", TX";
-  const prompt = [
-    'Find the official public menu, address, phone number, website URL, and opening hours for "' +
-      target.name +
-      '" at "' +
-      locationText +
-      '".',
-    "Extract as many real menu items and exact USD prices as available (at least 20 items across categories like Appetizers, Entrees, Drinks, and Desserts if available).",
-    "Never invent prices—use null if a price is not listed.",
-    'Use 24-hour "HH:MM" format for openingHours (or null if closed that day).',
-    'Allowed dietaryTags values ONLY: "vegetarian", "vegan", "gluten-free", "halal".',
-    "Translate every category name, item name, and item description into English (en), Spanish (es), Simplified Chinese (zh-CN), Vietnamese (vi), and Tagalog (tl).",
-    "",
-    "Return ONLY a JSON object with this exact structure:",
-    "{",
-    '  "name": ' + JSON.stringify(target.name) + ",",
-    '  "city": ' + JSON.stringify(target.city || "Houston") + ",",
-    '  "state": "TX",',
-    '  "neighborhood": ' + JSON.stringify(target.neighborhood || "") + ",",
-    '  "zip": ' + JSON.stringify(target.zip || "") + ",",
-    '  "address": ' + JSON.stringify(target.address || "") + ",",
-    '  "phone": "(XXX) XXX-XXXX",',
-    '  "sourceUrl": "https://...",',
-    '  "openingHours": {',
-    '    "mon": { "open": "11:00", "close": "22:00" },',
-    '    "tue": { "open": "11:00", "close": "22:00" },',
-'    "wed": { "open": "11:00", "close": "22:00" },',
-'    "thu": { "open": "11:00", "close": "22:00" },',
-'    "fri": { "open": "11:00", "close": "23:00" },',
-'    "sat": { "open": "11:00", "close": "23:00" },',
-'    "sun": null',
-"  },",
-'  "categories": [',
-"    {",
-'      "name": { "en": "Appetizers", "es": "Entradas", "zh-CN": "开胃菜", "vi": "Khai vị", "tl": "Pampagana" },',
-'      "items": [',
-"        {",
-'          "name": { "en": "...", "es": "...", "zh-CN": "...", "vi": "...", "tl": "..." },',
-'          "description": { "en": "...", "es": "...", "zh-CN": "...", "vi": "...", "tl": "..." },',
-'          "price": 12.99,',
-'          "dietaryTags": ["gluten-free"]',
-"        }",
-"      ]",
-"    },",
-"    {",
-'      "name": { "en": "Entrees", "es": "Platos principales", "zh-CN": "主菜", "vi": "Món chính", "tl": "Pangunahing ulam" },',
-'      "items": []',
-"    },",
-"    {",
-'      "name": { "en": "Drinks", "es": "Bebidas", "zh-CN": "饮料", "vi": "Đồ uống", "tl": "Inumin" },',
-'      "items": []',
-"    }",
-"  ]",
-"}",
-].join("\n");
-const raw = await callGemini(prompt, true);
-return toStrictRestaurantMenu({ ...target, ...raw });
+  const prompt =
+    'Look up the real public menu, full street address, city, state, ZIP code, phone number, and operating hours for the restaurant "' +
+    candidate.name +
+    '" located near ' +
+    locationLabel +
+    '.\n' +
+    'Return ONLY a single valid JSON object with this exact schema:\n' +
+    '{\n' +
+    '  "name": "' +
+    candidate.name.replace(/"/g, '\\"') +
+    '",\n' +
+    '  "cuisine": "Primary Cuisine",\n' +
+    '  "neighborhood": "Neighborhood or District",\n' +
+    '  "city": "City",\n' +
+    '  "state": "TX",\n' +
+    '  "zip": "77002",\n' +
+    '  "address": "Full street address, City, TX ZIP",\n' +
+    '  "phone": "(713) 555-0199",\n' +
+    '  "hours": "Mon-Sun 11:00 AM - 10:00 PM",\n' +
+    '  "menu": [\n' +
+    '    {\n' +
+    '      "name": "Exact Dish Name",\n' +
+    '      "description": "Ingredients and preparation details",\n' +
+    '      "category": "Appetizers | Entrees | Drinks | Desserts",\n' +
+    '      "price": "$12.99",\n' +
+    '      "dietary": ["Vegetarian", "Gluten-Free"]\n' +
+    '    }\n' +
+    '  ]\n' +
+    '}\n' +
+    'Rules:\n' +
+    '1. Include at least 18 to 30 real dishes across Appetizers, Entrees, Drinks, and Desserts.\n' +
+    '2. Always include the full address with street, city, TX, and 5-digit ZIP code in "address".\n' +
+    '3. Include the restaurant phone number in (XXX) XXX-XXXX format in "phone".\n' +
+    '4. For every menu item, include a "dietary" array listing all applicable tags from: Vegan, Vegetarian, Gluten-Free, Keto, Paleo, Dairy-Free, Halal (use [] if none apply).\n' +
+    '5. Return valid JSON only with no markdown fences or extra text.';
+
+  const data = await callGeminiWithRetry(prompt, true);
+  if (!data || typeof data !== 'object' || !Array.isArray(data.menu)) {
+throw new Error('Invalid restaurant payload returned for ' + candidate.name);
 }
-function writeMenusFile(menus) {
-const lines = [
-'import type { LocalizedText } from "./translations";',
-"",
-'export const DIETARY_TAGS = ["vegetarian", "vegan", "gluten-free", "halal"] as const;',
-"export type DietaryTag = (typeof DIETARY_TAGS)[number];",
-"",
-'export const DAY_KEYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"] as const;',
-"export type DayKey = (typeof DAY_KEYS)[number];",
-"",
-"export interface DayHours {",
-"  open: string;",
-"  close: string;",
-"}",
-"",
-"export type OpeningHours = Record<DayKey, DayHours | null>;",
-"",
-"export interface MenuItem {",
-"  id: string;",
-"  name: LocalizedText;",
-"  description: LocalizedText;",
-"  price: number | null;",
-"  dietaryTags: DietaryTag[];",
-"  imageUrl: string | null;",
-"  imageAlt: LocalizedText | null;",
-"}",
-"",
-"export interface MenuCategory {",
-"  id: string;",
-"  name: LocalizedText;",
-"  items: MenuItem[];",
-"}",
-"",
-"export interface RestaurantMenu {",
-"  id: string;",
-"  name: string;",
-"  city: string;",
-"  state: string;",
-"  neighborhood: string;",
-"  zip: string;",
-"  address: string;",
-"  phone: string;",
-"  openingHours: OpeningHours | null;",
-"  lastVerified: string | null;",
-"  sourceUrl: string | null;",
-"  isPlaceholder: boolean;",
-"  categories: MenuCategory[];",
-"}",
-"",
-"export const houstonMenus: RestaurantMenu[] = " +
-JSON.stringify(menus, null, 2) +
-";",
-"",
-];
-fs.mkdirSync(path.dirname(MENU_FILE), { recursive: true });
-fs.writeFileSync(MENU_FILE, lines.join("\n"), "utf8");
+const id = slugify((data.name || candidate.name) + '-' + (data.city || candidate.city || 'tx'));
+const normalizedMenu = data.menu.map((item, idx) => ({
+id: id + '-item-' + (idx + 1),
+name: String(item?.name || 'Dish ' + (idx + 1)).trim(),
+description: String(item?.description || '').trim(),
+category: String(item?.category || 'Entrees').trim(),
+price:
+typeof item?.price === 'number'
+? '$' + item.price.toFixed(2)
+: String(item?.price || 'Market Price').trim(),
+dietary: Array.isArray(item?.dietary)
+? item.dietary.map((d) => String(d).trim()).filter(Boolean)
+: [],
+}));
+return {
+id,
+name: String(data.name || candidate.name).trim(),
+cuisine: String(data.cuisine || candidate.cuisine || 'Restaurant').trim(),
+neighborhood: String(data.neighborhood || data.city || candidate.city || 'Texas').trim(),
+city: String(data.city || candidate.city || 'Houston').trim(),
+state: String(data.state || candidate.state || 'TX').trim(),
+zip: String(data.zip || candidate.zip || '').trim(),
+address: String(data.address || candidate.address || '').trim(),
+phone: String(data.phone || candidate.phone || '').trim(),
+hours: String(data.hours || '').trim(),
+lastUpdated: new Date().toISOString(),
+menu: normalizedMenu,
+};
+}
+function isStaleOrIncomplete(existing) {
+if (!existing) return true;
+if (!Array.isArray(existing.menu) || existing.menu.length < MIN_COMPLETE_ITEMS) return true;
+if (!existing.phone) return true;
+const hasDietary = existing.menu.some((m) => Array.isArray(m.dietary));
+if (!hasDietary) return true;
+if (!existing.lastUpdated) return true;
+const ageMs = Date.now() - new Date(existing.lastUpdated).getTime();
+return ageMs > REFRESH_DAYS * 24 * 60 * 60 * 1000;
 }
 async function main() {
-const existingMenus = loadExistingMenus();
-const menuMap = new Map(existingMenus.map((m) => [m.id, m]));
-let queue = loadJson(QUEUE_FILE, []);
-const progress = loadJson(PROGRESS_FILE, { areaIndex: 0 });
+const existingMenus = await loadExistingMenus();
+const menuMap = new Map(existingMenus.map((r) => [r.id, r]));
+let queue = readJsonSafe(QUEUE_FILE, []);
+const progress = readJsonSafe(PROGRESS_FILE, { areaIndex: 0 });
+// Refill queue from next Texas area if running low
 if (queue.length < BATCH_SIZE) {
 const area = TEXAS_AREAS[progress.areaIndex % TEXAS_AREAS.length];
-console.log("Discovering restaurants in: " + area);
-const discovered = await discoverRestaurants(area);
-const seenIds = new Set([
-...menuMap.keys(),
-...queue.map((q) => slugify(q.name + "-" + (q.city || "tx"))),
-]);
-for (const r of discovered) {
-if (!r?.name) continue;
-const id = slugify(r.name + "-" + (r.city || "tx"));
-if (!seenIds.has(id)) {
-queue.push(r);
-seenIds.add(id);
+console.log('Discovering restaurants in: ' + area);
+try {
+const discovered = await discoverRestaurantsInArea(area);
+for (const item of discovered) {
+if (!item?.name) continue;
+const candidateId = slugify(item.name + '-' + (item.city || 'tx'));
+const alreadyQueued = queue.some((q) => q.id === candidateId);
+const existing = menuMap.get(candidateId);
+if (!alreadyQueued && isStaleOrIncomplete(existing)) {
+queue.push({
+id: candidateId,
+name: item.name,
+city: item.city || '',
+state: item.state || 'TX',
+zip: item.zip || '',
+address: item.address || '',
+phone: item.phone || '',
+cuisine: item.cuisine || '',
+});
 }
 }
 progress.areaIndex = (progress.areaIndex + 1) % TEXAS_AREAS.length;
-saveJson(PROGRESS_FILE, progress);
-}
-const refreshTargets = existingMenus.filter(
-(m) => isStale(m.lastVerified) || countItems(m) < MIN_COMPLETE_ITEMS
-);
-const batch = [];
-while (batch.length < BATCH_SIZE && queue.length > 0) {
-batch.push(queue.shift());
-}
-for (const r of refreshTargets) {
-if (batch.length >= BATCH_SIZE) break;
-batch.push(r);
-}
-console.log("Scouting " + batch.length + " restaurants this run...");
-for (const target of batch) {
-try {
-const fullMenu = await scoutFullMenu(target);
-if (countItems(fullMenu) > 0) {
-menuMap.set(fullMenu.id, fullMenu);
-console.log(
-"Saved: " + fullMenu.name + " (" + countItems(fullMenu) + " items)"
-);
-}
-await sleep(1200);
+writeJsonSafe(PROGRESS_FILE, progress);
 } catch (err) {
-console.error("Failed " + target.name + ":", err.message);
+console.error('Area discovery failed for ' + area + ':', err.message);
 }
 }
-saveJson(QUEUE_FILE, queue);
-writeMenusFile(Array.from(menuMap.values()));
+// Also queue any existing menus missing phone numbers, dietary tags, or older than 30 days
+for (const existing of existingMenus) {
+if (queue.length >= BATCH_SIZE * 2) break;
+if (isStaleOrIncomplete(existing) && !queue.some((q) => q.id === existing.id)) {
+queue.push({
+id: existing.id,
+name: existing.name,
+city: existing.city || '',
+state: existing.state || 'TX',
+zip: existing.zip || '',
+address: existing.address || '',
+phone: existing.phone || '',
+cuisine: existing.cuisine || '',
+});
+}
+}
+const batch = queue.slice(0, BATCH_SIZE);
+const remainingQueue = queue.slice(BATCH_SIZE);
+console.log('Scouting batch of ' + batch.length + ' restaurants...');
+for (const candidate of batch) {
+try {
+console.log('Scouting: ' + candidate.name + ' (' + (candidate.city || 'TX') + ')');
+const fullRecord = await scoutFullRestaurantMenu(candidate);
+menuMap.set(fullRecord.id, fullRecord);
 console.log(
-"Done. Total verified restaurants in houstonMenus.ts: " + menuMap.size
+'Saved ' +
+fullRecord.name +
+' with ' +
+fullRecord.menu.length +
+' items, phone: ' +
+(fullRecord.phone || 'N/A')
 );
+await sleep(1500);
+} catch (err) {
+console.error('Failed to scout ' + candidate.name + ':', err.message);
+}
+}
+const updatedMenus = Array.from(menuMap.values());
+saveMenusToTs(updatedMenus);
+writeJsonSafe(QUEUE_FILE, remainingQueue);
+console.log('Done! Total restaurants in houstonMenus.ts: ' + updatedMenus.length);
 }
 main().catch((err) => {
-console.error(err);
+console.error('Fatal error in scout-houston-menus.mjs:', err);
 process.exit(1);
 });
