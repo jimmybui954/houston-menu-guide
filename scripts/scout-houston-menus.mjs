@@ -7,7 +7,7 @@ const API_KEY = process.env.GEMINI_API_KEY;
 const MENU_FILE = "src/data/houstonMenus.ts";
 const QUEUE_FILE = "scripts/restaurant-queue.json";
 const PROGRESS_FILE = "scripts/texas-progress.json";
-const BATCH_SIZE = 2;
+const BATCH_SIZE = 15;
 const REFRESH_DAYS = 30;
 const MIN_COMPLETE_ITEMS = 8;
 
