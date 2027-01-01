@@ -1,47 +1,5 @@
 [
   {
-    "name": "Jo's Coffee",
-    "city": "Austin",
-    "address": "1300 S Congress Ave",
-    "cuisine": "Cafe"
-  },
-  {
-    "name": "Hopdoddy Burger Bar",
-    "city": "Austin",
-    "address": "1400 S Congress Ave",
-    "cuisine": "Burgers"
-  },
-  {
-    "name": "Torchy's Tacos",
-    "city": "Austin",
-    "address": "2805 S Lamar Blvd",
-    "cuisine": "Tacos"
-  },
-  {
-    "name": "Terry Black's Barbecue",
-    "city": "Austin",
-    "address": "1003 Barton Springs Rd",
-    "cuisine": "Barbecue"
-  },
-  {
-    "name": "Chuy's",
-    "city": "Austin",
-    "address": "1728 Barton Springs Rd",
-    "cuisine": "Tex-Mex"
-  },
-  {
-    "name": "Odd Duck",
-    "city": "Austin",
-    "address": "1201 S Lamar Blvd",
-    "cuisine": "New American"
-  },
-  {
-    "name": "Salvation Pizza",
-    "city": "Austin",
-    "address": "1624 Rainey St",
-    "cuisine": "Pizza"
-  },
-  {
     "name": "Easy Tiger",
     "city": "Austin",
     "address": "3504 Ranch Rd 2222",

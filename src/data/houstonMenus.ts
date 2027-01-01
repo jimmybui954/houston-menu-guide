@@ -22298,6 +22298,2191 @@ export const houstonMenus: RestaurantMenu[] = [
     ],
     "id": "home-slice-pizza-austin",
     "lastVerified": "2027-01-01T13:42:16.654Z"
+  },
+  {
+    "name": "Jo's Coffee",
+    "city": "Austin",
+    "address": "1300 S Congress Ave",
+    "cuisine": "Coffee Shop / Cafe / Tex-Mex",
+    "state": "TX",
+    "hours": "Mon-Sun 7:00 AM - 8:00 PM",
+    "items": [
+      {
+        "name": "Turbo",
+        "category": "Coffee & Espresso",
+        "price": 5.5,
+        "description": "Jo's signature cold brew with chocolate, hazelnut, and cream.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Iced Turbo",
+        "category": "Coffee & Espresso",
+        "price": 5.5,
+        "description": "Jo's signature iced cold brew with chocolate, hazelnut, and cream.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Belgian Bomber",
+        "category": "Coffee & Espresso",
+        "price": 5.5,
+        "description": "Cold brew with sweet condensed milk.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Drip Coffee",
+        "category": "Coffee & Espresso",
+        "price": 3.25,
+        "description": "Freshly brewed house roast.",
+        "dietary": [
+          "vegan",
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Cold Brew",
+        "category": "Coffee & Espresso",
+        "price": 4.5,
+        "description": "Slow-steeped cold brew coffee.",
+        "dietary": [
+          "vegan",
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Latte",
+        "category": "Coffee & Espresso",
+        "price": 4.75,
+        "description": "Espresso with steamed milk.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Cappuccino",
+        "category": "Coffee & Espresso",
+        "price": 4.5,
+        "description": "Espresso with equal parts steamed milk and foam.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Mocha",
+        "category": "Coffee & Espresso",
+        "price": 5.25,
+        "description": "Espresso, chocolate, and steamed milk.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Americano",
+        "category": "Coffee & Espresso",
+        "price": 3.75,
+        "description": "Espresso with hot water.",
+        "dietary": [
+          "vegan",
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Espresso",
+        "category": "Coffee & Espresso",
+        "price": 3,
+        "description": "Double shot of espresso.",
+        "dietary": [
+          "vegan",
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Chai Latte",
+        "category": "Tea & Other Drinks",
+        "price": 4.75,
+        "description": "Spiced black tea with steamed milk.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Matcha Latte",
+        "category": "Tea & Other Drinks",
+        "price": 5.25,
+        "description": "Ceremonial grade matcha with steamed milk.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Hot Chocolate",
+        "category": "Tea & Other Drinks",
+        "price": 4.25,
+        "description": "Rich chocolate with steamed milk.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Hot Tea",
+        "category": "Tea & Other Drinks",
+        "price": 3.5,
+        "description": "Selection of assorted hot teas.",
+        "dietary": [
+          "vegan",
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Iced Tea",
+        "category": "Tea & Other Drinks",
+        "price": 3.5,
+        "description": "Freshly brewed sweet or unsweet iced tea.",
+        "dietary": [
+          "vegan",
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Fresh OJ",
+        "category": "Juices & Smoothies",
+        "price": 5,
+        "description": "Freshly squeezed orange juice.",
+        "dietary": [
+          "vegan",
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Green Smoothie",
+        "category": "Juices & Smoothies",
+        "price": 7.5,
+        "description": "Spinach, kale, banana, mango, and apple juice.",
+        "dietary": [
+          "vegan",
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Berry Smoothie",
+        "category": "Juices & Smoothies",
+        "price": 7.5,
+        "description": "Mixed berries, banana, yogurt, and honey.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "The South Congress Taco",
+        "category": "Breakfast Tacos",
+        "price": 4.5,
+        "description": "Eggs, bacon, potato, and cheese in a flour tortilla.",
+        "dietary": []
+      },
+      {
+        "name": "The Working Class Hero",
+        "category": "Breakfast Tacos",
+        "price": 4.25,
+        "description": "Eggs, chorizo, refried beans, and cheese.",
+        "dietary": []
+      },
+      {
+        "name": "The Standard",
+        "category": "Breakfast Tacos",
+        "price": 3.75,
+        "description": "Eggs, bacon, and cheese.",
+        "dietary": []
+      },
+      {
+        "name": "The Veggie Taco",
+        "category": "Breakfast Tacos",
+        "price": 4,
+        "description": "Eggs, black beans, avocado, pico de gallo, and cheese.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Potato, Egg & Cheese Taco",
+        "category": "Breakfast Tacos",
+        "price": 3.75,
+        "description": "Potatoes, scrambled eggs, and cheddar cheese.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Jo's Classic Burger",
+        "category": "Lunch & Mains",
+        "price": 13.5,
+        "description": "All-beef patty, cheddar, lettuce, tomato, onion, pickles, and special sauce on a brioche bun.",
+        "dietary": []
+      },
+      {
+        "name": "Avocado Toast",
+        "category": "Lunch & Mains",
+        "price": 9.5,
+        "description": "Smashed avocado, cherry tomatoes, radish, microgreens, and a drizzle of olive oil on artisan sourdough.",
+        "dietary": [
+          "vegan",
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Breakfast Biscuit",
+        "category": "Lunch & Mains",
+        "price": 7.5,
+        "description": "Flaky house-made biscuit with egg, cheddar, and choice of bacon or sausage.",
+        "dietary": []
+      },
+      {
+        "name": "BLT",
+        "category": "Lunch & Mains",
+        "price": 10.5,
+        "description": "Crisp bacon, vine-ripened tomatoes, lettuce, and mayo on toasted sourdough.",
+        "dietary": []
+      },
+      {
+        "name": "Breakfast Torta",
+        "category": "Lunch & Mains",
+        "price": 11,
+        "description": "Chorizo, scrambled eggs, avocado, refried beans, and queso fresco on a bolillo roll.",
+        "dietary": []
+      },
+      {
+        "name": "Side of Bacon",
+        "category": "Sides",
+        "price": 4,
+        "description": "Crispy thick-cut bacon.",
+        "dietary": []
+      },
+      {
+        "name": "Side of Potatoes",
+        "category": "Sides",
+        "price": 3.5,
+        "description": "Crispy breakfast potatoes.",
+        "dietary": [
+          "vegan",
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Fresh Fruit Cup",
+        "category": "Sides",
+        "price": 4.5,
+        "description": "Selection of seasonal fresh fruit.",
+        "dietary": [
+          "vegan",
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Breakfast Taco (Kids)",
+        "category": "Kids Menu",
+        "price": 3,
+        "description": "Egg and cheese taco in a flour tortilla.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Grilled Cheese",
+        "category": "Kids Menu",
+        "price": 6.5,
+        "description": "Cheddar cheese melted on toasted white bread.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Chocolate Chip Cookie",
+        "category": "Bakery & Desserts",
+        "price": 3.5,
+        "description": "House-baked large chocolate chip cookie.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Blueberry Muffin",
+        "category": "Bakery & Desserts",
+        "price": 4,
+        "description": "Freshly baked blueberry muffin with streusel topping.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Vegan Banana Bread",
+        "category": "Bakery & Desserts",
+        "price": 4.25,
+        "description": "Moist, house-baked vegan banana bread slice.",
+        "dietary": [
+          "vegan",
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Cinnamon Roll",
+        "category": "Bakery & Desserts",
+        "price": 4.5,
+        "description": "Large cinnamon roll with cream cheese frosting.",
+        "dietary": [
+          "vegetarian"
+        ]
+      }
+    ],
+    "id": "jo-s-coffee-austin",
+    "lastVerified": "2027-01-01T13:51:09.080Z"
+  },
+  {
+    "name": "Hopdoddy Burger Bar",
+    "city": "Austin",
+    "address": "1400 S Congress Ave, Austin, TX 78704",
+    "cuisine": "Burgers & American",
+    "state": "TX",
+    "hours": "Sun-Thu: 11:00 AM - 10:00 PM, Fri-Sat: 11:00 AM - 11:00 PM",
+    "items": [
+      {
+        "name": "The Classic Burger",
+        "category": "Burgers",
+        "description": "Certified Angus Beef, white cheddar, red leaf lettuce, tomato, onion, secret sauce, house bun.",
+        "price": 10.5,
+        "dietary": []
+      },
+      {
+        "name": "Director's Cut",
+        "category": "Burgers",
+        "description": "Two beef patties, white cheddar, truffle aioli, arugula, caramelized onions, beefsteak tomato, house bun.",
+        "price": 13.95,
+        "dietary": []
+      },
+      {
+        "name": "Magic Shroom",
+        "category": "Burgers",
+        "description": "Certified Angus Beef, goat cheese, field mushrooms, mayo, truffled herb aioli, house bun.",
+        "price": 12.5,
+        "dietary": []
+      },
+      {
+        "name": "Good Night/Good Cause",
+        "category": "Burgers",
+        "description": "Certified Angus Beef, cheddar, caramelized onions, jalapeños, hickory barbecue sauce, Sassy Sauce, house bun.",
+        "price": 12.75,
+        "dietary": []
+      },
+      {
+        "name": "Terlingua",
+        "category": "Burgers",
+        "description": "Certified Angus Beef, Applewood smoked bacon, cheddar, house chili, Fritos, red onion, mustard, mayo, house bun.",
+        "price": 13.25,
+        "dietary": []
+      },
+      {
+        "name": "Primetime",
+        "category": "Burgers",
+        "description": "Bison, brie, arugula, caramelized onions, beefsteak tomato, truffle aioli, beef bacon jam, house bun.",
+        "price": 15.5,
+        "dietary": []
+      },
+      {
+        "name": "El Diablo",
+        "category": "Burgers",
+        "description": "Certified Angus Beef, pepper jack cheese, habanero and jalapeño salsa, caramelized onions, chipotle mayo, red leaf lettuce, tomato, house bun.",
+        "price": 12.5,
+        "dietary": []
+      },
+      {
+        "name": "Aries",
+        "category": "Burgers",
+        "description": "Lamb patty, goat cheese, arugula, pickled red onions, romesco, house bun.",
+        "price": 14,
+        "dietary": []
+      },
+      {
+        "name": "Thunderbird",
+        "category": "Burgers",
+        "description": "Ground turkey, apple-smoked bacon, pepper jack cheese, avocado, pico de gallo, chipotle mayo, green leaf lettuce, house bun.",
+        "price": 12.25,
+        "dietary": []
+      },
+      {
+        "name": "La Bodega",
+        "category": "Burgers",
+        "description": "Bison patty, pepper jack, avocado, black bean corn salsa, tortilla strips, chipotle mayo, cilantro, house bun.",
+        "price": 14.5,
+        "dietary": []
+      },
+      {
+        "name": "The Impossible Burger",
+        "category": "Burgers",
+        "description": "Plant-based patty, cheddar cheese, lettuce, tomato, onion, secret sauce, house bun.",
+        "price": 14.25,
+        "dietary": [
+          "Vegetarian"
+        ]
+      },
+      {
+        "name": "Dolly Llama",
+        "category": "Burgers",
+        "description": "Black bean and corn patty, goat cheese, roasted poblano pepper, avocado, arugula, chipotle mayo, house bun.",
+        "price": 11.5,
+        "dietary": [
+          "Vegetarian"
+        ]
+      },
+      {
+        "name": "The Nashville Hot Chicken",
+        "category": "Chicken & Fish Sandwiches",
+        "description": "Crispy chicken breast, Nashville hot oil, slaw, pickled green tomatoes, white onion, ranch.",
+        "price": 12.95,
+        "dietary": []
+      },
+      {
+        "name": "The Hippie Chick",
+        "category": "Chicken & Fish Sandwiches",
+        "description": "Grilled chicken breast, avocado, goat cheese, sprouts, cucumber, green goddess dressing, house bun.",
+        "price": 12.5,
+        "dietary": []
+      },
+      {
+        "name": "Buffalo Chicken Sandwich",
+        "category": "Chicken & Fish Sandwiches",
+        "description": "Crispy chicken breast, buffalo sauce, blue cheese crumbles, lettuce, tomato, ranch.",
+        "price": 12.75,
+        "dietary": []
+      },
+      {
+        "name": "The Cod Father",
+        "category": "Chicken & Fish Sandwiches",
+        "description": "Beer-battered cod, tartar sauce, American cheese, lettuce, tomato, house bun.",
+        "price": 13.5,
+        "dietary": []
+      },
+      {
+        "name": "House Fries",
+        "category": "Sides",
+        "description": "Hand-cut Kennebec potatoes, seasoned with sea salt.",
+        "price": 4.5,
+        "dietary": [
+          "Vegetarian",
+          "Vegan"
+        ]
+      },
+      {
+        "name": "Sweet Potato Fries",
+        "category": "Sides",
+        "description": "Crispy sweet potato fries served with chipotle honey mustard.",
+        "price": 5.5,
+        "dietary": [
+          "Vegetarian"
+        ]
+      },
+      {
+        "name": "Truffle Fries",
+        "category": "Sides",
+        "description": "Hand-cut fries tossed in truffle oil, parmesan cheese, and parsley.",
+        "price": 6.75,
+        "dietary": [
+          "Vegetarian"
+        ]
+      },
+      {
+        "name": "Green Chili Queso Fries",
+        "category": "Sides",
+        "description": "House fries topped with green chili queso, chorizo, and cilantro.",
+        "price": 8.5,
+        "dietary": []
+      },
+      {
+        "name": "Brussels Sprouts",
+        "category": "Sides",
+        "description": "Charred Brussels sprouts with parmesan and balsamic glaze.",
+        "price": 6.5,
+        "dietary": [
+          "Vegetarian"
+        ]
+      },
+      {
+        "name": "Side Salad",
+        "category": "Sides",
+        "description": "Mixed greens, tomatoes, cucumbers, carrots, choice of dressing.",
+        "price": 5,
+        "dietary": [
+          "Vegetarian"
+        ]
+      },
+      {
+        "name": "Southern Salad",
+        "category": "Salads",
+        "description": "Fried chicken, mixed greens, avocado, tomatoes, bacon, hard-boiled egg, cheddar, honey mustard dressing.",
+        "price": 13.5,
+        "dietary": []
+      },
+      {
+        "name": "The Cobb Salad",
+        "category": "Salads",
+        "description": "Grilled chicken, romaine, bacon, avocado, blue cheese, tomatoes, hard-boiled egg, buttermilk ranch.",
+        "price": 13.25,
+        "dietary": []
+      },
+      {
+        "name": "Green Goddess Salad",
+        "category": "Salads",
+        "description": "Mixed greens, cucumbers, sprouts, avocado, sunflower seeds, green goddess dressing.",
+        "price": 11,
+        "dietary": [
+          "Vegetarian"
+        ]
+      },
+      {
+        "name": "Nutella & Chocolate Shake",
+        "category": "Shakes & Desserts",
+        "description": "Nutella, chocolate ice cream, whipped cream.",
+        "price": 7.5,
+        "dietary": [
+          "Vegetarian"
+        ]
+      },
+      {
+        "name": "Salted Caramel Shake",
+        "category": "Shakes & Desserts",
+        "description": "Salted caramel, vanilla ice cream, sea salt, whipped cream.",
+        "price": 7.5,
+        "dietary": [
+          "Vegetarian"
+        ]
+      },
+      {
+        "name": "Oreo & Chocolate Shake",
+        "category": "Shakes & Desserts",
+        "description": "Oreo cookies, chocolate ice cream, whipped cream.",
+        "price": 7.5,
+        "dietary": [
+          "Vegetarian"
+        ]
+      },
+      {
+        "name": "Red Velvet Cake Shake",
+        "category": "Shakes & Desserts",
+        "description": "Red velvet cake, cream cheese icing, vanilla ice cream.",
+        "price": 7.95,
+        "dietary": [
+          "Vegetarian"
+        ]
+      },
+      {
+        "name": "Prickly Pear Margarita",
+        "category": "Drinks & Cocktails",
+        "description": "Tequila, prickly pear, fresh lime juice, agave.",
+        "price": 10.5,
+        "dietary": []
+      },
+      {
+        "name": "Texas Mule",
+        "category": "Drinks & Cocktails",
+        "description": "Tito's Handmade Vodka, ginger beer, fresh lime juice.",
+        "price": 10,
+        "dietary": []
+      },
+      {
+        "name": "Hopdoddy House Margarita",
+        "category": "Drinks & Cocktails",
+        "description": "Silver tequila, triple sec, fresh lime, orange juice.",
+        "price": 9.5,
+        "dietary": []
+      },
+      {
+        "name": "Local Craft Beer (Draft)",
+        "category": "Drinks & Cocktails",
+        "description": "Rotating selection of Austin local craft beers.",
+        "price": 7,
+        "dietary": []
+      },
+      {
+        "name": "House-Made Lemonade",
+        "category": "Beverages",
+        "description": "Freshly squeezed lemons and cane sugar.",
+        "price": 3.75,
+        "dietary": [
+          "Vegetarian",
+          "Vegan"
+        ]
+      },
+      {
+        "name": "Prickly Pear Lemonade",
+        "category": "Beverages",
+        "description": "House lemonade infused with prickly pear.",
+        "price": 4.25,
+        "dietary": [
+          "Vegetarian",
+          "Vegan"
+        ]
+      },
+      {
+        "name": "Iced Tea",
+        "category": "Beverages",
+        "description": "Freshly brewed organic black iced tea.",
+        "price": 3.5,
+        "dietary": [
+          "Vegetarian",
+          "Vegan"
+        ]
+      },
+      {
+        "name": "Mexican Coke",
+        "category": "Beverages",
+        "description": "Made with real cane sugar in a glass bottle.",
+        "price": 4,
+        "dietary": []
+      },
+      {
+        "name": "Root Beer (Draft)",
+        "category": "Beverages",
+        "description": "House-brewed craft root beer.",
+        "price": 4.25,
+        "dietary": [
+          "Vegetarian",
+          "Vegan"
+        ]
+      },
+      {
+        "name": "Kids Cheeseburger",
+        "category": "Kids Menu",
+        "description": "Small beef patty, American cheese, house bun, served with small fries.",
+        "price": 7.5,
+        "dietary": []
+      },
+      {
+        "name": "Kids Chicken Tenders",
+        "category": "Kids Menu",
+        "description": "Crispy chicken tenders with ranch or honey mustard, served with small fries.",
+        "price": 7.5,
+        "dietary": []
+      },
+      {
+        "name": "Kids Grilled Cheese",
+        "category": "Kids Menu",
+        "description": "American cheese on toasted house bun, served with small fries.",
+        "price": 6.5,
+        "dietary": [
+          "Vegetarian"
+        ]
+      }
+    ],
+    "id": "hopdoddy-burger-bar-austin",
+    "lastVerified": "2027-01-01T13:51:19.462Z"
+  },
+  {
+    "name": "Torchy's Tacos",
+    "city": "Austin",
+    "address": "2805 S Lamar Blvd, Austin, TX 78704",
+    "cuisine": "Mexican Street Food / Tacos",
+    "state": "TX",
+    "hours": "Sun-Thu: 10:00 AM - 10:00 PM, Fri-Sat: 10:00 AM - 11:00 PM",
+    "items": [
+      {
+        "name": "Green Chile Queso & Chips",
+        "category": "Appetizers / Starters",
+        "price": 6.5,
+        "description": "Green chile queso topped with guacamole, cotija cheese, cilantro, and diablo sauce, served with house-made tortilla chips.",
+        "dietary": [
+          "Vegetarian",
+          "Gluten-Free"
+        ]
+      },
+      {
+        "name": "Mexican Street Corn",
+        "category": "Appetizers / Starters",
+        "price": 4.5,
+        "description": "Roasted corn topped with cotija cheese, cilantro, cayenne pepper, and a squeeze of lime.",
+        "dietary": [
+          "Vegetarian",
+          "Gluten-Free"
+        ]
+      },
+      {
+        "name": "Guacamole & Chips",
+        "category": "Appetizers / Starters",
+        "price": 5.95,
+        "description": "Freshly smashed avocados, onions, cilantro, and lime juice, served with house-made tortilla chips.",
+        "dietary": [
+          "Vegan",
+          "Vegetarian",
+          "Gluten-Free"
+        ]
+      },
+      {
+        "name": "Chips & Salsa",
+        "category": "Appetizers / Starters",
+        "price": 3.5,
+        "description": "House-made tortilla chips served with fresh tomato salsa.",
+        "dietary": [
+          "Vegan",
+          "Vegetarian",
+          "Gluten-Free"
+        ]
+      },
+      {
+        "name": "Grande Burrito",
+        "category": "Main Entrees / House Specialties",
+        "price": 10.95,
+        "description": "Choice of beef, chicken, or pork with refried beans, rice, cheese, and sour cream wrapped in a large flour tortilla. Covered with green chile queso or house-made salsa.",
+        "dietary": []
+      },
+      {
+        "name": "Green Chile Queso Bowl",
+        "category": "Main Entrees / House Specialties",
+        "price": 8.5,
+        "description": "A larger portion of our signature green chile queso topped with seasoned ground beef, guacamole, cotija cheese, and cilantro, served with chips.",
+        "dietary": [
+          "Gluten-Free"
+        ]
+      },
+      {
+        "name": "Green Chili Salad",
+        "category": "Soups/Salads",
+        "price": 9.5,
+        "description": "Chopped romaine, roasted corn, black beans, pico de gallo, cheese, and avocado with grilled chicken and roasted vinaigrette.",
+        "dietary": [
+          "Gluten-Free"
+        ]
+      },
+      {
+        "name": "House Salad",
+        "category": "Soups/Salads",
+        "price": 7.5,
+        "description": "Mixed greens, tomatoes, cucumbers, carrots, cheese, and house vinaigrette.",
+        "dietary": [
+          "Vegetarian",
+          "Gluten-Free"
+        ]
+      },
+      {
+        "name": "The Trailer Park",
+        "category": "Tacos",
+        "price": 5.75,
+        "description": "Fried chicken tender, green chiles, lettuce, pico de gallo, and cheddar jack cheese with poblano sauce on a flour tortilla. (Get it 'Trashy' - remove lettuce and add queso)",
+        "dietary": []
+      },
+      {
+        "name": "Mr. Pink",
+        "category": "Tacos",
+        "price": 5.95,
+        "description": "Blackened shrimp, pickled onions, cotija cheese, cilantro, and avocado with lime crema on a corn tortilla.",
+        "dietary": [
+          "Gluten-Free"
+        ]
+      },
+      {
+        "name": "Crossroads",
+        "category": "Tacos",
+        "price": 6.25,
+        "description": "Smoked beef brisket, grilled onions, jalapeños, cilantro, cotija cheese, and poblano sauce on a corn tortilla with a fresh avocado slice.",
+        "dietary": [
+          "Gluten-Free"
+        ]
+      },
+      {
+        "name": "Brushfire",
+        "category": "Tacos",
+        "price": 5.75,
+        "description": "Jamaican jerk chicken, grilled jalapeños, mango, sour cream, and cilantro on a flour tortilla with diablo sauce.",
+        "dietary": []
+      },
+      {
+        "name": "Fried Avocado",
+        "category": "Tacos",
+        "price": 5.5,
+        "description": "Fried avocado slices, refried beans, pico de gallo, lettuce, and cheese with poblano sauce on a flour tortilla.",
+        "dietary": [
+          "Vegetarian"
+        ]
+      },
+      {
+        "name": "Green Chile Pork",
+        "category": "Tacos",
+        "price": 5.5,
+        "description": "Pork carnitas, green chile sauce, cotija cheese, cilantro, and onions on a corn tortilla.",
+        "dietary": [
+          "Gluten-Free"
+        ]
+      },
+      {
+        "name": "Democrat",
+        "category": "Tacos",
+        "price": 5.95,
+        "description": "Barbacoa beef, avocado, cotija cheese, cilantro, onions, and a wedge of lime with tomatillo sauce on a corn tortilla.",
+        "dietary": [
+          "Gluten-Free"
+        ]
+      },
+      {
+        "name": "Republican",
+        "category": "Tacos",
+        "price": 5.75,
+        "description": "Jalapeño sausage, pico de gallo, cheddar jack cheese, and poblano sauce on a flour tortilla.",
+        "dietary": []
+      },
+      {
+        "name": "Independent",
+        "category": "Tacos",
+        "price": 5.75,
+        "description": "Hand-battered and fried portobello mushroom strips, black bean refritos, roasted corn, cotija cheese, and cilantro with ancho aioli on a flour tortilla.",
+        "dietary": [
+          "Vegetarian"
+        ]
+      },
+      {
+        "name": "Tipster",
+        "category": "Tacos",
+        "price": 6.25,
+        "description": "Marinated and grilled flank steak, caramelized onions, roasted corn, cotija cheese, cilantro, and chimichurri sauce on a flour tortilla.",
+        "dietary": []
+      },
+      {
+        "name": "Baja Shrimp",
+        "category": "Tacos",
+        "price": 5.95,
+        "description": "Fried shrimp, cabbage slaw, pico de gallo, and cilantro with chipotle aioli on a corn tortilla.",
+        "dietary": []
+      },
+      {
+        "name": "Monk Special (Breakfast Taco)",
+        "category": "Tacos",
+        "price": 4.5,
+        "description": "Scrambled eggs, bacon, green chiles, and cheddar jack cheese on a flour tortilla.",
+        "dietary": []
+      },
+      {
+        "name": "The Wrangler (Breakfast Taco)",
+        "category": "Tacos",
+        "price": 4.95,
+        "description": "Scrambled eggs, potatoes, smoked beef brisket, jack cheese, and poblano sauce on a flour tortilla.",
+        "dietary": []
+      },
+      {
+        "name": "Rice",
+        "category": "Sides/Add-ons",
+        "price": 2.5,
+        "description": "Mexican-style seasoned rice.",
+        "dietary": [
+          "Vegan",
+          "Vegetarian",
+          "Gluten-Free"
+        ]
+      },
+      {
+        "name": "Refried Beans",
+        "category": "Sides/Add-ons",
+        "price": 2.5,
+        "description": "Traditional refried beans topped with cotija cheese.",
+        "dietary": [
+          "Vegetarian",
+          "Gluten-Free"
+        ]
+      },
+      {
+        "name": "Black Beans",
+        "category": "Sides/Add-ons",
+        "price": 2.5,
+        "description": "Whole black beans with spices and herbs.",
+        "dietary": [
+          "Vegan",
+          "Vegetarian",
+          "Gluten-Free"
+        ]
+      },
+      {
+        "name": "Side of Queso",
+        "category": "Sides/Add-ons",
+        "price": 3.75,
+        "description": "Small side of green chile queso.",
+        "dietary": [
+          "Vegetarian",
+          "Gluten-Free"
+        ]
+      },
+      {
+        "name": "Side of Guacamole",
+        "category": "Sides/Add-ons",
+        "price": 3.5,
+        "description": "Small side of fresh guacamole.",
+        "dietary": [
+          "Vegan",
+          "Vegetarian",
+          "Gluten-Free"
+        ]
+      },
+      {
+        "name": "Kid's Taco (Chicken & Cheese)",
+        "category": "Kids/Lunch Specials",
+        "price": 4.5,
+        "description": "Grilled chicken and cheese in a flour tortilla, served with a side of rice or beans.",
+        "dietary": []
+      },
+      {
+        "name": "Kid's Taco (Beef & Cheese)",
+        "category": "Kids/Lunch Specials",
+        "price": 4.5,
+        "description": "Ground beef and cheese in a flour tortilla, served with a side of rice or beans.",
+        "dietary": []
+      },
+      {
+        "name": "Kid's Quesadilla",
+        "category": "Kids/Lunch Specials",
+        "price": 4.5,
+        "description": "Simple cheese quesadilla served with rice or beans.",
+        "dietary": [
+          "Vegetarian"
+        ]
+      },
+      {
+        "name": "Lil' Choco Taco",
+        "category": "Desserts",
+        "price": 3.95,
+        "description": "Classic chocolate-dipped ice cream taco.",
+        "dietary": [
+          "Vegetarian"
+        ]
+      },
+      {
+        "name": "Churros",
+        "category": "Desserts",
+        "price": 4.95,
+        "description": "Freshly fried churros dusted in cinnamon sugar, served with dulce de leche.",
+        "dietary": [
+          "Vegetarian"
+        ]
+      },
+      {
+        "name": "Fresh Brewed Iced Tea",
+        "category": "Beverages",
+        "price": 2.75,
+        "description": "Sweet or unsweetened freshly brewed iced tea.",
+        "dietary": [
+          "Vegan",
+          "Vegetarian",
+          "Gluten-Free"
+        ]
+      },
+      {
+        "name": "Agua Fresca",
+        "category": "Beverages",
+        "price": 3.25,
+        "description": "Rotating house-made fresh fruit water.",
+        "dietary": [
+          "Vegan",
+          "Vegetarian",
+          "Gluten-Free"
+        ]
+      },
+      {
+        "name": "Mexican Coke",
+        "category": "Beverages",
+        "price": 3.5,
+        "description": "Made with real cane sugar in a glass bottle.",
+        "dietary": [
+          "Vegan",
+          "Vegetarian",
+          "Gluten-Free"
+        ]
+      },
+      {
+        "name": "Fountain Drinks",
+        "category": "Beverages",
+        "price": 2.75,
+        "description": "Choice of Coca-Cola, Diet Coke, Sprite, Dr Pepper, or Lemonade.",
+        "dietary": [
+          "Vegan",
+          "Vegetarian",
+          "Gluten-Free"
+        ]
+      },
+      {
+        "name": "Topo Chico",
+        "category": "Beverages",
+        "price": 3.25,
+        "description": "Mineral water from Monterrey, Mexico.",
+        "dietary": [
+          "Vegan",
+          "Vegetarian",
+          "Gluten-Free"
+        ]
+      },
+      {
+        "name": "Draft Beer (Local Selection)",
+        "category": "Beverages",
+        "price": 6,
+        "description": "Selection of local Austin craft beers on tap.",
+        "dietary": [
+          "Vegan",
+          "Vegetarian"
+        ]
+      },
+      {
+        "name": "House Margarita",
+        "category": "Beverages",
+        "price": 7.5,
+        "description": "Fresh lime juice and 100% agave tequila on the rocks or frozen.",
+        "dietary": [
+          "Vegan",
+          "Vegetarian",
+          "Gluten-Free"
+        ]
+      },
+      {
+        "name": "Grande Torchy's Margarita",
+        "category": "Beverages",
+        "price": 9.5,
+        "description": "Upgraded pour of our house margarita with a float of Cointreau.",
+        "dietary": [
+          "Vegan",
+          "Vegetarian",
+          "Gluten-Free"
+        ]
+      }
+    ],
+    "id": "torchy-s-tacos-austin",
+    "lastVerified": "2027-01-01T13:51:30.201Z"
+  },
+  {
+    "name": "Terry Black's Barbecue",
+    "city": "Austin",
+    "address": "1003 Barton Springs Rd, Austin, TX 78704",
+    "cuisine": "Barbecue",
+    "state": "TX",
+    "hours": "Sun-Thu: 10:30am - 9:00pm, Fri-Sat: 10:30am - 9:30pm",
+    "items": [
+      {
+        "name": "Prime Brisket",
+        "category": "Meats",
+        "price": null,
+        "description": "Slow-smoked prime beef brisket sold by the pound.",
+        "dietary": [
+          "gluten-free",
+          "meat"
+        ]
+      },
+      {
+        "name": "Turkey",
+        "category": "Meats",
+        "price": null,
+        "description": "Smoked turkey breast sold by the pound.",
+        "dietary": [
+          "gluten-free",
+          "meat"
+        ]
+      },
+      {
+        "name": "Beef Rib",
+        "category": "Meats",
+        "price": null,
+        "description": "Giant bone-in beef spare ribs sold by weight.",
+        "dietary": [
+          "gluten-free",
+          "meat"
+        ]
+      },
+      {
+        "name": "Pork Ribs",
+        "category": "Meats",
+        "price": null,
+        "description": "St. Louis style pork spareribs sold by the pound.",
+        "dietary": [
+          "gluten-free",
+          "meat"
+        ]
+      },
+      {
+        "name": "Original Sausage",
+        "category": "Meats",
+        "price": null,
+        "description": "House-made traditional beef and pork sausage links.",
+        "dietary": [
+          "gluten-free",
+          "meat"
+        ]
+      },
+      {
+        "name": "Jalapeño Cheese Sausage",
+        "category": "Meats",
+        "price": null,
+        "description": "House-made sausage packed with jalapeños and cheddar cheese.",
+        "dietary": [
+          "gluten-free",
+          "meat"
+        ]
+      },
+      {
+        "name": "Pork Chop",
+        "category": "Meats",
+        "price": null,
+        "description": "Thick-cut smoked pork chop.",
+        "dietary": [
+          "gluten-free",
+          "meat"
+        ]
+      },
+      {
+        "name": "Pulled Pork",
+        "category": "Meats",
+        "price": null,
+        "description": "Slow-smoked pulled pork shoulder sold by the pound.",
+        "dietary": [
+          "gluten-free",
+          "meat"
+        ]
+      },
+      {
+        "name": "Chopped Beef Sandwich",
+        "category": "Sandwiches",
+        "price": null,
+        "description": "Tender chopped brisket served on a bun.",
+        "dietary": [
+          "meat"
+        ]
+      },
+      {
+        "name": "Turkey Sandwich",
+        "category": "Sandwiches",
+        "price": null,
+        "description": "Sliced smoked turkey served on a bun.",
+        "dietary": [
+          "meat"
+        ]
+      },
+      {
+        "name": "Pork Sandwich",
+        "category": "Sandwiches",
+        "price": null,
+        "description": "Pulled pork served on a bun.",
+        "dietary": [
+          "meat"
+        ]
+      },
+      {
+        "name": "Pinto Beans",
+        "category": "Sides",
+        "price": null,
+        "description": "Traditional savory pinto beans.",
+        "dietary": [
+          "gluten-free",
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Potato Salad",
+        "category": "Sides",
+        "price": null,
+        "description": "Classic southern style potato salad.",
+        "dietary": [
+          "gluten-free",
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Cream Corn",
+        "category": "Sides",
+        "price": null,
+        "description": "Rich and creamy sweet corn.",
+        "dietary": [
+          "gluten-free",
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Macaroni & Cheese",
+        "category": "Sides",
+        "price": null,
+        "description": "Cavatappi pasta in a rich, cheesy cream sauce.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Green Bean Casserole",
+        "category": "Sides",
+        "price": null,
+        "description": "Classic green bean casserole with crispy toppings.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Cole Slaw",
+        "category": "Sides",
+        "price": null,
+        "description": "Crisp and refreshing traditional cole slaw.",
+        "dietary": [
+          "gluten-free",
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Peach Cobbler",
+        "category": "Desserts",
+        "price": null,
+        "description": "Warm southern peach cobbler with a flaky crust.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Banana Pudding",
+        "category": "Desserts",
+        "price": null,
+        "description": "Classic layered banana pudding with vanilla wafers.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Pecan Pie",
+        "category": "Desserts",
+        "price": null,
+        "description": "Traditional sweet pecan pie slice.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Iced Tea",
+        "category": "Beverages",
+        "price": null,
+        "description": "Freshly brewed sweet or unsweet iced tea.",
+        "dietary": [
+          "vegan",
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Soft Drinks",
+        "category": "Beverages",
+        "price": null,
+        "description": "Assorted fountain sodas.",
+        "dietary": [
+          "vegan",
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Bottled Water",
+        "category": "Beverages",
+        "price": null,
+        "description": "Purified bottled water.",
+        "dietary": [
+          "vegan",
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Local Craft Beer",
+        "category": "Beverages",
+        "price": null,
+        "description": "Selection of rotating local craft beers on tap or in cans.",
+        "dietary": [
+          "vegan"
+        ]
+      },
+      {
+        "name": "House Wine",
+        "category": "Beverages",
+        "price": null,
+        "description": "Selection of red and white wines.",
+        "dietary": [
+          "vegan"
+        ]
+      }
+    ],
+    "id": "terry-black-s-barbecue-austin",
+    "lastVerified": "2027-01-01T13:51:37.642Z"
+  },
+  {
+    "name": "Chuy's",
+    "city": "Austin",
+    "address": "1728 Barton Springs Rd, Austin, TX 78704",
+    "cuisine": "Tex-Mex",
+    "state": "TX",
+    "hours": "Sun - Thu: 11:00 AM - 10:00 PM, Fri - Sat: 11:00 AM - 10:30 PM",
+    "items": [
+      {
+        "name": "Chuy's Famous Queso",
+        "category": "Appetizers",
+        "price": 6.99,
+        "description": "Custom-made cheese sauce with green chiles, onions, and tomatoes. Served with fresh tostada chips.",
+        "dietary": [
+          "vegetarian",
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Guacamole",
+        "category": "Appetizers",
+        "price": 7.5,
+        "description": "Made fresh daily with Hass avocados, onions, tomatoes, and jalapeños.",
+        "dietary": [
+          "vegetarian",
+          "vegan",
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Nachos",
+        "category": "Appetizers",
+        "price": 8.99,
+        "description": "Freshly baked corn tortilla chips topped with refried beans, cheddar and Monterey Jack cheese, and jalapeños.",
+        "dietary": [
+          "vegetarian",
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Special Nachos",
+        "category": "Appetizers",
+        "price": 10.99,
+        "description": "Our classic nachos topped with your choice of seasoned ground beef, shredded chicken, or refried beans, served with guacamole and sour cream.",
+        "dietary": [
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Chick-a-Boom Quesadillas",
+        "category": "Appetizers",
+        "price": 9.99,
+        "description": "Flour tortillas filled with roasted chicken, cheese, green chiles, onions, and cilantro. Served with sour cream and pico de gallo.",
+        "dietary": []
+      },
+      {
+        "name": "Tortilla Soup",
+        "category": "Soups & Salads",
+        "price": 6.5,
+        "description": "Rich chicken broth with hand-diced chicken, fresh avocado, Monterey Jack cheese, and crispy tortilla strips.",
+        "dietary": [
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Green Chile Chowder",
+        "category": "Soups & Salads",
+        "price": 6.5,
+        "description": "Creamy chowder loaded with green chiles, corn, potatoes, and spices.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Taco Salad",
+        "category": "Soups & Salads",
+        "price": 11.5,
+        "description": "A crisp tortilla bowl filled with mixed lettuce, tomatoes, cheese, guacamole, sour cream, and your choice of ground beef, shredded chicken, or spicy pork.",
+        "dietary": []
+      },
+      {
+        "name": "Mexi-Cobb Salad",
+        "category": "Soups & Salads",
+        "price": 12.25,
+        "description": "Mixed greens layered with fajita chicken, avocado, bacon, cheese, tomatoes, and black olives.",
+        "dietary": [
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Burrito",
+        "category": "Main Entrees",
+        "price": 12.99,
+        "description": "A massive flour tortilla stuffed with your choice of roasted chicken, ground beef, or refried beans and cheese, topped with your choice of any of our signature sauces.",
+        "dietary": []
+      },
+      {
+        "name": "The Big As Yo' Face Burrito",
+        "category": "Main Entrees",
+        "price": 14.5,
+        "description": "Stuffed with refried beans, cheese, and your choice of roasted chicken, ground beef, or carne asada, completely smothered in your favorite sauce.",
+        "dietary": []
+      },
+      {
+        "name": "Chuy's Chimichanga",
+        "category": "Main Entrees",
+        "price": 13.99,
+        "description": "Flour tortilla filled with roasted chicken and cheese, deep-fried to a golden brown and topped with your favorite sauce.",
+        "dietary": []
+      },
+      {
+        "name": "Chile Relleno",
+        "category": "Main Entrees",
+        "price": 12.5,
+        "description": "Fresh Anaheim pepper stuffed with cheese (or roasted chicken/ground beef), battered, fried, and topped with ranchero sauce.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Elvis Green Chile Fried Chicken",
+        "category": "House Specialties",
+        "price": 15.99,
+        "description": "Tender chicken breast breaded and fried, stuffed with cheese, and smothered in our signature Green Chile sauce.",
+        "dietary": []
+      },
+      {
+        "name": "Baja Tacos",
+        "category": "House Specialties",
+        "price": 13.99,
+        "description": "Fried fish or shrimp in flour tortillas with cabbage, creamy jalapeño sauce, and pico de gallo.",
+        "dietary": []
+      },
+      {
+        "name": "Tacos Al Carbon",
+        "category": "House Specialties",
+        "price": 14.99,
+        "description": "Corn or flour tortillas filled with grilled fajita beef or chicken, served with grilled onions, peppers, and con queso.",
+        "dietary": []
+      },
+      {
+        "name": "Crispy Tacos",
+        "category": "House Specialties",
+        "price": 11.5,
+        "description": "Three crispy corn tortillas filled with ground beef, lettuce, tomatoes, and cheese.",
+        "dietary": [
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Soft Tacos",
+        "category": "House Specialties",
+        "price": 11.99,
+        "description": "Three soft flour tortillas filled with shredded chicken or ground beef, lettuce, tomatoes, and cheese.",
+        "dietary": []
+      },
+      {
+        "name": "Chicken Fajitas",
+        "category": "House Specialties",
+        "price": 16.99,
+        "description": "Marinated grilled chicken sizzling with onions and bell peppers. Served with fresh flour tortillas, cheese, guacamole, and sour cream.",
+        "dietary": []
+      },
+      {
+        "name": "Beef Fajitas",
+        "category": "House Specialties",
+        "price": 18.99,
+        "description": "Marinated grilled skirt steak sizzling with onions and bell peppers. Served with fresh flour tortillas, cheese, guacamole, and sour cream.",
+        "dietary": []
+      },
+      {
+        "name": "Combo Fajitas",
+        "category": "House Specialties",
+        "price": 17.99,
+        "description": "Combination of chicken and beef fajitas.",
+        "dietary": []
+      },
+      {
+        "name": "Cheese Enchiladas",
+        "category": "Enchiladas",
+        "price": 11.25,
+        "description": "Corn tortillas stuffed with cheese and topped with Tex-Mex sauce.",
+        "dietary": [
+          "vegetarian",
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Chicken Enchiladas",
+        "category": "Enchiladas",
+        "price": 11.99,
+        "description": "Corn tortillas stuffed with roasted chicken and topped with Tomatillo sauce.",
+        "dietary": [
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Beef Enchiladas",
+        "category": "Enchiladas",
+        "price": 12.5,
+        "description": "Corn tortillas stuffed with seasoned ground beef and topped with Ranchero sauce.",
+        "dietary": [
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Boom-Boom Enchiladas",
+        "category": "Enchiladas",
+        "price": 13.5,
+        "description": "Three corn tortillas filled with roasted chicken, cheese, and smothered in our famous Boom-Boom sauce (cheese sauce with green chiles, tomatillos, cilantro, and scallions).",
+        "dietary": [
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Mexican Rice",
+        "category": "Sides",
+        "price": 2.99,
+        "description": "Traditional seasoned red Mexican rice.",
+        "dietary": [
+          "vegetarian",
+          "vegan",
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Refried Beans",
+        "category": "Sides",
+        "price": 2.99,
+        "description": "Traditional refried pinto beans topped with cheese.",
+        "dietary": [
+          "vegetarian",
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Charro Beans",
+        "category": "Sides",
+        "price": 2.99,
+        "description": "Whole pinto beans in a savory broth with bacon, onions, and cilantro.",
+        "dietary": [
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Sweet Corn Cake",
+        "category": "Sides",
+        "price": 3.5,
+        "description": "Freshly baked sweet corn cake with a hint of vanilla.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "French Fries",
+        "category": "Sides",
+        "price": 3.25,
+        "description": "Crispy golden french fries.",
+        "dietary": [
+          "vegetarian",
+          "vegan"
+        ]
+      },
+      {
+        "name": "Pico de Gallo",
+        "category": "Add-ons",
+        "price": 1.5,
+        "description": "Fresh diced tomatoes, onions, cilantro, and jalapeños.",
+        "dietary": [
+          "vegetarian",
+          "vegan",
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Sour Cream",
+        "category": "Add-ons",
+        "price": 1.25,
+        "description": "Cool and creamy sour cream.",
+        "dietary": [
+          "vegetarian",
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Jalapeños",
+        "category": "Add-ons",
+        "price": 0.99,
+        "description": "Fresh or pickled sliced jalapeños.",
+        "dietary": [
+          "vegetarian",
+          "vegan",
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Kid's Burrito",
+        "category": "Kids Menu",
+        "price": 6.5,
+        "description": "Small burrito with beans and cheese, or chicken and cheese.",
+        "dietary": []
+      },
+      {
+        "name": "Kid's Enchilada",
+        "category": "Kids Menu",
+        "price": 6.5,
+        "description": "Cheese enchilada served with rice and beans.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Kid's Tacos",
+        "category": "Kids Menu",
+        "price": 6.5,
+        "description": "Two crispy or soft tacos with ground beef or chicken, lettuce, tomatoes, and cheese.",
+        "dietary": []
+      },
+      {
+        "name": "Kid's Cheeseburger",
+        "category": "Kids Menu",
+        "price": 6.99,
+        "description": "Classic kid-sized cheeseburger served with french fries.",
+        "dietary": []
+      },
+      {
+        "name": "Kid's Chicken Tenders",
+        "category": "Kids Menu",
+        "price": 6.99,
+        "description": "Crispy chicken tenders served with french fries.",
+        "dietary": []
+      },
+      {
+        "name": "Tres Leches Cake",
+        "category": "Desserts",
+        "price": 7.5,
+        "description": "Traditional sponge cake soaked in three sweet milks, topped with whipped cream and fresh strawberries.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Churros",
+        "category": "Desserts",
+        "price": 6.99,
+        "description": "Fried dough pastries dusted with cinnamon sugar, served with chocolate and cajeta dipping sauces.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Coca-Cola",
+        "category": "Beverages",
+        "price": 3.25,
+        "description": "Classic fountain soda.",
+        "dietary": [
+          "vegetarian",
+          "vegan",
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Diet Coke",
+        "category": "Beverages",
+        "price": 3.25,
+        "description": "Diet cola fountain drink.",
+        "dietary": [
+          "vegetarian",
+          "vegan",
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Sprite",
+        "category": "Beverages",
+        "price": 3.25,
+        "description": "Lemon-lime fountain soda.",
+        "dietary": [
+          "vegetarian",
+          "vegan",
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Dr Pepper",
+        "category": "Beverages",
+        "price": 3.25,
+        "description": "Classic Texas soft drink.",
+        "dietary": [
+          "vegetarian",
+          "vegan",
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Iced Tea",
+        "category": "Beverages",
+        "price": 3.25,
+        "description": "Freshly brewed sweet or unsweetened iced tea.",
+        "dietary": [
+          "vegetarian",
+          "vegan",
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Lemonade",
+        "category": "Beverages",
+        "price": 3.5,
+        "description": "Classic tart and sweet lemonade.",
+        "dietary": [
+          "vegetarian",
+          "vegan",
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Coffee",
+        "category": "Beverages",
+        "price": 2.99,
+        "description": "Freshly brewed regular or decaf coffee.",
+        "dietary": [
+          "vegetarian",
+          "vegan",
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Mexican Coke (Bottle)",
+        "category": "Beverages",
+        "price": 4,
+        "description": "Made with real cane sugar in a glass bottle.",
+        "dietary": [
+          "vegetarian",
+          "vegan",
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Topo Chico",
+        "category": "Beverages",
+        "price": 3.75,
+        "description": "Famous sparkling mineral water from Monterrey, Mexico.",
+        "dietary": [
+          "vegetarian",
+          "vegan",
+          "gluten-free"
+        ]
+      }
+    ],
+    "id": "chuy-s-austin",
+    "lastVerified": "2027-01-01T13:51:51.586Z"
+  },
+  {
+    "name": "Odd Duck",
+    "city": "Austin",
+    "address": "1201 S Lamar Blvd, Austin, TX 78704",
+    "cuisine": "New American / Farm-to-Table",
+    "state": "TX",
+    "hours": "Mon-Sun 5:00 PM - 10:00 PM",
+    "items": [
+      {
+        "name": "Crisp Pork Belly",
+        "category": "Small Plates",
+        "price": 18,
+        "description": "With kimchi, duck egg, and peanut",
+        "dietary": [
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Wood Grilled Quail",
+        "category": "Small Plates",
+        "price": 20,
+        "description": "Served with jalapeno cheddar grits and charred peach",
+        "dietary": [
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Beef Tartare",
+        "category": "Small Plates",
+        "price": 19,
+        "description": "With cured egg yolk, mustard, and house-made crackers",
+        "dietary": []
+      },
+      {
+        "name": "Roasted Beets",
+        "category": "Small Plates",
+        "price": 15,
+        "description": "Goat cheese mousse, pistachio dukkah, and citrus",
+        "dietary": [
+          "vegetarian",
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Tx Wagyu Burger",
+        "category": "Mains",
+        "price": 24,
+        "description": "With bone marrow mustard, gruyere, and fries",
+        "dietary": []
+      },
+      {
+        "name": "Whole Wood Grilled Fish",
+        "category": "Mains",
+        "price": 42,
+        "description": "With salsa verde, charred lemon, and herbs",
+        "dietary": [
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Duck Breast",
+        "category": "Mains",
+        "price": 36,
+        "description": "Parsnip puree, glazed cherries, and duck jus",
+        "dietary": [
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Sourdough Focaccia",
+        "category": "Sides",
+        "price": 8,
+        "description": "Served with cultured butter and sea salt",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Shoestring Fries",
+        "category": "Sides",
+        "price": 9,
+        "description": "With garlic aioli",
+        "dietary": [
+          "vegetarian",
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Wood Fired Broccolini",
+        "category": "Sides",
+        "price": 11,
+        "description": "Lemon, chili flake, and parmesan",
+        "dietary": [
+          "vegetarian",
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Sorghum Pecan Pie",
+        "category": "Desserts",
+        "price": 12,
+        "description": "With vanilla bean ice cream",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Chocolate Pot de Creme",
+        "category": "Desserts",
+        "price": 13,
+        "description": "Smoked salt, olive oil, and graham crumb",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Old Fashioned",
+        "category": "Cocktails",
+        "price": 15,
+        "description": "Texas whiskey, demerara, bitters, and orange",
+        "dietary": []
+      },
+      {
+        "name": "The Odd Duck",
+        "category": "Cocktails",
+        "price": 16,
+        "description": "Gin, cucumber, lime, ginger, and mint",
+        "dietary": []
+      },
+      {
+        "name": "House Lemonade",
+        "category": "Non-Alcoholic",
+        "price": 5,
+        "description": "Fresh squeezed lemons and cane sugar",
+        "dietary": [
+          "vegan",
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Mexican Coke",
+        "category": "Non-Alcoholic",
+        "price": 4.5,
+        "description": "Made with real cane sugar",
+        "dietary": [
+          "vegan",
+          "gluten-free"
+        ]
+      },
+      {
+        "name": "Iced Tea",
+        "category": "Non-Alcoholic",
+        "price": 4,
+        "description": "Unsweetened black tea",
+        "dietary": [
+          "vegan",
+          "gluten-free"
+        ]
+      }
+    ],
+    "id": "odd-duck-austin",
+    "lastVerified": "2027-01-01T13:51:58.740Z"
+  },
+  {
+    "name": "Salvation Pizza",
+    "city": "Austin",
+    "address": "1624 Rainey St",
+    "cuisine": "Pizza",
+    "state": "TX",
+    "hours": "Mon-Sun 11:00 AM - 10:00 PM",
+    "items": [
+      {
+        "name": "Garlic Knots",
+        "category": "Appetizers",
+        "price": 6.5,
+        "description": "Freshly baked dough tied in knots, brushed with garlic butter and herbs, served with marinara.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Meatballs",
+        "category": "Appetizers",
+        "price": 9.5,
+        "description": "All-beef meatballs baked in marinara sauce with melted mozzarella and parmesan.",
+        "dietary": []
+      },
+      {
+        "name": "Spinach Artichoke Dip",
+        "category": "Appetizers",
+        "price": 10.5,
+        "description": "Creamy blend of spinach, artichoke hearts, and cheeses, served with warm pizza crust.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "House Salad",
+        "category": "Salads",
+        "price": 8,
+        "description": "Mixed greens, tomatoes, cucumbers, red onions, and croutons with house vinaigrette.",
+        "dietary": [
+          "vegan",
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Caesar Salad",
+        "category": "Salads",
+        "price": 9,
+        "description": "Crisp romaine lettuce, shaved parmesan, croutons, and Caesar dressing.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Greek Salad",
+        "category": "Salads",
+        "price": 10,
+        "description": "Romaine, feta cheese, Kalamata olives, cucumbers, tomatoes, and red onions with Greek dressing.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Cheese Pizza (Small 12\")",
+        "category": "Pizzas",
+        "price": 14,
+        "description": "Classic thin crust with tomato sauce and mozzarella cheese.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Cheese Pizza (Large 16\")",
+        "category": "Pizzas",
+        "price": 19,
+        "description": "Classic thin crust with tomato sauce and mozzarella cheese.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "The Oakley (Small 12\")",
+        "category": "Pizzas",
+        "price": 18,
+        "description": "Pepperoni, jalapeño, and cream cheese.",
+        "dietary": []
+      },
+      {
+        "name": "The Oakley (Large 16\")",
+        "category": "Pizzas",
+        "price": 25,
+        "description": "Pepperoni, jalapeño, and cream cheese.",
+        "dietary": []
+      },
+      {
+        "name": "White Pie (Small 12\")",
+        "category": "Pizzas",
+        "price": 16,
+        "description": "Mozzarella, ricotta, garlic, and olive oil base.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "White Pie (Large 16\")",
+        "category": "Pizzas",
+        "price": 22,
+        "description": "Mozzarella, ricotta, garlic, and olive oil base.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Meat Supreme (Small 12\")",
+        "category": "Pizzas",
+        "price": 20,
+        "description": "Pepperoni, sausage, ham, and bacon.",
+        "dietary": []
+      },
+      {
+        "name": "Meat Supreme (Large 16\")",
+        "category": "Pizzas",
+        "price": 28,
+        "description": "Pepperoni, sausage, ham, and bacon.",
+        "dietary": []
+      },
+      {
+        "name": "Veggie Delight (Small 12\")",
+        "category": "Pizzas",
+        "price": 18,
+        "description": "Mushrooms, onions, bell peppers, black olives, and tomatoes.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Veggie Delight (Large 16\")",
+        "category": "Pizzas",
+        "price": 26,
+        "description": "Mushrooms, onions, bell peppers, black olives, and tomatoes.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Meatball Sub",
+        "category": "Sandwiches",
+        "price": 12,
+        "description": "Meatballs, marinara, and melted mozzarella on a hoagie roll.",
+        "dietary": []
+      },
+      {
+        "name": "Italian Sub",
+        "category": "Sandwiches",
+        "price": 12.5,
+        "description": "Ham, salami, pepperoni, provolone, lettuce, tomato, onion, and Italian dressing.",
+        "dietary": []
+      },
+      {
+        "name": "Chicken Parmesan Sub",
+        "category": "Sandwiches",
+        "price": 13,
+        "description": "Breaded chicken cutlet, marinara sauce, and melted mozzarella on a hoagie roll.",
+        "dietary": []
+      },
+      {
+        "name": "Tiramisu",
+        "category": "Desserts",
+        "price": 8,
+        "description": "Ladyfingers soaked in espresso, layered with mascarpone cream and cocoa powder.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Cannoli",
+        "category": "Desserts",
+        "price": 6,
+        "description": "Crispy pastry shell filled with sweet ricotta cream and chocolate chips.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Nutella Pizza",
+        "category": "Desserts",
+        "price": 10,
+        "description": "Warm pizza crust spread with Nutella and powdered sugar.",
+        "dietary": [
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Coke",
+        "category": "Beverages",
+        "price": 3,
+        "description": "Fountain drink",
+        "dietary": [
+          "vegan",
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Diet Coke",
+        "category": "Beverages",
+        "price": 3,
+        "description": "Fountain drink",
+        "dietary": [
+          "vegan",
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Sprite",
+        "category": "Beverages",
+        "price": 3,
+        "description": "Fountain drink",
+        "dietary": [
+          "vegan",
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Iced Tea",
+        "category": "Beverages",
+        "price": 3,
+        "description": "Freshly brewed unsweetened iced tea.",
+        "dietary": [
+          "vegan",
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Local Craft Beer",
+        "category": "Beverages",
+        "price": 7,
+        "description": "Rotating selection of Austin local beers.",
+        "dietary": [
+          "vegan",
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "House Red Wine",
+        "category": "Beverages",
+        "price": 9,
+        "description": "Glass of house red wine.",
+        "dietary": [
+          "vegan",
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "House White Wine",
+        "category": "Beverages",
+        "price": 9,
+        "description": "Glass of house white wine.",
+        "dietary": [
+          "vegan",
+          "vegetarian"
+        ]
+      }
+    ],
+    "id": "salvation-pizza-austin",
+    "lastVerified": "2027-01-01T13:52:07.188Z"
   }
 ];
 
