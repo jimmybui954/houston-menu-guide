@@ -21,13 +21,36 @@ import {
 } from "@/components/ui/breadcrumb";
 import { Button } from "@/components/ui/button";
 import { useI18n } from "@/context/preferences";
-import { DAY_KEYS, getRestaurantById, type MenuItem } from "@/data/houstonMenus";
+import {
+  DAY_KEYS,
+  houstonMenus,
+  type MenuItem,
+  type RestaurantMenu,
+} from "@/data/houstonMenus";
 import { localize } from "@/data/translations";
 import { formatDate, formatHours, formatPrice, telHref } from "@/utils/menuFormat";
 
+function findRestaurantSafely(rawId: string): RestaurantMenu | undefined {
+  const cleanId = decodeURIComponent(rawId || "")
+    .replace(/^\/?restaurants\//i, "")
+    .trim();
+  const found = houstonMenus.find((r) => r.id === cleanId || r.id === rawId);
+  if (!found) return undefined;
+  return {
+    ...found,
+    categories: Array.isArray(found.categories)
+      ? found.categories.map((cat, idx) => ({
+          ...cat,
+          id: cat.id || `category-${idx + 1}`,
+          items: Array.isArray(cat.items) ? cat.items : [],
+        }))
+      : [],
+  };
+}
+
 export const Route = createFileRoute("/restaurants/$restaurantId")({
   loader: ({ params }) => {
-    const restaurant = getRestaurantById(params.restaurantId);
+    const restaurant = findRestaurantSafely(params.restaurantId);
     if (!restaurant) throw notFound();
     return {
       id: restaurant.id,
@@ -122,7 +145,7 @@ function DishCard({ item }: { item: MenuItem }) {
         <p className="text-lg font-semibold">{formatPrice(item.price, lang)}</p>
         <p className="text-base">{localize(item.description, lang)}</p>
         <div className="mt-auto pt-1">
-          <DietaryTagList tags={item.dietaryTags} />
+          <DietaryTagList tags={item.dietaryTags ?? []} />
         </div>
       </div>
     </li>
@@ -132,8 +155,10 @@ function DishCard({ item }: { item: MenuItem }) {
 function RestaurantPage() {
   const { t, lang } = useI18n();
   const { id } = Route.useLoaderData();
-  const restaurant = getRestaurantById(id);
+  const restaurant = findRestaurantSafely(id);
   if (!restaurant) return <RestaurantNotFound />;
+
+  const categories = restaurant.categories ?? [];
 
   const crumbs = [
     { label: t("crumb.home"), search: {} },
@@ -260,57 +285,38 @@ function RestaurantPage() {
                         {t(`day.${day}`)}
                       </th>
                       <td className="py-1.5">
-                        {hours === null ? t("r.closed") : formatHours(hours, lang)}
-                      </td>
-                    </tr>
-                  );
-                })}
-              </tbody>
-            </table>
-          )}
-        </section>
-      </div>
+{hours === null ? t("r.closed") : formatHours(hours, lang)}
 
-      <div className="mt-6">
-        <ReadAloudToolbar restaurant={restaurant} />
-      </div>
 
-      <nav aria-labelledby="jump-heading" className="mt-8">
-        <p id="jump-heading" className="text-base font-semibold">
-          {t("r.jump")}
-        </p>
-        <ul className="mt-2 flex flex-wrap gap-2">
-          {restaurant.categories.map((category) => (
-            <li key={category.id}>
-              <a
-                href={`#category-${category.id}`}
-                className="inline-flex min-h-11 items-center rounded-md border-2 border-input bg-card px-4 text-base font-semibold text-foreground hover:bg-accent hover:text-accent-foreground"
-              >
-                {localize(category.name, lang)}
-              </a>
-            </li>
-          ))}
-        </ul>
-      </nav>
+);
+})}
 
-      {restaurant.categories.map((category) => (
-        <section
-          key={category.id}
-          id={`category-${category.id}`}
-          aria-labelledby={`category-${category.id}-heading`}
-          tabIndex={-1}
-          className="mt-10"
-        >
-          <h2 id={`category-${category.id}-heading`} className="text-3xl font-semibold">
-            {localize(category.name, lang)}
-          </h2>
-          <ul className="mt-4 grid items-start gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {category.items.map((item) => (
-              <DishCard key={item.id} item={item} />
-            ))}
-          </ul>
-        </section>
-      ))}
-    </div>
-  );
+
+)}
+{categories.length > 0 ? (
+{t("r.jump")}
+{categories.map((category, idx) => ())}
+) : null}
+{categories.map((category, idx) => (
+<h2 id={category-${category.id}-heading} className="text-3xl font-semibold">
+{localize(category.name, lang)}
+{(category.items ?? []).map((item, itemIdx) => ())}
+))}
+
+);
 }
+
+---
+
+### File 2: Keep `getRestaurantById` in `src/data/houstonMenus.ts` AND `scripts/scout-houston-menus.mjs`
+Because your original `houstonMenus.ts` exported `getRestaurantById` (and possibly other helpers used by your homepage or search), **make sure `writeMenusFile` in `scripts/scout-houston-menus.mjs` includes `getRestaurantById` at the bottom** so future workflow runs never delete that helper function again!
+
+In **`scripts/scout-houston-menus.mjs`**, inside `function writeMenusFile(menus)`, add this right after `"export const houstonMenus: RestaurantMenu[] = " + JSON.stringify(menus, null, 2) + ";",`:
+
+```javascript
+    "",
+    "export function getRestaurantById(id: string): RestaurantMenu | undefined {",
+    '  const cleanId = decodeURIComponent(id || "").replace(/^\\/?restaurants\\//i, "").trim();',
+    "  return houstonMenus.find((r) => r.id === cleanId || r.id === id);",
+    "}",
+    "",
