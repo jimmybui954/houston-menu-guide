@@ -236,84 +236,147 @@ function RestaurantDetailPage() {
               <option value="en">English</option>
               <option value="es">Español</option>
               <option value="zh">中文</option>
-Tiếng Việt
-Tagalog
+              <option value="vi">Tiếng Việt</option>
+              <option value="tl">Tagalog</option>
+            </select>
+          </div>
+        </div>
+      </header>
 
+      {menuPages.length > 0 && (
+        <nav aria-label="Jump to Menu Page" className="mb-8 rounded-xl border border-slate-200 bg-slate-50 p-4">
+          <p id="menu-page-jump-label" className="mb-3 text-sm font-bold uppercase tracking-wide text-slate-700">
+            Jump Directly to Menu Page ({menuPages.length} Pages)
+          </p>
+          <div role="group" aria-labelledby="menu-page-jump-label" className="flex flex-wrap gap-2">
+            {menuPages.map((pg) => {
+              const isCurrent = pg.pageNumber === currentPage;
+              return (
+                <button
+                  key={`jump-page-${pg.pageNumber}`}
+                  type="button"
+                  onClick={() => jumpToPage(pg.pageNumber)}
+                  aria-current={isCurrent ? 'page' : undefined}
+                  className={`min-h-11 rounded-lg border-2 px-4 py-2 text-left text-sm font-semibold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2 ${
+                    isCurrent
+                      ? 'border-slate-900 bg-slate-900 text-white'
+                      : 'border-slate-300 bg-white text-slate-900 hover:border-slate-900'
+                  }`}
+                >
+                  Page {pg.pageNumber}: {pg.sectionTitle}
+                </button>
+              );
+            })}
+          </div>
+        </nav>
+      )}
 
+      <div aria-live="polite" className="sr-only">
+        {activePageData
+          ? `Showing Menu Page ${activePageData.pageNumber} of ${menuPages.length}: ${activePageData.sectionTitle}, ${activePageData.items.length} items.`
+          : 'Loading menu items.'}
+      </div>
 
-{menuPages.length > 0 && (
-Jump Directly to Menu Page ({menuPages.length} Pages)
-{menuPages.map((pg) => {
-const isCurrent = pg.pageNumber === currentPage;
-return (
-<button
-key={jump-page-${pg.pageNumber}}
-type="button"
-onClick={() => jumpToPage(pg.pageNumber)}
-aria-current={isCurrent ? 'page' : undefined}
-className={min-h-11 rounded-lg border-2 px-4 py-2 text-left text-sm font-semibold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2 ${ isCurrent ? 'border-slate-900 bg-slate-900 text-white' : 'border-slate-300 bg-white text-slate-900 hover:border-slate-900' }}
->
-Page {pg.pageNumber}: {pg.sectionTitle}
+      {activePageData ? (
+        <section
+          aria-labelledby={`menu-page-heading-${activePageData.pageNumber}`}
+          className="rounded-2xl border-2 border-slate-200 bg-white p-6 shadow-sm"
+        >
+          <div className="mb-6 flex flex-wrap items-baseline justify-between gap-2 border-b-2 border-slate-900 pb-3">
+            <h2
+              id={`menu-page-heading-${activePageData.pageNumber}`}
+              ref={pageHeadingRef}
+              tabIndex={-1}
+              className="text-2xl font-extrabold text-slate-900 focus:outline-none"
+            >
+              Page {activePageData.pageNumber}: {activePageData.sectionTitle}
+            </h2>
+            <span className="text-sm font-semibold text-slate-600">
+              Page {activePageData.pageNumber} of {menuPages.length}
+            </span>
+          </div>
 
-);
-})}
+          <ul className="divide-y divide-slate-200">
+            {activePageData.items.map((item) => (
+              <li
+                key={item.id}
+                aria-label={`${item.name}, Price ${item.price}${item.description ? `, ${item.description}` : ''}`}
+                className="py-4 first:pt-0 last:pb-0"
+              >
+                <div className="flex items-baseline justify-between gap-4">
+                  <h3 className="text-lg font-bold text-slate-900">{item.name}</h3>
+                  <span className="shrink-0 text-lg font-extrabold text-emerald-900" aria-label={`Price ${item.price}`}>
+                    {item.price}
+                  </span>
+                </div>
+                {item.description && <p className="mt-1 text-base text-slate-700">{item.description}</p>}
+                {item.dietary.length > 0 && (
+                  <ul aria-label="Dietary information" className="mt-2 flex flex-wrap gap-1.5">
+                    {item.dietary.map((tag: string, idx: number) => (
+                      <li
+                        key={`${item.id}-tag-${idx}`}
+                        className="rounded border border-slate-300 bg-slate-100 px-2.5 py-0.5 text-xs font-semibold text-slate-800"
+                      >
+                        {tag}
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </li>
+            ))}
+          </ul>
 
+          {menuPages.length > 1 && (
+            <nav aria-label="Menu Page Pagination" className="mt-8 flex items-center justify-between border-t border-slate-200 pt-4">
+              <button
+                type="button"
+                disabled={currentPage <= 1}
+                onClick={() => jumpToPage(currentPage - 1)}
+                className="min-h-11 rounded-lg border-2 border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-900 disabled:cursor-not-allowed disabled:opacity-40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2"
+              >
+                &larr; Previous Page
+              </button>
+              <span className="text-sm font-semibold text-slate-700">
+                Page {currentPage} of {menuPages.length}
+              </span>
+              <button
+                type="button"
+                disabled={currentPage >= menuPages.length}
+                onClick={() => jumpToPage(currentPage + 1)}
+                className="min-h-11 rounded-lg border-2 border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-900 disabled:cursor-not-allowed disabled:opacity-40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2"
+              >
+                Next Page &rarr;
+              </button>
+            </nav>
+          )}
+        </section>
+      ) : (
+        <div className="rounded-xl border border-slate-300 bg-slate-50 p-8 text-center">
+          <p className="text-base font-medium text-slate-700">Loading menu pages...</p>
+        </div>
+      )}
 
-)}
-{activePageData
-? Showing Menu Page ${activePageData.pageNumber} of ${menuPages.length}: ${activePageData.sectionTitle}, ${activePageData.items.length} items.
-: 'Loading menu items.'}
-{activePageData ? (
-<h2
-id={menu-page-heading-${activePageData.pageNumber}}
-ref={pageHeadingRef}
-tabIndex={-1}
-className="text-2xl font-extrabold text-slate-900 focus:outline-none"
->
-Page {activePageData.pageNumber}: {activePageData.sectionTitle}
-
-
-Page {activePageData.pageNumber} of {menuPages.length}
-
-{activePageData.items.map((item) => (• {item.description && ({item.description})}
-{item.dietary.length > 0 && ()}
-))}
-{menuPages.length > 1 && (
-
-<button
-type="button"
-disabled={currentPage <= 1}
-onClick={() => jumpToPage(currentPage - 1)}
-className="min-h-11 rounded-lg border-2 border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-900 disabled:cursor-not-allowed disabled:opacity-40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2"
->
-← Previous Page
-
-
-Page {currentPage} of {menuPages.length}
-
-= menuPages.length}
-onClick={() => jumpToPage(currentPage + 1)}
-className="min-h-11 rounded-lg border-2 border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-900 disabled:cursor-not-allowed disabled:opacity-40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2"
->
-Next Page →
-
-
-)}
-) : (
-Loading menu pages...
-)}
-{relatedRestaurants.length > 0 && (
-Explore More Menus
-
-{relatedRestaurants.map((rel: any, idx: number) => {
-const relId = String(rel?.id || rel?.slug || idx);
-return (
-{getText(rel?.name, language) || 'Restaurant'}
-{getText((rel as any)?.cuisine, language)}
-);
-})}
-
-)}
-
-);
+      {relatedRestaurants.length > 0 && (
+        <section aria-label="Explore More Menus" className="mt-12 border-t border-slate-200 pt-8">
+          <h2 className="mb-4 text-xl font-bold text-slate-900">Explore More Menus</h2>
+          <div className="grid gap-4 sm:grid-cols-2">
+            {relatedRestaurants.map((rel: any, idx: number) => {
+              const relId = String(rel?.id || rel?.slug || idx);
+              return (
+                <Link
+                  key={`rel-${relId}`}
+                  to="/restaurants/$restaurantId"
+                  params={{ restaurantId: relId }}
+                  className="rounded-xl border border-slate-200 bg-white p-4 hover:border-blue-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2"
+                >
+                  <p className="font-bold text-slate-900">{getText(rel?.name, language) || 'Restaurant'}</p>
+                  <p className="text-sm text-slate-600">{getText((rel as any)?.cuisine, language)}</p>
+                </Link>
+              );
+            })}
+          </div>
+        </section>
+      )}
+    </main>
+  );
 }
