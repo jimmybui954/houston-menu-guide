@@ -151,9 +151,7 @@ function DirectoryPage() {
           zip: hoodValue === ALL ? null : hoodValue.replace(/^zip-/, ""),
           tags,
           query: search.q ?? "",
-        },
         lang,
-      ),
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [stateValue, cityValue, hoodValue, search.diet, search.q, lang],
   );
