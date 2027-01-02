@@ -221,5 +221,50 @@ export const houstonMenus = [
     "dishCount": 31,
     "lastUpdated": "2027-01-02T14:08:37.879Z",
     "menu": []
+  },
+  {
+    "id": "ming-s-cafe-houston",
+    "name": "Ming's Cafe",
+    "cuisine": "Chinese",
+    "neighborhood": "Spring Branch",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77055",
+    "address": "9180 Long Point Rd, Houston, TX 77055",
+    "phone": "(713) 468-2888",
+    "hours": "Mon-Sat: 11:00 AM - 9:00 PM, Sun: Closed",
+    "dishCount": 26,
+    "lastUpdated": "2027-01-02T16:29:28.438Z",
+    "menu": []
+  },
+  {
+    "id": "the-branch-grill-houston",
+    "name": "The Branch Grill",
+    "cuisine": "American",
+    "neighborhood": "Spring Branch",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77024",
+    "address": "950 Echo Ln, Houston, TX 77024",
+    "phone": "(713) 464-6111",
+    "hours": "Mon-Sun: 11:00 AM - 9:00 PM",
+    "dishCount": 23,
+    "lastUpdated": "2027-01-02T16:32:16.077Z",
+    "menu": []
+  },
+  {
+    "id": "gus-s-world-famous-fried-chicken-houston",
+    "name": "Gus's World Famous Fried Chicken",
+    "cuisine": "Southern Fried Chicken",
+    "neighborhood": "Spring Branch",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77055",
+    "address": "1810 Wirt Rd, Houston, TX 77055",
+    "phone": "(713) 683-9999",
+    "hours": "Sun - Thu: 11:00 AM - 9:00 PM, Fri - Sat: 11:00 AM - 10:00 PM",
+    "dishCount": 34,
+    "lastUpdated": "2027-01-02T16:34:31.773Z",
+    "menu": []
   }
 ];

@@ -1,0 +1,412 @@
+{
+  "id": "gus-s-world-famous-fried-chicken-houston",
+  "name": "Gus's World Famous Fried Chicken",
+  "sourceNote": "Factual public menu items and prices compiled from official restaurant listings.",
+  "menu": [
+    {
+      "id": "gus-s-world-famous-fried-chicken-houston-item-1",
+      "name": "House Salad",
+      "description": "Mixed greens, tomatoes, onions, and croutons",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$4.50",
+      "dietary": [
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "gus-s-world-famous-fried-chicken-houston-item-2",
+      "name": "Greek Salad",
+      "description": "Mixed greens, feta cheese, kalamata olives, tomatoes, and onions",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$7.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "gus-s-world-famous-fried-chicken-houston-item-3",
+      "name": "One Piece White Meat",
+      "description": "One piece of fried chicken, choice of breast or wing",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$4.50",
+      "dietary": []
+    },
+    {
+      "id": "gus-s-world-famous-fried-chicken-houston-item-4",
+      "name": "One Piece Dark Meat",
+      "description": "One piece of fried chicken, choice of thigh or leg",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$4.00",
+      "dietary": []
+    },
+    {
+      "id": "gus-s-world-famous-fried-chicken-houston-item-5",
+      "name": "Two Piece Plate",
+      "description": "Two pieces of fried chicken served with baked beans, coleslaw, and white bread",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$11.00",
+      "dietary": []
+    },
+    {
+      "id": "gus-s-world-famous-fried-chicken-houston-item-6",
+      "name": "Three Piece Plate",
+      "description": "Three pieces of fried chicken served with baked beans, coleslaw, and white bread",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$13.50",
+      "dietary": []
+    },
+    {
+      "id": "gus-s-world-famous-fried-chicken-houston-item-7",
+      "name": "Four Piece Plate",
+      "description": "Four pieces of fried chicken served with baked beans, coleslaw, and white bread",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$15.50",
+      "dietary": []
+    },
+    {
+      "id": "gus-s-world-famous-fried-chicken-houston-item-8",
+      "name": "Fried Chicken Sandwich",
+      "description": "Fried chicken breast served on bread with pickles",
+      "category": "Noodles, Rice, Handhelds & Sides",
+      "page": 3,
+      "price": "$6.50",
+      "dietary": []
+    },
+    {
+      "id": "gus-s-world-famous-fried-chicken-houston-item-9",
+      "name": "Baked Beans",
+      "description": "Traditional southern style baked beans",
+      "category": "Noodles, Rice, Handhelds & Sides",
+      "page": 3,
+      "price": "$2.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "gus-s-world-famous-fried-chicken-houston-item-10",
+      "name": "Macaroni and Cheese",
+      "description": "Baked macaroni pasta with melted cheese",
+      "category": "Noodles, Rice, Handhelds & Sides",
+      "page": 3,
+      "price": "$2.75",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "gus-s-world-famous-fried-chicken-houston-item-11",
+      "name": "Potato Salad",
+      "description": "Potatoes mixed with mayonnaise and seasonings",
+      "category": "Noodles, Rice, Handhelds & Sides",
+      "page": 3,
+      "price": "$2.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "gus-s-world-famous-fried-chicken-houston-item-12",
+      "name": "Slaw",
+      "description": "Shredded cabbage and carrots in a creamy dressing",
+      "category": "Noodles, Rice, Handhelds & Sides",
+      "page": 3,
+      "price": "$2.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "gus-s-world-famous-fried-chicken-houston-item-13",
+      "name": "Collard Greens",
+      "description": "Simmered collard greens",
+      "category": "Noodles, Rice, Handhelds & Sides",
+      "page": 3,
+      "price": "$2.75",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Vegan"
+      ]
+    },
+    {
+      "id": "gus-s-world-famous-fried-chicken-houston-item-14",
+      "name": "French Fries",
+      "description": "Deep-fried potato strips",
+      "category": "Noodles, Rice, Handhelds & Sides",
+      "page": 3,
+      "price": "$2.75",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Vegan"
+      ]
+    },
+    {
+      "id": "gus-s-world-famous-fried-chicken-houston-item-15",
+      "name": "Fried Okra",
+      "description": "Sliced okra breaded and deep-fried",
+      "category": "Noodles, Rice, Handhelds & Sides",
+      "page": 3,
+      "price": "$3.00",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "gus-s-world-famous-fried-chicken-houston-item-16",
+      "name": "Fried Green Tomatoes",
+      "description": "Green tomatoes breaded and deep-fried",
+      "category": "Noodles, Rice, Handhelds & Sides",
+      "page": 3,
+      "price": "$4.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "gus-s-world-famous-fried-chicken-houston-item-17",
+      "name": "Sweet Tea",
+      "description": "Freshly brewed iced tea sweetened with sugar",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$2.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "gus-s-world-famous-fried-chicken-houston-item-18",
+      "name": "Unsweet Tea",
+      "description": "Freshly brewed iced tea",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$2.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "gus-s-world-famous-fried-chicken-houston-item-19",
+      "name": "Lemonade",
+      "description": "Freshly squeezed lemon juice, water, and sweetener",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$2.75",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "gus-s-world-famous-fried-chicken-houston-item-20",
+      "name": "Coca-Cola",
+      "description": "Carbonated soft drink",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$2.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "gus-s-world-famous-fried-chicken-houston-item-21",
+      "name": "Diet Coke",
+      "description": "Low-calorie carbonated soft drink",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$2.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "gus-s-world-famous-fried-chicken-houston-item-22",
+      "name": "Sprite",
+      "description": "Lemon-lime carbonated soft drink",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$2.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "gus-s-world-famous-fried-chicken-houston-item-23",
+      "name": "Dr Pepper",
+      "description": "Carbonated soft drink",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$2.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "gus-s-world-famous-fried-chicken-houston-item-24",
+      "name": "Bottled Water",
+      "description": "Purified drinking water",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$2.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "gus-s-world-famous-fried-chicken-houston-item-25",
+      "name": "Domestic Beer",
+      "description": "Selection of domestic bottled or canned beers",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$4.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "gus-s-world-famous-fried-chicken-houston-item-26",
+      "name": "Import Beer",
+      "description": "Selection of imported bottled or canned beers",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$5.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "gus-s-world-famous-fried-chicken-houston-item-27",
+      "name": "Draft Beer",
+      "description": "Draft beer served on tap",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$5.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "gus-s-world-famous-fried-chicken-houston-item-28",
+      "name": "House Red Wine",
+      "description": "Glass of red table wine",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$6.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "gus-s-world-famous-fried-chicken-houston-item-29",
+      "name": "House White Wine",
+      "description": "Glass of white table wine",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$6.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "gus-s-world-famous-fried-chicken-houston-item-30",
+      "name": "Sweet Potato Pie",
+      "description": "Baked pastry crust filled with spiced sweet potato custard",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$4.00",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "gus-s-world-famous-fried-chicken-houston-item-31",
+      "name": "Chess Pie",
+      "description": "Baked pastry crust filled with butter, sugar, eggs, and cornmeal",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$4.00",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "gus-s-world-famous-fried-chicken-houston-item-32",
+      "name": "Chocolate Silk Pie",
+      "description": "Baked pastry crust filled with chocolate silk filling and whipped cream",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$4.00",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "gus-s-world-famous-fried-chicken-houston-item-33",
+      "name": "Coconut Pie",
+      "description": "Baked pastry crust filled with coconut custard and meringue",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$4.00",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "gus-s-world-famous-fried-chicken-houston-item-34",
+      "name": "Pecan Pie",
+      "description": "Baked pastry crust filled with pecans, eggs, sugar, and corn syrup",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$4.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    }
+  ]
+}

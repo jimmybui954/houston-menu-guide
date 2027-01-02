@@ -1,0 +1,287 @@
+{
+  "id": "the-branch-grill-houston",
+  "name": "The Branch Grill",
+  "sourceNote": "Factual public menu items and prices compiled from official restaurant listings.",
+  "menu": [
+    {
+      "id": "the-branch-grill-houston-item-1",
+      "name": "The Branch Burger",
+      "description": "Certified Angus beef, cheddar cheese, lettuce, tomato, onions, pickles, brioche bun",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$16.00",
+      "dietary": []
+    },
+    {
+      "id": "the-branch-grill-houston-item-2",
+      "name": "Chicken Fried Steak",
+      "description": "Hand-battered beef cutlet, cream gravy, garlic mashed potatoes",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$21.00",
+      "dietary": []
+    },
+    {
+      "id": "the-branch-grill-houston-item-3",
+      "name": "Blackened Redfish",
+      "description": "Redfish fillet, Cajun spices, seasonal vegetables, rice",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$28.00",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "the-branch-grill-houston-item-4",
+      "name": "Grilled Atlantic Salmon",
+      "description": "Salmon fillet, lemon-herb butter, asparagus, quinoa",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$26.00",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "the-branch-grill-houston-item-5",
+      "name": "Ribeye Steak",
+      "description": "14 oz USDA Prime ribeye, baked potato, seasonal vegetables",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$42.00",
+      "dietary": [
+        "Gluten-Free",
+        "Keto",
+        "Paleo"
+      ]
+    },
+    {
+      "id": "the-branch-grill-houston-item-6",
+      "name": "Filet Mignon",
+      "description": "8 oz center-cut filet, garlic herb butter, mashed potatoes, asparagus",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$45.00",
+      "dietary": [
+        "Gluten-Free",
+        "Keto",
+        "Paleo"
+      ]
+    },
+    {
+      "id": "the-branch-grill-houston-item-7",
+      "name": "Grilled Chicken Breast",
+      "description": "Marinated chicken breast, seasonal vegetables, wild rice",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$19.00",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "the-branch-grill-houston-item-8",
+      "name": "Chicken Parmesan",
+      "description": "Breaded chicken breast, marinara sauce, mozzarella cheese, spaghetti",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$22.00",
+      "dietary": []
+    },
+    {
+      "id": "the-branch-grill-houston-item-9",
+      "name": "Pork Chops",
+      "description": "Twin bone-in pork chops, apple chutney, sweet potato mash",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$25.00",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "the-branch-grill-houston-item-10",
+      "name": "Baby Back Ribs",
+      "description": "Slow-cooked pork ribs, barbecue sauce, french fries, coleslaw",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$28.00",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "the-branch-grill-houston-item-11",
+      "name": "Shrimp and Grits",
+      "description": "Sautéed shrimp, stone-ground grits, andouille sausage, creole sauce",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$24.00",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "the-branch-grill-houston-item-12",
+      "name": "House Margarita",
+      "description": "Tequila, triple sec, fresh lime juice",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$11.00",
+      "dietary": [
+        "Gluten-Free",
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "the-branch-grill-houston-item-13",
+      "name": "Old Fashioned",
+      "description": "Bourbon, angostura bitters, sugar cube, orange peel",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$13.00",
+      "dietary": [
+        "Gluten-Free",
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "the-branch-grill-houston-item-14",
+      "name": "Branch Lemonade",
+      "description": "Vodka, fresh lemon juice, simple syrup, muddled mint",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$10.00",
+      "dietary": [
+        "Gluten-Free",
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "the-branch-grill-houston-item-15",
+      "name": "Draft Domestic Beer",
+      "description": "Selection of domestic draft beers",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$6.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "the-branch-grill-houston-item-16",
+      "name": "Draft Craft Beer",
+      "description": "Selection of rotating local and craft draft beers",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$8.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "the-branch-grill-houston-item-17",
+      "name": "House Red Wine",
+      "description": "Glass of house selected red wine",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$9.00",
+      "dietary": [
+        "Gluten-Free",
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "the-branch-grill-houston-item-18",
+      "name": "House White Wine",
+      "description": "Glass of house selected white wine",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$9.00",
+      "dietary": [
+        "Gluten-Free",
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "the-branch-grill-houston-item-19",
+      "name": "Drip Coffee",
+      "description": "Freshly brewed regular or decaf coffee",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$3.00",
+      "dietary": [
+        "Gluten-Free",
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "the-branch-grill-houston-item-20",
+      "name": "Hot Tea",
+      "description": "Selection of hot teas",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$3.00",
+      "dietary": [
+        "Gluten-Free",
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "the-branch-grill-houston-item-21",
+      "name": "Iced Tea",
+      "description": "Freshly brewed sweetened or unsweetened iced tea",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$3.50",
+      "dietary": [
+        "Gluten-Free",
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "the-branch-grill-houston-item-22",
+      "name": "Chocolate Brownie",
+      "description": "Baked chocolate fudge brownie with walnuts",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$7.00",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "the-branch-grill-houston-item-23",
+      "name": "New York Cheesecake",
+      "description": "Classic creamy cheesecake with graham cracker crust",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$8.00",
+      "dietary": [
+        "Vegetarian"
+      ]
+    }
+  ]
+}

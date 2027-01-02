@@ -1,33 +1,23 @@
 [
   {
-    "id": "ming-s-cafe-houston",
-    "name": "Ming's Cafe",
+    "id": "laredo-taqueria-houston",
+    "name": "Laredo Taqueria",
     "city": "Houston",
     "state": "TX",
     "zip": "77055",
-    "address": "9180 Long Point Rd, Houston, TX 77055",
-    "phone": "(713) 467-6988",
-    "cuisine": ""
+    "address": "8195 Long Point Rd, Houston, TX 77055",
+    "phone": "(713) 464-3580",
+    "cuisine": "Mexican"
   },
   {
-    "id": "the-branch-grill-houston",
-    "name": "The Branch Grill",
+    "id": "pampa-grill-market-houston",
+    "name": "Pampa Grill & Market",
     "city": "Houston",
     "state": "TX",
-    "zip": "77024",
-    "address": "950 Echo Ln, Houston, TX 77024",
-    "phone": "(713) 468-5588",
-    "cuisine": ""
-  },
-  {
-    "id": "gus-s-fried-chicken-houston",
-    "name": "Gus's Fried Chicken",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77055",
-    "address": "1810 Wirt Rd, Houston, TX 77055",
-    "phone": "(713) 688-2900",
-    "cuisine": ""
+    "zip": "77057",
+    "address": "1011 Augusta Dr, Houston, TX 77057",
+    "phone": "(713) 784-0900",
+    "cuisine": "Argentine"
   },
   {
     "id": "typing-karaoke-bar-restaurant-houston",
@@ -37,27 +27,7 @@
     "zip": "77055",
     "address": "8211 Long Point Rd, Houston, TX 77055",
     "phone": "(713) 461-8888",
-    "cuisine": ""
-  },
-  {
-    "id": "pampa-grill-market-houston",
-    "name": "Pampa Grill & Market",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77057",
-    "address": "1011 Augusta Dr, Houston, TX 77057",
-    "phone": "(713) 785-3331",
-    "cuisine": ""
-  },
-  {
-    "id": "laredo-taqueria-houston",
-    "name": "Laredo Taqueria",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77055",
-    "address": "8195 Long Point Rd, Houston, TX 77055",
-    "phone": "(713) 467-3367",
-    "cuisine": ""
+    "cuisine": "Vietnamese / Karaoke"
   },
   {
     "id": "goode-company-seafood-houston",

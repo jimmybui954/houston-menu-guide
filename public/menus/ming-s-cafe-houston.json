@@ -1,0 +1,293 @@
+{
+  "id": "ming-s-cafe-houston",
+  "name": "Ming's Cafe",
+  "sourceNote": "Factual public menu items and prices compiled from official restaurant listings.",
+  "menu": [
+    {
+      "id": "ming-s-cafe-houston-item-1",
+      "name": "House Special Soup",
+      "description": "Traditional broth with mixed vegetables and choice of protein",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$6.99",
+      "dietary": []
+    },
+    {
+      "id": "ming-s-cafe-houston-item-2",
+      "name": "Hot and Sour Soup",
+      "description": "Spicy and tangy broth with tofu, bamboo shoots, and mushrooms",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$5.99",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "ming-s-cafe-houston-item-3",
+      "name": "Wonton Soup",
+      "description": "Clear broth with pork-filled wontons and green onions",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$5.99",
+      "dietary": []
+    },
+    {
+      "id": "ming-s-cafe-houston-item-4",
+      "name": "Egg Drop Soup",
+      "description": "Silky broth with ribbons of beaten eggs",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$5.49",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "ming-s-cafe-houston-item-5",
+      "name": "Chicken Salad",
+      "description": "Sliced chicken breast over mixed greens with house dressing",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$9.99",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ming-s-cafe-houston-item-6",
+      "name": "Spring Rolls",
+      "description": "Crispy fried rolls filled with cabbage, carrots, and glass noodles",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$4.99",
+      "dietary": [
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ming-s-cafe-houston-item-7",
+      "name": "Egg Rolls",
+      "description": "Deep-fried rolls stuffed with pork and mixed vegetables",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$5.49",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ming-s-cafe-houston-item-8",
+      "name": "Fried Dumplings",
+      "description": "Pan-fried pastry pockets filled with minced pork and vegetables",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$7.99",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ming-s-cafe-houston-item-9",
+      "name": "Steamed Dumplings",
+      "description": "Steamed pastry pockets filled with minced pork and vegetables",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$7.99",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ming-s-cafe-houston-item-10",
+      "name": "Crusty Crab Rangoon",
+      "description": "Fried wonton wrappers filled with cream cheese and imitation crab meat",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$7.49",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "ming-s-cafe-houston-item-11",
+      "name": "Barbecue Pork",
+      "description": "Sliced roasted pork glazed with sweet barbecue sauce",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$9.49",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ming-s-cafe-houston-item-12",
+      "name": "Fried Shrimp",
+      "description": "Breaded and deep-fried shrimp served with dipping sauce",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$8.99",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ming-s-cafe-houston-item-13",
+      "name": "Chicken Lettuce Wraps",
+      "description": "Minced chicken, water chestnuts, and onions served with crisp lettuce leaves",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$10.99",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ming-s-cafe-houston-item-14",
+      "name": "Salt and Pepper Calamari",
+      "description": "Lightly battered and fried squid tossed with jalapeños and onions",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$11.99",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ming-s-cafe-houston-item-15",
+      "name": "Beef with Broccoli",
+      "description": "Sliced beef and fresh broccoli cooked in brown sauce",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$12.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ming-s-cafe-houston-item-16",
+      "name": "Mongolian Beef",
+      "description": "Sliced beef with green and yellow onions in a savory brown sauce",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$13.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ming-s-cafe-houston-item-17",
+      "name": "Pepper Steak",
+      "description": "Sliced beef, green bell peppers, and onions in brown sauce",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$13.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ming-s-cafe-houston-item-18",
+      "name": "Sweet and Sour Chicken",
+      "description": "Breaded chicken served with bell peppers, onions, carrots, and sweet and sour sauce on the side",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$11.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ming-s-cafe-houston-item-19",
+      "name": "Kung Pao Chicken",
+      "description": "Diced chicken, peanuts, celery, carrots, and chili peppers in a spicy brown sauce",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$11.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ming-s-cafe-houston-item-20",
+      "name": "Chicken with Broccoli",
+      "description": "Sliced chicken breast and fresh broccoli cooked in a light white sauce",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$11.95",
+      "dietary": [
+        "Dairy-Free",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "ming-s-cafe-houston-item-21",
+      "name": "Cashew Chicken",
+      "description": "Sliced chicken, cashew nuts, celery, and carrots in brown sauce",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$11.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ming-s-cafe-houston-item-22",
+      "name": "Sweet and Sour Pork",
+      "description": "Breaded pork with bell peppers, onions, carrots, and sweet and sour sauce",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$11.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ming-s-cafe-houston-item-23",
+      "name": "Pork with Garlic Sauce",
+      "description": "Sliced pork, bamboo shoots, wood ear mushrooms, and water chestnuts in a spicy garlic sauce",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$11.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ming-s-cafe-houston-item-24",
+      "name": "Shrimp with Broccoli",
+      "description": "Shrimp and fresh broccoli cooked in a light white sauce",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$14.95",
+      "dietary": [
+        "Dairy-Free",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "ming-s-cafe-houston-item-25",
+      "name": "Kung Pao Shrimp",
+      "description": "Shrimp, peanuts, celery, carrots, and chili peppers in a spicy brown sauce",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$14.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ming-s-cafe-houston-item-26",
+      "name": "Shrimp in Lobster Sauce",
+      "description": "Shrimp, peas, carrots, and water chestnuts in egg-based lobster sauce",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$14.95",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    }
+  ]
+}
