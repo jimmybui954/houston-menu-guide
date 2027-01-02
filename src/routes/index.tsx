@@ -141,7 +141,7 @@ function DirectoryPage() {
         },
         lang,
       ),
-       const results = useMemo(
+  const results = useMemo(
     () =>
       filterRestaurants(
         houstonMenus,
@@ -153,12 +153,7 @@ function DirectoryPage() {
           query: search.q ?? "",
         },
         lang,
-      ).filter(({ restaurant }) => {
-        const count =
-          (restaurant as any).dishCount ??
-          (Array.isArray((restaurant as any).menu) ? (restaurant as any).menu.length : 0);
-        return count >= 40;
-      }),
+      ),
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [stateValue, cityValue, hoodValue, search.diet, search.q, lang],
   );
