@@ -19,6 +19,11 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Digitize uploaded menu photos
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node scripts/digitize-menu-photo.mjs
+
       - name: Run Gemini Houston Menu Scout
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
