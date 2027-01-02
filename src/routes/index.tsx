@@ -285,13 +285,17 @@ function DirectoryPage() {
 
         <ul className="mt-6 grid gap-6 sm:grid-cols-2">
           {results.map(({ restaurant, matchingItems }) => {
-            const cover = restaurant.categories
-              .flatMap((category) => category.items)
+          {results.map(({ restaurant, matchingItems }) => {
+            const safeCategories = Array.isArray(restaurant.categories) ? restaurant.categories : [];
+            const cover = safeCategories
+              .flatMap((category) => category.items ?? [])
               .find((item) => item.imageUrl !== null);
-            const dishCount = restaurant.categories.reduce(
-              (total, category) => total + category.items.length,
-              0,
-            );
+            const dishCount =
+              (restaurant as any).dishCount ??
+              safeCategories.reduce(
+                (total, category) => total + (category.items?.length ?? 0),
+                0,
+              );
             return (
               <li
                 key={restaurant.id}
