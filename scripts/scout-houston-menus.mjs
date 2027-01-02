@@ -24,11 +24,14 @@ const MODELS = [
 ];
 
 const MENU_PASSES = [
-  { label: 'Appetizers, Starters, Empanadas, Soups, Salads & Sides', defaultCat: 'Appetizers' },
-  { label: 'Entrees, Main Courses, Grilled Meats, Seafood, Pasta & Sandwiches', defaultCat: 'Entrees' },
-  { label: 'Drinks, Beverages, Coffees, Teas, Juices, Beer & Wine', defaultCat: 'Drinks' },
-  { label: 'Desserts, Pastries, Bakery & Sweets', defaultCat: 'Desserts' },
+  { label: 'Appetizers, Starters, Small Plates, Empanadas, Soups & Salads', defaultCat: 'Appetizers' },
+  { label: 'Main Entrees, Steaks, Seafood, Chicken, Pork & Grilled Dishes', defaultCat: 'Entrees' },
+  { label: 'Noodles, Ramen, Fried Rice, Pasta, Tacos, Burgers & Sandwiches', defaultCat: 'Entrees' },
+  { label: 'House Specials, Combos, Platters, Sides & Kids Menu', defaultCat: 'Entrees' },
+  { label: 'Drinks, Cocktails, Beer, Wine, Coffees, Teas & Smoothies', defaultCat: 'Drinks' },
+  { label: 'Desserts, Pastries, Cakes & Sweets', defaultCat: 'Desserts' },
 ];
+
 
 const TEXAS_AREAS = [
   'Chinatown Bellaire Blvd Houston TX 77036',
