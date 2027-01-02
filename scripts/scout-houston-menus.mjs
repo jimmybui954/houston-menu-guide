@@ -201,13 +201,21 @@ function saveMenusLightweight(menus) {
     };
   });
 
-  const header =
+    const header =
     '// Auto-generated lightweight directory index by scripts/scout-houston-menus.mjs\n' +
+    'export const DAY_KEYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"] as const;\n\n' +
+    'export const DIETARY_TAGS = [\n' +
+    '  "Vegan",\n' +
+    '  "Vegetarian",\n' +
+    '  "Gluten-Free",\n' +
+    '  "Keto",\n' +
+    '  "Paleo",\n' +
+    '  "Dairy-Free",\n' +
+    '  "Halal",\n' +
+    '] as const;\n\n' +
     'export const houstonMenus = ' +
     JSON.stringify(summaries, null, 2) +
     ';\n';
-  fs.writeFileSync(MENU_FILE, header, 'utf8');
-}
 
 async function discoverRestaurantsInArea(area) {
   const prompt =
