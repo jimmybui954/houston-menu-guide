@@ -4,18 +4,47 @@ import { useI18n } from "@/context/preferences";
 import { DIETARY_TAGS, type DietaryTag } from "@/data/houstonMenus";
 import { cn } from "@/lib/utils";
 
+function formatTagFallback(tag: string): string {
+  return String(tag || "")
+    .replace(/-/g, " ")
+    .replace(/\b\w/g, (c) => c.toUpperCase());
+}
+
+function getSafeDietLabel(t: (key: any) => string, tag: string): string {
+  try {
+    const key = `diet.${String(tag).toLowerCase().replace(/\s+/g, "-")}`;
+    const result = t(key);
+    if (typeof result === "string" && result.trim() !== "" && !result.startsWith("diet.")) {
+      return result;
+    }
+  } catch {
+    // Fall back to formatted tag text if translation key is missing
+  }
+  return formatTagFallback(tag);
+}
+
 /** Read-only list of a dish's dietary tags. */
 export function DietaryTagList({ tags }: { tags: DietaryTag[] }) {
   const { t } = useI18n();
-  if (tags.length === 0) return null;
+  const safeTags = Array.isArray(tags) ? tags : new Array();
+  if (safeTags.length === 0) return null;
+
+  let listLabel = "Dietary tags";
+  try {
+    const translatedListLabel = t("diet.listLabel");
+    if (typeof translatedListLabel === "string" && translatedListLabel.trim() !== "") {
+      listLabel = translatedListLabel;
+    }
+  } catch {}
+
   return (
-    <ul aria-label={t("diet.listLabel")} className="flex flex-wrap gap-1.5">
-      {tags.map((tag) => (
+    <ul aria-label={listLabel} className="flex flex-wrap gap-1.5">
+      {safeTags.map((tag, idx) => (
         <li
-          key={tag}
+          key={`${tag}-${idx}`}
           className="rounded-md border border-foreground/40 bg-secondary px-2 py-0.5 text-sm font-semibold text-secondary-foreground"
         >
-          {t(`diet.${tag}`)}
+          {getSafeDietLabel(t, tag)}
         </li>
       ))}
     </ul>
@@ -32,10 +61,12 @@ interface DietaryTagTogglesProps {
 /** Toggle buttons for choosing dietary tags; pressed state is shown with a check mark, not color alone. */
 export function DietaryTagToggles({ labelledBy, selected, onToggle }: DietaryTagTogglesProps) {
   const { t } = useI18n();
+  const safeList = Array.isArray(DIETARY_TAGS) ? DIETARY_TAGS : new Array();
+
   return (
     <div role="group" aria-labelledby={labelledBy} className="flex flex-wrap gap-2">
-      {DIETARY_TAGS.map((tag) => {
-        const pressed = selected.includes(tag);
+      {safeList.map((tag) => {
+        const pressed = Array.isArray(selected) && selected.includes(tag);
         return (
           <button
             key={tag}
@@ -50,7 +81,7 @@ export function DietaryTagToggles({ labelledBy, selected, onToggle }: DietaryTag
             )}
           >
             {pressed ? <Check className="size-4 shrink-0" aria-hidden="true" /> : null}
-            {t(`diet.${tag}`)}
+            {getSafeDietLabel(t, tag)}
           </button>
         );
       })}
