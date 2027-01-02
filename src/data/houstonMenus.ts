@@ -1,6 +1,6 @@
 // Auto-generated lightweight directory index by scripts/scout-houston-menus.mjs
 export const DAY_KEYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"] as const;
-export const DIETARY_TAGS = ["vegan", "vegetarian", "gluten-free", "dairy-free", "nut-free", "halal", "kosher", "keto", "paleo"] as const;
+export const DIETARY_TAGS = ["vegan", "vegetarian", "gluten-free", "dairy-free", "nut-free", "halal", "kosher"] as const;
 export const houstonMenus = [
   {
     "id": "local-foods-houston",
