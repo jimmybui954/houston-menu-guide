@@ -1,411 +1,17 @@
 // Auto-generated lightweight directory index by scripts/scout-houston-menus.mjs
 export const DAY_KEYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"] as const;
-export const DIETARY_TAGS = ["vegan", "vegetarian", "gluten-free", "dairy-free", "nut-free", "halal", "kosher"] as const;
+
+export const DIETARY_TAGS = [
+  "vegan",
+  "vegetarian",
+  "gluten-free",
+  "dairy-free",
+  "nut-free",
+  "halal",
+  "kosher",
+] as const;
+
 export const houstonMenus = [
-  {
-    "id": "local-foods-houston",
-    "name": "Local Foods",
-    "neighborhood": "Rice Village",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77005",
-    "address": "2424 Dunstan Rd",
-    "phone": "(713) 521-7800",
-    "hours": "",
-    "dishCount": 0,
-    "lastUpdated": "2027-01-02T00:12:29.218Z"
-  },
-  {
-    "id": "roma-houston",
-    "name": "Roma",
-    "neighborhood": "Rice Village",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77005",
-    "address": "2347 University Blvd",
-    "phone": "(713) 664-7584",
-    "hours": "",
-    "dishCount": 0,
-    "lastUpdated": "2027-01-02T00:12:29.218Z"
-  },
-  {
-    "id": "sixty-vines-houston",
-    "name": "Sixty Vines",
-    "neighborhood": "Rice Village",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77005",
-    "address": "2417 Rice Blvd",
-    "phone": "(346) 444-5544",
-    "hours": "",
-    "dishCount": 0,
-    "lastUpdated": "2027-01-02T00:12:29.218Z"
-  },
-  {
-    "id": "haverkamp-cafe-houston",
-    "name": "Haverkamp Cafe",
-    "neighborhood": "Museum District",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77005",
-    "address": "5601 Main St",
-    "phone": "(713) 555-0199",
-    "hours": "",
-    "dishCount": 0,
-    "lastUpdated": "2027-01-02T00:12:29.218Z"
-  },
-  {
-    "id": "bad-astronaut-brewing-co-houston",
-    "name": "Bad Astronaut Brewing Co",
-    "neighborhood": "Greater Heights",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77009",
-    "address": "1519 Fulton St",
-    "phone": "(713) 345-1234",
-    "hours": "",
-    "dishCount": 0,
-    "lastUpdated": "2027-01-02T00:12:29.218Z"
-  },
-  {
-    "id": "monarch-houston",
-    "name": "Monarch",
-    "neighborhood": "Museum District",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77005",
-    "address": "5701 Main St",
-    "phone": "(713) 528-7744",
-    "hours": "",
-    "dishCount": 0,
-    "lastUpdated": "2027-01-02T00:12:29.218Z"
-  },
-  {
-    "id": "doc-s-motorworks-texas-grill-austin",
-    "name": "Doc's Motorworks Texas Grill",
-    "neighborhood": "South Congress",
-    "city": "Austin",
-    "state": "TX",
-    "zip": "78704",
-    "address": "1303 Dickinson St",
-    "phone": "(512) 448-4333",
-    "hours": "",
-    "dishCount": 0,
-    "lastUpdated": "2027-01-02T00:12:29.218Z"
-  },
-  {
-    "id": "sud-italia-houston",
-    "name": "Sud Italia",
-    "neighborhood": "Rice Village",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77005",
-    "address": "2347 University Blvd",
-    "phone": "(713) 666-3378",
-    "hours": "",
-    "dishCount": 0,
-    "lastUpdated": "2027-01-02T00:12:29.218Z"
-  },
-  {
-    "id": "cyclone-anaya-s-mexican-kitchen-houston",
-    "name": "Cyclone Anaya's Mexican Kitchen",
-    "neighborhood": "Rice Village",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77005",
-    "address": "2521 University Blvd",
-    "phone": "(713) 526-3000",
-    "hours": "",
-    "dishCount": 0,
-    "lastUpdated": "2027-01-02T00:12:29.218Z"
-  },
-  {
-    "id": "shake-shack-houston",
-    "name": "Shake Shack",
-    "neighborhood": "Rice Village",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77005",
-    "address": "2502 University Blvd",
-    "phone": "(713) 489-3221",
-    "hours": "",
-    "dishCount": 0,
-    "lastUpdated": "2027-01-02T00:12:29.218Z"
-  },
-  {
-    "id": "hungry-s-houston",
-    "name": "Hungry's",
-    "neighborhood": "Rice Village",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77005",
-    "address": "2356 Rice Blvd",
-    "phone": "(713) 523-8652",
-    "hours": "",
-    "dishCount": 0,
-    "lastUpdated": "2027-01-02T00:12:29.218Z"
-  },
-  {
-    "id": "salata-houston",
-    "name": "Salata",
-    "neighborhood": "Rice Village",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77005",
-    "address": "2519 University Blvd",
-    "phone": "(713) 529-5400",
-    "hours": "",
-    "dishCount": 0,
-    "lastUpdated": "2027-01-02T00:12:29.218Z"
-  },
-  {
-    "id": "sweetgreen-houston",
-    "name": "Sweetgreen",
-    "neighborhood": "Rice Village",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77005",
-    "address": "2540 University Blvd",
-    "phone": "(713) 438-6080",
-    "hours": "",
-    "dishCount": 0,
-    "lastUpdated": "2027-01-02T00:12:29.218Z"
-  },
-  {
-    "id": "cr-food-wine-bar-houston",
-    "name": "CRÚ Food & Wine Bar",
-    "neighborhood": "Rice Village",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77005",
-    "address": "2519 University Blvd",
-    "phone": "(713) 523-9463",
-    "hours": "",
-    "dishCount": 0,
-    "lastUpdated": "2027-01-02T00:12:29.218Z"
-  },
-  {
-    "id": "le-colonial-houston",
-    "name": "Le Colonial",
-    "neighborhood": "River Oaks",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77027",
-    "address": "4444 Westheimer Rd",
-    "phone": "(713) 629-6888",
-    "hours": "",
-    "dishCount": 0,
-    "lastUpdated": "2027-01-02T00:12:29.218Z"
-  },
-  {
-    "id": "feges-bbq-houston",
-    "name": "Feges BBQ",
-    "neighborhood": "Spring Branch",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77055",
-    "address": "8217 Long Point Rd, Houston, TX 77055",
-    "phone": "(325) 271-2483",
-    "hours": "",
-    "dishCount": 0,
-    "lastUpdated": "2027-01-02T00:12:29.218Z"
-  },
-  {
-    "id": "teotihuacan-mexican-cafe-houston",
-    "name": "Teotihuacan Mexican Cafe",
-    "neighborhood": "Spring Branch",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77055",
-    "address": "1511 Long Point Rd, Houston, TX 77055",
-    "phone": "(713) 688-9990",
-    "hours": "",
-    "dishCount": 0,
-    "lastUpdated": "2027-01-02T00:12:29.218Z"
-  },
-  {
-    "id": "slowpokes-houston",
-    "name": "Slowpokes",
-    "neighborhood": "Spring Branch",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77055",
-    "address": "8143 Long Point Rd, Houston, TX 77055",
-    "phone": "(832) 804-7548",
-    "hours": "",
-    "dishCount": 0,
-    "lastUpdated": "2027-01-02T00:12:29.218Z"
-  },
-  {
-    "id": "taqueria-lonjas-houston",
-    "name": "Taqueria Lonjas",
-    "neighborhood": "Spring Branch",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77055",
-    "address": "1507 Long Point Rd, Houston, TX 77055",
-    "phone": "(713) 682-1234",
-    "hours": "",
-    "dishCount": 0,
-    "lastUpdated": "2027-01-02T00:12:29.218Z"
-  },
-  {
-    "id": "goode-company-seafood-houston",
-    "name": "Goode Company Seafood",
-    "neighborhood": "Spring Branch",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77055",
-    "address": "8911 Katy Fwy, Houston, TX 77055",
-    "phone": "(713) 464-7933",
-    "hours": "",
-    "dishCount": 0,
-    "lastUpdated": "2027-01-02T00:12:29.218Z"
-  },
-  {
-    "id": "laredo-taqueria-houston",
-    "name": "Laredo Taqueria",
-    "neighborhood": "Spring Branch",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77055",
-    "address": "8195 Long Point Rd, Houston, TX 77055",
-    "phone": "(713) 467-3367",
-    "hours": "",
-    "dishCount": 0,
-    "lastUpdated": "2027-01-02T00:12:29.218Z"
-  },
-  {
-    "id": "pampa-grill-market-houston",
-    "name": "Pampa Grill & Market",
-    "neighborhood": "Tanglewood / Galleria",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77057",
-    "address": "1011 Augusta Dr, Houston, TX 77057",
-    "phone": "(713) 785-3331",
-    "hours": "",
-    "dishCount": 0,
-    "lastUpdated": "2027-01-02T00:12:29.218Z"
-  },
-  {
-    "id": "typing-karaoke-bar-restaurant-houston",
-    "name": "Typing Karaoke Bar & Restaurant",
-    "neighborhood": "Spring Branch",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77055",
-    "address": "8211 Long Point Rd, Houston, TX 77055",
-    "phone": "(713) 461-8888",
-    "hours": "",
-    "dishCount": 0,
-    "lastUpdated": "2027-01-02T00:12:29.218Z"
-  },
-  {
-    "id": "gus-s-fried-chicken-houston",
-    "name": "Gus's Fried Chicken",
-    "neighborhood": "Spring Branch",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77055",
-    "address": "1810 Wirt Rd, Houston, TX 77055",
-    "phone": "(713) 688-2900",
-    "hours": "",
-    "dishCount": 0,
-    "lastUpdated": "2027-01-02T00:12:29.218Z"
-  },
-  {
-    "id": "the-branch-grill-houston",
-    "name": "The Branch Grill",
-    "neighborhood": "Spring Branch",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77024",
-    "address": "950 Echo Ln, Houston, TX 77024",
-    "phone": "(713) 468-5588",
-    "hours": "",
-    "dishCount": 0,
-    "lastUpdated": "2027-01-02T00:12:29.218Z"
-  },
-  {
-    "id": "ming-s-cafe-houston",
-    "name": "Ming's Cafe",
-    "neighborhood": "Spring Branch",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77055",
-    "address": "9180 Long Point Rd, Houston, TX 77055",
-    "phone": "(713) 467-6988",
-    "hours": "",
-    "dishCount": 0,
-    "lastUpdated": "2027-01-02T00:12:29.218Z"
-  },
-  {
-    "id": "long-point-seafood-houston",
-    "name": "Long Point Seafood",
-    "neighborhood": "Spring Branch",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77055",
-    "address": "8023 Long Point Rd, Houston, TX 77055",
-    "phone": "(713) 461-8300",
-    "hours": "",
-    "dishCount": 0,
-    "lastUpdated": "2027-01-02T00:12:29.218Z"
-  },
-  {
-    "id": "dan-s-pizza-houston",
-    "name": "Dan's Pizza",
-    "neighborhood": "Spring Branch",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77055",
-    "address": "8935 Long Point Rd, Houston, TX 77055",
-    "phone": "(713) 465-3615",
-    "hours": "",
-    "dishCount": 0,
-    "lastUpdated": "2027-01-02T00:12:29.218Z"
-  },
-  {
-    "id": "pupuseria-el-torogoz-houston",
-    "name": "Pupuseria El Torogoz",
-    "neighborhood": "Spring Branch",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77055",
-    "address": "9317 Long Point Rd, Houston, TX 77055",
-    "phone": "(713) 468-5900",
-    "hours": "",
-    "dishCount": 0,
-    "lastUpdated": "2027-01-02T00:12:29.218Z"
-  },
-  {
-    "id": "taqueria-arandas-houston",
-    "name": "Taqueria Arandas",
-    "neighborhood": "Spring Branch",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77055",
-    "address": "7900 Long Point Rd, Houston, TX 77055",
-    "phone": "(713) 461-1250",
-    "hours": "",
-    "dishCount": 0,
-    "lastUpdated": "2027-01-02T00:12:29.218Z"
-  },
-  {
-    "id": "crawfish-noodles-houston",
-    "name": "Crawfish & Noodles",
-    "cuisine": "Vietnamese-Cajun",
-    "neighborhood": "Chinatown",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77072",
-    "address": "11360 Bellaire Blvd, Houston, TX 77072",
-    "phone": "(281) 988-8408",
-    "hours": "Mon-Sun 11:00 AM - 10:00 PM",
-    "dishCount": 32,
-    "lastUpdated": "2027-01-01T23:55:30.188Z"
-  },
   {
     "id": "tan-tan-houston",
     "name": "Tan Tan",
@@ -418,7 +24,8 @@ export const houstonMenus = [
     "phone": "(713) 781-1388",
     "hours": "Monday - Sunday: 10:00 AM - 10:00 PM",
     "dishCount": 80,
-    "lastUpdated": "2027-01-01T23:58:10.921Z"
+    "lastUpdated": "2027-01-01T23:58:10.921Z",
+    "menu": []
   },
   {
     "id": "fu-fu-cafe-houston",
@@ -432,7 +39,8 @@ export const houstonMenus = [
     "phone": "(713) 988-8788",
     "hours": "Monday - Sunday: 11:00 AM - 10:00 PM",
     "dishCount": 132,
-    "lastUpdated": "2027-01-02T00:00:45.310Z"
+    "lastUpdated": "2027-01-02T00:00:45.310Z",
+    "menu": []
   },
   {
     "id": "tasty-pot-houston",
@@ -446,7 +54,8 @@ export const houstonMenus = [
     "phone": "(832) 831-6333",
     "hours": "Mon-Sun: 11:00 AM - 10:30 PM",
     "dishCount": 40,
-    "lastUpdated": "2027-01-02T00:03:06.178Z"
+    "lastUpdated": "2027-01-02T00:03:06.178Z",
+    "menu": []
   },
   {
     "id": "class-502-houston",
@@ -460,7 +69,8 @@ export const houstonMenus = [
     "phone": "(713) 988-5988",
     "hours": "Mon-Sun 11:00 AM - 11:00 PM",
     "dishCount": 68,
-    "lastUpdated": "2027-01-02T00:05:23.992Z"
+    "lastUpdated": "2027-01-02T00:05:23.992Z",
+    "menu": []
   },
   {
     "id": "mein-houston",
@@ -474,21 +84,8 @@ export const houstonMenus = [
     "phone": "(713) 271-5436",
     "hours": "Mon-Sun: 11:00 AM - 10:00 PM",
     "dishCount": 60,
-    "lastUpdated": "2027-01-02T00:07:45.860Z"
-  },
-  {
-    "id": "shabu-square-houston",
-    "name": "Shabu Square",
-    "cuisine": "Hot Pot",
-    "neighborhood": "Chinatown",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77074",
-    "address": "9140 Bellaire Blvd, Houston, TX 77074",
-    "phone": "(713) 988-8811",
-    "hours": "Mon-Sun: 11:30 AM - 10:30 PM",
-    "dishCount": 30,
-    "lastUpdated": "2027-01-02T00:10:04.342Z"
+    "lastUpdated": "2027-01-02T00:07:45.860Z",
+    "menu": []
   },
   {
     "id": "banh-mi-hoa-duc-houston",
@@ -502,6 +99,7 @@ export const houstonMenus = [
     "phone": "(281) 988-8888",
     "hours": "Mon-Sun: 8:00 AM - 7:00 PM",
     "dishCount": 52,
-    "lastUpdated": "2027-01-02T00:12:29.217Z"
+    "lastUpdated": "2027-01-02T00:12:29.217Z",
+    "menu": []
   }
 ];
