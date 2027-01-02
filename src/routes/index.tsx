@@ -158,7 +158,7 @@ function DirectoryPage() {
     [stateValue, cityValue, hoodValue, search.diet, search.q, lang],
   );
 
-  const dishFilterActive = tags.length > 0 || (search.q ?? "") !== "";
+  const dishFilterActive =
   const stateLabel = (code: string) => {
     const key = STATE_NAME_KEYS[code];
     return key ? t(key) : code;
