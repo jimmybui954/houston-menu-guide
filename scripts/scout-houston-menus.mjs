@@ -206,13 +206,15 @@ function saveMenusLightweight(menus) {
     '// Auto-generated lightweight directory index by scripts/scout-houston-menus.mjs\n' +
     'export const DAY_KEYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"] as const;\n\n' +
     'export const DIETARY_TAGS = [\n' +
-    '  "Vegan",\n' +
-    '  "Vegetarian",\n' +
-    '  "Gluten-Free",\n' +
-    '  "Keto",\n' +
-    '  "Paleo",\n' +
-    '  "Dairy-Free",\n' +
-    '  "Halal",\n' +
+    '  "vegan",\n' +
+    '  "vegetarian",\n' +
+    '  "gluten-free",\n' +
+    '  "dairy-free",\n' +
+    '  "nut-free",\n' +
+    '  "halal",\n' +
+    '  "kosher",\n' +
+    '  "keto",\n' +
+    '  "paleo",\n' +
     '] as const;\n\n' +
     'export const houstonMenus = ' +
     JSON.stringify(summaries, null, 2) +
