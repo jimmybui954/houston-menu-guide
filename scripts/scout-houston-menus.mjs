@@ -15,7 +15,7 @@ const PROGRESS_FILE = path.resolve('scripts/texas-progress.json');
 
 const BATCH_SIZE = 8;
 const REFRESH_DAYS = 30;
-const MIN_COMPLETE_ITEMS = 40;
+const MIN_COMPLETE_ITEMS = 15;
 
 const MODELS = [
   'gemini-3.5-flash-lite',
