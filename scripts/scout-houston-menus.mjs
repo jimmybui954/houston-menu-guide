@@ -198,6 +198,7 @@ function saveMenusLightweight(menus) {
       hours: r.hours || '',
       dishCount: r.dishCount || fullItems.length,
       lastUpdated: r.lastUpdated || new Date().toISOString(),
+            menu: new Array(),
     };
   });
 
