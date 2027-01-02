@@ -140,23 +140,17 @@ function DirectoryPage() {
           query: search.q ?? "",
         },
         lang,
-      ),
-  const results = useMemo(
-    () =>
-      filterRestaurants(
-        houstonMenus,
-        {
-          state: stateValue === ALL ? null : stateValue,
-          city: cityValue === ALL ? null : cityValue,
-          zip: hoodValue === ALL ? null : hoodValue.replace(/^zip-/, ""),
-          tags,
-          query: search.q ?? "",
-        lang,
+      ).filter(({ restaurant }) => {
+        const count =
+          (restaurant as any).dishCount ??
+          (Array.isArray((restaurant as any).menu) ? (restaurant as any).menu.length : 0);
+        return count >= 40;
+      }),
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [stateValue, cityValue, hoodValue, search.diet, search.q, lang],
   );
 
-  const dishFilterActive =
+  const dishFilterActive = tags.length > 0 || (search.q ?? "") !== "";
   const stateLabel = (code: string) => {
     const key = STATE_NAME_KEYS[code];
     return key ? t(key) : code;
@@ -290,79 +284,22 @@ function DirectoryPage() {
             : t(results.length === 1 ? "results.one" : "results.many", { count: results.length })}
         </p>
 
-        <ul className="mt-6 grid gap-6 sm:grid-cols-2">
-          {results.map(({ restaurant, matchingItems }) => {
-            const safeCategories = Array.isArray(restaurant.categories)
-              ? restaurant.categories
-              : new Array();
-            const cover = safeCategories
-              .flatMap((category: any) => (Array.isArray(category.items) ? category.items : new Array()))
-              .find((item: any) => item.imageUrl !== null);
-            const dishCount =
-              (restaurant as any).dishCount ??
-              safeCategories.reduce(
-                (total: number, category: any) =>
-                  total + (Array.isArray(category.items) ? category.items.length : 0),
-                0,
-              );
-            return (
-              <li
-                key={restaurant.id}
-                className="flex flex-col overflow-hidden rounded-lg border-2 border-foreground/20 bg-card"
-              >
-                {cover?.imageUrl ? (
-                  <img
-                    src={cover.imageUrl}
-                    alt=""
-                    width={960}
-                    height={720}
-                    className="h-48 w-full object-cover"
-                  />
-                ) : null}
-                <div className="flex flex-1 flex-col gap-3 p-4 sm:p-5">
-                  {restaurant.isPlaceholder ? (
-                    <div>
-                      <SampleBadge />
-                    </div>
-                  ) : null}
-                  <h3 className="text-2xl font-semibold">
-                    <Link
-                      to="/restaurants/$restaurantId"
-                      params={{ restaurantId: restaurant.id }}
-                      className="text-link inline-flex min-h-11 items-center"
-                    >
-                      {restaurant.name}
-                    </Link>
-                  </h3>
-                  <p className="flex items-start gap-1.5 text-base">
-                    <MapPin className="mt-1 size-4 shrink-0" aria-hidden="true" />
-                    <span>
-                      <span className="font-semibold">
-                        {restaurant.neighborhood} · {restaurant.zip}
-                      </span>
-                      <br />
-                      {restaurant.address}
-                    </span>
-                  </p>
-                  <p className="text-base text-muted-foreground">
-                    {t(dishCount === 1 ? "dishes.one" : "dishes.many", { count: dishCount })}
-                  </p>
-                  {dishFilterActive ? (
-                    <div>
-                      <p className="text-base font-semibold">{t("results.matchingDishes")}</p>
-                      <ul className="mt-1 list-disc pl-5 text-base">
-                        {matchingItems.slice(0, 5).map((item) => (
-                          <li key={item.id}>{localize(item.name, lang)}</li>
-                        ))}
-                      </ul>
-                    </div>
-                  ) : null}
-                </div>
-              </li>
-            );
-          })}
-        </ul>
-      </section>
-    </div>
-  );
+{results.map(({ restaurant, matchingItems }) => {
+const safeCategories = Array.isArray(restaurant.categories)
+? restaurant.categories
+: new Array();
+const cover = safeCategories
+.flatMap((category: any) => (Array.isArray(category.items) ? category.items : new Array()))
+.find((item: any) => item.imageUrl !== null);
+const dishCount =
+(restaurant as any).dishCount ??
+safeCategories.reduce(
+(total: number, category: any) =>
+total + (Array.isArray(category.items) ? category.items.length : 0),
+0,
+);
+return (• {cover?.imageUrl ? () : null}
+);
+})}
+);
 }
