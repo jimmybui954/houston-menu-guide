@@ -1,0 +1,1213 @@
+{
+  "id": "ocean-palace-restaurant-houston",
+  "name": "Ocean Palace Restaurant",
+  "menu": [
+    {
+      "id": "ocean-palace-restaurant-houston-item-1",
+      "name": "Pork and Shrimp Dumplings in Chili Oil",
+      "description": "Steamed pork and shrimp dumplings served in a spicy chili oil sauce.",
+      "category": "Appetizers",
+      "price": "$6.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-2",
+      "name": "Steamed Pork Dumplings (Xiao Long Bao)",
+      "description": "Traditional Shanghainese soup dumplings filled with seasoned pork.",
+      "category": "Appetizers",
+      "price": "$6.50",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-3",
+      "name": "Pan-Fried Pork Buns",
+      "description": "Crispy-bottomed buns filled with savory pork and broth.",
+      "category": "Appetizers",
+      "price": "$6.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-4",
+      "name": "Shrimp Dumplings (Har Gow)",
+      "description": "Steamed translucent dumplings filled with fresh shrimp.",
+      "category": "Appetizers",
+      "price": "$7.25",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-5",
+      "name": "Pork and Shrimp Dumplings (Siu Mai)",
+      "description": "Open-faced steamed dumplings with minced pork, shrimp, and mushrooms.",
+      "category": "Appetizers",
+      "price": "$7.25",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-6",
+      "name": "Baked BBQ Pork Buns",
+      "description": "Sweet buns filled with roasted barbecue pork and a crispy crust topping.",
+      "category": "Appetizers",
+      "price": "$6.50",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-7",
+      "name": "Steamed BBQ Pork Buns",
+      "description": "Fluffy steamed buns filled with sweet roasted barbecue pork.",
+      "category": "Appetizers",
+      "price": "$6.50",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-8",
+      "name": "Fried Shrimp Spring Rolls",
+      "description": "Crispy fried spring rolls stuffed with shrimp and vegetables.",
+      "category": "Appetizers",
+      "price": "$6.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-9",
+      "name": "Fried Turnip Cake",
+      "description": "Pan-fried savory cakes made from daikon radish, rice flour, and dried shrimp.",
+      "category": "Appetizers",
+      "price": "$6.25",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-10",
+      "name": "Egg Tarts",
+      "description": "Flaky pastry crust filled with sweet, smooth egg custard.",
+      "category": "Appetizers",
+      "price": "$6.25",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-11",
+      "name": "Sticky Rice in Lotus Leaf",
+      "description": "Glutinous rice wrapped and steamed in a lotus leaf with chicken, pork, and mushrooms.",
+      "category": "Appetizers",
+      "price": "$6.95",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-12",
+      "name": "Fried Sesame Balls",
+      "description": "Chewy glutinous rice dough coated in sesame seeds and filled with sweet red bean paste.",
+      "category": "Appetizers",
+      "price": "$6.25",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-13",
+      "name": "Hot and Sour Soup",
+      "description": "Traditional spicy and tangy soup with tofu, bamboo shoots, and wood ear mushrooms.",
+      "category": "Appetizers",
+      "price": "$8.95",
+      "dietary": [
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-14",
+      "name": "Wonton Soup",
+      "description": "Clear broth with pork and shrimp filled wontons and fresh leafy greens.",
+      "category": "Appetizers",
+      "price": "$8.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-15",
+      "name": "Crab Meat and Corn Soup",
+      "description": "Thick, comforting soup made with sweet corn and imitation or real crab meat.",
+      "category": "Appetizers",
+      "price": "$9.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-16",
+      "name": "Minced Beef and Cilantro Soup",
+      "description": "Velvety egg drop style soup with seasoned minced beef and fresh cilantro.",
+      "category": "Appetizers",
+      "price": "$9.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-17",
+      "name": "Jellyfish Salad",
+      "description": "Chilled crunchy jellyfish strips tossed in a sesame and garlic dressing.",
+      "category": "Appetizers",
+      "price": "$12.95",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-18",
+      "name": "Cold Roasted Duck Appetizer",
+      "description": "Slices of traditional Cantonese roasted duck served cold.",
+      "category": "Appetizers",
+      "price": "$14.95",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-19",
+      "name": "Soy Sauce Chicken Appetizer",
+      "description": "Chilled poached chicken infused with master stock soy sauce flavor.",
+      "category": "Appetizers",
+      "price": "$13.95",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-20",
+      "name": "Barbecue Pork (Char Siu) Appetizer",
+      "description": "Sliced sweet and savory roasted Chinese barbecue pork.",
+      "category": "Appetizers",
+      "price": "$13.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-21",
+      "name": "Salt and Pepper Fried Tofu",
+      "description": "Crispy cubed tofu tossed with jalapeños, garlic, and salt and pepper seasoning.",
+      "category": "Appetizers",
+      "price": "$10.95",
+      "dietary": [
+        "Vegetarian",
+        "Vegan",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-22",
+      "name": "Pan-Fried Chive Dumplings",
+      "description": "Pan-seared translucent dumplings filled with garlic chives and shrimp.",
+      "category": "Appetizers",
+      "price": "$7.25",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-23",
+      "name": "Steamed Beef Meatballs with Coriander",
+      "description": "Steamed tender beef balls flavored with tangerine peel and fresh coriander.",
+      "category": "Appetizers",
+      "price": "$6.95",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-24",
+      "name": "Beancurd Skin Roll with Pork and Shrimp",
+      "description": "Deep-fried crispy bean curd skin wrapped around minced pork, shrimp, and vegetables.",
+      "category": "Appetizers",
+      "price": "$7.25",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-25",
+      "name": "Steamed Spareribs with Black Bean Sauce",
+      "description": "Tender pork riblets steamed with fermented black beans, garlic, and chili.",
+      "category": "Appetizers",
+      "price": "$6.95",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-26",
+      "name": "House Special Seafood Combination",
+      "description": "Assorted seafood including shrimp, scallops, and squid sautéed with fresh vegetables in a chef's special brown sauce.",
+      "category": "Entrees",
+      "price": "$22.95",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-27",
+      "name": "Steamed Sea Bass with Ginger and Scallions",
+      "description": "Fresh whole or fillet sea bass steamed with ginger, scallions, and soy sauce.",
+      "category": "Entrees",
+      "price": "$28.95",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-28",
+      "name": "Salt and Pepper Squid",
+      "description": "Crispy battered squid tossed with jalapeños, onions, salt, and freshly ground black pepper.",
+      "category": "Entrees",
+      "price": "$16.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-29",
+      "name": "Salt and Pepper Shrimp",
+      "description": "Crispy whole shrimp in shell tossed with jalapeños, garlic, salt, and pepper.",
+      "category": "Entrees",
+      "price": "$18.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-30",
+      "name": "Shrimp with Lobster Sauce",
+      "description": "Succulent shrimp sautéed with minced pork, peas, carrots, and egg in a savory black bean lobster sauce.",
+      "category": "Entrees",
+      "price": "$16.95",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-31",
+      "name": "Walnut Shrimp",
+      "description": "Crispy battered shrimp coated in a creamy sweet mayonnaise sauce, topped with glazed walnuts.",
+      "category": "Entrees",
+      "price": "$18.95",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-32",
+      "name": "Scallops with Snow Peas",
+      "description": "Tender sea scallops stir-fried with crisp snow peas, carrots, and water chestnuts in a light garlic sauce.",
+      "category": "Entrees",
+      "price": "$20.95",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-33",
+      "name": "Fish Fillet in Black Bean Sauce",
+      "description": "Pan-seared or lightly battered fish fillet tossed with bell peppers, onions, and pungent black bean sauce.",
+      "category": "Entrees",
+      "price": "$16.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-34",
+      "name": "Cantonese Roast Duck",
+      "description": "Traditional roasted duck with crispy skin and tender, seasoned meat, served with plum sauce.",
+      "category": "Entrees",
+      "price": "$17.95",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-35",
+      "name": "Soy Sauce Chicken",
+      "description": "Whole poached chicken flavored with a master stock of soy sauce, rock sugar, and aromatic spices.",
+      "category": "Entrees",
+      "price": "$15.95",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-36",
+      "name": "Crispy Skin Chicken",
+      "description": "Traditional Cantonese chicken with ultra-crispy skin and juicy meat, served with seasoned salt.",
+      "category": "Entrees",
+      "price": "$15.95",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free",
+        "Keto",
+        "Paleo"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-37",
+      "name": "Chicken with Broccoli",
+      "description": "Sliced chicken breast stir-fried with fresh broccoli florets and carrots in a savory brown sauce.",
+      "category": "Entrees",
+      "price": "$14.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-38",
+      "name": "Kung Pao Chicken",
+      "description": "Diced chicken, peanuts, bell peppers, celery, and chili peppers stir-fried in a spicy Szechuan sauce.",
+      "category": "Entrees",
+      "price": "$14.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-39",
+      "name": "Cashew Chicken",
+      "description": "Sautéed chicken breast with crunchy roasted cashews, celery, and mushrooms in a light brown sauce.",
+      "category": "Entrees",
+      "price": "$14.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-40",
+      "name": "Sweet and Sour Chicken",
+      "description": "Crispy battered chicken chunks tossed with bell peppers, onions, pineapple, and sweet and sour sauce.",
+      "category": "Entrees",
+      "price": "$14.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-41",
+      "name": "Lemon Chicken",
+      "description": "Crispy breaded chicken breast served sliced with a tangy, sweet lemon glaze.",
+      "category": "Entrees",
+      "price": "$14.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-42",
+      "name": "Curry Chicken",
+      "description": "Sliced chicken, potatoes, onions, and bell peppers simmered in a fragrant yellow curry sauce.",
+      "category": "Entrees",
+      "price": "$14.95",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-43",
+      "name": "Beef with Broccoli",
+      "description": "Tender marinated beef slices stir-fried with fresh broccoli and carrots in a rich brown sauce.",
+      "category": "Entrees",
+      "price": "$15.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-44",
+      "name": "Pepper Steak with Onions",
+      "description": "Stir-fried flank steak with green bell peppers and yellow onions in a savory black pepper sauce.",
+      "category": "Entrees",
+      "price": "$15.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-45",
+      "name": "Beef with Snow Peas",
+      "description": "Sliced beef wok-tossed with crisp snow peas and water chestnuts in a light garlic brown sauce.",
+      "category": "Entrees",
+      "price": "$15.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-46",
+      "name": "Beef with Bitter Melon",
+      "description": "Tender beef slices stir-fried with bitter melon in a fermented black bean and garlic sauce.",
+      "category": "Entrees",
+      "price": "$16.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-47",
+      "name": "Mongolian Beef",
+      "description": "Slices of tender beef wok-seared with scallions and onions in a sweet and savory garlic soy glaze.",
+      "category": "Entrees",
+      "price": "$16.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-48",
+      "name": "Beef Short Ribs in Black Pepper Sauce",
+      "description": "Juicy bone-in beef short ribs tossed in a bold and spicy black pepper glaze with onions.",
+      "category": "Entrees",
+      "price": "$18.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-49",
+      "name": "Chinese Style Filet Mignon",
+      "description": "Tender chunks of filet mignon wok-seared in a savory house special steak sauce with onions and peppers.",
+      "category": "Entrees",
+      "price": "$22.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-50",
+      "name": "Sweet and Sour Pork",
+      "description": "Crispy fried pork pieces tossed with bell peppers, onions, pineapple, and sweet and sour sauce.",
+      "category": "Entrees",
+      "price": "$14.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-51",
+      "name": "Peking Pork Chops",
+      "description": "Crispy pork chops coated in a tangy, sweet-and-savory Peking style glaze.",
+      "category": "Entrees",
+      "price": "$16.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-52",
+      "name": "Salt and Pepper Pork Chops",
+      "description": "Crispy fried pork chop pieces tossed with garlic, jalapeños, salt, and freshly ground black pepper.",
+      "category": "Entrees",
+      "price": "$16.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-53",
+      "name": "BBQ Pork with Tofu and Vegetables",
+      "description": "Sliced roasted pork belly combined with fried tofu and mixed seasonal greens in a brown sauce.",
+      "category": "Entrees",
+      "price": "$15.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-54",
+      "name": "Mapo Tofu with Minced Pork",
+      "description": "Soft tofu cubes and minced pork simmered in a spicy, numbing Szechuan chili and bean paste sauce.",
+      "category": "Entrees",
+      "price": "$14.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-55",
+      "name": "Eggplant with Garlic Sauce",
+      "description": "Chinese eggplant stir-fried with garlic, scallions, and a spicy, sweet-and-sour garlic sauce.",
+      "category": "Entrees",
+      "price": "$14.95",
+      "dietary": [
+        "Vegetarian",
+        "Vegan",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-56",
+      "name": "Chinese Broccoli with Oyster Sauce",
+      "description": "Fresh Chinese broccoli (Gai Lan) blanched and topped with savory vegetarian or oyster sauce.",
+      "category": "Entrees",
+      "price": "$13.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-57",
+      "name": "Sautéed Pea Shoots with Garlic",
+      "description": "Tender young pea shoots wok-tossed quickly with fresh minced garlic and oil.",
+      "category": "Entrees",
+      "price": "$18.95",
+      "dietary": [
+        "Vegetarian",
+        "Vegan",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Keto",
+        "Paleo"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-58",
+      "name": "Mixed Chinese Vegetables",
+      "description": "A healthy assortment of seasonal vegetables stir-fried in a light garlic sauce.",
+      "category": "Entrees",
+      "price": "$13.95",
+      "dietary": [
+        "Vegetarian",
+        "Vegan",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-59",
+      "name": "Stuffed Tofu in Clay Pot",
+      "description": "Fried tofu stuffed with minced shrimp paste, braised in a clay pot with mushrooms and vegetables.",
+      "category": "Entrees",
+      "price": "$16.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-60",
+      "name": "Seafood and Tofu Clay Pot",
+      "description": "Fried tofu, shrimp, scallops, and squid simmered with mushrooms in a rich broth inside a hot clay pot.",
+      "category": "Entrees",
+      "price": "$18.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-61",
+      "name": "Salted Fish and Chicken with Tofu Clay Pot",
+      "description": "Savory salted fish, diced chicken, and soft tofu simmered together in a traditional clay pot.",
+      "category": "Entrees",
+      "price": "$16.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-62",
+      "name": "Beef Tendon and Brisket Clay Pot",
+      "description": "Slow-braised beef brisket and tendon cooked with Chinese spices and daikon radish in a clay pot.",
+      "category": "Entrees",
+      "price": "$17.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-63",
+      "name": "General Tso's Chicken",
+      "description": "Crispy chicken chunks tossed in a sweet, spicy, and tangy brown sauce with steamed broccoli.",
+      "category": "Entrees",
+      "price": "$15.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-64",
+      "name": "Sesame Chicken",
+      "description": "Crispy battered chicken tossed in a sweet sesame glaze and topped with toasted sesame seeds.",
+      "category": "Entrees",
+      "price": "$15.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-65",
+      "name": "Orange Beef",
+      "description": "Crispy beef slices tossed in a fragrant, spicy-sweet orange peel glaze.",
+      "category": "Entrees",
+      "price": "$16.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-66",
+      "name": "Szechuan Triple Delight",
+      "description": "Chicken, beef, and shrimp stir-fried with vegetables in a spicy Szechuan chili sauce.",
+      "category": "Entrees",
+      "price": "$18.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-67",
+      "name": "Happy Family",
+      "description": "Combination of chicken, beef, roast pork, and seafood sautéed with mixed vegetables in brown sauce.",
+      "category": "Entrees",
+      "price": "$19.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-68",
+      "name": "Stir-Fried Clams with Black Bean Sauce",
+      "description": "Fresh Manila clams wok-tossed with bell peppers, onions, garlic, and savory black bean sauce.",
+      "category": "Entrees",
+      "price": "$18.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-69",
+      "name": "Dungeness Crab with Ginger and Scallions",
+      "description": "Fresh live Dungeness crab chopped and wok-fried with ginger, scallions, and a light savory sauce.",
+      "category": "Entrees",
+      "price": "$38.95",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-70",
+      "name": "Lobster with Garlic Butter Sauce",
+      "description": "Fresh lobster wok-fried and tossed in a rich, aromatic garlic and butter sauce.",
+      "category": "Entrees",
+      "price": "$42.95",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-71",
+      "name": "Beef Chow Fun",
+      "description": "Flat rice noodles stir-fried with beef slices, bean sprouts, and onions in a savory soy sauce.",
+      "category": "Entrees",
+      "price": "$15.95",
+      "dietary": []
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-72",
+      "name": "Singapore Style Rice Noodles",
+      "description": "Thin rice vermicelli stir-fried with curry powder, shrimp, char siu pork, bell peppers, and onions.",
+      "category": "Entrees",
+      "price": "$15.95",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-73",
+      "name": "House Special Chow Mein",
+      "description": "Crispy egg noodles topped with a mix of shrimp, chicken, beef, and assorted vegetables in a rich brown gravy.",
+      "category": "Entrees",
+      "price": "$16.95",
+      "dietary": []
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-74",
+      "name": "Seafood Crispy Noodles",
+      "description": "Fried egg noodles smothered in a gravy with shrimp, squid, scallops, and fresh vegetables.",
+      "category": "Entrees",
+      "price": "$18.95",
+      "dietary": []
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-75",
+      "name": "Soy Sauce Chow Mein",
+      "description": "Soft stir-fried egg noodles tossed simply with bean sprouts, scallions, and light soy sauce.",
+      "category": "Entrees",
+      "price": "$13.95",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-76",
+      "name": "Chicken Chow Fun",
+      "description": "Flat rice noodles tossed with sliced chicken, bean sprouts, and scallions.",
+      "category": "Entrees",
+      "price": "$14.95",
+      "dietary": []
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-77",
+      "name": "Beef Tomato Chow Fun",
+      "description": "Flat rice noodles with beef and fresh tomatoes in a savory sauce.",
+      "category": "Entrees",
+      "price": "$15.95",
+      "dietary": []
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-78",
+      "name": "Shredded Pork with Pickled Cabbage Rice Noodle Soup",
+      "description": "Rice noodles served in a hot broth with shredded pork and preserved mustard greens.",
+      "category": "Entrees",
+      "price": "$13.95",
+      "dietary": []
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-79",
+      "name": "Beef Stew Noodle Soup",
+      "description": "Tender braised beef chunks and noodles in a rich, spiced beef broth.",
+      "category": "Entrees",
+      "price": "$14.95",
+      "dietary": []
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-80",
+      "name": "Wonton Noodle Soup",
+      "description": "Pork and shrimp wontons served with egg noodles in a clear chicken broth.",
+      "category": "Entrees",
+      "price": "$13.95",
+      "dietary": []
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-81",
+      "name": "House Special Fried Rice",
+      "description": "Classic fried rice wok-tossed with shrimp, chicken, BBQ pork, eggs, and green onions.",
+      "category": "Entrees",
+      "price": "$15.95",
+      "dietary": []
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-82",
+      "name": "Yang Zhou Fried Rice",
+      "description": "Traditional style fried rice with shrimp, BBQ pork, peas, carrots, and egg without soy sauce.",
+      "category": "Entrees",
+      "price": "$15.95",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-83",
+      "name": "Salted Fish and Chicken Fried Rice",
+      "description": "Aromatic fried rice tossed with savory salted fish, diced chicken, and lettuce.",
+      "category": "Entrees",
+      "price": "$16.95",
+      "dietary": []
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-84",
+      "name": "Beef Fried Rice",
+      "description": "Wok-fried rice tossed with tender beef pieces, eggs, and scallions.",
+      "category": "Entrees",
+      "price": "$14.95",
+      "dietary": []
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-85",
+      "name": "Chicken Fried Rice",
+      "description": "Classic fried rice with diced chicken, eggs, peas, and carrots.",
+      "category": "Entrees",
+      "price": "$14.95",
+      "dietary": []
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-86",
+      "name": "Shrimp Fried Rice",
+      "description": "Wok-fried rice tossed with fresh shrimp, eggs, and green onions.",
+      "category": "Entrees",
+      "price": "$16.95",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-87",
+      "name": "Vegetable Fried Rice",
+      "description": "Fried rice tossed with a mix of seasonal vegetables and eggs.",
+      "category": "Entrees",
+      "price": "$13.95",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-88",
+      "name": "Pineapple Seafood Fried Rice",
+      "description": "Fried rice with shrimp, scallops, crab meat, and fresh pineapple chunks served inside a half-pineapple shell.",
+      "category": "Entrees",
+      "price": "$18.95",
+      "dietary": []
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-89",
+      "name": "Fujian Fried Rice",
+      "description": "Fried rice topped with a thick savory gravy containing diced mushrooms, chicken, and seafood.",
+      "category": "Entrees",
+      "price": "$17.95",
+      "dietary": []
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-90",
+      "name": "Dried Scallop and Egg White Fried Rice",
+      "description": "Delicate fried rice flavored with shredded dried scallops and fluffy egg whites.",
+      "category": "Entrees",
+      "price": "$18.95",
+      "dietary": []
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-91",
+      "name": "Beef Tenderloin in Black Pepper Sauce over Rice",
+      "description": "Stir-fried beef tenderloin cubes tossed in a bold black pepper sauce served over steamed rice.",
+      "category": "Entrees",
+      "price": "$17.95",
+      "dietary": []
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-92",
+      "name": "Braised Eggplant with Minced Pork over Rice",
+      "description": "Soft braised eggplant and minced pork cooked in garlic sauce, served over steamed rice.",
+      "category": "Entrees",
+      "price": "$14.95",
+      "dietary": []
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-93",
+      "name": "Curry Beef Brisket over Rice",
+      "description": "Slow-cooked beef brisket in a fragrant yellow curry sauce served over rice.",
+      "category": "Entrees",
+      "price": "$15.95",
+      "dietary": []
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-94",
+      "name": "Mapo Tofu over Rice",
+      "description": "Spicy Sichuan mapo tofu with minced pork served over steamed rice.",
+      "category": "Entrees",
+      "price": "$14.95",
+      "dietary": []
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-95",
+      "name": "Roast Duck over Rice",
+      "description": "Traditional Cantonese-style roasted duck served over white rice with house-made plum sauce.",
+      "category": "Entrees",
+      "price": "$15.95",
+      "dietary": []
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-96",
+      "name": "BBQ Pork over Rice",
+      "description": "Sweet and savory Chinese barbecued pork slices served over steamed rice.",
+      "category": "Entrees",
+      "price": "$14.95",
+      "dietary": []
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-97",
+      "name": "Hainanese Chicken Rice",
+      "description": "Poached tender chicken served with seasoned ginger-scallion rice and chicken broth.",
+      "category": "Entrees",
+      "price": "$15.95",
+      "dietary": []
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-98",
+      "name": "Beef Chow Mein",
+      "description": "Stir-fried egg noodles with beef slices, bean sprouts, and onions.",
+      "category": "Entrees",
+      "price": "$14.95",
+      "dietary": []
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-99",
+      "name": "Chicken Chow Mein",
+      "description": "Stir-fried egg noodles with chicken slices and mixed vegetables.",
+      "category": "Entrees",
+      "price": "$14.95",
+      "dietary": []
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-100",
+      "name": "Shrimp Chow Mein",
+      "description": "Stir-fried egg noodles tossed with fresh shrimp and vegetables.",
+      "category": "Entrees",
+      "price": "$16.95",
+      "dietary": []
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-101",
+      "name": "Duck Noodle Soup",
+      "description": "Roast duck pieces served in a clear noodle soup broth with rice noodles.",
+      "category": "Entrees",
+      "price": "$15.95",
+      "dietary": []
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-102",
+      "name": "Seafood Noodle Soup",
+      "description": "Assorted seafood including shrimp, squid, and fish balls served with noodles in broth.",
+      "category": "Entrees",
+      "price": "$16.95",
+      "dietary": []
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-103",
+      "name": "House Special Seafood Platter",
+      "description": "A combination of fresh seafood including shrimp, scallops, and fish fillet served with house special sauce.",
+      "category": "Entrees",
+      "price": "$22.95",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-104",
+      "name": "Ocean Palace Combo Fried Rice",
+      "description": "Wok-tossed fried rice with chicken, beef, shrimp, and mixed vegetables.",
+      "category": "Entrees",
+      "price": "$14.50",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-105",
+      "name": "Combination Lo Mein",
+      "description": "Soft egg noodles tossed with chicken, beef, shrimp, and vegetables in savory soy sauce.",
+      "category": "Entrees",
+      "price": "$15.25",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-106",
+      "name": "Combination Chow Fun",
+      "description": "Wide flat rice noodles stir-fried with chicken, beef, shrimp, and bean sprouts.",
+      "category": "Entrees",
+      "price": "$15.95",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-107",
+      "name": "Combo #1: Sweet & Sour Chicken Combo",
+      "description": "Crispy chicken with bell peppers, onions, and pineapple in sweet and sour sauce, served with pork fried rice and an egg roll.",
+      "category": "Entrees",
+      "price": "$13.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-108",
+      "name": "Combo #2: Beef with Broccoli Combo",
+      "description": "Tender beef slices stir-fried with fresh broccoli in brown sauce, served with pork fried rice and an egg roll.",
+      "category": "Entrees",
+      "price": "$14.50",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-109",
+      "name": "Combo #3: Kung Pao Chicken Combo",
+      "description": "Spicy diced chicken with peanuts, chili peppers, and vegetables, served with pork fried rice and an egg roll.",
+      "category": "Entrees",
+      "price": "$13.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-110",
+      "name": "Combo #4: General Tso's Chicken Combo",
+      "description": "Crispy chicken chunks in a sweet and spicy tangy sauce, served with pork fried rice and an egg roll.",
+      "category": "Entrees",
+      "price": "$14.25",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-111",
+      "name": "Combo #5: Shrimp with Lobster Sauce Combo",
+      "description": "Shrimp cooked in egg white lobster sauce with peas and carrots, served with pork fried rice and an egg roll.",
+      "category": "Entrees",
+      "price": "$14.95",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-112",
+      "name": "Plain Fried Rice",
+      "description": "Wok-tossed rice with eggs, scallions, and soy sauce.",
+      "category": "Entrees",
+      "price": "$8.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-113",
+      "name": "Pork Fried Rice",
+      "description": "Classic fried rice with roasted pork pieces and vegetables.",
+      "category": "Entrees",
+      "price": "$11.50",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-114",
+      "name": "Steamed White Rice",
+      "description": "Fluffy steamed jasmine white rice.",
+      "category": "Entrees",
+      "price": "$3.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Halal"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-115",
+      "name": "Steamed Brown Rice",
+      "description": "Healthy whole grain brown rice.",
+      "category": "Entrees",
+      "price": "$3.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Halal"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-116",
+      "name": "Crispy French Fries",
+      "description": "Golden crispy potato french fries.",
+      "category": "Entrees",
+      "price": "$5.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-117",
+      "name": "Steamed Mixed Vegetables",
+      "description": "Assorted fresh seasonal vegetables gently steamed.",
+      "category": "Entrees",
+      "price": "$8.95",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Halal"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-118",
+      "name": "Kids Chicken Nuggets & Fries",
+      "description": "Biter-sized crispy chicken nuggets served with french fries.",
+      "category": "Entrees",
+      "price": "$7.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-119",
+      "name": "Kids Sweet & Sour Chicken",
+      "description": "Milder version of sweet and sour chicken served with steamed white rice.",
+      "category": "Entrees",
+      "price": "$8.50",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-120",
+      "name": "Kids Lo Mein Noodles",
+      "description": "Simple soft noodles tossed with chicken and mild soy sauce.",
+      "category": "Entrees",
+      "price": "$7.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "ocean-palace-restaurant-houston-item-121",
+      "name": "Kids Fried Rice with Chicken",
+      "description": "Plain fried rice with small pieces of chicken, free of vegetables upon request.",
+      "category": "Entrees",
+      "price": "$7.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,728 @@
+{
+  "id": "taqueria-arandas-houston",
+  "name": "Taqueria Arandas",
+  "menu": [
+    {
+      "id": "taqueria-arandas-houston-item-1",
+      "name": "Guacamole",
+      "description": "Freshly mashed avocados mixed with tomatoes, onions, cilantro, and lime juice.",
+      "category": "Appetizers",
+      "price": "$5.99",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Keto",
+        "Paleo"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-2",
+      "name": "Queso Quesadilla",
+      "description": "A thick corn tortilla stuffed with melted white Mexican cheese.",
+      "category": "Appetizers",
+      "price": "$3.75",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-3",
+      "name": "Queso Dip",
+      "description": "Warm, creamy melted cheese blend, served with crispy tortilla chips.",
+      "category": "Appetizers",
+      "price": "$4.99",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-4",
+      "name": "Empanadas de Res",
+      "description": "Crispy fried corn masa turnovers filled with seasoned shredded beef.",
+      "category": "Appetizers",
+      "price": "$3.50",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-5",
+      "name": "Empanadas de Pollo",
+      "description": "Crispy fried corn masa turnovers filled with seasoned shredded chicken.",
+      "category": "Appetizers",
+      "price": "$3.50",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-6",
+      "name": "Empanadas de Queso",
+      "description": "Crispy fried corn masa turnovers filled with melted cheese.",
+      "category": "Appetizers",
+      "price": "$3.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-7",
+      "name": "Caldo de Res",
+      "description": "Traditional beef soup with chunks of beef, corn on the cob, carrots, potatoes, and cabbage, served with rice and tortillas.",
+      "category": "Appetizers",
+      "price": "$11.99",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-8",
+      "name": "Caldo de Pollo",
+      "description": "Traditional chicken soup with tender chicken pieces, rice, potatoes, carrots, and squash, served with warm corn tortillas.",
+      "category": "Appetizers",
+      "price": "$10.99",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-9",
+      "name": "Menudo",
+      "description": "Traditional Mexican soup made with beef tripe in a red chili pepper base, served with oregano, onions, lime, and corn tortillas.",
+      "category": "Appetizers",
+      "price": "$12.99",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-10",
+      "name": "Pozole",
+      "description": "Traditional hominy and pork soup served with shredded cabbage, radishes, oregano, and lime.",
+      "category": "Appetizers",
+      "price": "$11.99",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-11",
+      "name": "Arandas Salad",
+      "description": "Fresh lettuce mix topped with tomatoes, cucumbers, avocado slices, cheese, and grilled chicken breast.",
+      "category": "Appetizers",
+      "price": "$9.99",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-12",
+      "name": "Nachos Supreme",
+      "description": "Crispy corn tortilla chips topped with beans, melted cheese, lettuce, tomatoes, sour cream, jalapeños, and your choice of meat.",
+      "category": "Appetizers",
+      "price": "$9.50",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-13",
+      "name": "Sopes",
+      "description": "Thick corn masa base pinched on the edges, fried, and topped with beans, your choice of meat, lettuce, queso fresco, and sour cream.",
+      "category": "Appetizers",
+      "price": "$4.25",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-14",
+      "name": "Gorditas",
+      "description": "Thick corn pastry stuffed with your choice of meat, beans, and cheese, then grilled to perfection.",
+      "category": "Appetizers",
+      "price": "$4.50",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-15",
+      "name": "Carne Asada",
+      "description": "Grilled skirt steak served with rice, refried beans, guacamole, and tortillas.",
+      "category": "Entrees",
+      "price": "$15.99",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-16",
+      "name": "Bistec a la Mexicana",
+      "description": "Steak strips cooked with tomatoes, onions, and jalapeños. Served with rice and beans.",
+      "category": "Entrees",
+      "price": "$14.49",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-17",
+      "name": "Pollo Asado",
+      "description": "Grilled chicken breast served with rice, beans, salad, and warm tortillas.",
+      "category": "Entrees",
+      "price": "$13.99",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-18",
+      "name": "Milanesa de Res",
+      "description": "Breaded and fried beef cutlet served with rice, French fries, and a side salad.",
+      "category": "Entrees",
+      "price": "$14.99",
+      "dietary": []
+    },
+    {
+      "id": "taqueria-arandas-houston-item-19",
+      "name": "Milanesa de Pollo",
+      "description": "Breaded and fried chicken cutlet served with rice, French fries, and a side salad.",
+      "category": "Entrees",
+      "price": "$13.99",
+      "dietary": []
+    },
+    {
+      "id": "taqueria-arandas-houston-item-20",
+      "name": "Carnitas",
+      "description": "Tender, slow-cooked chunks of pork served with rice, beans, guacamole, and tortillas.",
+      "category": "Entrees",
+      "price": "$13.99",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-21",
+      "name": "Chuletas de Puerco",
+      "description": "Pork chops grilled or cooked in salsa verde, served with rice and beans.",
+      "category": "Entrees",
+      "price": "$13.49",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-22",
+      "name": "Mojarra Frita",
+      "description": "Whole fried tilapia fish served with rice, French fries, salad, and tortillas.",
+      "category": "Entrees",
+      "price": "$15.99",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-23",
+      "name": "Camarones a la Diabla",
+      "description": "Shrimp cooked in a spicy red Arandas diabla sauce, served with rice and beans.",
+      "category": "Entrees",
+      "price": "$15.99",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-24",
+      "name": "Camarones al Mojo de Ajo",
+      "description": "Shrimp sautéed in a rich garlic butter sauce, served with rice and side salad.",
+      "category": "Entrees",
+      "price": "$15.99",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-25",
+      "name": "Fajitas de Res",
+      "description": "Sizzling beef fajitas with grilled bell peppers and onions. Served with rice, beans, and guacamole.",
+      "category": "Entrees",
+      "price": "$15.99",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-26",
+      "name": "Fajitas de Pollo",
+      "description": "Sizzling chicken fajitas with bell peppers and onions. Served with rice, beans, and tortillas.",
+      "category": "Entrees",
+      "price": "$14.99",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-27",
+      "name": "Fajitas Mixtas",
+      "description": "A combination of grilled beef and chicken fajitas with peppers and onions, served with sides.",
+      "category": "Entrees",
+      "price": "$16.99",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-28",
+      "name": "Arandas Special",
+      "description": "Grilled steak, chicken, and shrimp served with rice, beans, guacamole, and tortillas.",
+      "category": "Entrees",
+      "price": "$16.99",
+      "dietary": []
+    },
+    {
+      "id": "taqueria-arandas-houston-item-29",
+      "name": "Carne Asada Plate",
+      "description": "Grilled skirt steak served with rice, refried beans, pico de gallo, guacamole, and warm corn tortillas.",
+      "category": "Entrees",
+      "price": "$14.99",
+      "dietary": []
+    },
+    {
+      "id": "taqueria-arandas-houston-item-30",
+      "name": "Flautas Plate",
+      "description": "Three crispy rolled corn tortillas filled with shredded chicken, topped with lettuce, tomato, sour cream, and fresh cheese, served with rice and beans.",
+      "category": "Entrees",
+      "price": "$10.99",
+      "dietary": []
+    },
+    {
+      "id": "taqueria-arandas-houston-item-31",
+      "name": "Tacos Plate (3 pcs)",
+      "description": "Three tacos of your choice of meat served with rice and refried beans.",
+      "category": "Entrees",
+      "price": "$11.49",
+      "dietary": []
+    },
+    {
+      "id": "taqueria-arandas-houston-item-32",
+      "name": "Chimichanga Plate",
+      "description": "Deep-fried flour tortilla stuffed with your choice of meat and cheese, topped with queso dip, served with rice and beans.",
+      "category": "Entrees",
+      "price": "$11.99",
+      "dietary": []
+    },
+    {
+      "id": "taqueria-arandas-houston-item-33",
+      "name": "Enchiladas Verdas",
+      "description": "Three chicken enchiladas topped with green tomatillo sauce, melted cheese, and sour cream, served with rice and beans.",
+      "category": "Entrees",
+      "price": "$10.99",
+      "dietary": []
+    },
+    {
+      "id": "taqueria-arandas-houston-item-34",
+      "name": "Enchiladas Rojas",
+      "description": "Three cheese or beef enchiladas topped with red chili sauce and melted cheese, served with rice and beans.",
+      "category": "Entrees",
+      "price": "$10.99",
+      "dietary": []
+    },
+    {
+      "id": "taqueria-arandas-houston-item-35",
+      "name": "Combo #1",
+      "description": "One crispy taco, one cheese enchilada, and one tamal, served with rice and beans.",
+      "category": "Entrees",
+      "price": "$11.49",
+      "dietary": []
+    },
+    {
+      "id": "taqueria-arandas-houston-item-36",
+      "name": "Combo #2",
+      "description": "Two beef burritos covered in chile con queso, served with rice and beans.",
+      "category": "Entrees",
+      "price": "$10.99",
+      "dietary": []
+    },
+    {
+      "id": "taqueria-arandas-houston-item-37",
+      "name": "Carne Guisada Platter",
+      "description": "Tender beef chunks simmered in a savory gravy, served with rice, beans, and tortillas.",
+      "category": "Entrees",
+      "price": "$12.49",
+      "dietary": []
+    },
+    {
+      "id": "taqueria-arandas-houston-item-38",
+      "name": "Pechuga a la Plancha",
+      "description": "Grilled chicken breast served with side salad, rice, and sliced avocado.",
+      "category": "Entrees",
+      "price": "$11.99",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-39",
+      "name": "Costillas de Puerco en Salsa Verde",
+      "description": "Pork ribs simmered in a spicy green tomatillo sauce, served with rice and beans.",
+      "category": "Entrees",
+      "price": "$12.99",
+      "dietary": []
+    },
+    {
+      "id": "taqueria-arandas-houston-item-40",
+      "name": "Kids Cheese Quesadilla",
+      "description": "Melted cheese in a flour tortilla, served with French fries.",
+      "category": "Entrees",
+      "price": "$5.99",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-41",
+      "name": "Kids Chicken Tenders",
+      "description": "Two breaded chicken tenders served with French fries.",
+      "category": "Entrees",
+      "price": "$6.49",
+      "dietary": []
+    },
+    {
+      "id": "taqueria-arandas-houston-item-42",
+      "name": "Kids Taco",
+      "description": "One single taco with beef or chicken, served with rice and beans.",
+      "category": "Entrees",
+      "price": "$5.99",
+      "dietary": []
+    },
+    {
+      "id": "taqueria-arandas-houston-item-43",
+      "name": "Kids Enchilada",
+      "description": "One cheese or chicken enchilada served with rice and beans.",
+      "category": "Entrees",
+      "price": "$5.99",
+      "dietary": []
+    },
+    {
+      "id": "taqueria-arandas-houston-item-44",
+      "name": "Side of Rice",
+      "description": "Traditional Mexican red rice.",
+      "category": "Entrees",
+      "price": "$3.29",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-45",
+      "name": "Side of Refried Beans",
+      "description": "Traditional creamy refried beans topped with cheese.",
+      "category": "Entrees",
+      "price": "$3.29",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-46",
+      "name": "Side of Guacamole",
+      "description": "Freshly mashed avocados with lime, tomatoes, onions, and cilantro.",
+      "category": "Entrees",
+      "price": "$4.49",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-47",
+      "name": "Side of French Fries",
+      "description": "Crispy golden French fries.",
+      "category": "Entrees",
+      "price": "$3.99",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-48",
+      "name": "Side of Pico de Gallo",
+      "description": "Diced tomatoes, onions, cilantro, and fresh jalapeños with lime juice.",
+      "category": "Entrees",
+      "price": "$2.99",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-49",
+      "name": "Side of Sour Cream",
+      "description": "Fresh sour cream portion.",
+      "category": "Entrees",
+      "price": "$1.99",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-50",
+      "name": "Side of Shredded Cheese",
+      "description": "Blend of Mexican cheeses.",
+      "category": "Entrees",
+      "price": "$2.49",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-51",
+      "name": "Tortillas (3 pcs)",
+      "description": "Choice of fresh corn or flour tortillas.",
+      "category": "Entrees",
+      "price": "$1.99",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-52",
+      "name": "Horchata",
+      "description": "Traditional Mexican sweet rice drink flavored with cinnamon and vanilla.",
+      "category": "Drinks",
+      "price": "$3.49",
+      "dietary": [
+        "Vegetarian",
+        "Vegan",
+        "Dairy-Free",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-53",
+      "name": "Jamaica",
+      "description": "Refreshing traditional Mexican hibiscus iced tea.",
+      "category": "Drinks",
+      "price": "$3.49",
+      "dietary": [
+        "Vegetarian",
+        "Vegan",
+        "Dairy-Free",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-54",
+      "name": "Mexican Coca-Cola",
+      "description": "Classic Coca-Cola made with real cane sugar in a glass bottle.",
+      "category": "Drinks",
+      "price": "$3.25",
+      "dietary": [
+        "Vegetarian",
+        "Vegan",
+        "Dairy-Free",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-55",
+      "name": "Jarritos",
+      "description": "Flavored Mexican soda (Mandarina, Lime, Tamarind, Fruit Punch, Grapefruit, etc.).",
+      "category": "Drinks",
+      "price": "$3.25",
+      "dietary": [
+        "Vegetarian",
+        "Vegan",
+        "Dairy-Free",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-56",
+      "name": "Bottled Water",
+      "description": "Purified bottled water.",
+      "category": "Drinks",
+      "price": "$2.00",
+      "dietary": [
+        "Vegetarian",
+        "Vegan",
+        "Dairy-Free",
+        "Gluten-Free",
+        "Keto",
+        "Paleo",
+        "Halal"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-57",
+      "name": "Café de Olla",
+      "description": "Traditional Mexican spiced coffee brewed with cinnamon and piloncillo.",
+      "category": "Drinks",
+      "price": "$2.99",
+      "dietary": [
+        "Vegetarian",
+        "Vegan",
+        "Dairy-Free",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-58",
+      "name": "Regular Coffee",
+      "description": "Freshly brewed hot black coffee.",
+      "category": "Drinks",
+      "price": "$2.50",
+      "dietary": [
+        "Vegetarian",
+        "Vegan",
+        "Dairy-Free",
+        "Gluten-Free",
+        "Keto",
+        "Paleo"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-59",
+      "name": "Licuado de Fresa",
+      "description": "Fresh strawberry milkshake blended with milk.",
+      "category": "Drinks",
+      "price": "$4.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-60",
+      "name": "Licuado de Plátano",
+      "description": "Fresh banana milkshake blended with milk.",
+      "category": "Drinks",
+      "price": "$4.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-61",
+      "name": "Domestic Beer",
+      "description": "Selection of domestic bottled beers (Bud Light, Coors Light, Miller Lite).",
+      "category": "Drinks",
+      "price": "$4.25",
+      "dietary": [
+        "Vegetarian",
+        "Vegan",
+        "Dairy-Free",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-62",
+      "name": "Imported Beer",
+      "description": "Selection of Mexican beers (Corona, Modelo Especial, Negra Modelo, XX Lager, Pacifico).",
+      "category": "Drinks",
+      "price": "$4.75",
+      "dietary": [
+        "Vegetarian",
+        "Vegan",
+        "Dairy-Free",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-63",
+      "name": "Michelada",
+      "description": "Beer served in a chilled, salt-rimmed glass mixed with lime juice, sauces, spices, and chile.",
+      "category": "Drinks",
+      "price": "$7.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-64",
+      "name": "Margarita",
+      "description": "Classic cocktail made with tequila, triple sec, and fresh lime juice.",
+      "category": "Drinks",
+      "price": "$7.99",
+      "dietary": [
+        "Vegetarian",
+        "Vegan",
+        "Dairy-Free",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-65",
+      "name": "Flan",
+      "description": "Traditional Mexican caramel custard.",
+      "category": "Desserts",
+      "price": "$3.99",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-66",
+      "name": "Tres Leches Cake",
+      "description": "Sponge cake soaked in three kinds of milk.",
+      "category": "Desserts",
+      "price": "$4.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-67",
+      "name": "Arroz con Leche",
+      "description": "Traditional Mexican rice pudding.",
+      "category": "Desserts",
+      "price": "$3.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "taqueria-arandas-houston-item-68",
+      "name": "Churros",
+      "description": "Fried dough pastry dusted with cinnamon sugar.",
+      "category": "Desserts",
+      "price": "$3.99",
+      "dietary": [
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    }
+  ]
+}

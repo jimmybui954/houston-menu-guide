@@ -1,0 +1,754 @@
+{
+  "id": "pupuseria-el-torogoz-houston",
+  "name": "Pupuseria El Torogoz",
+  "menu": [
+    {
+      "id": "pupuseria-el-torogoz-houston-item-1",
+      "name": "Pupusa de Queso",
+      "description": "Thick corn tortilla stuffed with cheese.",
+      "category": "Appetizers",
+      "price": "$3.99",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-2",
+      "name": "Pupusa de Frijol con Queso",
+      "description": "Thick corn tortilla stuffed with beans and cheese.",
+      "category": "Appetizers",
+      "price": "$3.99",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-3",
+      "name": "Pupusa de Chicharrón con Queso",
+      "description": "Thick corn tortilla stuffed with pork rinds and cheese.",
+      "category": "Appetizers",
+      "price": "$3.99",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-4",
+      "name": "Pupusa Revuelta",
+      "description": "Thick corn tortilla stuffed with pork, beans, and cheese.",
+      "category": "Appetizers",
+      "price": "$3.99",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-5",
+      "name": "Pupusa de Loroco con Queso",
+      "description": "Thick corn tortilla stuffed with edible flower buds and cheese.",
+      "category": "Appetizers",
+      "price": "$3.99",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-6",
+      "name": "Pupusa de Ajo con Queso",
+      "description": "Thick corn tortilla stuffed with garlic and cheese.",
+      "category": "Appetizers",
+      "price": "$3.99",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-7",
+      "name": "Pupusa de Ayote con Queso",
+      "description": "Thick corn tortilla stuffed with squash and cheese.",
+      "category": "Appetizers",
+      "price": "$3.99",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-8",
+      "name": "Pupusa El Torogoz (Special)",
+      "description": "Special stuffed pupusa with multiple ingredients.",
+      "category": "Appetizers",
+      "price": "$4.50",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-9",
+      "name": "Empanadas de Leche",
+      "description": "Plantain pastries filled with sweet custard milk.",
+      "category": "Appetizers",
+      "price": "$4.99",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-10",
+      "name": "Empanadas de Frijol",
+      "description": "Plantain pastries filled with refried beans.",
+      "category": "Appetizers",
+      "price": "$4.99",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-11",
+      "name": "Pastelitos de Carne",
+      "description": "Crispy corn dough turnovers stuffed with ground meat and vegetables.",
+      "category": "Appetizers",
+      "price": "$5.99",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-12",
+      "name": "Yuca Frita con Chicharrón",
+      "description": "Fried cassava root served with pork chunks and curtido.",
+      "category": "Appetizers",
+      "price": "$8.99",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-13",
+      "name": "Yuca Sancochada con Chicharrón",
+      "description": "Boiled cassava root served with pork chunks and curtido.",
+      "category": "Appetizers",
+      "price": "$8.99",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-14",
+      "name": "Sopa de Res",
+      "description": "Traditional Salvadoran beef soup with corn, plantain, yuca, and vegetables.",
+      "category": "Appetizers",
+      "price": "$12.99",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-15",
+      "name": "Sopa de Gallina India",
+      "description": "Traditional free-range hen soup served with rice and handmade tortillas.",
+      "category": "Appetizers",
+      "price": "$13.99",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-16",
+      "name": "Sopa de Pata",
+      "description": "Traditional Salvadoran tripe and cow foot soup.",
+      "category": "Appetizers",
+      "price": "$13.99",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-17",
+      "name": "Coctel de Camarón",
+      "description": "Salvadoran style shrimp cocktail with tomato sauce, onions, cilantro, and avocado.",
+      "category": "Appetizers",
+      "price": "$14.99",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-18",
+      "name": "Carne Asada",
+      "description": "Grilled skirt steak served with rice, beans, salad, and handmade tortillas.",
+      "category": "Entrees",
+      "price": "$16.99",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-19",
+      "name": "Bistec Encebollado",
+      "description": "Steak sautéed with onions, tomatoes, and bell peppers, served with rice and beans.",
+      "category": "Entrees",
+      "price": "$15.99",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-20",
+      "name": "Costillas de Puerco en Salsa Roja",
+      "description": "Pork ribs simmered in a savory red tomato sauce, served with rice and beans.",
+      "category": "Entrees",
+      "price": "$14.99",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-21",
+      "name": "Pollo a la Plancha",
+      "description": "Grilled chicken breast seasoned with herbs, served with rice, salad, and beans.",
+      "category": "Entrees",
+      "price": "$13.99",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-22",
+      "name": "Pollo Guisado",
+      "description": "Traditional Salvadoran-style braised chicken in a rich vegetable gravy with rice and beans.",
+      "category": "Entrees",
+      "price": "$13.99",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-23",
+      "name": "Mojarra Frita",
+      "description": "Whole fried tilapia fish served with rice, salad, and handmade tortillas.",
+      "category": "Entrees",
+      "price": "$15.99",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-24",
+      "name": "Camarones a la Diabla",
+      "description": "Shrimp cooked in a spicy red chili sauce, served with rice and beans.",
+      "category": "Entrees",
+      "price": "$16.99",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-25",
+      "name": "Camarones al Ajillo",
+      "description": "Shrimp sautéed in a garlic butter sauce, served with rice and salad.",
+      "category": "Entrees",
+      "price": "$16.99",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-26",
+      "name": "Chuletas de Puerco",
+      "description": "Pan-seared pork chops seasoned with Latin spices, served with rice and beans.",
+      "category": "Entrees",
+      "price": "$14.99",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-27",
+      "name": "Mariscada",
+      "description": "Salvadoran seafood soup loaded with shrimp, fish, mussels, and crab legs.",
+      "category": "Entrees",
+      "price": "$18.99",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-28",
+      "name": "Pechuga Rellena",
+      "description": "Chicken breast stuffed with cheese and ham, topped with a creamy sauce.",
+      "category": "Entrees",
+      "price": "$15.99",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-29",
+      "name": "Fajitas de Res",
+      "description": "Grilled beef strips with bell peppers and onions, served with rice, beans, and tortillas.",
+      "category": "Entrees",
+      "price": "$15.99",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-30",
+      "name": "Fajitas de Pollo",
+      "description": "Grilled chicken strips with bell peppers and onions, served with rice, beans, and tortillas.",
+      "category": "Entrees",
+      "price": "$14.99",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-31",
+      "name": "House Special #1",
+      "description": "Traditional Salvadoran combination platter featuring pupusas, fried plantains, beans, cream, and cheese.",
+      "category": "Entrees",
+      "price": "$14.99",
+      "dietary": []
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-32",
+      "name": "House Special #2",
+      "description": "Carne asada served with rice, refried beans, salad, and handmade corn tortillas.",
+      "category": "Entrees",
+      "price": "$16.99",
+      "dietary": []
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-33",
+      "name": "Pechuga a la Plancha",
+      "description": "Grilled chicken breast served with rice, side salad, and tortillas.",
+      "category": "Entrees",
+      "price": "$13.99",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-34",
+      "name": "Carne Asada Platter",
+      "description": "Grilled steak served with rice, beans, salad, and tortillas.",
+      "category": "Entrees",
+      "price": "$17.99",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-35",
+      "name": "Plato Tipico El Torogoz",
+      "description": "Sampler platter with mini pupusa, tamale, fried plantain, yuca, chicharron, and curtido.",
+      "category": "Entrees",
+      "price": "$18.99",
+      "dietary": []
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-36",
+      "name": "Yuca con Chicharron",
+      "description": "Boiled cassava root served with crispy pork chunks and curtido.",
+      "category": "Entrees",
+      "price": "$11.99",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-37",
+      "name": "Tamales de Pollo",
+      "description": "Traditional corn tamales filled with seasoned chicken, potatoes, and olives wrapped in banana leaves.",
+      "category": "Entrees",
+      "price": "$3.50",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-38",
+      "name": "Tamales de Elote",
+      "description": "Sweet corn tamales served with fresh sour cream.",
+      "category": "Entrees",
+      "price": "$3.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-39",
+      "name": "Platano con Frijol y Crema",
+      "description": "Sweet fried plantains served with refried beans and Salvadoran cream.",
+      "category": "Entrees",
+      "price": "$8.99",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-40",
+      "name": "Arroz (Side)",
+      "description": "Side portion of seasoned red rice.",
+      "category": "Entrees",
+      "price": "$3.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-41",
+      "name": "Frijoles (Side)",
+      "description": "Side portion of refried red beans.",
+      "category": "Entrees",
+      "price": "$3.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-42",
+      "name": "Crema (Side)",
+      "description": "Side portion of Salvadoran sour cream.",
+      "category": "Entrees",
+      "price": "$2.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-43",
+      "name": "Queso Fresco (Side)",
+      "description": "Side portion of fresh white cheese.",
+      "category": "Entrees",
+      "price": "$3.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-44",
+      "name": "Aguacate (Side)",
+      "description": "Fresh sliced avocado.",
+      "category": "Entrees",
+      "price": "$3.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Keto",
+        "Paleo"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-45",
+      "name": "Tortillas (Side)",
+      "description": "Handmade corn tortillas (set of 3).",
+      "category": "Entrees",
+      "price": "$2.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-46",
+      "name": "Kids Chicken Tenders",
+      "description": "Crispy chicken strips served with french fries.",
+      "category": "Entrees",
+      "price": "$7.99",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-47",
+      "name": "Kids Salchipapas",
+      "description": "Sliced hot dogs mixed with french fries.",
+      "category": "Entrees",
+      "price": "$7.50",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-48",
+      "name": "Kids Pupusa Combo",
+      "description": "One single cheese or bean and cheese pupusa served with a small side.",
+      "category": "Entrees",
+      "price": "$6.99",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-49",
+      "name": "Horchata",
+      "description": "Traditional Salvadoran sweet rice milk drink flavored with cinnamon and vanilla.",
+      "category": "Drinks",
+      "price": "$3.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-50",
+      "name": "Ensalada",
+      "description": "Salvadoran fruit drink made with a blend of chopped tropical fruits and seeds.",
+      "category": "Drinks",
+      "price": "$3.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-51",
+      "name": "Maracuyá",
+      "description": "Fresh passion fruit juice.",
+      "category": "Drinks",
+      "price": "$3.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-52",
+      "name": "Tamarindo",
+      "description": "Traditional sweet and tangy tamarind drink.",
+      "category": "Drinks",
+      "price": "$3.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-53",
+      "name": "Cebada",
+      "description": "Salvadoran pink barley drink with a sweet, aromatic flavor.",
+      "category": "Drinks",
+      "price": "$3.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-54",
+      "name": "Café de Olla",
+      "description": "Traditional spiced coffee brewed with cinnamon and piloncillo.",
+      "category": "Drinks",
+      "price": "$2.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-55",
+      "name": "Licuado de Fresa",
+      "description": "Fresh strawberry smoothie blended with milk.",
+      "category": "Drinks",
+      "price": "$4.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-56",
+      "name": "Licuado de Plátano",
+      "description": "Fresh banana smoothie blended with milk.",
+      "category": "Drinks",
+      "price": "$4.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-57",
+      "name": "Mexican Coke",
+      "description": "Classic Coca-Cola made with real cane sugar in a glass bottle.",
+      "category": "Drinks",
+      "price": "$3.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-58",
+      "name": "Jarritos",
+      "description": "Mexican bottled fruit-flavored soda (various flavors available).",
+      "category": "Drinks",
+      "price": "$3.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-59",
+      "name": "Bottled Water",
+      "description": "Purified bottled water.",
+      "category": "Drinks",
+      "price": "$2.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Keto",
+        "Paleo",
+        "Halal"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-60",
+      "name": "Corona Extra",
+      "description": "Imported Mexican beer.",
+      "category": "Drinks",
+      "price": "$5.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-61",
+      "name": "Modelo Especial",
+      "description": "Rich, full-flavored pilsner-style lager.",
+      "category": "Drinks",
+      "price": "$5.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-62",
+      "name": "Pilsener",
+      "description": "Classic Salvadoran beer.",
+      "category": "Drinks",
+      "price": "$5.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-63",
+      "name": "Suprema",
+      "description": "Premium Salvadoran lager beer.",
+      "category": "Drinks",
+      "price": "$5.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-64",
+      "name": "Platanos con Crema y Frijoles",
+      "description": "Sweet fried plantains served with refried beans and Salvadoran sour cream.",
+      "category": "Desserts",
+      "price": "$6.99",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-65",
+      "name": "Torrejas",
+      "description": "Traditional Salvadoran style French toast soaked in sweet panela syrup.",
+      "category": "Desserts",
+      "price": "$5.99",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-66",
+      "name": "Tres Leches Cake",
+      "description": "Sponge cake soaked in three kinds of milk, topped with whipped cream.",
+      "category": "Desserts",
+      "price": "$4.99",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "pupuseria-el-torogoz-houston-item-67",
+      "name": "Quesadilla Salvadoreña",
+      "description": "Traditional Salvadoran sweet cheese pound cake with a hint of sesame seeds.",
+      "category": "Desserts",
+      "price": "$3.99",
+      "dietary": [
+        "Vegetarian"
+      ]
+    }
+  ]
+}

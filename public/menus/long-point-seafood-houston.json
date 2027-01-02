@@ -1,0 +1,299 @@
+{
+  "id": "long-point-seafood-houston",
+  "name": "Long Point Seafood",
+  "menu": [
+    {
+      "id": "long-point-seafood-houston-item-1",
+      "name": "Catfish Plate",
+      "description": "Crispy fried catfish fillets served with french fries, hushpuppies, and tartar sauce.",
+      "category": "Entrees",
+      "price": "$12.99",
+      "dietary": []
+    },
+    {
+      "id": "long-point-seafood-houston-item-2",
+      "name": "Shrimp Plate",
+      "description": "Golden fried shrimp served with french fries, hushpuppies, and cocktail sauce.",
+      "category": "Entrees",
+      "price": "$13.99",
+      "dietary": []
+    },
+    {
+      "id": "long-point-seafood-houston-item-3",
+      "name": "Oyster Plate",
+      "description": "Fresh oysters lightly battered and fried, served with french fries and hushpuppies.",
+      "category": "Entrees",
+      "price": "$15.99",
+      "dietary": []
+    },
+    {
+      "id": "long-point-seafood-houston-item-4",
+      "name": "Fish and Shrimp Combination",
+      "description": "A combination of fried fish and shrimp served with french fries and hushpuppies.",
+      "category": "Entrees",
+      "price": "$14.99",
+      "dietary": []
+    },
+    {
+      "id": "long-point-seafood-houston-item-5",
+      "name": "Seafood Platter",
+      "description": "A generous platter of fish, shrimp, oysters, and deviled crab served with sides.",
+      "category": "Entrees",
+      "price": "$18.99",
+      "dietary": []
+    },
+    {
+      "id": "long-point-seafood-houston-item-6",
+      "name": "Grilled Salmon",
+      "description": "Fresh salmon fillet seasoned and grilled, served with vegetables and rice.",
+      "category": "Entrees",
+      "price": "$16.99",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "long-point-seafood-houston-item-7",
+      "name": "Grilled Tilapia",
+      "description": "Tender tilapia fillet seasoned and grilled to perfection, served with sides.",
+      "category": "Entrees",
+      "price": "$13.99",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "long-point-seafood-houston-item-8",
+      "name": "Ribeye Steak",
+      "description": "Hand-cut ribeye steak grilled to order, served with a baked potato and salad.",
+      "category": "Entrees",
+      "price": "$21.99",
+      "dietary": [
+        "Gluten-Free",
+        "Keto",
+        "Paleo"
+      ]
+    },
+    {
+      "id": "long-point-seafood-houston-item-9",
+      "name": "Chicken Breast Plate",
+      "description": "Juicy grilled chicken breast served with steamed vegetables and rice.",
+      "category": "Entrees",
+      "price": "$11.99",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "long-point-seafood-houston-item-10",
+      "name": "Pork Chops",
+      "description": "Two center-cut pork chops grilled or fried, served with traditional sides.",
+      "category": "Entrees",
+      "price": "$12.99",
+      "dietary": []
+    },
+    {
+      "id": "long-point-seafood-houston-item-11",
+      "name": "Fried Catfish Platter",
+      "description": "Crispy fried catfish served with french fries, hushpuppies, and tartar sauce.",
+      "category": "Entrees",
+      "price": "$12.99",
+      "dietary": []
+    },
+    {
+      "id": "long-point-seafood-houston-item-12",
+      "name": "Fried Shrimp Platter",
+      "description": "Golden brown fried shrimp served with french fries, hushpuppies, and cocktail sauce.",
+      "category": "Entrees",
+      "price": "$14.99",
+      "dietary": []
+    },
+    {
+      "id": "long-point-seafood-houston-item-13",
+      "name": "Fried Oyster Platter",
+      "description": "Fresh oysters lightly battered and fried, served with fries and hushpuppies.",
+      "category": "Entrees",
+      "price": "$16.99",
+      "dietary": []
+    },
+    {
+      "id": "long-point-seafood-houston-item-14",
+      "name": "Seafood Combo Platter",
+      "description": "A combination of fried fish, shrimp, and oysters served with sides.",
+      "category": "Entrees",
+      "price": "$18.99",
+      "dietary": []
+    },
+    {
+      "id": "long-point-seafood-houston-item-15",
+      "name": "Grilled Salmon Platter",
+      "description": "Seasoned and grilled salmon fillet served with vegetables and rice.",
+      "category": "Entrees",
+      "price": "$16.99",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "long-point-seafood-houston-item-16",
+      "name": "Boiled Shrimp (1/2 lb)",
+      "description": "Half pound of boiled shrimp seasoned with Cajun spices, served with corn and potato.",
+      "category": "Entrees",
+      "price": "$11.99",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "long-point-seafood-houston-item-17",
+      "name": "Boiled Shrimp (1 lb)",
+      "description": "Full pound of boiled shrimp seasoned with Cajun spices, served with corn and potato.",
+      "category": "Entrees",
+      "price": "$19.99",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "long-point-seafood-houston-item-18",
+      "name": "Crawfish (Seasonal)",
+      "description": "Fresh boiled crawfish seasoned with signature spices, served with corn and potato.",
+      "category": "Entrees",
+      "price": "Market Price",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "long-point-seafood-houston-item-19",
+      "name": "Snow Crab Legs",
+      "description": "Steamed snow crab clusters served with drawn butter, corn, and potato.",
+      "category": "Entrees",
+      "price": "Market Price",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "long-point-seafood-houston-item-20",
+      "name": "Long Point Special Combo",
+      "description": "Shrimp, crab, and crawfish boiled together with corn, potatoes, and sausage.",
+      "category": "Entrees",
+      "price": "$28.99",
+      "dietary": []
+    },
+    {
+      "id": "long-point-seafood-houston-item-21",
+      "name": "French Fries",
+      "description": "Crispy golden french fries.",
+      "category": "Entrees",
+      "price": "$3.49",
+      "dietary": [
+        "Vegetarian",
+        "Vegan",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "long-point-seafood-houston-item-22",
+      "name": "Onion Rings",
+      "description": "Battered and deep-fried onion rings.",
+      "category": "Entrees",
+      "price": "$4.49",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "long-point-seafood-houston-item-23",
+      "name": "Hushpuppies",
+      "description": "Deep-fried savory cornmeal balls.",
+      "category": "Entrees",
+      "price": "$3.99",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "long-point-seafood-houston-item-24",
+      "name": "Corn on the Cob",
+      "description": "Sweet corn boiled in Cajun spices.",
+      "category": "Entrees",
+      "price": "$1.99",
+      "dietary": [
+        "Vegetarian",
+        "Vegan",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "long-point-seafood-houston-item-25",
+      "name": "Red Potatoes",
+      "description": "Boiled red potatoes seasoned with spices.",
+      "category": "Entrees",
+      "price": "$1.99",
+      "dietary": [
+        "Vegetarian",
+        "Vegan",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "long-point-seafood-houston-item-26",
+      "name": "Coleslaw",
+      "description": "Freshly shredded cabbage mixed in a creamy dressing.",
+      "category": "Entrees",
+      "price": "$2.99",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "long-point-seafood-houston-item-27",
+      "name": "Dirty Rice",
+      "description": "Flavorful rice dish mixed with minced meat and spices.",
+      "category": "Entrees",
+      "price": "$3.99",
+      "dietary": []
+    },
+    {
+      "id": "long-point-seafood-houston-item-28",
+      "name": "Kids Fried Shrimp",
+      "description": "Small portion of fried shrimp served with french fries.",
+      "category": "Entrees",
+      "price": "$6.99",
+      "dietary": []
+    },
+    {
+      "id": "long-point-seafood-houston-item-29",
+      "name": "Kids Fried Fish",
+      "description": "Small portion of fried fish served with french fries.",
+      "category": "Entrees",
+      "price": "$6.99",
+      "dietary": []
+    },
+    {
+      "id": "long-point-seafood-houston-item-30",
+      "name": "Kids Chicken Tenders",
+      "description": "Crispy chicken tenders served with french fries.",
+      "category": "Entrees",
+      "price": "$6.49",
+      "dietary": []
+    },
+    {
+      "id": "long-point-seafood-houston-item-31",
+      "name": "Kids Corn Dog",
+      "description": "Classic corn dog served with french fries.",
+      "category": "Entrees",
+      "price": "$5.99",
+      "dietary": []
+    }
+  ]
+}

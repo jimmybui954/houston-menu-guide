@@ -4,8 +4,399 @@
   "menu": [
     {
       "id": "shabu-square-houston-item-1",
+      "name": "Edamame",
+      "description": "Boiled soybeans lightly salted",
+      "category": "Appetizers",
+      "price": "$5.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-2",
+      "name": "Spicy Edamame",
+      "description": "Boiled soybeans tossed in spicy garlic sauce",
+      "category": "Appetizers",
+      "price": "$6.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-3",
+      "name": "Gyoza (Pork)",
+      "description": "Pan-fried Japanese pork dumplings served with dipping sauce",
+      "category": "Appetizers",
+      "price": "$7.50",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-4",
+      "name": "Gyoza (Vegetable)",
+      "description": "Pan-fried vegetable dumplings served with dipping sauce",
+      "category": "Appetizers",
+      "price": "$7.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-5",
+      "name": "Takoyaki",
+      "description": "Octopus balls topped with bonito flakes, mayo, and takoyaki sauce",
+      "category": "Appetizers",
+      "price": "$8.00",
+      "dietary": []
+    },
+    {
+      "id": "shabu-square-houston-item-6",
+      "name": "Shumai",
+      "description": "Steamed shrimp dumplings",
+      "category": "Appetizers",
+      "price": "$7.50",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-7",
+      "name": "Karaage",
+      "description": "Japanese style crispy fried chicken bites served with spicy mayo",
+      "category": "Appetizers",
+      "price": "$8.50",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-8",
+      "name": "Shrimp Tempura",
+      "description": "Lightly battered and crispy fried shrimp with tempura dipping sauce",
+      "category": "Appetizers",
+      "price": "$9.50",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-9",
+      "name": "Vegetable Tempura",
+      "description": "Assorted fresh vegetables lightly battered and fried",
+      "category": "Appetizers",
+      "price": "$8.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-10",
+      "name": "Age Tofu",
+      "description": "Deep-fried tofu served in tentsuyu broth with bonito flakes",
+      "category": "Appetizers",
+      "price": "$6.50",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-11",
+      "name": "Seaweed Salad",
+      "description": "Chilled marinated seaweed tossed with sesame seeds",
+      "category": "Appetizers",
+      "price": "$6.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-12",
+      "name": "House Green Salad",
+      "description": "Mixed greens with ginger dressing",
+      "category": "Appetizers",
+      "price": "$5.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-13",
+      "name": "Miso Soup",
+      "description": "Traditional Japanese soup with tofu, seaweed, and green onions",
+      "category": "Appetizers",
+      "price": "$3.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-14",
+      "name": "Pad Thai",
+      "description": "Stir-fried rice noodles with eggs, bean sprouts, green onions, and crushed peanuts in a tangy tamarind sauce.",
+      "category": "Entrees",
+      "price": "$13.95",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-15",
+      "name": "Yakisoba",
+      "description": "Japanese stir-fried wheat noodles with cabbage, carrots, onions, and yakisoba sauce.",
+      "category": "Entrees",
+      "price": "$13.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-16",
+      "name": "Tonkotsu Ramen",
+      "description": "Rich pork bone broth served with ramen noodles, chashu pork, soft-boiled egg, bamboo shoots, and nori.",
+      "category": "Entrees",
+      "price": "$14.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-17",
+      "name": "Shoyu Ramen",
+      "description": "Soy sauce-based clear chicken broth with ramen noodles, sliced pork, menma, green onions, and a seasoned egg.",
+      "category": "Entrees",
+      "price": "$14.25",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-18",
+      "name": "Miso Ramen",
+      "description": "Fermented soybean paste broth with ramen noodles, corn, bean sprouts, chashu pork, and butter.",
+      "category": "Entrees",
+      "price": "$14.50",
+      "dietary": []
+    },
+    {
+      "id": "shabu-square-houston-item-19",
+      "name": "House Fried Rice",
+      "description": "Wok-tossed jasmine rice with chicken, beef, shrimp, eggs, peas, carrots, and green onions.",
+      "category": "Entrees",
+      "price": "$13.50",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-20",
+      "name": "Garlic Butter Fried Rice",
+      "description": "Jasmine rice fried with roasted garlic, butter, soy sauce, and scallions.",
+      "category": "Entrees",
+      "price": "$11.95",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-21",
+      "name": "Kimchi Fried Rice",
+      "description": "Spicy fried rice tossed with fermented kimchi, pork belly, topped with a fried egg and sesame seeds.",
+      "category": "Entrees",
+      "price": "$13.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-22",
+      "name": "Spicy Garlic Seafood Pasta",
+      "description": "Italian pasta tossed with shrimp, squid, mussels, garlic, chili flakes, olive oil, and fresh herbs.",
+      "category": "Entrees",
+      "price": "$16.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-23",
+      "name": "Bulgogi Beef Tacos",
+      "description": "Three crispy flour tortillas filled with marinated Korean BBQ beef, Asian slaw, and spicy mayo.",
+      "category": "Entrees",
+      "price": "$12.95",
+      "dietary": []
+    },
+    {
+      "id": "shabu-square-houston-item-24",
+      "name": "Crispy Shrimp Tacos",
+      "description": "Three soft corn tortillas with beer-battered fried shrimp, cabbage slaw, cilantro, and sriracha aioli.",
+      "category": "Entrees",
+      "price": "$13.50",
+      "dietary": []
+    },
+    {
+      "id": "shabu-square-houston-item-25",
+      "name": "Shabu Square Signature Burger",
+      "description": "Juicy beef patty infused with Japanese BBQ sauce, cheddar cheese, lettuce, tomato, and crispy onions on a brioche bun.",
+      "category": "Entrees",
+      "price": "$14.50",
+      "dietary": []
+    },
+    {
+      "id": "shabu-square-houston-item-26",
+      "name": "Katsu Chicken Sandwich",
+      "description": "Panko-breaded crispy chicken cutlet with shredded cabbage, tonkatsu sauce, and Japanese mayo on toasted milk bread.",
+      "category": "Entrees",
+      "price": "$13.95",
+      "dietary": []
+    },
+    {
+      "id": "shabu-square-houston-item-27",
+      "name": "House Special Hot Pot",
+      "description": "Signature hot pot served with a selection of meats, vegetables, and house special broth.",
+      "category": "Entrees",
+      "price": "$24.99",
+      "dietary": []
+    },
+    {
+      "id": "shabu-square-houston-item-28",
+      "name": "Combo A",
+      "description": "Combination of thinly sliced beef, pork, assorted vegetables, and choice of noodles.",
+      "category": "Entrees",
+      "price": "$19.99",
+      "dietary": []
+    },
+    {
+      "id": "shabu-square-houston-item-29",
+      "name": "Combo B",
+      "description": "Combination of seafood assortment, chicken, assorted vegetables, and choice of noodles.",
+      "category": "Entrees",
+      "price": "$21.99",
+      "dietary": []
+    },
+    {
+      "id": "shabu-square-houston-item-30",
+      "name": "Deluxe Platter",
+      "description": "Large sharing platter featuring premium beef, lamb, seafood, and a variety of fresh vegetables.",
+      "category": "Entrees",
+      "price": "$39.99",
+      "dietary": []
+    },
+    {
+      "id": "shabu-square-houston-item-31",
+      "name": "Vegetable Platter",
+      "description": "Assorted fresh seasonal vegetables, mushrooms, and tofu.",
+      "category": "Entrees",
+      "price": "$10.99",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-32",
+      "name": "Seafood Platter",
+      "description": "Selection of fresh shrimp, fish fillets, squid, and mussels.",
+      "category": "Entrees",
+      "price": "$18.99",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-33",
+      "name": "Steamed Rice",
+      "description": "Bowl of fluffy white jasmine rice.",
+      "category": "Entrees",
+      "price": "$2.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-34",
+      "name": "Ramen Noodles",
+      "description": "Fresh wheat noodles for hot pot.",
+      "category": "Entrees",
+      "price": "$3.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-35",
+      "name": "Udon Noodles",
+      "description": "Thick Japanese wheat noodles.",
+      "category": "Entrees",
+      "price": "$3.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-36",
+      "name": "Glass Noodles",
+      "description": "Clear mung bean noodles.",
+      "category": "Entrees",
+      "price": "$3.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-37",
+      "name": "Kids Meal Shabu",
+      "description": "Child-sized portion of sliced meat, noodles, and mild broth.",
+      "category": "Entrees",
+      "price": "$8.99",
+      "dietary": []
+    },
+    {
+      "id": "shabu-square-houston-item-38",
+      "name": "Kids Chicken Nuggets & Fries",
+      "description": "Crispy chicken nuggets served with french fries.",
+      "category": "Entrees",
+      "price": "$7.99",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-39",
       "name": "Hot Green Tea",
-      "description": "Traditional freshly brewed Japanese green tea served hot.",
+      "description": "Traditional freshly brewed hot green tea.",
       "category": "Drinks",
       "price": "$2.50",
       "dietary": [
@@ -17,7 +408,7 @@
       ]
     },
     {
-      "id": "shabu-square-houston-item-2",
+      "id": "shabu-square-houston-item-40",
       "name": "Iced Jasmine Green Tea",
       "description": "Chilled sweet or unsweetened jasmine green tea.",
       "category": "Drinks",
@@ -31,21 +422,9 @@
       ]
     },
     {
-      "id": "shabu-square-houston-item-3",
-      "name": "Thai Iced Tea",
-      "description": "Sweet and creamy traditional Thai iced tea topped with half-and-half.",
-      "category": "Drinks",
-      "price": "$4.00",
-      "dietary": [
-        "Vegetarian",
-        "Gluten-Free",
-        "Halal"
-      ]
-    },
-    {
-      "id": "shabu-square-houston-item-4",
-      "name": "Vietnamese Iced Coffee",
-      "description": "Strong dark roast coffee dripped over sweetened condensed milk and ice.",
+      "id": "shabu-square-houston-item-41",
+      "name": "Thai Milk Tea",
+      "description": "Sweet and creamy traditional Thai iced tea.",
       "category": "Drinks",
       "price": "$4.50",
       "dietary": [
@@ -55,9 +434,21 @@
       ]
     },
     {
-      "id": "shabu-square-houston-item-5",
-      "name": "Coca-Cola",
-      "description": "Classic fountain soda.",
+      "id": "shabu-square-houston-item-42",
+      "name": "Vietnamese Iced Coffee",
+      "description": "Strong dark roast coffee mixed with sweet condensed milk over ice.",
+      "category": "Drinks",
+      "price": "$4.75",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Halal"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-43",
+      "name": "Coke",
+      "description": "Classic Coca-Cola fountain drink.",
       "category": "Drinks",
       "price": "$2.50",
       "dietary": [
@@ -69,9 +460,9 @@
       ]
     },
     {
-      "id": "shabu-square-houston-item-6",
+      "id": "shabu-square-houston-item-44",
       "name": "Diet Coke",
-      "description": "Zero calorie fountain cola.",
+      "description": "Diet Coca-Cola fountain drink.",
       "category": "Drinks",
       "price": "$2.50",
       "dietary": [
@@ -83,9 +474,9 @@
       ]
     },
     {
-      "id": "shabu-square-houston-item-7",
+      "id": "shabu-square-houston-item-45",
       "name": "Sprite",
-      "description": "Lemon-lime flavored fountain soda.",
+      "description": "Lemon-lime fountain soda.",
       "category": "Drinks",
       "price": "$2.50",
       "dietary": [
@@ -97,23 +488,9 @@
       ]
     },
     {
-      "id": "shabu-square-houston-item-8",
-      "name": "Dr Pepper",
-      "description": "Classic blend of 23 flavors fountain soda.",
-      "category": "Drinks",
-      "price": "$2.50",
-      "dietary": [
-        "Vegan",
-        "Vegetarian",
-        "Gluten-Free",
-        "Dairy-Free",
-        "Halal"
-      ]
-    },
-    {
-      "id": "shabu-square-houston-item-9",
+      "id": "shabu-square-houston-item-46",
       "name": "Root Beer",
-      "description": "Classic creamy root beer.",
+      "description": "Classic fountain root beer.",
       "category": "Drinks",
       "price": "$2.50",
       "dietary": [
@@ -125,11 +502,11 @@
       ]
     },
     {
-      "id": "shabu-square-houston-item-10",
+      "id": "shabu-square-houston-item-47",
       "name": "Lemonade",
-      "description": "Refreshing sweet and tart lemonade.",
+      "description": "Refreshing sweet lemonade.",
       "category": "Drinks",
-      "price": "$3.00",
+      "price": "$2.75",
       "dietary": [
         "Vegan",
         "Vegetarian",
@@ -139,11 +516,11 @@
       ]
     },
     {
-      "id": "shabu-square-houston-item-11",
-      "name": "Orange Juice",
-      "description": "Chilled 100% pure orange juice.",
+      "id": "shabu-square-houston-item-48",
+      "name": "Mango Smoothie",
+      "description": "Blended real mango fruit smoothie.",
       "category": "Drinks",
-      "price": "$3.50",
+      "price": "$5.50",
       "dietary": [
         "Vegan",
         "Vegetarian",
@@ -153,11 +530,22 @@
       ]
     },
     {
-      "id": "shabu-square-houston-item-12",
-      "name": "Apple Juice",
-      "description": "Refreshing chilled apple juice.",
+      "id": "shabu-square-houston-item-49",
+      "name": "Taro Smoothie",
+      "description": "Creamy blended taro root smoothie.",
       "category": "Drinks",
-      "price": "$3.50",
+      "price": "$5.50",
+      "dietary": [
+        "Vegetarian",
+        "Halal"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-50",
+      "name": "Strawberry Smoothie",
+      "description": "Blended fresh strawberry fruit smoothie.",
+      "category": "Drinks",
+      "price": "$5.50",
       "dietary": [
         "Vegan",
         "Vegetarian",
@@ -167,115 +555,20 @@
       ]
     },
     {
-      "id": "shabu-square-houston-item-13",
-      "name": "Coconut Juice",
-      "description": "Fresh young coconut water with pulp pieces.",
+      "id": "shabu-square-houston-item-51",
+      "name": "Avocado Smoothie",
+      "description": "Rich and creamy blended fresh avocado smoothie.",
       "category": "Drinks",
-      "price": "$4.00",
+      "price": "$5.75",
       "dietary": [
-        "Vegan",
         "Vegetarian",
-        "Gluten-Free",
-        "Dairy-Free",
         "Halal"
       ]
     },
     {
-      "id": "shabu-square-houston-item-14",
-      "name": "Aloe Vera Drink",
-      "description": "Sweetened aloe vera juice beverage with aloe pulp.",
-      "category": "Drinks",
-      "price": "$3.50",
-      "dietary": [
-        "Vegan",
-        "Vegetarian",
-        "Gluten-Free",
-        "Dairy-Free",
-        "Halal"
-      ]
-    },
-    {
-      "id": "shabu-square-houston-item-15",
-      "name": "Japanese Ramune Soda",
-      "description": "Original marble-sealed Japanese carbonated soft drink.",
-      "category": "Drinks",
-      "price": "$3.75",
-      "dietary": [
-        "Vegan",
-        "Vegetarian",
-        "Gluten-Free",
-        "Dairy-Free",
-        "Halal"
-      ]
-    },
-    {
-      "id": "shabu-square-houston-item-16",
-      "name": "San Pellegrino Sparkling Water",
-      "description": "Italian sparkling mineral water.",
-      "category": "Drinks",
-      "price": "$4.00",
-      "dietary": [
-        "Vegan",
-        "Vegetarian",
-        "Gluten-Free",
-        "Dairy-Free",
-        "Halal"
-      ]
-    },
-    {
-      "id": "shabu-square-houston-item-17",
-      "name": "Bottled Water",
-      "description": "Purified drinking water.",
-      "category": "Drinks",
-      "price": "$2.00",
-      "dietary": [
-        "Vegan",
-        "Vegetarian",
-        "Gluten-Free",
-        "Dairy-Free",
-        "Halal"
-      ]
-    },
-    {
-      "id": "shabu-square-houston-item-18",
-      "name": "Asahi Super Dry (Large)",
-      "description": "Japanese rice lager, crisp and clean finish (21.4 oz bottle).",
-      "category": "Drinks",
-      "price": "$8.00",
-      "dietary": [
-        "Vegan",
-        "Vegetarian",
-        "Dairy-Free"
-      ]
-    },
-    {
-      "id": "shabu-square-houston-item-19",
-      "name": "Sapporo Premium Beer (Large)",
-      "description": "Smooth, refreshing Japanese lager (22 oz bottle).",
-      "category": "Drinks",
-      "price": "$8.00",
-      "dietary": [
-        "Vegan",
-        "Vegetarian",
-        "Dairy-Free"
-      ]
-    },
-    {
-      "id": "shabu-square-houston-item-20",
-      "name": "Kirin Ichiban (Large)",
-      "description": "100% malt Japanese lager (22 oz bottle).",
-      "category": "Drinks",
-      "price": "$8.00",
-      "dietary": [
-        "Vegan",
-        "Vegetarian",
-        "Dairy-Free"
-      ]
-    },
-    {
-      "id": "shabu-square-houston-item-21",
+      "id": "shabu-square-houston-item-52",
       "name": "Tsingtao Beer",
-      "description": "Chinese pale lager brewed with spring water (12 oz bottle).",
+      "description": "Chinese pale lager, 4.7% ABV.",
       "category": "Drinks",
       "price": "$5.00",
       "dietary": [
@@ -285,11 +578,11 @@
       ]
     },
     {
-      "id": "shabu-square-houston-item-22",
-      "name": "Corona Extra",
-      "description": "Mexican pale lager served with a lime wedge (12 oz bottle).",
+      "id": "shabu-square-houston-item-53",
+      "name": "Sapporo Beer",
+      "description": "Japanese rice lager, 4.9% ABV.",
       "category": "Drinks",
-      "price": "$5.00",
+      "price": "$5.50",
       "dietary": [
         "Vegan",
         "Vegetarian",
@@ -297,11 +590,11 @@
       ]
     },
     {
-      "id": "shabu-square-houston-item-23",
-      "name": "Heineken",
-      "description": "European pale lager (12 oz bottle).",
+      "id": "shabu-square-houston-item-54",
+      "name": "Asahi Super Dry",
+      "description": "Japanese rice lager with a crisp, dry finish, 5.0% ABV.",
       "category": "Drinks",
-      "price": "$5.00",
+      "price": "$5.50",
       "dietary": [
         "Vegan",
         "Vegetarian",
@@ -309,9 +602,21 @@
       ]
     },
     {
-      "id": "shabu-square-houston-item-24",
-      "name": "Sho Chiku Bai Sake (Small Warm)",
-      "description": "Classic traditional Japanese rice wine served warm.",
+      "id": "shabu-square-houston-item-55",
+      "name": "Kirin Ichiban",
+      "description": "Japanese malt beer brewed with 100% malt, 5.0% ABV.",
+      "category": "Drinks",
+      "price": "$5.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-56",
+      "name": "Sake (Hot or Cold)",
+      "description": "Traditional Japanese rice wine served either warm or chilled.",
       "category": "Drinks",
       "price": "$7.00",
       "dietary": [
@@ -322,11 +627,11 @@
       ]
     },
     {
-      "id": "shabu-square-houston-item-25",
-      "name": "Sho Chiku Bai Sake (Large Warm)",
-      "description": "Classic traditional Japanese rice wine served warm (large carafe).",
+      "id": "shabu-square-houston-item-57",
+      "name": "Plum Wine",
+      "description": "Sweet Japanese plum liqueur wine.",
       "category": "Drinks",
-      "price": "$12.00",
+      "price": "$7.50",
       "dietary": [
         "Vegan",
         "Vegetarian",
@@ -335,35 +640,9 @@
       ]
     },
     {
-      "id": "shabu-square-houston-item-26",
-      "name": "Hakutsuru Draft Sake (Nama Junmai)",
-      "description": "Light, crisp, and fresh unpasteurized premium sake (300ml bottle).",
-      "category": "Drinks",
-      "price": "$14.00",
-      "dietary": [
-        "Vegan",
-        "Vegetarian",
-        "Gluten-Free",
-        "Dairy-Free"
-      ]
-    },
-    {
-      "id": "shabu-square-houston-item-27",
-      "name": "Ozeki Nigori Unfiltered Sake",
-      "description": "Sweet, creamy, and robust cloudy sake (375ml bottle).",
-      "category": "Drinks",
-      "price": "$15.00",
-      "dietary": [
-        "Vegan",
-        "Vegetarian",
-        "Gluten-Free",
-        "Dairy-Free"
-      ]
-    },
-    {
-      "id": "shabu-square-houston-item-28",
-      "name": "Hana Plum Wine",
-      "description": "Sweet and aromatic Japanese plum wine served chilled or on the rocks.",
+      "id": "shabu-square-houston-item-58",
+      "name": "House Red Wine",
+      "description": "Glass of house selection red wine.",
       "category": "Drinks",
       "price": "$8.00",
       "dietary": [
@@ -374,24 +653,11 @@
       ]
     },
     {
-      "id": "shabu-square-houston-item-29",
-      "name": "House Red Wine (Glass)",
-      "description": "Selection of Cabernet Sauvignon or Merlot.",
+      "id": "shabu-square-houston-item-59",
+      "name": "House White Wine",
+      "description": "Glass of house selection white wine.",
       "category": "Drinks",
-      "price": "$7.50",
-      "dietary": [
-        "Vegan",
-        "Vegetarian",
-        "Gluten-Free",
-        "Dairy-Free"
-      ]
-    },
-    {
-      "id": "shabu-square-houston-item-30",
-      "name": "House White Wine (Glass)",
-      "description": "Selection of Chardonnay or Pinot Grigio.",
-      "category": "Drinks",
-      "price": "$7.50",
+      "price": "$8.00",
       "dietary": [
         "Vegan",
         "Vegetarian",
