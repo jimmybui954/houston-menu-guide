@@ -220,17 +220,22 @@ function RestaurantDetailPage() {
               <p className="mt-1 text-base text-slate-700">
                 <span className="font-semibold text-slate-900">Hours:</span> {getText((restaurant as any).hours, 'en')}
               </p>
-)}
-Language:
-<select
-id="lang-select"
-value={language}
-onChange={(e) => setLanguage(e.target.value)}
-className="min-h-11 rounded-lg border-2 border-slate-300 bg-white px-3 py-2 text-base font-medium text-slate-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2"
->
-English
-Español
-中文
+            )}
+          </div>
+
+          <div className="flex items-center gap-2">
+            <label htmlFor="lang-select" className="text-base font-semibold text-slate-900">
+              Language:
+            </label>
+            <select
+              id="lang-select"
+              value={language}
+              onChange={(e) => setLanguage(e.target.value)}
+              className="min-h-11 rounded-lg border-2 border-slate-300 bg-white px-3 py-2 text-base font-medium text-slate-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2"
+            >
+              <option value="en">English</option>
+              <option value="es">Español</option>
+              <option value="zh">中文</option>
 Tiếng Việt
 Tagalog
 
@@ -270,11 +275,8 @@ Page {activePageData.pageNumber}: {activePageData.sectionTitle}
 
 Page {activePageData.pageNumber} of {menuPages.length}
 
-{activePageData.items.map((item) => (• {item.description && {item.description}}
-{item.dietary.length > 0 && (
-{item.dietary.map((tag: string, idx: number) => (	• {tag}
-))}
-)}
+{activePageData.items.map((item) => (• {item.description && ({item.description})}
+{item.dietary.length > 0 && ()}
 ))}
 {menuPages.length > 1 && (
 
