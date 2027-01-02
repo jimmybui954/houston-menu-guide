@@ -213,8 +213,6 @@ function saveMenusLightweight(menus) {
     '  "nut-free",\n' +
     '  "halal",\n' +
     '  "kosher",\n' +
-    '  "keto",\n' +
-    '  "paleo",\n' +
     '] as const;\n\n' +
     'export const houstonMenus = ' +
     JSON.stringify(summaries, null, 2) +
