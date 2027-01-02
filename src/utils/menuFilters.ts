@@ -51,6 +51,10 @@ export function filterRestaurants(
     if (filters.state !== null && restaurant.state !== filters.state) continue;
     if (filters.city !== null && restaurant.city !== filters.city) continue;
     if (filters.zip !== null && restaurant.zip !== filters.zip) continue;
+    const totalDishes =
+      (restaurant as any).dishCount ??
+      (Array.isArray((restaurant as any).menu) ? (restaurant as any).menu.length : 0);
+    if (totalDishes < 15) continue;
 
     const nameMatches =
       query !== "" &&
