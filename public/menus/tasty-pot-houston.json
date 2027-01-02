@@ -1,0 +1,498 @@
+{
+  "id": "tasty-pot-houston",
+  "name": "Tasty Pot",
+  "menu": [
+    {
+      "id": "tasty-pot-houston-item-1",
+      "name": "Popcorn Chicken",
+      "description": "Crispy bite-sized pieces of fried chicken seasoned with Taiwanese salt and pepper.",
+      "category": "Appetizers",
+      "price": "$6.99",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-2",
+      "name": "Fried Tofu",
+      "description": "Golden crispy tofu served with a side of special house dipping sauce.",
+      "category": "Appetizers",
+      "price": "$5.99",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-3",
+      "name": "Sweet Potato Fries",
+      "description": "Crispy sweet potato fries sprinkled with plum powder.",
+      "category": "Appetizers",
+      "price": "$5.99",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-4",
+      "name": "Fried Fish Tofu",
+      "description": "Tender fish tofu fried to a golden brown.",
+      "category": "Appetizers",
+      "price": "$6.99",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-5",
+      "name": "Calamari",
+      "description": "Crispy breaded calamari rings served with house dipping sauce.",
+      "category": "Appetizers",
+      "price": "$7.99",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-6",
+      "name": "Scallion Pancake",
+      "description": "Flaky, layered flatbread filled with freshly chopped scallions.",
+      "category": "Appetizers",
+      "price": "$5.99",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-7",
+      "name": "Sesame Cold Noodle",
+      "description": "Cold noodles tossed in a rich, savory sesame sauce with cucumber.",
+      "category": "Appetizers",
+      "price": "$6.99",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-8",
+      "name": "Taiwanese Pork Sauce Rice",
+      "description": "Steamed white rice topped with savory, slow-cooked minced pork belly.",
+      "category": "Appetizers",
+      "price": "$3.99",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-9",
+      "name": "White Rice",
+      "description": "Steamed fluffy white rice.",
+      "category": "Appetizers",
+      "price": "$1.99",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-10",
+      "name": "Vermicelli",
+      "description": "Steamed rice vermicelli noodles.",
+      "category": "Appetizers",
+      "price": "$2.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-11",
+      "name": "Instant Noodles",
+      "description": "Standard instant ramen noodles.",
+      "category": "Appetizers",
+      "price": "$2.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-12",
+      "name": "Udon",
+      "description": "Thick Japanese wheat noodles.",
+      "category": "Appetizers",
+      "price": "$2.99",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-13",
+      "name": "Iced Black Milk Tea",
+      "description": "Sweetened black tea with milk and boba pearls.",
+      "category": "Drinks",
+      "price": "$4.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-14",
+      "name": "Iced Green Milk Tea",
+      "description": "Sweetened green tea with milk.",
+      "category": "Drinks",
+      "price": "$4.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-15",
+      "name": "Taro Milk Tea",
+      "description": "Creamy milk tea infused with taro flavor.",
+      "category": "Drinks",
+      "price": "$4.75",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-16",
+      "name": "Thai Tea",
+      "description": "Traditional sweet and creamy Thai iced tea.",
+      "category": "Drinks",
+      "price": "$4.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-17",
+      "name": "Honey Black Tea",
+      "description": "Brewed black tea sweetened with natural honey.",
+      "category": "Drinks",
+      "price": "$4.25",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-18",
+      "name": "Honey Green Tea",
+      "description": "Brewed green tea sweetened with natural honey.",
+      "category": "Drinks",
+      "price": "$4.25",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-19",
+      "name": "Kumquat Lemon Green Tea",
+      "description": "Refreshing green tea mixed with fresh kumquat and lemon.",
+      "category": "Drinks",
+      "price": "$4.95",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-20",
+      "name": "Passion Fruit Green Tea",
+      "description": "Green tea flavored with tropical passion fruit.",
+      "category": "Drinks",
+      "price": "$4.95",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-21",
+      "name": "Mango Green Tea",
+      "description": "Green tea infused with sweet mango flavor.",
+      "category": "Drinks",
+      "price": "$4.95",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-22",
+      "name": "Lychee Black Tea",
+      "description": "Black tea flavored with sweet lychee syrup.",
+      "category": "Drinks",
+      "price": "$4.95",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-23",
+      "name": "Winter Melon Tea",
+      "description": "Traditional sweet winter melon infused beverage.",
+      "category": "Drinks",
+      "price": "$4.25",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-24",
+      "name": "Herbal Tea",
+      "description": "Traditional Asian cooling herbal tea drink.",
+      "category": "Drinks",
+      "price": "$4.25",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-25",
+      "name": "Hot Ginger Tea",
+      "description": "Warming hot tea brewed with fresh ginger.",
+      "category": "Drinks",
+      "price": "$4.25",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-26",
+      "name": "Hot Longan Jujube Tea",
+      "description": "Sweet hot tea made with dried longan and red dates.",
+      "category": "Drinks",
+      "price": "$4.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-27",
+      "name": "Vietnamese Iced Coffee",
+      "description": "Strong dark roast coffee mixed with sweetened condensed milk.",
+      "category": "Drinks",
+      "price": "$5.25",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-28",
+      "name": "Coke",
+      "description": "Classic Coca-Cola can.",
+      "category": "Drinks",
+      "price": "$2.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-29",
+      "name": "Diet Coke",
+      "description": "Diet Coca-Cola can.",
+      "category": "Drinks",
+      "price": "$2.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Keto"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-30",
+      "name": "Sprite",
+      "description": "Lemon-lime soda can.",
+      "category": "Drinks",
+      "price": "$2.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-31",
+      "name": "Bottled Water",
+      "description": "Purified drinking water.",
+      "category": "Drinks",
+      "price": "$2.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Keto",
+        "Paleo",
+        "Halal"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-32",
+      "name": "Sparkling Water",
+      "description": "Carbonated sparkling water.",
+      "category": "Drinks",
+      "price": "$3.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Keto",
+        "Paleo",
+        "Halal"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-33",
+      "name": "Tsingtao Beer",
+      "description": "Chinese pale lager, 4.7% ABV.",
+      "category": "Drinks",
+      "price": "$5.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-34",
+      "name": "Sapporo Beer",
+      "description": "Japanese rice lager, 4.9% ABV.",
+      "category": "Drinks",
+      "price": "$5.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-35",
+      "name": "House Plum Wine",
+      "description": "Sweet Japanese-style plum wine.",
+      "category": "Drinks",
+      "price": "$7.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-36",
+      "name": "Sake",
+      "description": "Traditional Japanese rice wine served warm or cold.",
+      "category": "Drinks",
+      "price": "$8.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-37",
+      "name": "Grass Jelly with Milk",
+      "description": "Traditional herbal grass jelly served with rich milk.",
+      "category": "Desserts",
+      "price": "$4.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-38",
+      "name": "Aiyu Jelly with Lemon",
+      "description": "Refreshing aiyu jelly served with fresh lemon juice.",
+      "category": "Desserts",
+      "price": "$4.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-39",
+      "name": "Mango shaved Ice",
+      "description": "Fluffy shaved ice topped with fresh mango and sweet condensed milk.",
+      "category": "Desserts",
+      "price": "$7.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "tasty-pot-houston-item-40",
+      "name": "Matcha Shaved Ice",
+      "description": "Fluffy green tea shaved ice topped with red beans and condensed milk.",
+      "category": "Desserts",
+      "price": "$7.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,673 @@
+{
+  "id": "mein-houston",
+  "name": "Mein",
+  "menu": [
+    {
+      "id": "mein-houston-item-1",
+      "name": "House Special Roasted Duck",
+      "description": "Traditional Hong Kong style roasted duck with crispy skin and tender meat.",
+      "category": "Entrees",
+      "price": "$18.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-2",
+      "name": "Soy Sauce Chicken",
+      "description": "Whole chicken braised in a master stock of soy sauce and aromatic spices.",
+      "category": "Entrees",
+      "price": "$16.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-3",
+      "name": "Crispy Roasted Pork Belly",
+      "description": "Pork belly roasted to achieve a crackling crisp skin and juicy layers.",
+      "category": "Entrees",
+      "price": "$17.95",
+      "dietary": [
+        "Dairy-Free",
+        "Keto",
+        "Paleo"
+      ]
+    },
+    {
+      "id": "mein-houston-item-4",
+      "name": "Sweet and Sour Pork",
+      "description": "Crispy pork chunks tossed with bell peppers, onions, and pineapple in a classic sweet and sour sauce.",
+      "category": "Entrees",
+      "price": "$15.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-5",
+      "name": "Beef with Broccoli",
+      "description": "Tender beef slices stir-fried with fresh broccoli florets in a savory brown sauce.",
+      "category": "Entrees",
+      "price": "$16.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-6",
+      "name": "Steak Cubes in Black Pepper Sauce",
+      "description": "Wok-tossed tender beef cubes with onions and bell peppers in a rich black pepper sauce.",
+      "category": "Entrees",
+      "price": "$19.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-7",
+      "name": "Salt and Pepper Pork Chops",
+      "description": "Deep-fried pork chop pieces tossed with garlic, jalapeños, and five-spice salt.",
+      "category": "Entrees",
+      "price": "$16.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-8",
+      "name": "Mapo Tofu with Minced Pork",
+      "description": "Silken tofu and minced pork braised in a spicy and numbing chili bean sauce.",
+      "category": "Entrees",
+      "price": "$14.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-9",
+      "name": "Stuffed Eggplant with Shrimp Paste",
+      "description": "Pan-fried eggplant slices stuffed with savory minced shrimp paste.",
+      "category": "Entrees",
+      "price": "$17.95",
+      "dietary": [
+        "Dairy-Free",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-10",
+      "name": "Salt and Pepper Calamari",
+      "description": "Lightly battered and fried squid tossed with fresh chili, scallions, and pepper salt.",
+      "category": "Entrees",
+      "price": "$18.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-11",
+      "name": "Steamed Whole Fish with Ginger and Scallion",
+      "description": "Fresh whole fish steamed and topped with julienned ginger, scallions, and hot soy sauce.",
+      "category": "Entrees",
+      "price": "$28.95",
+      "dietary": [
+        "Dairy-Free",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-12",
+      "name": "Fried Flounder Fillet with Sweet Corn Sauce",
+      "description": "Crispy flounder fillets served with a creamy and sweet corn gravy.",
+      "category": "Entrees",
+      "price": "$18.95",
+      "dietary": []
+    },
+    {
+      "id": "mein-houston-item-13",
+      "name": "Shrimp with Scrambled Eggs",
+      "description": "Juicy shrimp gently folded into soft, velvety scrambled eggs with scallions.",
+      "category": "Entrees",
+      "price": "$17.95",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-14",
+      "name": "Honey Walnut Shrimp",
+      "description": "Crispy battered shrimp tossed in a sweet creamy sauce and topped with glazed walnuts.",
+      "category": "Entrees",
+      "price": "$19.95",
+      "dietary": []
+    },
+    {
+      "id": "mein-houston-item-15",
+      "name": "Clams in Black Bean Sauce",
+      "description": "Fresh clams stir-fried with bell peppers and onions in a pungent fermented black bean sauce.",
+      "category": "Entrees",
+      "price": "$18.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-16",
+      "name": "Seafood Combination Clay Pot",
+      "description": "A rich stew of shrimp, scallops, squid, and tofu served bubbling in a traditional clay pot.",
+      "category": "Entrees",
+      "price": "$21.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-17",
+      "name": "Braised Tofu with Assorted Mushrooms",
+      "description": "Fried tofu and mixed wild mushrooms braised in a savory vegetarian oyster sauce.",
+      "category": "Entrees",
+      "price": "$15.95",
+      "dietary": [
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-18",
+      "name": "Stir-Fried Water Spinach with Garlic",
+      "description": "Fresh Ong Choy wok-tossed at high heat with crushed garlic and fermented bean curd.",
+      "category": "Entrees",
+      "price": "$14.95",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Keto",
+        "Paleo"
+      ]
+    },
+    {
+      "id": "mein-houston-item-19",
+      "name": "Chinese Broccoli with Oyster Sauce",
+      "description": "Blanched Chinese broccoli (Gai Lan) served with a savory vegetarian oyster sauce.",
+      "category": "Entrees",
+      "price": "$13.95",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-20",
+      "name": "Yang Chow Fried Rice",
+      "description": "Classic wok-fried rice with char siu pork, shrimp, egg, green onions, and peas.",
+      "category": "Entrees",
+      "price": "$14.95",
+      "dietary": [
+        "Dairy-Free",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-21",
+      "name": "Salted Fish and Chicken Fried Rice",
+      "description": "Fragrant fried rice tossed with savory salted fish, diced chicken, and lettuce.",
+      "category": "Entrees",
+      "price": "$15.95",
+      "dietary": [
+        "Dairy-Free",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-22",
+      "name": "Beef Chow Fun",
+      "description": "Wok-fried flat rice noodles with tender beef slices, bean sprouts, and onions in a smoky soy sauce.",
+      "category": "Entrees",
+      "price": "$16.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-23",
+      "name": "Soy Sauce Chow Mein",
+      "description": "Thin egg noodles pan-fried with bean sprouts and scallions in a savory soy blend.",
+      "category": "Entrees",
+      "price": "$13.95",
+      "dietary": [
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-24",
+      "name": "Seafood Crispy Pan-Fried Noodles",
+      "description": "Crispy egg noodles topped with a rich gravy of shrimp, squid, scallops, and vegetables.",
+      "category": "Entrees",
+      "price": "$19.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-25",
+      "name": "Hainanese Chicken Rice",
+      "description": "Poached chicken served with seasoned oily rice, ginger scallion sauce, and chili sauce.",
+      "category": "Entrees",
+      "price": "$15.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-26",
+      "name": "Hong Kong Style Pork Chop Sandwich",
+      "description": "Crispy fried pork chop served in a soft toasted bun with special house spread.",
+      "category": "Entrees",
+      "price": "$11.95",
+      "dietary": []
+    },
+    {
+      "id": "mein-houston-item-27",
+      "name": "Crispy Chicken Cutlet Sandwich",
+      "description": "Golden brown chicken cutlet served on toasted bread with fresh lettuce and mayo.",
+      "category": "Entrees",
+      "price": "$11.95",
+      "dietary": []
+    },
+    {
+      "id": "mein-houston-item-28",
+      "name": "Beef Stew Noodle Soup",
+      "description": "Slow-braised beef shank and tendon in a rich spiced broth served with wheat noodles.",
+      "category": "Entrees",
+      "price": "$15.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-29",
+      "name": "Wonton Soup with Egg Noodles",
+      "description": "Pork and shrimp wontons served in a clear chicken broth with thin egg noodles.",
+      "category": "Entrees",
+      "price": "$13.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-30",
+      "name": "Duck Congee",
+      "description": "Smooth rice porridge simmered with shredded roasted duck and ginger.",
+      "category": "Entrees",
+      "price": "$12.95",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-31",
+      "name": "Pork and Preserved Egg Congee",
+      "description": "Traditional savory rice porridge cooked with tender pork strips and century egg.",
+      "category": "Entrees",
+      "price": "$11.95",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-32",
+      "name": "Fish Fillet Congee",
+      "description": "Silky rice porridge cooked with fresh sliced white fish, ginger, and green onions.",
+      "category": "Entrees",
+      "price": "$13.95",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-33",
+      "name": "Hong Kong Style Milk Tea (Hot)",
+      "description": "Traditional Hong Kong style hot milk tea made with rich black tea and evaporated milk.",
+      "category": "Drinks",
+      "price": "$3.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-34",
+      "name": "Hong Kong Style Milk Tea (Iced)",
+      "description": "Traditional Hong Kong style iced milk tea served over ice.",
+      "category": "Drinks",
+      "price": "$3.95",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-35",
+      "name": "Yuenyeung (Hot)",
+      "description": "Popular Hong Kong beverage mixing coffee and milk tea, served hot.",
+      "category": "Drinks",
+      "price": "$3.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-36",
+      "name": "Yuenyeung (Iced)",
+      "description": "Popular Hong Kong beverage mixing coffee and milk tea, served iced.",
+      "category": "Drinks",
+      "price": "$3.95",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-37",
+      "name": "Lemon Tea (Hot)",
+      "description": "Freshly brewed hot black tea served with fresh lemon slices.",
+      "category": "Drinks",
+      "price": "$3.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-38",
+      "name": "Lemon Tea (Iced)",
+      "description": "Freshly brewed iced black tea served with fresh lemon slices.",
+      "category": "Drinks",
+      "price": "$3.95",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-39",
+      "name": "Salted Lemon 7-Up",
+      "description": "Refreshing carbonated 7-Up mixed with preserved salted lemon.",
+      "category": "Drinks",
+      "price": "$4.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-40",
+      "name": "Honey Citron Tea (Hot)",
+      "description": "Sweet and soothing hot tea made with honey and citron preserves.",
+      "category": "Drinks",
+      "price": "$4.00",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-41",
+      "name": "Honey Citron Tea (Iced)",
+      "description": "Refreshing iced beverage made with honey and citron preserves.",
+      "category": "Drinks",
+      "price": "$4.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-42",
+      "name": "Fresh Soy Milk (Warm)",
+      "description": "House-made warm soy milk, lightly sweetened.",
+      "category": "Drinks",
+      "price": "$3.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-43",
+      "name": "Fresh Soy Milk (Iced)",
+      "description": "House-made chilled soy milk, lightly sweetened.",
+      "category": "Drinks",
+      "price": "$3.95",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-44",
+      "name": "Red Bean Ice",
+      "description": "Sweetened red beans layered with shaved ice and evaporated milk.",
+      "category": "Drinks",
+      "price": "$4.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-45",
+      "name": "Preserved Plum with 7-Up",
+      "description": "Tangy and salty preserved plum served in a refreshing glass of 7-Up.",
+      "category": "Drinks",
+      "price": "$4.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-46",
+      "name": "Coke",
+      "description": "Classic Coca-Cola in a can.",
+      "category": "Drinks",
+      "price": "$2.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-47",
+      "name": "Diet Coke",
+      "description": "Diet Coca-Cola in a can.",
+      "category": "Drinks",
+      "price": "$2.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Keto"
+      ]
+    },
+    {
+      "id": "mein-houston-item-48",
+      "name": "Sprite",
+      "description": "Crisp lemon-lime soda in a can.",
+      "category": "Drinks",
+      "price": "$2.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-49",
+      "name": "7-Up",
+      "description": "Refreshing lemon-lime soda in a can.",
+      "category": "Drinks",
+      "price": "$2.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-50",
+      "name": "Bottled Water",
+      "description": "Purified bottled drinking water.",
+      "category": "Drinks",
+      "price": "$2.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Keto",
+        "Paleo"
+      ]
+    },
+    {
+      "id": "mein-houston-item-51",
+      "name": "Egg Tart",
+      "description": "Traditional Hong Kong style baked pastry with a flaky crust and sweet egg custard filling.",
+      "category": "Desserts",
+      "price": "$4.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "mein-houston-item-52",
+      "name": "Pineapple Bun",
+      "description": "Sweet Hong Kong style bun with a crumbly, golden cookie-crust topping on the outside.",
+      "category": "Desserts",
+      "price": "$4.25",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "mein-houston-item-53",
+      "name": "Pineapple Bun with Butter",
+      "description": "Freshly baked sweet pineapple bun sliced open and served with a thick slice of cold butter in the middle.",
+      "category": "Desserts",
+      "price": "$5.25",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "mein-houston-item-54",
+      "name": "Chinese Donut (Youtiao)",
+      "description": "Deep-fried strip of long golden brown dough, light and airy.",
+      "category": "Desserts",
+      "price": "$3.50",
+      "dietary": [
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-55",
+      "name": "Egg Waffle (Gai Daan Jai)",
+      "description": "Popular Hong Kong street snack featuring a sweet, golden, bubble-textured egg waffle.",
+      "category": "Desserts",
+      "price": "$6.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "mein-houston-item-56",
+      "name": "Mango Sago Pomelo",
+      "description": "Cold dessert soup made with fresh mango puree, sago pearls, coconut milk, and pomelo sacs.",
+      "category": "Desserts",
+      "price": "$6.95",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-57",
+      "name": "Red Bean Soup with Lotus Seed",
+      "description": "Traditional warm sweet soup made from slow-cooked adzuki red beans and tender lotus seeds.",
+      "category": "Desserts",
+      "price": "$5.50",
+      "dietary": [
+        "Vegan",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-58",
+      "name": "Black Sesame Soup",
+      "description": "Warm, rich, and smooth traditional sweet dessert soup made from ground roasted black sesame seeds.",
+      "category": "Desserts",
+      "price": "$5.50",
+      "dietary": [
+        "Vegan",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-59",
+      "name": "Tofu Pudding (Douhua)",
+      "description": "Silky smooth homemade soft tofu served warm or chilled with a side of sweet ginger syrup.",
+      "category": "Desserts",
+      "price": "$5.00",
+      "dietary": [
+        "Vegan",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "mein-houston-item-60",
+      "name": "Coconut Milk Taro Sago",
+      "description": "Sweet dessert soup featuring diced taro roots, sago pearls, and creamy coconut milk.",
+      "category": "Desserts",
+      "price": "$5.95",
+      "dietary": [
+        "Vegan",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    }
+  ]
+}

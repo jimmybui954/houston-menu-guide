@@ -1,0 +1,403 @@
+{
+  "id": "shabu-square-houston",
+  "name": "Shabu Square",
+  "menu": [
+    {
+      "id": "shabu-square-houston-item-1",
+      "name": "Hot Green Tea",
+      "description": "Traditional freshly brewed Japanese green tea served hot.",
+      "category": "Drinks",
+      "price": "$2.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Halal"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-2",
+      "name": "Iced Jasmine Green Tea",
+      "description": "Chilled sweet or unsweetened jasmine green tea.",
+      "category": "Drinks",
+      "price": "$3.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Halal"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-3",
+      "name": "Thai Iced Tea",
+      "description": "Sweet and creamy traditional Thai iced tea topped with half-and-half.",
+      "category": "Drinks",
+      "price": "$4.00",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Halal"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-4",
+      "name": "Vietnamese Iced Coffee",
+      "description": "Strong dark roast coffee dripped over sweetened condensed milk and ice.",
+      "category": "Drinks",
+      "price": "$4.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Halal"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-5",
+      "name": "Coca-Cola",
+      "description": "Classic fountain soda.",
+      "category": "Drinks",
+      "price": "$2.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Halal"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-6",
+      "name": "Diet Coke",
+      "description": "Zero calorie fountain cola.",
+      "category": "Drinks",
+      "price": "$2.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Halal"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-7",
+      "name": "Sprite",
+      "description": "Lemon-lime flavored fountain soda.",
+      "category": "Drinks",
+      "price": "$2.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Halal"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-8",
+      "name": "Dr Pepper",
+      "description": "Classic blend of 23 flavors fountain soda.",
+      "category": "Drinks",
+      "price": "$2.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Halal"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-9",
+      "name": "Root Beer",
+      "description": "Classic creamy root beer.",
+      "category": "Drinks",
+      "price": "$2.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Halal"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-10",
+      "name": "Lemonade",
+      "description": "Refreshing sweet and tart lemonade.",
+      "category": "Drinks",
+      "price": "$3.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Halal"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-11",
+      "name": "Orange Juice",
+      "description": "Chilled 100% pure orange juice.",
+      "category": "Drinks",
+      "price": "$3.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Halal"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-12",
+      "name": "Apple Juice",
+      "description": "Refreshing chilled apple juice.",
+      "category": "Drinks",
+      "price": "$3.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Halal"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-13",
+      "name": "Coconut Juice",
+      "description": "Fresh young coconut water with pulp pieces.",
+      "category": "Drinks",
+      "price": "$4.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Halal"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-14",
+      "name": "Aloe Vera Drink",
+      "description": "Sweetened aloe vera juice beverage with aloe pulp.",
+      "category": "Drinks",
+      "price": "$3.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Halal"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-15",
+      "name": "Japanese Ramune Soda",
+      "description": "Original marble-sealed Japanese carbonated soft drink.",
+      "category": "Drinks",
+      "price": "$3.75",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Halal"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-16",
+      "name": "San Pellegrino Sparkling Water",
+      "description": "Italian sparkling mineral water.",
+      "category": "Drinks",
+      "price": "$4.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Halal"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-17",
+      "name": "Bottled Water",
+      "description": "Purified drinking water.",
+      "category": "Drinks",
+      "price": "$2.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Halal"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-18",
+      "name": "Asahi Super Dry (Large)",
+      "description": "Japanese rice lager, crisp and clean finish (21.4 oz bottle).",
+      "category": "Drinks",
+      "price": "$8.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-19",
+      "name": "Sapporo Premium Beer (Large)",
+      "description": "Smooth, refreshing Japanese lager (22 oz bottle).",
+      "category": "Drinks",
+      "price": "$8.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-20",
+      "name": "Kirin Ichiban (Large)",
+      "description": "100% malt Japanese lager (22 oz bottle).",
+      "category": "Drinks",
+      "price": "$8.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-21",
+      "name": "Tsingtao Beer",
+      "description": "Chinese pale lager brewed with spring water (12 oz bottle).",
+      "category": "Drinks",
+      "price": "$5.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-22",
+      "name": "Corona Extra",
+      "description": "Mexican pale lager served with a lime wedge (12 oz bottle).",
+      "category": "Drinks",
+      "price": "$5.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-23",
+      "name": "Heineken",
+      "description": "European pale lager (12 oz bottle).",
+      "category": "Drinks",
+      "price": "$5.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-24",
+      "name": "Sho Chiku Bai Sake (Small Warm)",
+      "description": "Classic traditional Japanese rice wine served warm.",
+      "category": "Drinks",
+      "price": "$7.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-25",
+      "name": "Sho Chiku Bai Sake (Large Warm)",
+      "description": "Classic traditional Japanese rice wine served warm (large carafe).",
+      "category": "Drinks",
+      "price": "$12.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-26",
+      "name": "Hakutsuru Draft Sake (Nama Junmai)",
+      "description": "Light, crisp, and fresh unpasteurized premium sake (300ml bottle).",
+      "category": "Drinks",
+      "price": "$14.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-27",
+      "name": "Ozeki Nigori Unfiltered Sake",
+      "description": "Sweet, creamy, and robust cloudy sake (375ml bottle).",
+      "category": "Drinks",
+      "price": "$15.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-28",
+      "name": "Hana Plum Wine",
+      "description": "Sweet and aromatic Japanese plum wine served chilled or on the rocks.",
+      "category": "Drinks",
+      "price": "$8.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-29",
+      "name": "House Red Wine (Glass)",
+      "description": "Selection of Cabernet Sauvignon or Merlot.",
+      "category": "Drinks",
+      "price": "$7.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "shabu-square-houston-item-30",
+      "name": "House White Wine (Glass)",
+      "description": "Selection of Chardonnay or Pinot Grigio.",
+      "category": "Drinks",
+      "price": "$7.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    }
+  ]
+}

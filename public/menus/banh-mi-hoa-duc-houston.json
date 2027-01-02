@@ -1,0 +1,606 @@
+{
+  "id": "banh-mi-hoa-duc-houston",
+  "name": "Banh Mi Hoa Duc",
+  "menu": [
+    {
+      "id": "banh-mi-hoa-duc-houston-item-1",
+      "name": "Gỏi Cuốn Tôm Thịt",
+      "description": "Pork and shrimp spring rolls wrapped with vermicelli, lettuce, and mint, served with peanut sauce.",
+      "category": "Appetizers",
+      "price": "$6.00",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-2",
+      "name": "Gỏi Cuốn Tôm",
+      "description": "Shrimp spring rolls wrapped with vermicelli, lettuce, and mint, served with peanut sauce.",
+      "category": "Appetizers",
+      "price": "$6.00",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-3",
+      "name": "Gỏi Cuốn Thịt Nướng",
+      "description": "Grilled pork spring rolls wrapped with vermicelli, lettuce, and mint, served with fish sauce.",
+      "category": "Appetizers",
+      "price": "$6.00",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-4",
+      "name": "Gỏi Cuốn Gà Nướng",
+      "description": "Grilled chicken spring rolls wrapped with vermicelli, lettuce, and mint, served with fish sauce.",
+      "category": "Appetizers",
+      "price": "$6.00",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-5",
+      "name": "Gỏi Cuốn Bò Nướng",
+      "description": "Grilled beef spring rolls wrapped with vermicelli, lettuce, and mint, served with fish sauce.",
+      "category": "Appetizers",
+      "price": "$6.00",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-6",
+      "name": "Gỏi Cuốn Chả Giò",
+      "description": "Crispy egg roll spring rolls wrapped with vermicelli, lettuce, and mint, served with fish sauce.",
+      "category": "Appetizers",
+      "price": "$6.00",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-7",
+      "name": "Chả Giò (4 Pcs)",
+      "description": "Crispy Vietnamese pork and shrimp egg rolls served with lettuce, herbs, and fish sauce.",
+      "category": "Appetizers",
+      "price": "$7.00",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-8",
+      "name": "Chả Giò Chay (4 Pcs)",
+      "description": "Crispy vegetarian egg rolls served with lettuce, herbs, and sweet chili sauce.",
+      "category": "Appetizers",
+      "price": "$7.00",
+      "dietary": [
+        "Vegetarian",
+        "Vegan",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-9",
+      "name": "Bánh Xèo",
+      "description": "Crispy Vietnamese turmeric rice crepe filled with shrimp, pork, bean sprouts, and mung beans, served with fresh herbs and fish sauce.",
+      "category": "Appetizers",
+      "price": "$12.00",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-10",
+      "name": "Bánh Khọt",
+      "description": "Mini crispy coconut-rice pancakes topped with shrimp, served with fresh herbs and sweet fish sauce.",
+      "category": "Appetizers",
+      "price": "$11.00",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-11",
+      "name": "Gỏi Gà",
+      "description": "Traditional shredded chicken cabbage salad with carrots, onions, mint, peanuts, and tangy house dressing.",
+      "category": "Appetizers",
+      "price": "$10.00",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-12",
+      "name": "Gỏi Tôm Thịt",
+      "description": "Shrimp and pork lotus root or cabbage salad tossed with herbs, fried shallots, peanuts, and fish sauce dressing.",
+      "category": "Appetizers",
+      "price": "$12.00",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-13",
+      "name": "Phở Tái Chén",
+      "description": "Side bowl of rare beef pho soup with broth and noodles.",
+      "category": "Appetizers",
+      "price": "$5.00",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-14",
+      "name": "Chén Bánh Mì Không",
+      "description": "Extra plain crispy Vietnamese baguette.",
+      "category": "Appetizers",
+      "price": "$1.50",
+      "dietary": [
+        "Vegetarian",
+        "Vegan",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-15",
+      "name": "Trứng Ốp La",
+      "description": "Side order of sunny-side up fried eggs.",
+      "category": "Appetizers",
+      "price": "$2.00",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-16",
+      "name": "Bánh Mì Đặc Biệt",
+      "description": "Special combination Vietnamese sandwich with assorted cold cuts, butter, pate, cucumber, cilantro, jalapeño, and pickled vegetables.",
+      "category": "Entrees",
+      "price": "$5.50",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-17",
+      "name": "Bánh Mì Chả Lụa",
+      "description": "Vietnamese ham sandwich with butter, pate, cucumber, cilantro, jalapeño, and pickled vegetables.",
+      "category": "Entrees",
+      "price": "$5.50",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-18",
+      "name": "Bánh Mì Thịt Nướng",
+      "description": "Grilled pork sandwich with butter, pate, cucumber, cilantro, jalapeño, and pickled vegetables.",
+      "category": "Entrees",
+      "price": "$5.50",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-19",
+      "name": "Bánh Mì Gà Nướng",
+      "description": "Grilled chicken sandwich with butter, pate, cucumber, cilantro, jalapeño, and pickled vegetables.",
+      "category": "Entrees",
+      "price": "$5.50",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-20",
+      "name": "Bánh Mì Bò Nướng",
+      "description": "Grilled beef sandwich with butter, pate, cucumber, cilantro, jalapeño, and pickled vegetables.",
+      "category": "Entrees",
+      "price": "$5.50",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-21",
+      "name": "Bánh Mì Xíu Mại",
+      "description": "Vietnamese meatballs sandwich with tomato-based sauce, cucumber, cilantro, jalapeño, and pickled vegetables.",
+      "category": "Entrees",
+      "price": "$5.50",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-22",
+      "name": "Bánh Mì Chảo",
+      "description": "Sizzling skillet with sunny-side-up eggs, pate, meatballs, Chinese sausage, and onions, served with a crispy baguette.",
+      "category": "Entrees",
+      "price": "$9.50",
+      "dietary": []
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-23",
+      "name": "Cơm Tấm Sườn Bì Chả",
+      "description": "Broken rice served with grilled pork chop, shredded pork skin, steamed egg meatloaf, fish sauce, and pickled vegetables.",
+      "category": "Entrees",
+      "price": "$10.50",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-24",
+      "name": "Cơm Tấm Sườn Nướng",
+      "description": "Broken rice served with grilled pork chop, fish sauce, and pickled vegetables.",
+      "category": "Entrees",
+      "price": "$9.50",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-25",
+      "name": "Cơm Gà Nướng",
+      "description": "Broken rice served with grilled lemongrass chicken, fish sauce, and pickled vegetables.",
+      "category": "Entrees",
+      "price": "$9.50",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-26",
+      "name": "Cơm Bò Nướng",
+      "description": "Broken rice served with grilled beef, fish sauce, and pickled vegetables.",
+      "category": "Entrees",
+      "price": "$9.50",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-27",
+      "name": "Bún Thịt Nướng Chả Giò",
+      "description": "Vermicelli noodle bowl with grilled pork and egg rolls, fresh herbs, bean sprouts, peanuts, and fish sauce.",
+      "category": "Entrees",
+      "price": "$9.50",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-28",
+      "name": "Bún Gà Nướng Chả Giò",
+      "description": "Vermicelli noodle bowl with grilled chicken and egg rolls, fresh herbs, bean sprouts, peanuts, and fish sauce.",
+      "category": "Entrees",
+      "price": "$9.50",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-29",
+      "name": "Bún Chả Giò",
+      "description": "Vermicelli noodle bowl with pork egg rolls, fresh herbs, bean sprouts, peanuts, and fish sauce.",
+      "category": "Entrees",
+      "price": "$9.00",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-30",
+      "name": "Vietnamese Iced Coffee with Condensed Milk",
+      "description": "Strong drip-brewed Vietnamese dark roast coffee mixed with sweet condensed milk, served over ice.",
+      "category": "Drinks",
+      "price": "$4.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-31",
+      "name": "Vietnamese Hot Coffee with Condensed Milk",
+      "description": "Strong drip-brewed Vietnamese dark roast coffee mixed with sweet condensed milk, served hot.",
+      "category": "Drinks",
+      "price": "$4.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-32",
+      "name": "Vietnamese Iced Black Coffee",
+      "description": "Strong drip-brewed Vietnamese dark roast coffee served black over ice.",
+      "category": "Drinks",
+      "price": "$4.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-33",
+      "name": "Fresh Young Coconut Juice",
+      "description": "Fresh coconut water served straight from a young coconut with fresh coconut meat.",
+      "category": "Drinks",
+      "price": "$5.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-34",
+      "name": "Fresh Squeezed Pennywort Drink",
+      "description": "Healthy and refreshing freshly blended pennywort leaf juice (Rau Ma).",
+      "category": "Drinks",
+      "price": "$4.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-35",
+      "name": "Pennywort with Mung Bean",
+      "description": "Blended fresh pennywort drink mixed with sweet mashed mung bean paste.",
+      "category": "Drinks",
+      "price": "$5.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-36",
+      "name": "Fresh Squeezed Orange Juice",
+      "description": "100% fresh squeezed sweet orange juice.",
+      "category": "Drinks",
+      "price": "$5.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-37",
+      "name": "Salted Lemonade",
+      "description": "Traditional Vietnamese salted preserved lemon mixed with sugar and water over ice (Nuoc Chanh Muoi).",
+      "category": "Drinks",
+      "price": "$4.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-38",
+      "name": "Fresh Limeade",
+      "description": "Freshly squeezed lime juice with sugar and water over ice (Nuoc Chanh Tuoi).",
+      "category": "Drinks",
+      "price": "$4.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-39",
+      "name": "Soy Milk",
+      "description": "Sweetened homemade soybean milk, served hot or cold.",
+      "category": "Drinks",
+      "price": "$3.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-40",
+      "name": "Grass Jelly Drink",
+      "description": "Refreshing herbal grass jelly in sweet syrup with crushed ice.",
+      "category": "Drinks",
+      "price": "$4.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-41",
+      "name": "Longan Drink",
+      "description": "Sweet herbal drink infused with fresh longan fruit.",
+      "category": "Drinks",
+      "price": "$4.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-42",
+      "name": "Three Color Dessert Drink",
+      "description": "Traditional Vietnamese sweet dessert drink (Che Ba Mau) with mung beans, red beans, pandan jelly, and coconut milk.",
+      "category": "Drinks",
+      "price": "$5.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-43",
+      "name": "Thai Iced Tea",
+      "description": "Brewed Thai black tea spiced with aromatics, sweetened, and topped with half-and-half.",
+      "category": "Drinks",
+      "price": "$4.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-44",
+      "name": "Jasmine Hot Tea",
+      "description": "Fragrant Chinese jasmine green tea served hot in a cup or pot.",
+      "category": "Drinks",
+      "price": "$2.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-45",
+      "name": "Artichoke Tea",
+      "description": "Traditional cooling Vietnamese artichoke herbal tea served iced or hot.",
+      "category": "Drinks",
+      "price": "$3.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-46",
+      "name": "Saigon Lager Beer",
+      "description": "Vietnamese bottled beer (Bia Saigon).",
+      "category": "Drinks",
+      "price": "$5.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-47",
+      "name": "Heineken Beer",
+      "description": "Imported European pale lager.",
+      "category": "Drinks",
+      "price": "$5.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-48",
+      "name": "Budweiser Beer",
+      "description": "American-style pale lager.",
+      "category": "Drinks",
+      "price": "$4.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-49",
+      "name": "Coca-Cola",
+      "description": "Classic fountain or canned cola soda.",
+      "category": "Drinks",
+      "price": "$2.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-50",
+      "name": "Diet Coke",
+      "description": "Low-calorie cola soda.",
+      "category": "Drinks",
+      "price": "$2.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-51",
+      "name": "Sprite",
+      "description": "Lemon-lime flavored carbonated soft drink.",
+      "category": "Drinks",
+      "price": "$2.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "banh-mi-hoa-duc-houston-item-52",
+      "name": "Bottled Water",
+      "description": "Purified drinking water bottle.",
+      "category": "Drinks",
+      "price": "$2.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    }
+  ]
+}

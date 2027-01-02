@@ -1,0 +1,920 @@
+{
+  "id": "tan-tan-houston",
+  "name": "Tan Tan",
+  "menu": [
+    {
+      "id": "tan-tan-houston-item-1",
+      "name": "Egg Roll",
+      "description": "Crispy rolled pastry filled with seasoned pork and vegetables.",
+      "category": "Appetizers",
+      "price": "$2.50",
+      "dietary": []
+    },
+    {
+      "id": "tan-tan-houston-item-2",
+      "name": "Spring Roll",
+      "description": "Fresh rice paper roll filled with shrimp, pork, vermicelli, and herbs.",
+      "category": "Appetizers",
+      "price": "$2.50",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-3",
+      "name": "Shrimp Spring Roll",
+      "description": "Fresh rice paper roll filled with plump shrimp, rice noodles, and fresh greens.",
+      "category": "Appetizers",
+      "price": "$3.00",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-4",
+      "name": "Grilled Pork Spring Roll",
+      "description": "Rice paper roll filled with savory grilled pork and herbs.",
+      "category": "Appetizers",
+      "price": "$3.00",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-5",
+      "name": "Fried Wonton",
+      "description": "Crispy fried wonton wrappers stuffed with seasoned pork.",
+      "category": "Appetizers",
+      "price": "$6.50",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-6",
+      "name": "Pot Stickers",
+      "description": "Pan-fried dumplings filled with pork and vegetables.",
+      "category": "Appetizers",
+      "price": "$7.50",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-7",
+      "name": "Steamed Dumplings",
+      "description": "Soft steamed dumplings stuffed with savory meat and vegetables.",
+      "category": "Appetizers",
+      "price": "$7.50",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-8",
+      "name": "Fried Shrimp Dumplings",
+      "description": "Crispy fried dumplings with a flavorful shrimp filling.",
+      "category": "Appetizers",
+      "price": "$8.50",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-9",
+      "name": "Crispy Chicken Wings",
+      "description": "Deep-fried chicken wings tossed in house seasoning.",
+      "category": "Appetizers",
+      "price": "$9.50",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free",
+        "Keto",
+        "Paleo"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-10",
+      "name": "Spicy Chicken Wings",
+      "description": "Crispy chicken wings tossed in a spicy chili glaze.",
+      "category": "Appetizers",
+      "price": "$10.50",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free",
+        "Keto",
+        "Paleo"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-11",
+      "name": "Salt & Pepper Calamari",
+      "description": "Lightly battered calamari tossed with jalapeños, onions, and salt and pepper.",
+      "category": "Appetizers",
+      "price": "$11.50",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-12",
+      "name": "Salt & Pepper Shrimp",
+      "description": "Crispy whole shrimp tossed with fresh garlic, onions, and chili peppers.",
+      "category": "Appetizers",
+      "price": "$12.50",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-13",
+      "name": "Barbecue Pork",
+      "description": "Sliced Chinese-style sweet and savory roasted barbecue pork.",
+      "category": "Appetizers",
+      "price": "$9.50",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-14",
+      "name": "Jellyfish Salad",
+      "description": "Crunchy jellyfish strips tossed in a tangy sesame dressing.",
+      "category": "Appetizers",
+      "price": "$10.50",
+      "dietary": [
+        "Gluten-Free",
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-15",
+      "name": "Chicken Salad",
+      "description": "Shredded chicken breast tossed with cabbage, carrots, herbs, and house vinaigrette.",
+      "category": "Appetizers",
+      "price": "$9.50",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-16",
+      "name": "Shrimp Salad",
+      "description": "Boiled shrimp served over a bed of fresh mixed greens and herbs.",
+      "category": "Appetizers",
+      "price": "$10.50",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-17",
+      "name": "Beef Salad",
+      "description": "Sliced beef tossed with onions, lemongrass, and lime dressing.",
+      "category": "Appetizers",
+      "price": "$10.50",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-18",
+      "name": "Hot & Sour Soup",
+      "description": "Traditional thick soup with tofu, bamboo shoots, mushrooms, and egg in a spicy broth.",
+      "category": "Appetizers",
+      "price": "$4.50",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-19",
+      "name": "Wonton Soup",
+      "description": "Clear broth with pork-stuffed wontons, scallions, and cilantro.",
+      "category": "Appetizers",
+      "price": "$4.50",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-20",
+      "name": "Egg Drop Soup",
+      "description": "Classic silky broth swirled with beaten eggs.",
+      "category": "Appetizers",
+      "price": "$4.00",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-21",
+      "name": "Seafood Tofu Soup",
+      "description": "Rich broth loaded with soft tofu, shrimp, squid, and vegetables.",
+      "category": "Appetizers",
+      "price": "$8.50",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-22",
+      "name": "Steamed Rice",
+      "description": "Bowl of plain steamed white jasmine rice.",
+      "category": "Appetizers",
+      "price": "$2.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-23",
+      "name": "Fried Rice",
+      "description": "Wok-tossed rice with egg, peas, carrots, and scallions.",
+      "category": "Appetizers",
+      "price": "$4.00",
+      "dietary": [
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-24",
+      "name": "Crispy Tofu",
+      "description": "Deep-fried tofu cubes served with a side of dipping sauce.",
+      "category": "Appetizers",
+      "price": "$6.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-25",
+      "name": "French Fries",
+      "description": "Crispy golden french fries.",
+      "category": "Appetizers",
+      "price": "$3.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-26",
+      "name": "Bò Lắc (Shaking Beef)",
+      "description": "Tender cubes of beef sautéed with garlic, onions, and bell peppers, served over lettuce.",
+      "category": "Entrees",
+      "price": "$16.95",
+      "dietary": [
+        "Dairy-Free",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-27",
+      "name": "Grilled Pork Chop (Sườn Nướng)",
+      "description": "Marinated pork chop charbroiled and served with steamed rice and fish sauce.",
+      "category": "Entrees",
+      "price": "$13.95",
+      "dietary": [
+        "Dairy-Free",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-28",
+      "name": "Grilled Chicken (Gà Nướng)",
+      "description": "Juicy chicken pieces marinated in lemongrass and spices, grilled to perfection.",
+      "category": "Entrees",
+      "price": "$13.95",
+      "dietary": [
+        "Dairy-Free",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-29",
+      "name": "Crispy Skin Chicken (Gà Da Giòn)",
+      "description": "Half chicken with golden, ultra-crispy skin served with seasoned fried rice.",
+      "category": "Entrees",
+      "price": "$15.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-30",
+      "name": "Salt & Pepper Shrimp (Tôm Rang Mối)",
+      "description": "Jumbo shrimp lightly battered and tossed with jalapeños, onions, and garlic.",
+      "category": "Entrees",
+      "price": "$17.95",
+      "dietary": [
+        "Dairy-Free",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-31",
+      "name": "Salt & Pepper Squid (Mực Rang Mối)",
+      "description": "Tender squid pieces fried crisp and tossed in a savory salt and pepper blend.",
+      "category": "Entrees",
+      "price": "$17.95",
+      "dietary": [
+        "Dairy-Free",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-32",
+      "name": "Seafood Pan-Fried Noodles (Mì Xào Giòn Hải Sản)",
+      "description": "Crispy egg noodles topped with shrimp, squid, imitation crab, and mixed vegetables in a rich gravy.",
+      "category": "Entrees",
+      "price": "$16.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-33",
+      "name": "Beef Chow Fun (Phở Xào Bò)",
+      "description": "Wide flat rice noodles stir-fried with sliced beef, bean sprouts, and green onions.",
+      "category": "Entrees",
+      "price": "$15.95",
+      "dietary": [
+        "Dairy-Free",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-34",
+      "name": "Singapore Rice Noodles (Hủ Tiếu Xào Singapore)",
+      "description": "Thin rice vermicelli stir-fried with curry powder, shrimp, BBQ pork, and vegetables.",
+      "category": "Entrees",
+      "price": "$15.95",
+      "dietary": [
+        "Dairy-Free",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-35",
+      "name": "Combination Fried Rice (Cơm Chiên Thập Cẩm)",
+      "description": "Classic fried rice tossed with shrimp, Chinese sausage, BBQ pork, eggs, and peas.",
+      "category": "Entrees",
+      "price": "$14.95",
+      "dietary": [
+        "Dairy-Free",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-36",
+      "name": "Salted Fish & Chicken Fried Rice (Cơm Chiên Cá Mặn)",
+      "description": "Fragrant fried rice wok-tossed with pungent salted fish and diced chicken.",
+      "category": "Entrees",
+      "price": "$15.95",
+      "dietary": [
+        "Dairy-Free",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-37",
+      "name": "Lemongrass Beef (Bò Xào Sả Ớt)",
+      "description": "Sliced beef sautéed with spicy lemongrass, chili peppers, and onions.",
+      "category": "Entrees",
+      "price": "$15.95",
+      "dietary": [
+        "Dairy-Free",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-38",
+      "name": "Lemongrass Chicken (Gà Xào Sả Ớt)",
+      "description": "Tender chicken pieces sautéed with aromatic lemongrass and chili.",
+      "category": "Entrees",
+      "price": "$14.95",
+      "dietary": [
+        "Dairy-Free",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-39",
+      "name": "Tofu with Mixed Vegetables (Đậu Hũ Xào Thập Cẩm)",
+      "description": "Fried tofu and assorted fresh vegetables stir-fried in a light garlic sauce.",
+      "category": "Entrees",
+      "price": "$13.95",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-40",
+      "name": "Bánh Mì Thịt Nguội (Vietnamese Ham Sandwich)",
+      "description": "Traditional baguette filled with assorted cold cuts, pate, mayonnaise, pickled daikon, carrot, and cilantro.",
+      "category": "Entrees",
+      "price": "$6.50",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-41",
+      "name": "Bánh Mì Gà Nướng (Grilled Chicken Sandwich)",
+      "description": "Baguette stuffed with grilled lemongrass chicken, fresh herbs, pickled vegetables, and house sauce.",
+      "category": "Entrees",
+      "price": "$6.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-42",
+      "name": "Bánh Mì Bò Nướng (Grilled Beef Sandwich)",
+      "description": "Baguette filled with seasoned grilled beef, cucumber, jalapeños, cilantro, and pickled veggies.",
+      "category": "Entrees",
+      "price": "$7.50",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-43",
+      "name": "Sweet & Sour Pork (Sủi Cảo Xào Chua Ngọt)",
+      "description": "Crispy pork chunks tossed with bell peppers, onions, pineapple, and sweet and sour sauce.",
+      "category": "Entrees",
+      "price": "$15.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-44",
+      "name": "Beef with Broccoli (Bông Cải Xào Bò)",
+      "description": "Tender beef slices and fresh broccoli florets wok-tossed in a savory brown sauce.",
+      "category": "Entrees",
+      "price": "$15.95",
+      "dietary": [
+        "Dairy-Free",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-45",
+      "name": "Chicken with Broccoli (Bông Cải Xào Gà)",
+      "description": "Sliced chicken breast and fresh broccoli sautéed in a light garlic soy sauce.",
+      "category": "Entrees",
+      "price": "$14.95",
+      "dietary": [
+        "Dairy-Free",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-46",
+      "name": "Tan Tan Special Lo Mein (Mì Xào Mềm Đặc Biệt)",
+      "description": "Soft egg noodles stir-fried with shrimp, beef, chicken, and assorted vegetables.",
+      "category": "Entrees",
+      "price": "$16.50",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-47",
+      "name": "Pad Thai",
+      "description": "Rice noodles stir-fried with shrimp, chicken, eggs, bean sprouts, crushed peanuts, and tangy tamarind sauce.",
+      "category": "Entrees",
+      "price": "$15.95",
+      "dietary": [
+        "Dairy-Free",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-48",
+      "name": "Vietnamese Iced Coffee with Condensed Milk",
+      "description": "Strong drip dark roast Vietnamese coffee served over ice with sweetened condensed milk.",
+      "category": "Drinks",
+      "price": "$4.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-49",
+      "name": "Vietnamese Hot Coffee with Condensed Milk",
+      "description": "Strong drip dark roast Vietnamese coffee mixed with sweetened condensed milk served hot.",
+      "category": "Drinks",
+      "price": "$4.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-50",
+      "name": "Vietnamese Iced Black Coffee",
+      "description": "Strong drip dark roast Vietnamese coffee served over ice without milk.",
+      "category": "Drinks",
+      "price": "$4.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-51",
+      "name": "Fresh Young Coconut Juice",
+      "description": "Whole fresh young coconut served with its natural juice and tender coconut meat.",
+      "category": "Drinks",
+      "price": "$5.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-52",
+      "name": "Fresh Squeezed Pennywort Drink",
+      "description": "Freshly extracted pennywort herbal juice, lightly sweetened.",
+      "category": "Drinks",
+      "price": "$4.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-53",
+      "name": "Preserved Lemon Drink (Soda Chối Muối)",
+      "description": "Salty preserved lemon mixed with club soda, sugar, and ice.",
+      "category": "Drinks",
+      "price": "$4.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-54",
+      "name": "Fresh Squeezed Orange Juice",
+      "description": "Freshly squeezed sweet oranges.",
+      "category": "Drinks",
+      "price": "$5.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-55",
+      "name": "Soy Bean Milk (Homemade)",
+      "description": "Freshly prepared homemade sweetened soybean milk, served warm or iced.",
+      "category": "Drinks",
+      "price": "$3.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-56",
+      "name": "Jasmine Hot Tea",
+      "description": "Pot of traditional fragrant jasmine loose-leaf hot tea.",
+      "category": "Drinks",
+      "price": "$2.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-57",
+      "name": "Iced Tea",
+      "description": "Freshly brewed iced black tea.",
+      "category": "Drinks",
+      "price": "$2.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-58",
+      "name": "Thai Iced Tea",
+      "description": "Sweetened Thai black tea spiced with herbs and blended with half-and-half.",
+      "category": "Drinks",
+      "price": "$4.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-59",
+      "name": "Soft Drinks (Coke, Diet Coke, Sprite)",
+      "description": "Choice of fountain or canned carbonated soft drinks.",
+      "category": "Drinks",
+      "price": "$2.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-60",
+      "name": "Lemonade",
+      "description": "Freshly made tart and sweet lemonade served over ice.",
+      "category": "Drinks",
+      "price": "$3.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-61",
+      "name": "Saigon Beer (Vietnamese Lager)",
+      "description": "Imported Vietnamese lager beer.",
+      "category": "Drinks",
+      "price": "$5.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-62",
+      "name": "333 Beer",
+      "description": "Traditional Vietnamese export beer.",
+      "category": "Drinks",
+      "price": "$5.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-63",
+      "name": "Heineken",
+      "description": "European pale lager.",
+      "category": "Drinks",
+      "price": "$5.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-64",
+      "name": "Corona",
+      "description": "Mexican pale lager served with a lime wedge.",
+      "category": "Drinks",
+      "price": "$5.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-65",
+      "name": "Budweiser",
+      "description": "American-style pale lager.",
+      "category": "Drinks",
+      "price": "$4.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-66",
+      "name": "Bud Light",
+      "description": "Light American-style lager.",
+      "category": "Drinks",
+      "price": "$4.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-67",
+      "name": "Plum Wine",
+      "description": "Sweet and fruity traditional Asian plum wine.",
+      "category": "Drinks",
+      "price": "$6.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-68",
+      "name": "Bánh Mì Sữa Đặc",
+      "description": "Sweet condensed milk spread over toasted Vietnamese baguette.",
+      "category": "Desserts",
+      "price": "$3.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-69",
+      "name": "Bánh Bò Nướng",
+      "description": "Traditional Vietnamese honeycomb cake with a spongy, chewy texture and pandan flavor.",
+      "category": "Desserts",
+      "price": "$4.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-70",
+      "name": "Chè Ba Màu",
+      "description": "Tri-color dessert with mung bean paste, red beans, pandan jelly, and coconut milk over crushed ice.",
+      "category": "Desserts",
+      "price": "$5.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-71",
+      "name": "Chè Thái",
+      "description": "Thai-style fruit cocktail dessert with jackfruit, palm seeds, jellies, and coconut milk.",
+      "category": "Desserts",
+      "price": "$5.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-72",
+      "name": "Chè Đậu Xanh",
+      "description": "Sweet mung bean soup served warm or cold with coconut milk.",
+      "category": "Desserts",
+      "price": "$4.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-73",
+      "name": "Chè Trôi Nước",
+      "description": "Glutinous rice balls filled with sweet mung bean paste, served in a warm ginger-infused syrup with sesame seeds.",
+      "category": "Desserts",
+      "price": "$5.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-74",
+      "name": "Rau Câu Dừa",
+      "description": "Refreshing young coconut jelly dessert.",
+      "category": "Desserts",
+      "price": "$4.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-75",
+      "name": "Flan Caramel",
+      "description": "Vietnamese-style creamy caramel custard egg pudding.",
+      "category": "Desserts",
+      "price": "$4.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-76",
+      "name": "Sinh Tố Bơ",
+      "description": "Rich and creamy fresh avocado smoothie blended with condensed milk.",
+      "category": "Desserts",
+      "price": "$5.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-77",
+      "name": "Sinh Tố Mít",
+      "description": "Blended fresh jackfruit smoothie with condensed milk.",
+      "category": "Desserts",
+      "price": "$5.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-78",
+      "name": "Sinh Tố Mãng Cầu",
+      "description": "Soursop smoothie with a sweet and tangy tropical flavor.",
+      "category": "Desserts",
+      "price": "$5.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-79",
+      "name": "Sinh Tố Xoài",
+      "description": "Fresh ripe mango smoothie blended with ice and sweet milk.",
+      "category": "Desserts",
+      "price": "$5.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "tan-tan-houston-item-80",
+      "name": "Nước Dừa Tươi",
+      "description": "Fresh young green coconut juice served in the shell with fresh pulp.",
+      "category": "Desserts",
+      "price": "$4.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Halal"
+      ]
+    }
+  ]
+}

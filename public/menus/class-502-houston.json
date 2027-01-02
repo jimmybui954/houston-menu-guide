@@ -1,0 +1,763 @@
+{
+  "id": "class-502-houston",
+  "name": "Class 502",
+  "menu": [
+    {
+      "id": "class-502-houston-item-1",
+      "name": "Tequeños",
+      "description": "Venezuelan cheese sticks wrapped in wheat dough and fried until golden brown.",
+      "category": "Appetizers",
+      "price": "$8.99",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-2",
+      "name": "Empanada de Carne Desmechada",
+      "description": "Crispy cornmeal turnover filled with shredded beef.",
+      "category": "Appetizers",
+      "price": "$3.50",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-3",
+      "name": "Empanada de Pollo",
+      "description": "Crispy cornmeal turnover filled with seasoned shredded chicken.",
+      "category": "Appetizers",
+      "price": "$3.50",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-4",
+      "name": "Empanada de Queso",
+      "description": "Crispy cornmeal turnover filled with white cheese.",
+      "category": "Appetizers",
+      "price": "$3.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-5",
+      "name": "Empanada Pabellón",
+      "description": "Crispy cornmeal turnover filled with shredded beef, black beans, sweet plantains, and white cheese.",
+      "category": "Appetizers",
+      "price": "$4.00",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-6",
+      "name": "Empanada Cazón",
+      "description": "Crispy cornmeal turnover filled with seasoned shredded shark fish.",
+      "category": "Appetizers",
+      "price": "$4.00",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-7",
+      "name": "Empanada Domino",
+      "description": "Crispy cornmeal turnover filled with black beans and white cheese.",
+      "category": "Appetizers",
+      "price": "$3.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-8",
+      "name": "Arepitas con Nata y Queso",
+      "description": "Mini fried cornmeal discs served with Venezuelan cream and fresh white cheese.",
+      "category": "Appetizers",
+      "price": "$7.99",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-9",
+      "name": "Tostones con Guasacaca y Queso",
+      "description": "Twice-fried green plantains topped with traditional Venezuelan guasacaca sauce and white cheese.",
+      "category": "Appetizers",
+      "price": "$8.99",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-10",
+      "name": "Yuca Frita",
+      "description": "Crispy fried cassava root served with house special sauce.",
+      "category": "Appetizers",
+      "price": "$7.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-11",
+      "name": "Mandocas",
+      "description": "Traditional ring-shaped fried cornmeal pastries made with ripe plantains, sweet corn, and panela cheese.",
+      "category": "Appetizers",
+      "price": "$6.99",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-12",
+      "name": "Sopa de Res",
+      "description": "Traditional beef soup loaded with corn, potatoes, carrots, and yucca.",
+      "category": "Appetizers",
+      "price": "$9.99",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-13",
+      "name": "Sopa de Pollo",
+      "description": "Hearty chicken soup with vegetables and noodles.",
+      "category": "Appetizers",
+      "price": "$8.99",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-14",
+      "name": "Crema de Pisca Andina",
+      "description": "Traditional Andean chicken and potato broth infused with cilantro, milk, and eggs.",
+      "category": "Appetizers",
+      "price": "$7.99",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-15",
+      "name": "Ensalada Class 502",
+      "description": "Mixed greens, cherry tomatoes, cucumbers, avocado, and palm hearts tossed in a house vinaigrette.",
+      "category": "Appetizers",
+      "price": "$9.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-16",
+      "name": "Ensalada de Pollo",
+      "description": "Grilled chicken breast over mixed greens with tomatoes, corn, black beans, and queso fresco.",
+      "category": "Appetizers",
+      "price": "$12.50",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-17",
+      "name": "Caraotas Negras",
+      "description": "Traditional Venezuelan seasoned black beans.",
+      "category": "Appetizers",
+      "price": "$4.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-18",
+      "name": "Arroz Blanco",
+      "description": "Fluffy white rice.",
+      "category": "Appetizers",
+      "price": "$3.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-19",
+      "name": "Tajadas",
+      "description": "Sweet fried ripe plantains.",
+      "category": "Appetizers",
+      "price": "$4.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-20",
+      "name": "Queso Llanero",
+      "description": "Traditional Venezuelan salty white cheese.",
+      "category": "Appetizers",
+      "price": "$4.00",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-21",
+      "name": "Nata",
+      "description": "Venezuelan style table cream.",
+      "category": "Appetizers",
+      "price": "$3.00",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-22",
+      "name": "Aguacate",
+      "description": "Fresh sliced avocado.",
+      "category": "Appetizers",
+      "price": "$4.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Keto",
+        "Paleo"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-23",
+      "name": "Arepa Asada",
+      "description": "Plain grilled cornmeal arepa.",
+      "category": "Appetizers",
+      "price": "$3.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-24",
+      "name": "Matcha Mille Crepe Cake",
+      "description": "Thin handmade crepe layers filled with delicate matcha pastry cream.",
+      "category": "Desserts",
+      "price": "$7.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-25",
+      "name": "Mango Mille Crepe Cake",
+      "description": "Delicate layers of crepes with fresh mango puree and light cream.",
+      "category": "Desserts",
+      "price": "$7.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-26",
+      "name": "Durian Mille Crepe Cake",
+      "description": "Crepe layers filled with rich, authentic D24 durian cream.",
+      "category": "Desserts",
+      "price": "$8.25",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-27",
+      "name": "Earl Grey Mille Crepe Cake",
+      "description": "Fragrant Earl Grey tea-infused cream layered between thin crepes.",
+      "category": "Desserts",
+      "price": "$7.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-28",
+      "name": "Tiramisu Crepe Cake",
+      "description": "Classic Italian tiramisu flavors combined with delicate crepe layers.",
+      "category": "Desserts",
+      "price": "$7.75",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-29",
+      "name": "Oreo Chocolate Crepe Cake",
+      "description": "Chocolate crepes layered with crushed Oreo cookies and sweet cream.",
+      "category": "Desserts",
+      "price": "$7.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-30",
+      "name": "Mango Pomelo Sago",
+      "description": "Sweet mango soup with fresh mango chunks, pomelo sacs, and sago pearls in coconut milk.",
+      "category": "Desserts",
+      "price": "$6.75",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-31",
+      "name": "Black Sesame Soup with Glutinous Rice Balls",
+      "description": "Warm, traditional ground black sesame sweet soup served with peanut-filled tangyuan.",
+      "category": "Desserts",
+      "price": "$6.25",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-32",
+      "name": "Red Bean Soup with Lotus Seed",
+      "description": "Slow-cooked sweet red bean soup infused with dried tangerine peel and lotus seeds.",
+      "category": "Desserts",
+      "price": "$5.75",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-33",
+      "name": "Taro and Sago Coconut Milk",
+      "description": "Rich coconut milk base filled with soft taro chunks and chewy sago pearls.",
+      "category": "Desserts",
+      "price": "$6.25",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-34",
+      "name": "Grass Jelly Herbal Dessert",
+      "description": "Traditional herbal grass jelly served with toppings like boba, red beans, and cream.",
+      "category": "Desserts",
+      "price": "$6.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-35",
+      "name": "Matcha Snow Ice",
+      "description": "Fluffy shaved snow ice flavored with green tea, served with red beans and mochi.",
+      "category": "Desserts",
+      "price": "$8.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-36",
+      "name": "Mango Snow Ice",
+      "description": "Milk-based shaved snow topped with fresh mango chunks and condensed milk.",
+      "category": "Desserts",
+      "price": "$8.75",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-37",
+      "name": "Milk Tea Snow Ice",
+      "description": "Signature milk tea flavored shaved snow with boba and caramel drizzle.",
+      "category": "Desserts",
+      "price": "$8.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-38",
+      "name": "Durian Snow Ice",
+      "description": "Rich durian flavored shaved snow topped with fresh durian puree.",
+      "category": "Desserts",
+      "price": "$9.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-39",
+      "name": "Egg Pudding",
+      "description": "Smooth and creamy traditional Asian-style baked egg custard pudding.",
+      "category": "Desserts",
+      "price": "$4.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-40",
+      "name": "Matcha Panna Cotta",
+      "description": "Silky Italian cream dessert infused with premium Japanese matcha.",
+      "category": "Desserts",
+      "price": "$5.25",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-41",
+      "name": "Mango Panna Cotta",
+      "description": "Silky cream panna cotta topped with a fresh, vibrant mango glaze.",
+      "category": "Desserts",
+      "price": "$5.25",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-42",
+      "name": "Hong Kong Style Egg Waffle",
+      "description": "Crispy on the outside, chewy on the inside golden bubble waffle.",
+      "category": "Desserts",
+      "price": "$6.00",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-43",
+      "name": "Matcha Egg Waffle",
+      "description": "Bubble waffle made with a fragrant green tea batter.",
+      "category": "Desserts",
+      "price": "$6.75",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-44",
+      "name": "Chocolate Chip Egg Waffle",
+      "description": "Classic egg waffle studded with semi-sweet chocolate chips.",
+      "category": "Desserts",
+      "price": "$6.75",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-45",
+      "name": "Pork Sung and Salad Egg Waffle",
+      "description": "Savory egg waffle topped with dried pork floss and creamy salad dressing.",
+      "category": "Desserts",
+      "price": "$7.50",
+      "dietary": []
+    },
+    {
+      "id": "class-502-houston-item-46",
+      "name": "Taro Swiss Roll",
+      "description": "Soft sponge cake rolled with fresh taro-flavored whipped cream.",
+      "category": "Desserts",
+      "price": "$5.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-47",
+      "name": "Matcha Swiss Roll",
+      "description": "Green tea sponge cake rolled with light matcha cream filling.",
+      "category": "Desserts",
+      "price": "$5.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-48",
+      "name": "Mango Swiss Roll",
+      "description": "Light sponge cake filled with mango cream and fresh mango bits.",
+      "category": "Desserts",
+      "price": "$5.75",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-49",
+      "name": "Durian Puff",
+      "description": "Choux pastry shell filled with rich and creamy durian custard.",
+      "category": "Desserts",
+      "price": "$6.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-50",
+      "name": "Matcha Cream Puff",
+      "description": "Crispy crquelin pastry shell stuffed with sweet matcha cream.",
+      "category": "Desserts",
+      "price": "$5.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-51",
+      "name": "Vanilla Custard Cream Puff",
+      "description": "Traditional choux pastry filled with smooth vanilla bean custard.",
+      "category": "Desserts",
+      "price": "$5.00",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-52",
+      "name": "Taro Mochi",
+      "description": "Chewy glutinous rice cake wrapped around a sweet taro paste filling.",
+      "category": "Desserts",
+      "price": "$4.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-53",
+      "name": "Mango Mochi",
+      "description": "Soft mochi skin filled with fresh mango puree and cream.",
+      "category": "Desserts",
+      "price": "$4.75",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-54",
+      "name": "Red Bean Mochi",
+      "description": "Traditional chewy rice cake stuffed with sweetened red bean paste.",
+      "category": "Desserts",
+      "price": "$4.25",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-55",
+      "name": "Matcha Daifuku Mochi",
+      "description": "Mochi filled with green tea paste and a dusting of matcha powder.",
+      "category": "Desserts",
+      "price": "$4.75",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-56",
+      "name": "Honey Toast Box with Ice Cream",
+      "description": "Hollowed-out thick toast brick filled with honeyed bread cubes, topped with vanilla ice cream and fruit.",
+      "category": "Desserts",
+      "price": "$11.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-57",
+      "name": "Matcha Honey Toast Box",
+      "description": "Crispy toast cubes drizzled with matcha sauce, served with green tea ice cream.",
+      "category": "Desserts",
+      "price": "$12.00",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-58",
+      "name": "Chocolate Honey Toast Box",
+      "description": "Decadent honey toast filled with chocolate drizzle, cocoa powder, and chocolate ice cream.",
+      "category": "Desserts",
+      "price": "$12.00",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-59",
+      "name": "Mango Sago Crystal Jelly",
+      "description": "Clear konjac jelly dessert served with fresh mango sauce, chunks, and sago.",
+      "category": "Desserts",
+      "price": "$6.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-60",
+      "name": "Coconut Jelly with Fruit Cocktail",
+      "description": "Refreshing iced coconut water gelatin served with a medley of mixed fruits.",
+      "category": "Desserts",
+      "price": "$6.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-61",
+      "name": "Purple Rice Yogurt Dessert",
+      "description": "Thick and creamy drinkable yogurt layered with chewy sweet purple rice.",
+      "category": "Desserts",
+      "price": "$6.75",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-62",
+      "name": "Red Bean Coconut Milk Sago",
+      "description": "Sweet red beans and sago pearls simmered in a creamy coconut milk broth.",
+      "category": "Desserts",
+      "price": "$5.75",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-63",
+      "name": "Durian Sticky Rice",
+      "description": "Warm glutinous rice drizzled with sweet coconut cream and topped with fresh durian flesh.",
+      "category": "Desserts",
+      "price": "$8.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-64",
+      "name": "Mango Sticky Rice",
+      "description": "Traditional sweet sticky rice served with fresh sliced mango and coconut sauce.",
+      "category": "Desserts",
+      "price": "$7.75",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-65",
+      "name": "Taro Ball Herbal Jelly",
+      "description": "Herbal grass jelly served with chewy handmade taro balls, sweet potato balls, and boba.",
+      "category": "Desserts",
+      "price": "$7.25",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-66",
+      "name": "Sweet Potato Ball Herbal Jelly",
+      "description": "Chilled grass jelly topped with chewy orange sweet potato balls and pearls.",
+      "category": "Desserts",
+      "price": "$7.25",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-67",
+      "name": "Matcha Red Bean Ice Cream Sundae",
+      "description": "Matcha soft serve ice cream layered with sweetened red beans and crispy wafer sticks.",
+      "category": "Desserts",
+      "price": "$6.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "class-502-houston-item-68",
+      "name": "Mango Soft Serve Sundae",
+      "description": "Creamy mango flavored soft serve topped with fresh mango pieces and syrup.",
+      "category": "Desserts",
+      "price": "$6.75",
+      "dietary": [
+        "Vegetarian"
+      ]
+    }
+  ]
+}

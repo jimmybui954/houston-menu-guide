@@ -1,0 +1,1452 @@
+{
+  "id": "fu-fu-cafe-houston",
+  "name": "Fu Fu Cafe",
+  "menu": [
+    {
+      "id": "fu-fu-cafe-houston-item-1",
+      "name": "Fried Pork Spring Rolls (Cha Gio)",
+      "description": "Crispy fried spring rolls stuffed with pork and vegetables",
+      "category": "Appetizers",
+      "price": "$6.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-2",
+      "name": "Fresh Spring Rolls (Goi Cuon)",
+      "description": "Rice paper wrapped with shrimp, pork, vermicelli, and fresh herbs",
+      "category": "Appetizers",
+      "price": "$6.95",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-3",
+      "name": "Grilled Pork Spring Rolls",
+      "description": "Rice paper wrapped with grilled pork and fresh herbs",
+      "category": "Appetizers",
+      "price": "$6.95",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-4",
+      "name": "Pan-Fried Dumplings (Gyoza)",
+      "description": "Pan-fried pork and vegetable dumplings",
+      "category": "Appetizers",
+      "price": "$7.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-5",
+      "name": "Steamed Pork Dumplings",
+      "description": "Steamed pork dumplings served with dipping sauce",
+      "category": "Appetizers",
+      "price": "$7.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-6",
+      "name": "Fried Chicken Wings",
+      "description": "Crispy fried chicken wings tossed in house special sauce",
+      "category": "Appetizers",
+      "price": "$8.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-7",
+      "name": "Salt and Pepper Calamari",
+      "description": "Lightly battered calamari tossed with jalapeños, onions, and garlic",
+      "category": "Appetizers",
+      "price": "$9.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-8",
+      "name": "Papaya Salad with Shrimp",
+      "description": "Shredded green papaya, shrimp, herbs, crushed peanuts, and fish sauce dressing",
+      "category": "Appetizers",
+      "price": "$9.95",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-9",
+      "name": "Beef Salad (Goi Bo)",
+      "description": "Sliced beef tossed with mixed greens, onions, and lime dressing",
+      "category": "Appetizers",
+      "price": "$9.95",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-10",
+      "name": "Hot and Sour Soup",
+      "description": "Traditional soup with tofu, bamboo shoots, and mushrooms",
+      "category": "Appetizers",
+      "price": "$5.95",
+      "dietary": [
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-11",
+      "name": "Wonton Soup",
+      "description": "Pork and shrimp wontons in clear broth with scallions",
+      "category": "Appetizers",
+      "price": "$5.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-12",
+      "name": "Egg Drop Soup",
+      "description": "Silky beaten eggs in a savory chicken broth",
+      "category": "Appetizers",
+      "price": "$5.95",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-13",
+      "name": "Steamed White Rice",
+      "description": "Bowl of steamed jasmine rice",
+      "category": "Appetizers",
+      "price": "$2.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-14",
+      "name": "Steamed Brown Rice",
+      "description": "Bowl of steamed brown rice",
+      "category": "Appetizers",
+      "price": "$3.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-15",
+      "name": "Fried Rice Side",
+      "description": "Small side of egg fried rice",
+      "category": "Appetizers",
+      "price": "$4.50",
+      "dietary": [
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-16",
+      "name": "Stir-Fried Rice Noodle with Beef",
+      "description": "Wide rice noodles stir-fried with tender beef slices, bean sprouts, and scallions in a savory soy sauce.",
+      "category": "Entrees",
+      "price": "$12.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-17",
+      "name": "Stir-Fried Rice Noodle with Pork",
+      "description": "Wide rice noodles stir-fried with sliced pork, bean sprouts, and scallions.",
+      "category": "Entrees",
+      "price": "$12.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-18",
+      "name": "Stir-Fried Rice Noodle with Chicken",
+      "description": "Wide rice noodles stir-fried with sliced chicken breast, bean sprouts, and scallions.",
+      "category": "Entrees",
+      "price": "$12.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-19",
+      "name": "Stir-Fried Rice Noodle with Seafood",
+      "description": "Wide rice noodles stir-fried with a mix of shrimp, squid, imitation crab, and vegetables.",
+      "category": "Entrees",
+      "price": "$13.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-20",
+      "name": "Stir-Fried Rice Noodle with Vegetables",
+      "description": "Wide rice noodles stir-fried with assorted seasonal vegetables.",
+      "category": "Entrees",
+      "price": "$11.95",
+      "dietary": [
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-21",
+      "name": "Singapore Style Rice Noodle",
+      "description": "Thin rice vermicelli stir-fried with curry powder, shrimp, BBQ pork, bell peppers, onions, and bean sprouts.",
+      "category": "Entrees",
+      "price": "$13.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-22",
+      "name": "Beef Chow Fun in Soy Sauce",
+      "description": "Flat rice noodles tossed over high heat with beef slices, onions, and bean sprouts in dark soy sauce.",
+      "category": "Entrees",
+      "price": "$12.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-23",
+      "name": "Pan-Fried Crispy Noodles with Beef",
+      "description": "Crispy egg noodles topped with stir-fried beef and mixed vegetables in a rich brown gravy.",
+      "category": "Entrees",
+      "price": "$13.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-24",
+      "name": "Pan-Fried Crispy Noodles with Seafood",
+      "description": "Crispy egg noodles topped with assorted seafood and mixed vegetables in a rich white sauce.",
+      "category": "Entrees",
+      "price": "$14.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-25",
+      "name": "Pan-Fried Crispy Noodles with Combination",
+      "description": "Crispy egg noodles topped with chicken, beef, shrimp, and mixed vegetables in gravy.",
+      "category": "Entrees",
+      "price": "$14.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-26",
+      "name": "House Special Fried Rice",
+      "description": "Fried rice with shrimp, chicken, BBQ pork, eggs, peas, carrots, and green onions.",
+      "category": "Entrees",
+      "price": "$12.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-27",
+      "name": "Salted Fish and Chicken Fried Rice",
+      "description": "Fragrant fried rice tossed with diced chicken and savory salted fish bits.",
+      "category": "Entrees",
+      "price": "$13.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-28",
+      "name": "Yang Zhou Fried Rice",
+      "description": "Classic Chinese fried rice with shrimp, BBQ pork, eggs, and green onions.",
+      "category": "Entrees",
+      "price": "$12.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-29",
+      "name": "Beef Fried Rice",
+      "description": "Fried rice tossed with tender beef pieces, eggs, and onions.",
+      "category": "Entrees",
+      "price": "$11.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-30",
+      "name": "Chicken Fried Rice",
+      "description": "Fried rice tossed with diced chicken, eggs, and green onions.",
+      "category": "Entrees",
+      "price": "$11.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-31",
+      "name": "Shrimp Fried Rice",
+      "description": "Fried rice tossed with fresh shrimp, eggs, and green onions.",
+      "category": "Entrees",
+      "price": "$13.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-32",
+      "name": "Vegetable Fried Rice",
+      "description": "Fried rice mixed with diced seasonal vegetables and eggs.",
+      "category": "Entrees",
+      "price": "$11.00",
+      "dietary": [
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-33",
+      "name": "Taiwanese Style Pork Chop Rice",
+      "description": "Crispy fried pork chop served over steamed rice with pickled vegetables and savory sauce.",
+      "category": "Entrees",
+      "price": "$12.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-34",
+      "name": "Taiwanese Style Fried Chicken Leg Rice",
+      "description": "Crispy golden fried chicken leg served over steamed rice with pickled vegetables.",
+      "category": "Entrees",
+      "price": "$12.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-35",
+      "name": "Braised Pork Belly Rice",
+      "description": "Slow-braised tender pork belly in a savory soy-based sauce served over rice with hard-boiled egg.",
+      "category": "Entrees",
+      "price": "$12.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-36",
+      "name": "Hainanese Chicken Rice",
+      "description": "Poached tender chicken served with seasoned ginger rice and chili-ginger dipping sauce.",
+      "category": "Entrees",
+      "price": "$13.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-37",
+      "name": "Beef Stew Rice",
+      "description": "Slow-cooked tender beef chunks and carrots in a rich spiced broth served over steamed rice.",
+      "category": "Entrees",
+      "price": "$12.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-38",
+      "name": "Mapo Tofu with Rice",
+      "description": "Soft tofu and minced pork cooked in a spicy, numbing chili and Sichuan peppercorn sauce, served with rice.",
+      "category": "Entrees",
+      "price": "$11.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-39",
+      "name": "Tomato Beef Rice",
+      "description": "Stir-fried beef and fresh tomatoes in a sweet and savory tomato gravy served over steamed rice.",
+      "category": "Entrees",
+      "price": "$12.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-40",
+      "name": "Salt and Pepper Pork Chop",
+      "description": "Deep-fried pork chop chunks tossed with garlic, jalapeños, onions, and salt and pepper seasoning.",
+      "category": "Entrees",
+      "price": "$14.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-41",
+      "name": "Salt and Pepper Shrimp",
+      "description": "Shell-on crispy shrimp tossed with minced garlic, jalapeños, and pepper seasoning.",
+      "category": "Entrees",
+      "price": "$16.95",
+      "dietary": [
+        "Dairy-Free",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-42",
+      "name": "Beef with Broccoli",
+      "description": "Stir-fried sliced beef and fresh broccoli florets in a classic brown garlic sauce.",
+      "category": "Entrees",
+      "price": "$14.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-43",
+      "name": "Chicken with Broccoli",
+      "description": "Stir-fried sliced chicken breast and fresh broccoli florets in a light savory sauce.",
+      "category": "Entrees",
+      "price": "$13.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-44",
+      "name": "Mongolian Beef",
+      "description": "Sliced beef stir-fried with scallions and onions in a sweet, savory brown glaze.",
+      "category": "Entrees",
+      "price": "$15.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-45",
+      "name": "Kung Pao Chicken",
+      "description": "Diced chicken stir-fried with peanuts, chili peppers, and vegetables in a spicy Sichuan sauce.",
+      "category": "Entrees",
+      "price": "$13.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-46",
+      "name": "Sweet and Sour Pork",
+      "description": "Crispy battered pork tossed with bell peppers, onions, pineapple chunks, and sweet and sour sauce.",
+      "category": "Entrees",
+      "price": "$13.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-47",
+      "name": "Sweet and Sour Chicken",
+      "description": "Crispy battered chicken tossed with bell peppers, onions, pineapple chunks, and sweet and sour sauce.",
+      "category": "Entrees",
+      "price": "$13.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-48",
+      "name": "Fish Fillet with Corn Sauce",
+      "description": "Pan-seared white fish fillet topped with a creamy, sweet corn gravy.",
+      "category": "Entrees",
+      "price": "$15.95",
+      "dietary": []
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-49",
+      "name": "Beef Stew Noodle Soup",
+      "description": "Slow-cooked beef flank stew served in a rich herbal beef broth with wheat noodles.",
+      "category": "Entrees",
+      "price": "$12.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-50",
+      "name": "Wor Wonton Noodle Soup",
+      "description": "Pork and shrimp wontons, sliced chicken, BBQ pork, shrimp, and vegetables in a clear chicken broth.",
+      "category": "Entrees",
+      "price": "$13.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-51",
+      "name": "Seafood Noodle Soup",
+      "description": "Fresh assorted seafood and vegetables served in a savory hot broth with noodles.",
+      "category": "Entrees",
+      "price": "$13.95",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-52",
+      "name": "Grilled Pork Chop Sandwich",
+      "description": "Traditional Hong Kong style sandwich with a juicy grilled pork chop served between toasted buttered bread.",
+      "category": "Entrees",
+      "price": "$8.95",
+      "dietary": []
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-53",
+      "name": "Club Sandwich",
+      "description": "Classic multi-layer sandwich with chicken, bacon, lettuce, tomato, and mayo on toasted bread.",
+      "category": "Entrees",
+      "price": "$9.95",
+      "dietary": []
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-54",
+      "name": "Baked Seafood Rice with Cream Sauce",
+      "description": "Shrimp and squid over fried rice, topped with melted mozzarella cheese and creamy white sauce, baked until golden.",
+      "category": "Entrees",
+      "price": "$14.95",
+      "dietary": []
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-55",
+      "name": "Baked Pork Chop Rice with Tomato Sauce",
+      "description": "Crispy pork chop over fried rice, smothered in tangy tomato sauce and melted cheese, then baked.",
+      "category": "Entrees",
+      "price": "$14.95",
+      "dietary": []
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-56",
+      "name": "Iced Hong Kong Style Milk Tea",
+      "description": "Traditional strong black tea blended with evaporated milk and condensed milk, served over ice.",
+      "category": "Drinks",
+      "price": "$4.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-57",
+      "name": "Hot Hong Kong Style Milk Tea",
+      "description": "Traditional strong black tea blended with evaporated milk and condensed milk, served hot.",
+      "category": "Drinks",
+      "price": "$4.25",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-58",
+      "name": "Iced Milk Tea with Pearl",
+      "description": "Hong Kong style milk tea served over ice with chewy tapioca pearls.",
+      "category": "Drinks",
+      "price": "$5.25",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-59",
+      "name": "Iced Coffee with Condensed Milk",
+      "description": "Vietnamese or Hong Kong style dark roast iced coffee sweetened with thick condensed milk.",
+      "category": "Drinks",
+      "price": "$4.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-60",
+      "name": "Hot Coffee with Condensed Milk",
+      "description": "Dark roast hot coffee sweetened with rich condensed milk.",
+      "category": "Drinks",
+      "price": "$4.25",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-61",
+      "name": "Yuanyang (Coffee & Tea Mix)",
+      "description": "A popular Hong Kong beverage blending coffee and Hong Kong style milk tea, served iced.",
+      "category": "Drinks",
+      "price": "$4.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-62",
+      "name": "Hot Lemon Tea",
+      "description": "Fresh slices of lemon steeped in hot black tea.",
+      "category": "Drinks",
+      "price": "$4.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-63",
+      "name": "Iced Lemon Tea",
+      "description": "Fresh slices of lemon steeped in black tea, served over ice.",
+      "category": "Drinks",
+      "price": "$4.25",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-64",
+      "name": "Honey Citron Tea",
+      "description": "Sweet Korean-style citron marmalade mixed with honey and warm water.",
+      "category": "Drinks",
+      "price": "$4.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-65",
+      "name": "Fresh Soy Milk (Iced)",
+      "description": "Sweetened homemade fresh soybean milk served chilled.",
+      "category": "Drinks",
+      "price": "$3.75",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-66",
+      "name": "Fresh Soy Milk (Hot)",
+      "description": "Sweetened homemade fresh soybean milk served warm.",
+      "category": "Drinks",
+      "price": "$3.75",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-67",
+      "name": "Preserved Salted Lemon 7-Up",
+      "description": "Traditional Hong Kong style beverage with preserved salted lime muddled in 7-Up soda.",
+      "category": "Drinks",
+      "price": "$4.75",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-68",
+      "name": "Preserved Salted Lemon Coke",
+      "description": "Traditional Hong Kong style beverage with preserved salted lime muddled in Coca-Cola.",
+      "category": "Drinks",
+      "price": "$4.75",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-69",
+      "name": "Red Bean Ice with Coconut Milk",
+      "description": "Sweet cooked red beans layered with crushed ice and rich coconut milk.",
+      "category": "Drinks",
+      "price": "$5.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-70",
+      "name": "Grass Jelly Drink",
+      "description": "Refreshing herbal grass jelly beverage served chilled with syrup.",
+      "category": "Drinks",
+      "price": "$4.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-71",
+      "name": "Fresh Squeezed Orange Juice",
+      "description": "100% freshly squeezed orange juice.",
+      "category": "Drinks",
+      "price": "$5.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-72",
+      "name": "Fresh Young Coconut",
+      "description": "Whole fresh young coconut served with fresh coconut water and soft meat.",
+      "category": "Drinks",
+      "price": "$6.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-73",
+      "name": "Taro Smoothie",
+      "description": "Blended creamy taro root smoothie.",
+      "category": "Drinks",
+      "price": "$5.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-74",
+      "name": "Mango Smoothie",
+      "description": "Blended tropical sweet mango smoothie.",
+      "category": "Drinks",
+      "price": "$5.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-75",
+      "name": "Avocado Smoothie",
+      "description": "Rich and creamy blended fresh avocado smoothie with condensed milk.",
+      "category": "Drinks",
+      "price": "$5.75",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-76",
+      "name": "Watermelon Juice",
+      "description": "Freshly blended watermelon juice, strained and served chilled.",
+      "category": "Drinks",
+      "price": "$5.25",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-77",
+      "name": "Tsingtao Beer",
+      "description": "Chinese pale lager, crisp and refreshing (12 oz bottle).",
+      "category": "Drinks",
+      "price": "$5.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-78",
+      "name": "Heineken",
+      "description": "European pale lager (12 oz bottle).",
+      "category": "Drinks",
+      "price": "$5.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-79",
+      "name": "Corona Extra",
+      "description": "Mexican pale lager served with a lime wedge (12 oz bottle).",
+      "category": "Drinks",
+      "price": "$5.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-80",
+      "name": "Hot Jasmine Tea (Pot)",
+      "description": "Fragrant Chinese green tea scented with jasmine blossoms, served in a teapot.",
+      "category": "Drinks",
+      "price": "$3.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-81",
+      "name": "Hot Oolong Tea (Pot)",
+      "description": "Traditional semi-oxidized Chinese tea, served in a teapot.",
+      "category": "Drinks",
+      "price": "$3.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-82",
+      "name": "Hot Chrysanthemum Tea",
+      "description": "Herbal infusion made from dried chrysanthemum flowers.",
+      "category": "Drinks",
+      "price": "$3.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-83",
+      "name": "Coca-Cola",
+      "description": "Classic Coca-Cola fountain or canned soda.",
+      "category": "Drinks",
+      "price": "$2.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-84",
+      "name": "Diet Coke",
+      "description": "Zero calorie cola beverage.",
+      "category": "Drinks",
+      "price": "$2.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-85",
+      "name": "Sprite",
+      "description": "Lemon-lime flavored carbonated soft drink.",
+      "category": "Drinks",
+      "price": "$2.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-86",
+      "name": "7-Up",
+      "description": "Crisp lemon-lime soda.",
+      "category": "Drinks",
+      "price": "$2.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-87",
+      "name": "Bottled Water",
+      "description": "Purified drinking water.",
+      "category": "Drinks",
+      "price": "$2.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-88",
+      "name": "Mango Sago with Pomelo",
+      "description": "Fresh mango puree, sago pearls, pomelo pulp, and coconut milk",
+      "category": "Desserts",
+      "price": "$6.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-89",
+      "name": "Grass Jelly with Coconut Milk",
+      "description": "Traditional herbal grass jelly served with rich coconut milk and crushed ice",
+      "category": "Desserts",
+      "price": "$5.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-90",
+      "name": "Taro & Tapioca in Coconut Milk",
+      "description": "Warm or chilled sweet taro chunks and chewy tapioca pearls in sweetened coconut milk",
+      "category": "Desserts",
+      "price": "$5.99",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-91",
+      "name": "Red Bean Soup with Lotus Seeds",
+      "description": "Classic sweet red bean soup simmered with nutritious lotus seeds",
+      "category": "Desserts",
+      "price": "$5.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-92",
+      "name": "Durian Pancake",
+      "description": "Fresh durian flesh and whipped cream wrapped in a thin, delicate crepe skin",
+      "category": "Desserts",
+      "price": "$7.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-93",
+      "name": "Mango Pancake",
+      "description": "Fresh sweet mango slices and whipped cream wrapped in a thin crepe skin",
+      "category": "Desserts",
+      "price": "$6.99",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-94",
+      "name": "Egg Pudding",
+      "description": "Smooth, traditional baked or steamed caramel egg custard pudding",
+      "category": "Desserts",
+      "price": "$5.25",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-95",
+      "name": "Matcha Red Bean Pudding",
+      "description": "Green tea flavored pudding layered with sweetened red bean paste",
+      "category": "Desserts",
+      "price": "$5.75",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-96",
+      "name": "Black Sesame Soup",
+      "description": "Thick, warming, and aromatic sweet black sesame seed soup",
+      "category": "Desserts",
+      "price": "$5.99",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-97",
+      "name": "Shaved Ice with Mixed Fruits",
+      "description": "Fluffy shaved snow ice topped with seasonal fresh fruits and condensed milk",
+      "category": "Desserts",
+      "price": "$8.99",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-98",
+      "name": "Matcha Snow Ice",
+      "description": "Green tea flavored shaved snow ice served with red beans and mochi",
+      "category": "Desserts",
+      "price": "$8.99",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-99",
+      "name": "Mango Snow Ice",
+      "description": "Mango flavored shaved snow ice topped with fresh mango chunks and condensed milk",
+      "category": "Desserts",
+      "price": "$9.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-100",
+      "name": "Egg Waffle (Bubble Waffle)",
+      "description": "Crispy on the outside, chewy and hollow bubble-shaped Hong Kong style egg waffle",
+      "category": "Desserts",
+      "price": "$6.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-101",
+      "name": "Chocolate Chip Egg Waffle",
+      "description": "Classic Hong Kong egg waffle embedded with sweet chocolate chips",
+      "category": "Desserts",
+      "price": "$7.25",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-102",
+      "name": "Matcha Egg Waffle",
+      "description": "Green tea flavored Hong Kong style crispy egg waffle",
+      "category": "Desserts",
+      "price": "$7.25",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-103",
+      "name": "Hong Kong Style French Toast",
+      "description": "Thick-cut bread stuffed with peanut butter, deep-fried, and topped with butter and syrup",
+      "category": "Desserts",
+      "price": "$7.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-104",
+      "name": "Condensed Milk Butter Toast",
+      "description": "Toasted thick-cut Hong Kong style bread smeared with butter and sweet condensed milk",
+      "category": "Desserts",
+      "price": "$5.25",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-105",
+      "name": "Ovaltine Butter Toast",
+      "description": "Toasted bread topped with butter and sweet malty Ovaltine powder",
+      "category": "Desserts",
+      "price": "$5.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-106",
+      "name": "Pineapple Bun with Butter",
+      "description": "Sweet, crumbly-topped traditional bakery bun served sliced with a slab of cold butter inside",
+      "category": "Desserts",
+      "price": "$5.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-107",
+      "name": "Plain Pineapple Bun",
+      "description": "Traditional Hong Kong bakery sweet bun with a crunchy, cookie-like crust topping",
+      "category": "Desserts",
+      "price": "$4.25",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-108",
+      "name": "Egg Tart",
+      "description": "Flaky pastry crust filled with a smooth, sweet, and silky baked egg custard",
+      "category": "Desserts",
+      "price": "$3.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-109",
+      "name": "Coconut Tart",
+      "description": "Shortcrust pastry filled with a sweet, shredded coconut filling",
+      "category": "Desserts",
+      "price": "$3.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-110",
+      "name": "Red Bean Pastry",
+      "description": "Flaky layered pastry stuffed with sweet red bean paste",
+      "category": "Desserts",
+      "price": "$3.75",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-111",
+      "name": "Taro Pastry",
+      "description": "Flaky pastry crust filled with sweet mashed taro paste",
+      "category": "Desserts",
+      "price": "$3.75",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-112",
+      "name": "Wife Cake (Lau Soup Bun)",
+      "description": "Traditional Cantonese pastry with a thin crust and sweet winter melon paste filling",
+      "category": "Desserts",
+      "price": "$3.99",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-113",
+      "name": "Sesame Ball",
+      "description": "Chewy glutinous rice ball filled with sweet red bean paste and coated in sesame seeds",
+      "category": "Desserts",
+      "price": "$4.99",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-114",
+      "name": "Steamed Custard Bun (Liu Sha Bao)",
+      "description": "Soft steamed bun filled with a rich, molten salted egg yolk custard",
+      "category": "Desserts",
+      "price": "$5.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-115",
+      "name": "Steamed Taro Bun",
+      "description": "Soft steamed bun filled with sweet, smooth mashed taro",
+      "category": "Desserts",
+      "price": "$5.25",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-116",
+      "name": "Steamed Red Bean Bun",
+      "description": "Fluffy steamed bun filled with sweetened red bean paste",
+      "category": "Desserts",
+      "price": "$5.25",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-117",
+      "name": "Mango Sago Pudding",
+      "description": "Chilled gelatinous pudding infused with fresh mango puree and sago",
+      "category": "Desserts",
+      "price": "$5.99",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-118",
+      "name": "Herbal Jelly (Guilinggao)",
+      "description": "Traditional Chinese herbal jelly served with honey syrup",
+      "category": "Desserts",
+      "price": "$6.25",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-119",
+      "name": "Tofu Pudding (Douhua)",
+      "description": "Silky smooth soft tofu served warm or cold with sweet ginger syrup",
+      "category": "Desserts",
+      "price": "$5.25",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-120",
+      "name": "Ginger Milk Curd",
+      "description": "Warm dessert made with fresh milk curdled using fresh ginger juice",
+      "category": "Desserts",
+      "price": "$6.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-121",
+      "name": "Steamed Milk Pudding",
+      "description": "Traditional double-skin steamed milk custard rich and creamy",
+      "category": "Desserts",
+      "price": "$6.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-122",
+      "name": "Mango Green Tea Jelly",
+      "description": "Refreshing green tea jelly chunks topped with fresh mango pieces",
+      "category": "Desserts",
+      "price": "$6.25",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-123",
+      "name": "Coconut Jelly",
+      "description": "Firm, sweet, and refreshing coconut-flavored gelatin dessert",
+      "category": "Desserts",
+      "price": "$5.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-124",
+      "name": "Matcha Crepe Cake",
+      "description": "Multi-layered delicate thin crepes filled with light matcha pastry cream",
+      "category": "Desserts",
+      "price": "$8.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-125",
+      "name": "Mango Crepe Cake",
+      "description": "Layered crepe cake featuring fresh mango slices and whipped cream",
+      "category": "Desserts",
+      "price": "$8.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-126",
+      "name": "Durian Crepe Cake",
+      "description": "Delicate layers of crepes filled with rich, authentic durian flesh cream",
+      "category": "Desserts",
+      "price": "$9.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-127",
+      "name": "Mango Mochi",
+      "description": "Soft and chewy glutinous rice cake wrapped around a fresh mango chunk",
+      "category": "Desserts",
+      "price": "$5.99",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-128",
+      "name": "Peanut Mochi",
+      "description": "Chewy rice mochi dusted with sweet crushed peanut powder",
+      "category": "Desserts",
+      "price": "$5.25",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-129",
+      "name": "Red Bean Mochi",
+      "description": "Soft glutinous rice cake filled with sweetened red bean paste",
+      "category": "Desserts",
+      "price": "$5.25",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-130",
+      "name": "Sesame Mochi",
+      "description": "Chewy mochi filled with sweet black sesame paste",
+      "category": "Desserts",
+      "price": "$5.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-131",
+      "name": "Sweet Glutinous Rice Balls in Ginger Soup",
+      "description": "Black sesame filled rice dumplings served in a warm, spicy ginger syrup",
+      "category": "Desserts",
+      "price": "$6.25",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "fu-fu-cafe-houston-item-132",
+      "name": "Egg Waffle with Ice Cream",
+      "description": "Freshly made crispy bubble egg waffle served with a scoop of vanilla ice cream and toppings",
+      "category": "Desserts",
+      "price": "$9.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    }
+  ]
+}

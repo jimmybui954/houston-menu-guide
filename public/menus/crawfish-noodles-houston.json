@@ -1,0 +1,303 @@
+{
+  "id": "crawfish-noodles-houston",
+  "name": "Crawfish & Noodles",
+  "menu": [
+    {
+      "id": "crawfish-noodles-houston-item-1",
+      "name": "Crawfish Bisque",
+      "description": "Rich and creamy soup made with crawfish tail meat, butter, flour, garlic, onions, celery, and heavy cream.",
+      "category": "Appetizers",
+      "price": "$8.99",
+      "dietary": []
+    },
+    {
+      "id": "crawfish-noodles-houston-item-2",
+      "name": "Gumbo",
+      "description": "Traditional Louisiana-style gumbo with seafood, sausage, okra, and a dark roux, served over white rice.",
+      "category": "Appetizers",
+      "price": "$9.99",
+      "dietary": []
+    },
+    {
+      "id": "crawfish-noodles-houston-item-3",
+      "name": "Fried Calamari",
+      "description": "Tender squid rings lightly battered and deep-fried, served with a sweet and spicy dipping sauce.",
+      "category": "Appetizers",
+      "price": "$12.99",
+      "dietary": []
+    },
+    {
+      "id": "crawfish-noodles-houston-item-4",
+      "name": "Egg Rolls",
+      "description": "Crispy fried spring rolls filled with pork, clear noodles, and vegetables, served with fish sauce.",
+      "category": "Appetizers",
+      "price": "$7.99",
+      "dietary": []
+    },
+    {
+      "id": "crawfish-noodles-houston-item-5",
+      "name": "Chicken Wings",
+      "description": "Crispy fried chicken wings tossed in a signature garlic butter or spicy fish sauce glaze.",
+      "category": "Appetizers",
+      "price": "$11.99",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "crawfish-noodles-houston-item-6",
+      "name": "Fried Shrimp",
+      "description": "Pan-fried or deep-fried battered shrimp served with a tangy cocktail or dipping sauce.",
+      "category": "Appetizers",
+      "price": "$13.99",
+      "dietary": []
+    },
+    {
+      "id": "crawfish-noodles-houston-item-7",
+      "name": "French Fries",
+      "description": "Crispy golden potato french fries, lightly salted.",
+      "category": "Appetizers",
+      "price": "$4.99",
+      "dietary": [
+        "Vegetarian",
+        "Vegan",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "crawfish-noodles-houston-item-8",
+      "name": "Sweet Potato Fries",
+      "description": "Crispy sweet potato fries served with a side of dipping sauce.",
+      "category": "Appetizers",
+      "price": "$5.99",
+      "dietary": [
+        "Vegetarian",
+        "Vegan",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "crawfish-noodles-houston-item-9",
+      "name": "Garlic Noodles",
+      "description": "Signature stir-fried egg noodles tossed in a rich garlic butter sauce and parmesan cheese.",
+      "category": "Appetizers",
+      "price": "$9.99",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "crawfish-noodles-houston-item-10",
+      "name": "Steamed Rice",
+      "description": "Plain steamed white jasmine rice.",
+      "category": "Appetizers",
+      "price": "$2.50",
+      "dietary": [
+        "Vegetarian",
+        "Vegan",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "crawfish-noodles-houston-item-11",
+      "name": "Fried Rice",
+      "description": "Wok-tossed rice with eggs, peas, carrots, onions, and choice of garlic or basic seasoning.",
+      "category": "Appetizers",
+      "price": "$8.99",
+      "dietary": []
+    },
+    {
+      "id": "crawfish-noodles-houston-item-12",
+      "name": "Corn on the Cob",
+      "description": "Sweet corn on the cob boiled in Cajun spices and butter.",
+      "category": "Appetizers",
+      "price": "$3.99",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "crawfish-noodles-houston-item-13",
+      "name": "Cajun Potatoes",
+      "description": "Red potatoes boiled in spicy Cajun broth.",
+      "category": "Appetizers",
+      "price": "$3.99",
+      "dietary": [
+        "Vegetarian",
+        "Vegan",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "crawfish-noodles-houston-item-14",
+      "name": "Baguette",
+      "description": "Freshly baked crusty French bread, great for soaking up sauces.",
+      "category": "Appetizers",
+      "price": "$3.00",
+      "dietary": [
+        "Vegetarian",
+        "Vegan",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "crawfish-noodles-houston-item-15",
+      "name": "Crawfish Etouffee",
+      "description": "Crawfish tails cooked in a rich roux-based sauce with celery, bell peppers, and onions, served over rice.",
+      "category": "Entrees",
+      "price": "$16.99",
+      "dietary": []
+    },
+    {
+      "id": "crawfish-noodles-houston-item-16",
+      "name": "Vietnamese Cajun Seafood Fried Rice",
+      "description": "Fried rice tossed with crawfish, shrimp, crab, garlic, and special Cajun-Vietnamese spices.",
+      "category": "Entrees",
+      "price": "$18.99",
+      "dietary": []
+    },
+    {
+      "id": "crawfish-noodles-houston-item-17",
+      "name": "Garlic Butter Noodles",
+      "description": "Signature house egg noodles tossed in a savory garlic butter sauce with parmesan and green onions.",
+      "category": "Entrees",
+      "price": "$10.99",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "crawfish-noodles-houston-item-18",
+      "name": "Garlic Butter Noodles with Shrimp",
+      "description": "Signature house egg noodles tossed in a savory garlic butter sauce, topped with succulent boiled shrimp.",
+      "category": "Entrees",
+      "price": "$15.99",
+      "dietary": []
+    },
+    {
+      "id": "crawfish-noodles-houston-item-19",
+      "name": "Garlic Butter Noodles with Crawfish",
+      "description": "Signature house egg noodles tossed in a savory garlic butter sauce, topped with tender crawfish tails.",
+      "category": "Entrees",
+      "price": "$16.99",
+      "dietary": []
+    },
+    {
+      "id": "crawfish-noodles-houston-item-20",
+      "name": "Fried Catfish Platter",
+      "description": "Cornmeal-crusted catfish fillets fried to golden perfection, served with French fries and tartar sauce.",
+      "category": "Entrees",
+      "price": "$15.99",
+      "dietary": []
+    },
+    {
+      "id": "crawfish-noodles-houston-item-21",
+      "name": "Fried Shrimp Platter",
+      "description": "Crispy battered large shrimp served with French fries and cocktail sauce.",
+      "category": "Entrees",
+      "price": "$16.99",
+      "dietary": []
+    },
+    {
+      "id": "crawfish-noodles-houston-item-22",
+      "name": "Salt and Pepper Calamari",
+      "description": "Lightly battered calamari tossed with jalapeños, bell peppers, onions, and salt and pepper seasoning.",
+      "category": "Entrees",
+      "price": "$17.99",
+      "dietary": []
+    },
+    {
+      "id": "crawfish-noodles-houston-item-23",
+      "name": "Salt and Pepper Blue Crabs",
+      "description": "Fresh blue crabs wok-fried with garlic, scallions, jalapeños, and special salt and pepper blend.",
+      "category": "Entrees",
+      "price": "Market Price",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "crawfish-noodles-houston-item-24",
+      "name": "Grilled Pork Chop",
+      "description": "Marinated bone-in pork chop charbroiled with lemongrass and Asian spices, served with steamed rice.",
+      "category": "Entrees",
+      "price": "$14.99",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "crawfish-noodles-houston-item-25",
+      "name": "Shaken Beef (Bo Luc Lac)",
+      "description": "Cubes of tender filet mignon wok-tossed with garlic, onions, and soy-based sauce over watercress.",
+      "category": "Entrees",
+      "price": "$21.99",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "crawfish-noodles-houston-item-26",
+      "name": "Grilled Lemongrass Chicken",
+      "description": "Chicken thigh marinated in lemongrass, garlic, and fish sauce, grilled and served with jasmine rice.",
+      "category": "Entrees",
+      "price": "$13.99",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "crawfish-noodles-houston-item-27",
+      "name": "Seafood Combination Lo Mein",
+      "description": "Stir-fried egg noodles with shrimp, squid, imitation crab, and mixed Asian vegetables.",
+      "category": "Entrees",
+      "price": "$17.99",
+      "dietary": []
+    },
+    {
+      "id": "crawfish-noodles-houston-item-28",
+      "name": "Cajun Seafood Pasta",
+      "description": "Linguine pasta tossed in a spicy Cajun cream sauce with shrimp, crawfish, and bell peppers.",
+      "category": "Entrees",
+      "price": "$19.99",
+      "dietary": []
+    },
+    {
+      "id": "crawfish-noodles-houston-item-29",
+      "name": "Soft Shell Crab Po-Boy",
+      "description": "Crispy fried soft shell crab on a toasted French baguette with lettuce, tomatoes, and remoulade.",
+      "category": "Entrees",
+      "price": "$16.99",
+      "dietary": []
+    },
+    {
+      "id": "crawfish-noodles-houston-item-30",
+      "name": "Fried Shrimp Po-Boy",
+      "description": "Battered shrimp on French bread with lettuce, tomato, pickles, and creamy house mayo.",
+      "category": "Entrees",
+      "price": "$14.99",
+      "dietary": []
+    },
+    {
+      "id": "crawfish-noodles-houston-item-31",
+      "name": "Fried Catfish Po-Boy",
+      "description": "Golden fried catfish fillets served on a toasted baguette with dressed lettuce, tomato, and pickles.",
+      "category": "Entrees",
+      "price": "$13.99",
+      "dietary": []
+    },
+    {
+      "id": "crawfish-noodles-houston-item-32",
+      "name": "Flan",
+      "description": "Traditional baked caramel custard dessert.",
+      "category": "Desserts",
+      "price": "$5.00",
+      "dietary": [
+        "Vegetarian"
+      ]
+    }
+  ]
+}
