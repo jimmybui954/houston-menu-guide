@@ -266,5 +266,50 @@ export const houstonMenus = [
     "dishCount": 34,
     "lastUpdated": "2027-01-02T16:34:31.773Z",
     "menu": []
+  },
+  {
+    "id": "pampa-grill-market-houston",
+    "name": "Pampa Grill & Market",
+    "cuisine": "Argentine",
+    "neighborhood": "Galleria / Tanglewood",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77057",
+    "address": "1011 Augusta Dr, Houston, TX 77057",
+    "phone": "(713) 783-6909",
+    "hours": "Mon-Sat: 10:00 AM - 8:00 PM, Sun: 10:00 AM - 6:00 PM",
+    "dishCount": 47,
+    "lastUpdated": "2027-01-02T18:35:42.762Z",
+    "menu": []
+  },
+  {
+    "id": "goode-company-seafood-houston",
+    "name": "Goode Company Seafood",
+    "cuisine": "Seafood",
+    "neighborhood": "Spring Branch",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77024",
+    "address": "10201 Katy Fwy, Houston, TX 77024",
+    "phone": "(713) 464-7933",
+    "hours": "Sun - Thu: 11:00 AM - 9:00 PM, Fri - Sat: 11:00 AM - 10:00 PM",
+    "dishCount": 45,
+    "lastUpdated": "2027-01-02T18:40:43.848Z",
+    "menu": []
+  },
+  {
+    "id": "slowpokes-houston",
+    "name": "Slowpokes",
+    "cuisine": "Coffee Shop & American",
+    "neighborhood": "Spring Branch",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77055",
+    "address": "8143 Long Point Rd, Houston, TX 77055",
+    "phone": "(832) 804-9426",
+    "hours": "Mon-Sun: 7:00 AM - 6:00 PM",
+    "dishCount": 25,
+    "lastUpdated": "2027-01-02T18:45:30.989Z",
+    "menu": []
   }
 ];

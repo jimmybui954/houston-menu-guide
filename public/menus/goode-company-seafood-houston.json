@@ -1,0 +1,559 @@
+{
+  "id": "goode-company-seafood-houston",
+  "name": "Goode Company Seafood",
+  "sourceNote": "Factual public menu items and prices compiled from official restaurant listings.",
+  "menu": [
+    {
+      "id": "goode-company-seafood-houston-item-1",
+      "name": "Campechana \"Extra\" Seafood Cocktail",
+      "description": "Gulf shrimp, crab meat, avocado, tomato, onion, cilantro, and spicy cocktail sauce",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$17.00",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-2",
+      "name": "Gulf Coast Oysters on the Half Shell",
+      "description": "Fresh raw oysters served with cocktail sauce, horseradish, and lemon",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$18.00",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-3",
+      "name": "Charbroiled Oysters",
+      "description": "Oysters on the half shell grilled with garlic butter, parmesan, and herbs",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$20.00",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-4",
+      "name": "Fried Calamari",
+      "description": "Lightly battered and fried squid served with marinara and jalapeño aioli",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$16.00",
+      "dietary": []
+    },
+    {
+      "id": "goode-company-seafood-houston-item-5",
+      "name": "Shrimp and Crab Stuffed Jalapeños",
+      "description": "Jalapeños stuffed with shrimp, crab, and cream cheese, bacon-wrapped and grilled",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$15.00",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-6",
+      "name": "Seafood Gumbo",
+      "description": "Traditional dark roux gumbo with shrimp, crab, fish, okra, and rice",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$10.00",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-7",
+      "name": "Redfish Chowder",
+      "description": "Creamy soup with redfish, potatoes, celery, onions, and herbs",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$9.00",
+      "dietary": []
+    },
+    {
+      "id": "goode-company-seafood-houston-item-8",
+      "name": "House Green Salad",
+      "description": "Mixed field greens, tomatoes, cucumbers, croutons, and house vinaigrette",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$8.00",
+      "dietary": [
+        "Vegetarian",
+        "Vegan",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-9",
+      "name": "Caesar Salad",
+      "description": "Romaine lettuce, parmesan cheese, garlic croutons, and Caesar dressing",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$9.00",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-10",
+      "name": "Shrimp Remoulade Salad",
+      "description": "Boiled Gulf shrimp over shredded lettuce with remoulade sauce, tomatoes, and capers",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$15.00",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-11",
+      "name": "Mesquite Grilled Redfish",
+      "description": "Mesquite grilled redfish filet served with garlic butter and choice of side.",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$34.00",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-12",
+      "name": "Gulf Red Snapper",
+      "description": "Fresh Gulf red snapper grilled over mesquite wood, served with drawn butter.",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$36.00",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-13",
+      "name": "Mesquite Grilled Atlantic Salmon",
+      "description": "Atlantic salmon filet cooked over mesquite wood.",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$29.00",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-14",
+      "name": "Shrimp & Crab Campechana",
+      "description": "Gulf shrimp, lump crab meat, avocado, pico de gallo, and cocktail sauce.",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$18.00",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-15",
+      "name": "Mesquite Grilled Shrimp",
+      "description": "Jumbo Gulf shrimp grilled on skewers over mesquite wood.",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$27.00",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-16",
+      "name": "Pan-Seared Sea Scallops",
+      "description": "Sea scallops seared in a cast iron skillet with butter and herbs.",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$32.00",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-17",
+      "name": "Blackened Catfish",
+      "description": "Gulf catfish filets dusted with Cajun spices and cast-iron blackened.",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$24.00",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-18",
+      "name": "Ribeye Steak",
+      "description": "14 oz USDA Prime ribeye steak grilled over mesquite wood.",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$48.00",
+      "dietary": [
+        "Gluten-Free",
+        "Keto",
+        "Paleo"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-19",
+      "name": "Filet Mignon",
+      "description": "8 oz center-cut beef tenderloin grilled over mesquite wood.",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$46.00",
+      "dietary": [
+        "Gluten-Free",
+        "Keto",
+        "Paleo"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-20",
+      "name": "Mesquite Grilled Chicken Breast",
+      "description": "Marinated chicken breast grilled over mesquite wood.",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$22.00",
+      "dietary": [
+        "Gluten-Free",
+        "Keto",
+        "Paleo",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-21",
+      "name": "Pork Chops",
+      "description": "Twin bone-in pork chops grilled over mesquite wood.",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$28.00",
+      "dietary": [
+        "Gluten-Free",
+        "Keto",
+        "Paleo",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-22",
+      "name": "Seafood Platter",
+      "description": "Fried Gulf shrimp, oysters, catfish filet, and deviled crab.",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$30.00",
+      "dietary": []
+    },
+    {
+      "id": "goode-company-seafood-houston-item-23",
+      "name": "Fried Gulf Shrimp",
+      "description": "Hand-breaded and deep-fried jumbo Gulf shrimp.",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$26.00",
+      "dietary": []
+    },
+    {
+      "id": "goode-company-seafood-houston-item-24",
+      "name": "Fried Oysters",
+      "description": "Cornmeal-crusted and deep-fried Gulf oysters.",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$28.00",
+      "dietary": []
+    },
+    {
+      "id": "goode-company-seafood-houston-item-25",
+      "name": "Stuffed Flounder",
+      "description": "Gulf flounder filet stuffed with shrimp and crab dressing.",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$34.00",
+      "dietary": []
+    },
+    {
+      "id": "goode-company-seafood-houston-item-26",
+      "name": "Campfire Cocktail",
+      "description": "Reposado tequila, mezcal, spiced pear liqueur, lemon, agave, bitters",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "14.00",
+      "dietary": [
+        "Gluten-Free",
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-27",
+      "name": "Goode Company Margarita",
+      "description": "Blanco tequila, orange liqueur, fresh lime juice, agave",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "12.00",
+      "dietary": [
+        "Gluten-Free",
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-28",
+      "name": "Texas Mule",
+      "description": "Tito's Vodka, fresh lime juice, ginger beer",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "13.00",
+      "dietary": [
+        "Gluten-Free",
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-29",
+      "name": "Salty Chihuahua",
+      "description": "Mezcal, grapefruit juice, lime, simple syrup, salted rim",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "13.50",
+      "dietary": [
+        "Gluten-Free",
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-30",
+      "name": "Gulf Coast Old Fashioned",
+      "description": "Bourbon, simple syrup, bitters, orange peel",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "14.00",
+      "dietary": [
+        "Gluten-Free",
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-31",
+      "name": "Shiner Bock",
+      "description": "American-style dark lager",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "6.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-32",
+      "name": "Karbach Love Street",
+      "description": "Kolsch-style blonde beer",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "6.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-33",
+      "name": "Saint Arnold Fancy Lawnmower",
+      "description": "German-style kolsch",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "6.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-34",
+      "name": "Modelo Especial",
+      "description": "Mexican pilsner-style lager",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "6.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-35",
+      "name": "Chardonnay, Kendall-Jackson",
+      "description": "California white wine with notes of vanilla and citrus",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "12.00",
+      "dietary": [
+        "Gluten-Free",
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-36",
+      "name": "Sauvignon Blanc, Kim Crawford",
+      "description": "New Zealand white wine with crisp citrus flavors",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "13.00",
+      "dietary": [
+        "Gluten-Free",
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-37",
+      "name": "Cabernet Sauvignon, Louis Martini",
+      "description": "California red wine with bold dark fruit notes",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "14.00",
+      "dietary": [
+        "Gluten-Free",
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-38",
+      "name": "Pinot Noir, Meiomi",
+      "description": "California red wine with rich cherry and berry flavors",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "13.50",
+      "dietary": [
+        "Gluten-Free",
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-39",
+      "name": "Iced Tea",
+      "description": "Freshly brewed sweetened or unsweetened black tea",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "3.50",
+      "dietary": [
+        "Gluten-Free",
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-40",
+      "name": "Mexican Coke",
+      "description": "Bottled Coca-Cola made with cane sugar",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "4.00",
+      "dietary": [
+        "Gluten-Free",
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-41",
+      "name": "Abita Root Beer",
+      "description": "Draft root beer made with cane sugar",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "4.00",
+      "dietary": [
+        "Gluten-Free",
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-42",
+      "name": "Coffee",
+      "description": "Freshly brewed hot coffee",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "3.50",
+      "dietary": [
+        "Gluten-Free",
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-43",
+      "name": "Hot Tea",
+      "description": "Selection of hot brewed teas",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "3.50",
+      "dietary": [
+        "Gluten-Free",
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-44",
+      "name": "Brazos Bottom Pecan Pie",
+      "description": "Traditional Texas pecan pie baked with rich butter, eggs, and pecans",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "9.00",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "goode-company-seafood-houston-item-45",
+      "name": "Chocolate Silk Pie",
+      "description": "Rich chocolate filling in a pastry crust topped with whipped cream",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "9.00",
+      "dietary": [
+        "Vegetarian"
+      ]
+    }
+  ]
+}

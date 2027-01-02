@@ -1,0 +1,314 @@
+{
+  "id": "slowpokes-houston",
+  "name": "Slowpokes",
+  "sourceNote": "Factual public menu items and prices compiled from official restaurant listings.",
+  "menu": [
+    {
+      "id": "slowpokes-houston-item-1",
+      "name": "Slowpokes Burger",
+      "description": "Beef patty, cheddar cheese, lettuce, tomato, onions, signature sauce on a brioche bun",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$14.50",
+      "dietary": []
+    },
+    {
+      "id": "slowpokes-houston-item-2",
+      "name": "Grilled Chicken Sandwich",
+      "description": "Grilled chicken breast, lettuce, tomato, avocado, aioli on a bun",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$13.00",
+      "dietary": [
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "slowpokes-houston-item-3",
+      "name": "Steak Frites",
+      "description": "Grilled flank steak served with French fries and chimichurri",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$22.00",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "slowpokes-houston-item-4",
+      "name": "Pan-Seared Salmon",
+      "description": "Salmon fillet served with roasted vegetables and lemon herb butter",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$19.50",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "slowpokes-houston-item-5",
+      "name": "Grilled Pork Chop",
+      "description": "Center-cut pork chop served with mashed potatoes and seasonal vegetables",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$18.00",
+      "dietary": [
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "slowpokes-houston-item-6",
+      "name": "Drip Coffee",
+      "description": "Freshly brewed house drip coffee",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$3.25",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "slowpokes-houston-item-7",
+      "name": "Cold Brew",
+      "description": "Slow-steeped cold brew coffee",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$4.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "slowpokes-houston-item-8",
+      "name": "Latte",
+      "description": "Espresso and steamed milk",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$5.00",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "slowpokes-houston-item-9",
+      "name": "Cappuccino",
+      "description": "Espresso with equal parts steamed milk and foam",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$4.75",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "slowpokes-houston-item-10",
+      "name": "Americano",
+      "description": "Espresso with hot water",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$3.75",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "slowpokes-houston-item-11",
+      "name": "Mocha",
+      "description": "Espresso, chocolate, and steamed milk",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$5.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "slowpokes-houston-item-12",
+      "name": "Matcha Latte",
+      "description": "Green tea matcha powder and steamed milk",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$5.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "slowpokes-houston-item-13",
+      "name": "Chai Latte",
+      "description": "Spiced black tea concentrate and steamed milk",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$5.25",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "slowpokes-houston-item-14",
+      "name": "Hot Tea",
+      "description": "Selection of steeped loose leaf teas",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$3.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "slowpokes-houston-item-15",
+      "name": "House Lemonade",
+      "description": "Freshly squeezed lemon juice and water with cane sugar",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$4.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "slowpokes-houston-item-16",
+      "name": "Croissant",
+      "description": "Buttered, flaky layered pastry",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$4.00",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "slowpokes-houston-item-17",
+      "name": "Chocolate Croissant",
+      "description": "Flaky layered pastry filled with dark chocolate",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$4.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "slowpokes-houston-item-18",
+      "name": "Blueberry Muffin",
+      "description": "Baked muffin with fresh blueberries",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$3.75",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "slowpokes-houston-item-19",
+      "name": "Cinnamon Roll",
+      "description": "Sweet dough rolled with cinnamon and topped with icing",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$4.75",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "slowpokes-houston-item-20",
+      "name": "Scone",
+      "description": "Baked pastry with fruit and citrus zest",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$4.00",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "slowpokes-houston-item-21",
+      "name": "House Draft Beer",
+      "description": "Rotating local craft beer on tap",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$7.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "slowpokes-houston-item-22",
+      "name": "House Red Wine",
+      "description": "Glass of house selected red wine",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$9.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "slowpokes-houston-item-23",
+      "name": "House White Wine",
+      "description": "Glass of house selected white wine",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$9.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "slowpokes-houston-item-24",
+      "name": "Margarita",
+      "description": "Tequila, triple sec, and fresh lime juice",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$11.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "slowpokes-houston-item-25",
+      "name": "Old Fashioned",
+      "description": "Bourbon, angostura bitters, and sugar cube",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$12.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    }
+  ]
+}

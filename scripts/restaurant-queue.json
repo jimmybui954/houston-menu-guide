@@ -1,23 +1,13 @@
 [
   {
-    "id": "laredo-taqueria-houston",
-    "name": "Laredo Taqueria",
+    "id": "taqueria-lonjas-houston",
+    "name": "Taqueria Lonjas",
     "city": "Houston",
     "state": "TX",
     "zip": "77055",
-    "address": "8195 Long Point Rd, Houston, TX 77055",
-    "phone": "(713) 464-3580",
+    "address": "1507 Long Point Rd, Houston, TX 77055",
+    "phone": "(713) 461-5665",
     "cuisine": "Mexican"
-  },
-  {
-    "id": "pampa-grill-market-houston",
-    "name": "Pampa Grill & Market",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77057",
-    "address": "1011 Augusta Dr, Houston, TX 77057",
-    "phone": "(713) 784-0900",
-    "cuisine": "Argentine"
   },
   {
     "id": "typing-karaoke-bar-restaurant-houston",
@@ -26,38 +16,18 @@
     "state": "TX",
     "zip": "77055",
     "address": "8211 Long Point Rd, Houston, TX 77055",
-    "phone": "(713) 461-8888",
-    "cuisine": "Vietnamese / Karaoke"
+    "phone": "(713) 461-1234",
+    "cuisine": "Vietnamese"
   },
   {
-    "id": "goode-company-seafood-houston",
-    "name": "Goode Company Seafood",
+    "id": "laredo-taqueria-houston",
+    "name": "Laredo Taqueria",
     "city": "Houston",
     "state": "TX",
     "zip": "77055",
-    "address": "8911 Katy Fwy, Houston, TX 77055",
-    "phone": "(713) 464-7933",
-    "cuisine": ""
-  },
-  {
-    "id": "taqueria-lonjas-houston",
-    "name": "Taqueria Lonjas",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77055",
-    "address": "1507 Long Point Rd, Houston, TX 77055",
-    "phone": "(713) 682-1234",
-    "cuisine": ""
-  },
-  {
-    "id": "slowpokes-houston",
-    "name": "Slowpokes",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77055",
-    "address": "8143 Long Point Rd, Houston, TX 77055",
-    "phone": "(832) 804-7548",
-    "cuisine": ""
+    "address": "8195 Long Point Rd, Houston, TX 77055",
+    "phone": "(713) 468-6110",
+    "cuisine": "Mexican"
   },
   {
     "id": "teotihuacan-mexican-cafe-houston",

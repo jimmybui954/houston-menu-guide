@@ -1,0 +1,620 @@
+{
+  "id": "pampa-grill-market-houston",
+  "name": "Pampa Grill & Market",
+  "sourceNote": "Factual public menu items and prices compiled from official restaurant listings.",
+  "menu": [
+    {
+      "id": "pampa-grill-market-houston-item-1",
+      "name": "Empanada de Carne",
+      "description": "Baked pastry filled with seasoned ground beef, onions, and spices.",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$3.50",
+      "dietary": []
+    },
+    {
+      "id": "pampa-grill-market-houston-item-2",
+      "name": "Empanada de Pollo",
+      "description": "Baked pastry filled with shredded chicken, onions, and bell peppers.",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$3.50",
+      "dietary": []
+    },
+    {
+      "id": "pampa-grill-market-houston-item-3",
+      "name": "Empanada de Jamón y Queso",
+      "description": "Baked pastry filled with ham and melted mozzarella cheese.",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$3.50",
+      "dietary": []
+    },
+    {
+      "id": "pampa-grill-market-houston-item-4",
+      "name": "Empanada de Espinaca y Queso",
+      "description": "Baked pastry filled with spinach and cheese.",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$3.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-5",
+      "name": "Probiótico / Provolone Parrillero",
+      "description": "Melted provolone cheese grilled with oregano and tomatoes.",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$9.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-6",
+      "name": "Chorizo Argentino",
+      "description": "Traditional Argentine pork sausage.",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$4.50",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-7",
+      "name": "Morcilla",
+      "description": "Traditional Argentine blood sausage.",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$4.50",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-8",
+      "name": "Chinchulines",
+      "description": "Grilled beef small intestines.",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$10.50",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free",
+        "Keto",
+        "Paleo"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-9",
+      "name": "Mollejas",
+      "description": "Grilled beef sweetbreads.",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$14.50",
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free",
+        "Keto",
+        "Paleo"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-10",
+      "name": "Ensalada Casa",
+      "description": "Mixed greens, tomatoes, onions, carrots, and house dressing.",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$7.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-11",
+      "name": "Ensalada Cesar",
+      "description": "Romaine lettuce, croutons, parmesan cheese, and Caesar dressing.",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$8.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-12",
+      "name": "Ensalada de Tomate y Cebolla",
+      "description": "Sliced tomatoes, onions, olive oil, and oregano.",
+      "category": "Appetizers, Soups & Salads",
+      "page": 1,
+      "price": "$7.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-13",
+      "name": "Picanha",
+      "description": "Prime cut of top sirloin grilled over an open flame",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$28.99",
+      "dietary": [
+        "Gluten-Free",
+        "Keto",
+        "Paleo",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-14",
+      "name": "Filet Mignon",
+      "description": "Tenderloin steak grilled to order",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$34.99",
+      "dietary": [
+        "Gluten-Free",
+        "Keto",
+        "Paleo",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-15",
+      "name": "Ribeye",
+      "description": "Ribeye steak seasoned with sea salt and grilled",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$32.99",
+      "dietary": [
+        "Gluten-Free",
+        "Keto",
+        "Paleo",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-16",
+      "name": "Flank Steak",
+      "description": "Flank steak marinated and grilled over wood fire",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$24.99",
+      "dietary": [
+        "Gluten-Free",
+        "Keto",
+        "Paleo",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-17",
+      "name": "Lamb Chops",
+      "description": "Lamb chops seasoned with garlic, herbs, and olive oil, grilled",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$36.99",
+      "dietary": [
+        "Gluten-Free",
+        "Keto",
+        "Paleo",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-18",
+      "name": "Pork Ribs",
+      "description": "Pork ribs slow-roasted and finished on the grill",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$22.99",
+      "dietary": [
+        "Gluten-Free",
+        "Keto",
+        "Paleo",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-19",
+      "name": "Pork Sausage",
+      "description": "Traditional Brazilian style pork sausage links grilled",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$18.99",
+      "dietary": [
+        "Gluten-Free",
+        "Keto",
+        "Paleo",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-20",
+      "name": "Grilled Chicken Breast",
+      "description": "Chicken breast seasoned with herbs and lemon, grilled",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$19.99",
+      "dietary": [
+        "Gluten-Free",
+        "Keto",
+        "Paleo",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-21",
+      "name": "Chicken Wrapped in Bacon",
+      "description": "Chicken tenderloin wrapped in bacon and grilled",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$21.99",
+      "dietary": [
+        "Gluten-Free",
+        "Keto",
+        "Paleo",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-22",
+      "name": "Grilled Salmon",
+      "description": "Salmon fillet grilled with olive oil, salt, and pepper",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$26.99",
+      "dietary": [
+        "Gluten-Free",
+        "Keto",
+        "Paleo",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-23",
+      "name": "Grilled Shrimp",
+      "description": "Jumbo shrimp seasoned with garlic and butter, grilled",
+      "category": "Main Entrees & Grill",
+      "page": 2,
+      "price": "$25.99",
+      "dietary": [
+        "Gluten-Free",
+        "Keto",
+        "Paleo"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-24",
+      "name": "Malbec",
+      "description": "Argentine red wine",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$9.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-25",
+      "name": "Cabernet Sauvignon",
+      "description": "Red wine",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$9.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-26",
+      "name": "Chardonnay",
+      "description": "White wine",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$9.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-27",
+      "name": "Sauvignon Blanc",
+      "description": "White wine",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$9.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-28",
+      "name": "Domestic Beer",
+      "description": "Selection of domestic beers",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$5.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-29",
+      "name": "Imported Beer",
+      "description": "Selection of imported beers including South American options",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$6.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-30",
+      "name": "Caipirinha",
+      "description": "Cachaca, lime, sugar, ice",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$10.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-31",
+      "name": "Fernet con Cola",
+      "description": "Fernet Branca, Coca-Cola, ice",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$9.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-32",
+      "name": "Mojito",
+      "description": "Rum, fresh mint, lime juice, sugar, club soda",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$10.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-33",
+      "name": "Sangria",
+      "description": "Red wine, fresh fruit juices, chopped fruit",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$8.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-34",
+      "name": "Mate",
+      "description": "Traditional South American caffeinated herbal drink",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$4.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-35",
+      "name": "Iced Tea",
+      "description": "Freshly brewed black tea served over ice",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$3.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-36",
+      "name": "Espresso",
+      "description": "Single shot of concentrated coffee",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$3.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-37",
+      "name": "Cortado",
+      "description": "Espresso cut with an equal amount of warm milk",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$3.50",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-38",
+      "name": "Cafe con Leche",
+      "description": "Brewed coffee with scalded milk",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$3.75",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-39",
+      "name": "Flan",
+      "description": "Traditional baked custard dessert with caramel sauce",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$5.00",
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-40",
+      "name": "Alfajores",
+      "description": "Shortbread cookies filled with dulce de leche",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$2.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-41",
+      "name": "Tres Leches Cake",
+      "description": "Sponge cake soaked in three kinds of milk",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$6.00",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-42",
+      "name": "Chacarero Pastry",
+      "description": "Puff pastry filled with sweet ingredients",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$3.50",
+      "dietary": [
+        "Vegetarian"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-43",
+      "name": "Soda",
+      "description": "Assorted canned or bottled soft drinks",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$2.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-44",
+      "name": "Bottled Water",
+      "description": "Purified bottled water",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$2.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-45",
+      "name": "Perrier",
+      "description": "Sparkling mineral water",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$3.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-46",
+      "name": "Orange Juice",
+      "description": "Freshly squeezed orange juice",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$4.00",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    },
+    {
+      "id": "pampa-grill-market-houston-item-47",
+      "name": "Lemonade",
+      "description": "Freshly squeezed lemon juice, water, and sugar",
+      "category": "Beverages & Desserts",
+      "page": 4,
+      "price": "$3.50",
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ]
+    }
+  ]
+}
