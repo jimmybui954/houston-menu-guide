@@ -351,7 +351,30 @@ console.log('Saved ' + fullRecord.name + ': ' + fullRecord.menu.length + ' total
 console.error('Failed ' + candidate.name + ':', err.message);
 }
 }
-saveMenusLightweight(Array.from(menuMap.values()));
+  const allRecords = Array.from(menuMap.values());
+  const completedRecords = allRecords.filter(
+    (r) => (r.dishCount ?? (Array.isArray(r.menu) ? r.menu.length : 0)) >= MIN_COMPLETE_ITEMS
+  );
+  const incompleteRecords = allRecords.filter(
+    (r) => (r.dishCount ?? (Array.isArray(r.menu) ? r.menu.length : 0)) < MIN_COMPLETE_ITEMS
+  );
+
+  for (const inc of incompleteRecords) {
+    if (!remainingQueue.some((q) => q.id === inc.id)) {
+      remainingQueue.unshift({
+        id: inc.id,
+        name: inc.name,
+        city: inc.city || '',
+        state: inc.state || 'TX',
+        zip: inc.zip || '',
+        address: inc.address || '',
+        phone: inc.phone || '',
+        cuisine: inc.cuisine || '',
+      });
+    }
+  }
+
+  saveMenusLightweight(completedRecords);
 writeJsonSafe(QUEUE_FILE, remainingQueue);
 }
 main().catch((err) => {
