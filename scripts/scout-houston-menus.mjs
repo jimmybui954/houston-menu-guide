@@ -13,7 +13,7 @@ const PUBLIC_MENUS_DIR = path.resolve('public/menus');
 const QUEUE_FILE = path.resolve('scripts/restaurant-queue.json');
 const PROGRESS_FILE = path.resolve('scripts/texas-progress.json');
 
-const BATCH_SIZE = 8;
+const BATCH_SIZE = 6;
 const REFRESH_DAYS = 30;
 const MIN_COMPLETE_ITEMS = 15;
 
@@ -23,15 +23,28 @@ const MODELS = [
   'gemini-3.5-flash',
 ];
 
-const MENU_PASSES = [
-  { label: 'Appetizers, Starters, Small Plates, Empanadas, Soups & Salads', defaultCat: 'Appetizers' },
-  { label: 'Main Entrees, Steaks, Seafood, Chicken, Pork & Grilled Dishes', defaultCat: 'Entrees' },
-  { label: 'Noodles, Ramen, Fried Rice, Pasta, Tacos, Burgers & Sandwiches', defaultCat: 'Entrees' },
-  { label: 'House Specials, Combos, Platters, Sides & Kids Menu', defaultCat: 'Entrees' },
-  { label: 'Drinks, Cocktails, Beer, Wine, Coffees, Teas & Smoothies', defaultCat: 'Drinks' },
-  { label: 'Desserts, Pastries, Cakes & Sweets', defaultCat: 'Desserts' },
+const MENU_SECTIONS = [
+  {
+    page: 1,
+    sectionTitle: 'Appetizers, Soups & Salads',
+    queryHint: 'Appetizers, Starters, Small Plates, Empanadas, Soups and Salads',
+  },
+  {
+    page: 2,
+    sectionTitle: 'Main Entrees & Grill',
+    queryHint: 'Main Entrees, Steaks, Seafood, Chicken, Pork and Grilled Specialties',
+  },
+  {
+    page: 3,
+    sectionTitle: 'Noodles, Rice, Handhelds & Sides',
+    queryHint: 'Noodles, Ramen, Fried Rice, Pasta, Sandwiches, Burgers, Tacos and Sides',
+  },
+  {
+    page: 4,
+    sectionTitle: 'Beverages & Desserts',
+    queryHint: 'Drinks, Cocktails, Beer, Wine, Coffee, Tea, Desserts and Pastries',
+  },
 ];
-
 
 const TEXAS_AREAS = [
   'Chinatown Bellaire Blvd Houston TX 77036',
@@ -126,7 +139,7 @@ async function callGeminiWithRetry(prompt, enableSearch = true) {
         try {
           const body = {
             contents: [{ parts: [{ text: prompt }] }],
-            generationConfig: { temperature: 0.15, maxOutputTokens: 65536 },
+            generationConfig: { temperature: 0.1, maxOutputTokens: 65536 },
           };
           if (useSearch) body.tools = [{ googleSearch: {} }];
           else body.generationConfig.responseMimeType = 'application/json';
@@ -185,6 +198,7 @@ function saveMenusLightweight(menus) {
       writeJsonSafe(path.join(PUBLIC_MENUS_DIR, r.id + '.json'), {
         id: r.id,
         name: r.name,
+        sourceNote: 'Factual public menu items and prices compiled from official restaurant listings.',
         menu: fullItems,
       });
     }
@@ -201,11 +215,11 @@ function saveMenusLightweight(menus) {
       hours: r.hours || '',
       dishCount: r.dishCount || fullItems.length,
       lastUpdated: r.lastUpdated || new Date().toISOString(),
-            menu: new Array(),
+      menu: new Array(),
     };
   });
 
-    const header =
+  const header =
     '// Auto-generated lightweight directory index by scripts/scout-houston-menus.mjs\n' +
     'export const DAY_KEYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"] as const;\n\n' +
     'export const DIETARY_TAGS = [\n' +
@@ -222,9 +236,10 @@ function saveMenusLightweight(menus) {
     ';\n';
   fs.writeFileSync(MENU_FILE, header, 'utf8');
 }
+
 async function discoverRestaurantsInArea(area) {
   const prompt =
-    'Find 10 popular, real, currently open restaurants in ' +
+    'Find 10 real, currently open restaurants in ' +
     area +
     '. Return ONLY a JSON array: [{"name":"Name","city":"City","state":"TX","zip":"77036","address":"Street, City, TX ZIP","phone":"(713) 555-0199","cuisine":"Cuisine"}]';
   const result = await callGeminiWithRetry(prompt, true);
@@ -235,57 +250,62 @@ async function scoutFullRestaurantMenu(candidate) {
   const locationLabel = [candidate.address, candidate.city, candidate.state, candidate.zip].filter(Boolean).join(', ');
 
   const metaPrompt =
-    'Look up exact details for restaurant "' +
+    'Look up factual public contact details for restaurant "' +
     candidate.name +
     '" near ' +
     locationLabel +
-    '. Return ONLY JSON: {"name":"Exact Name","cuisine":"Cuisine","neighborhood":"Neighborhood","city":"City","state":"TX","zip":"77002","address":"Full Street, City, TX ZIP","phone":"(713) 555-0199","hours":"Hours"}';
+    ' using its official website or public business directory. Return ONLY JSON: {"name":"Exact Name","cuisine":"Cuisine","neighborhood":"Neighborhood","city":"City","state":"TX","zip":"77002","address":"Full Street, City, TX ZIP","phone":"(713) 555-0199","hours":"Hours"}';
   const meta = await callGeminiWithRetry(metaPrompt, true);
 
   const dishMap = new Map();
-  for (const pass of MENU_PASSES) {
+  for (const sec of MENU_SECTIONS) {
     const passPrompt =
-      'List EVERY SINGLE real menu item in the category "' +
-      pass.label +
-      '" from the full public menu of "' +
+      'Find the official public menu items for "' +
       (meta?.name || candidate.name) +
       '" at ' +
       (meta?.address || locationLabel) +
-      '. Do NOT summarize or limit to highlights—include ALL items (up to 45 items in this section).\n' +
-      'Return ONLY a JSON array: [{"name":"Exact Dish Name","description":"Ingredients/prep","category":"' +
-      pass.defaultCat +
-      '","price":"$12.99","dietary":["Vegetarian","Gluten-Free"]}]\n' +
-      'Tag applicable diets from: Vegan, Vegetarian, Gluten-Free, Keto, Paleo, Dairy-Free, Halal (use empty array if none).';
-
-    try {
-      const items = await callGeminiWithRetry(passPrompt, true);
-      if (Array.isArray(items)) {
-        for (const item of items) {
-          const dishName = String(item?.name || '').trim();
-          if (!dishName) continue;
-          const key = dishName.toLowerCase();
-          if (!dishMap.has(key)) {
-            dishMap.set(key, {
-              name: dishName,
-              description: String(item?.description || '').trim(),
-              category: pass.defaultCat,
-              price:
-                typeof item?.price === 'number'
-                  ? '$' + item.price.toFixed(2)
-                  : String(item?.price || 'Market Price').trim(),
-              dietary: Array.isArray(item?.dietary)
-                ? item.dietary.map((d) => String(d).trim()).filter(Boolean)
-                : new Array(),
-            });
-          }
-        }
-      }
-      await sleep(1000);
-    } catch (err) {
-      console.warn('Pass "' + pass.defaultCat + '" failed for ' + candidate.name + ':', err.message);
-    }
-  }
-
+      ' in the section: ' +
+      sec.queryHint +
+      '.\n' +
+      'COPYRIGHT & FACTUAL RULES:\n' +
+      '1. Use ONLY the restaurant official public menu or public listing data.\n' +
+      '2. Extract ONLY factual dish names, prices, and objective factual ingredients (e.g., "Grilled beef, onions, bell peppers, flour tortilla"). Do NOT copy promotional prose, stories, or copyrighted marketing slogans.\n' +
+      '3. Include up to 35 real items in this section.\n' +
+      'Return ONLY a JSON array: [{"name":"Exact Dish Name","description":"Factual list of ingredients and cooking method","category":"' +
+      sec.sectionTitle +
+      '","page":' +
+      sec.page +
+      ',"price":"$12.99","dietary":["Vegetarian","Gluten-Free"]}]\n' +
+'Tag applicable diets from: Vegan, Vegetarian, Gluten-Free, Keto, Paleo, Dairy-Free, Halal (use empty array if none).';
+try {
+const items = await callGeminiWithRetry(passPrompt, true);
+if (Array.isArray(items)) {
+for (const item of items) {
+const dishName = String(item?.name || '').trim();
+if (!dishName) continue;
+const key = dishName.toLowerCase();
+if (!dishMap.has(key)) {
+dishMap.set(key, {
+name: dishName,
+description: String(item?.description || '').trim(),
+category: sec.sectionTitle,
+page: sec.page,
+price:
+typeof item?.price === 'number'
+? '$' + item.price.toFixed(2)
+: String(item?.price || 'Market Price').trim(),
+dietary: Array.isArray(item?.dietary)
+? item.dietary.map((d) => String(d).trim()).filter(Boolean)
+: new Array(),
+});
+}
+}
+}
+await sleep(1000);
+} catch (err) {
+console.warn('Section "' + sec.sectionTitle + '" failed for ' + candidate.name + ':', err.message);
+}
+}
 const id = slugify((meta?.name || candidate.name) + '-' + (meta?.city || candidate.city || 'tx'));
 const normalizedMenu = Array.from(dishMap.values()).map((item, idx) => ({
 id: id + '-item-' + (idx + 1),
@@ -347,7 +367,7 @@ const batch = queue.slice(0, BATCH_SIZE);
 const remainingQueue = queue.slice(BATCH_SIZE);
 for (const candidate of batch) {
 try {
-console.log('Scouting full multi-pass menu: ' + candidate.name);
+console.log('Scouting factual menu pages: ' + candidate.name);
 const fullRecord = await scoutFullRestaurantMenu(candidate);
 menuMap.set(fullRecord.id, fullRecord);
 console.log('Saved ' + fullRecord.name + ': ' + fullRecord.menu.length + ' total dishes');
@@ -355,30 +375,28 @@ console.log('Saved ' + fullRecord.name + ': ' + fullRecord.menu.length + ' total
 console.error('Failed ' + candidate.name + ':', err.message);
 }
 }
-  const allRecords = Array.from(menuMap.values());
-  const completedRecords = allRecords.filter(
-    (r) => (r.dishCount ?? (Array.isArray(r.menu) ? r.menu.length : 0)) >= MIN_COMPLETE_ITEMS
-  );
-  const incompleteRecords = allRecords.filter(
-    (r) => (r.dishCount ?? (Array.isArray(r.menu) ? r.menu.length : 0)) < MIN_COMPLETE_ITEMS
-  );
-
-  for (const inc of incompleteRecords) {
-    if (!remainingQueue.some((q) => q.id === inc.id)) {
-      remainingQueue.unshift({
-        id: inc.id,
-        name: inc.name,
-        city: inc.city || '',
-        state: inc.state || 'TX',
-        zip: inc.zip || '',
-        address: inc.address || '',
-        phone: inc.phone || '',
-        cuisine: inc.cuisine || '',
-      });
-    }
-  }
-
-  saveMenusLightweight(completedRecords);
+const allRecords = Array.from(menuMap.values());
+const completedRecords = allRecords.filter(
+(r) => (r.dishCount ?? (Array.isArray(r.menu) ? r.menu.length : 0)) >= MIN_COMPLETE_ITEMS
+);
+const incompleteRecords = allRecords.filter(
+(r) => (r.dishCount ?? (Array.isArray(r.menu) ? r.menu.length : 0)) < MIN_COMPLETE_ITEMS
+);
+for (const inc of incompleteRecords) {
+if (!remainingQueue.some((q) => q.id === inc.id)) {
+remainingQueue.unshift({
+id: inc.id,
+name: inc.name,
+city: inc.city || '',
+state: inc.state || 'TX',
+zip: inc.zip || '',
+address: inc.address || '',
+phone: inc.phone || '',
+cuisine: inc.cuisine || '',
+});
+}
+}
+saveMenusLightweight(completedRecords);
 writeJsonSafe(QUEUE_FILE, remainingQueue);
 }
 main().catch((err) => {
