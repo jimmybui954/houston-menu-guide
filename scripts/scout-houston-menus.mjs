@@ -217,7 +217,8 @@ function saveMenusLightweight(menus) {
     'export const houstonMenus = ' +
     JSON.stringify(summaries, null, 2) +
     ';\n';
-
+  fs.writeFileSync(MENU_FILE, header, 'utf8');
+}
 async function discoverRestaurantsInArea(area) {
   const prompt =
     'Find 10 popular, real, currently open restaurants in ' +
